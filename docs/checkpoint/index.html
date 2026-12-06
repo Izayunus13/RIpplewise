@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ripplewise Phase 1 Checkpoint</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@500&family=Noto+Sans+Devanagari:wght@500&family=Noto+Sans+JP:wght@500&family=Noto+Sans+Thai:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE work review in the product's own world: calm, premium, exact
+   IDEA the page behaves like a Ripplewise screen: night water, glass cards with depth
+   PICTURE the Blender logo render large, Plip's four moods, a live mini dashboard built from the tokens
+   COLOUR abyss/navy ground, aqua primary, soft violet accent, teal/amber/coral states (design-system/tokens.json)
+   TYPE Manrope 800 display + Manrope text, Noto per script
+   LAYOUT laptop: title + facts left, logo render right; then bands. phone: title, render, facts, stacked */
+:root{color-scheme:dark;--abyss:#040814;--deep:#07112A;--navy:#0B1838;--raised:#10224A;--glass:rgba(148,190,255,.07);--glass2:rgba(148,190,255,.11);--line:rgba(255,255,255,.12);--hi:rgba(255,255,255,.22);--ink:#EAF2FF;--ink2:#B3C2DB;--mute:#8E9FBE;--aqua:#5EEAD4;--teal:#2DD4BF;--violet:#A78BFA;--amber:#FBBF24;--coral:#FF7A6B;--sky:#7DD3FC;--focus:#A5F3FC;--sheen:linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,255,255,.02) 40%,rgba(255,255,255,0));--e2:inset 0 1px 0 rgba(255,255,255,.14),0 18px 40px -16px rgba(1,4,14,.65),0 2px 6px rgba(1,4,14,.35)}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;background:var(--abyss)}
+body{margin:0;color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip;background:radial-gradient(120% 60% at 50% -8%,#10224A 0%,#07112A 42%,#040814 100%) no-repeat,var(--abyss)}
+img{max-width:100%;display:block;height:auto}
+a{color:var(--aqua)}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:6px}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between;padding-block:18px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:-.015em}
+.brand svg{width:clamp(28px,1.2vw + 22px,40px);height:auto}
+.stamp{color:var(--mute);font-size:14px}
+.nav{display:flex;gap:6px;flex-wrap:wrap}
+.nav a{color:var(--ink2);text-decoration:none;font-size:14px;padding:10px 12px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.nav a:hover{background:var(--glass2);color:var(--ink)}
+h1{font-size:clamp(32px,3.6vw + 10px,52px);line-height:1.05;letter-spacing:-.03em;margin:0 0 14px;text-wrap:balance;font-weight:800}
+h2{font-size:clamp(26px,1.6vw + 16px,36px);line-height:1.1;letter-spacing:-.02em;margin:0 0 8px;text-wrap:balance;font-weight:800}
+h3{font-size:18px;margin:0 0 6px;font-weight:700;letter-spacing:-.01em}
+.lede{color:var(--ink2);font-size:17px;max-width:60ch;margin:0 0 10px}
+.card{background:var(--sheen),var(--glass);backdrop-filter:blur(20px) saturate(140%);-webkit-backdrop-filter:blur(20px) saturate(140%);border:1px solid var(--line);border-radius:24px;box-shadow:var(--e2);padding:20px}
+.hero{display:grid;gap:clamp(20px,3vw,40px);grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center}
+.hero figure{margin:0;border-radius:28px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--e2);background:var(--deep);aspect-ratio:16/10}
+.hero figure img{width:100%;height:100%;object-fit:cover}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+.fact{padding:14px 16px;border-radius:16px;background:var(--glass);border:1px solid var(--line)}
+.fact b{display:block;font-size:28px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.fact span{color:var(--ink2);font-size:14px}
+.ask{margin-top:18px;padding:16px 18px;border-radius:16px;background:rgba(45,212,191,.12);border:1px solid rgba(94,234,212,.35);font-size:15px}
+.ask b{color:var(--aqua)}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:20px}
+.mood{padding:0;overflow:hidden}
+.mood img{aspect-ratio:1;object-fit:cover;width:100%;background:var(--deep)}
+.mood div{padding:14px 16px 16px}
+.mood p{margin:0;color:var(--ink2);font-size:14px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-inline-end:8px;vertical-align:1px}
+.logo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:20px}
+.logo .tr{display:grid;place-items:center;min-height:320px;background:radial-gradient(60% 60% at 50% 45%,rgba(94,234,212,.12),transparent 70%),var(--glass)}
+.logo .tr img{width:min(300px,80%)}
+.sizes{display:flex;align-items:flex-end;gap:22px;flex-wrap:wrap;margin:12px 0 18px}
+.sizes figure{margin:0;text-align:center;color:var(--mute);font-size:13px}
+.sizes svg{display:block;margin:0 auto 6px}
+.lockups{display:grid;gap:12px}
+.lockup{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.015em;padding:10px 14px;border-radius:14px;background:rgba(4,8,20,.55);border:1px solid var(--line)}
+.lockup img{width:auto}
+.lockup small{margin-inline-start:auto;color:var(--mute);font-weight:500;font-size:13px}
+.pal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:20px}
+.sw{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--glass)}
+.sw i{display:block;height:64px}
+.sw div{padding:10px 12px;font-size:13px;color:var(--ink2)}
+.sw b{display:block;color:var(--ink);font-size:14px}
+.sw code{font-size:12px;color:var(--mute)}
+.types{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:14px;margin-top:14px}
+.spec p{margin:0 0 10px}
+.scripts{display:grid;gap:8px;font-size:18px}
+.scripts span{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.scripts small{color:var(--mute);font-size:13px;white-space:nowrap}
+.dash{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px;margin-top:20px}
+.c4{grid-column:span 4}.c5{grid-column:span 5}.c7{grid-column:span 7}.c3{grid-column:span 3}.c6{grid-column:span 6}.c8{grid-column:span 8}
+.lab{color:var(--ink2);font-size:14px;font-weight:600;display:flex;align-items:center;gap:8px}
+.big{font-size:clamp(34px,3vw + 14px,52px);font-weight:800;letter-spacing:-.03em;line-height:1.1;font-variant-numeric:tabular-nums;margin:6px 0 4px;white-space:nowrap}
+.sub{color:var(--ink2);font-size:14px;margin:0}
+.state{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px}
+.ok{background:rgba(45,212,191,.14);color:var(--teal)}.warn{background:rgba(251,191,36,.14);color:var(--amber)}.bad{background:rgba(255,122,107,.16);color:var(--coral)}
+.meter{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center}
+.bars{display:grid;gap:14px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;font-size:14px}
+.bar .tr2{grid-column:1/-1;position:relative;height:10px;border-radius:999px;background:rgba(255,255,255,.08);overflow:hidden}
+.bar .tr2 i{position:absolute;inset-block:0;inset-inline-start:0;border-radius:999px}
+.bar .tr2 s{position:absolute;inset-block:0;width:1px;background:rgba(234,242,255,.35)}
+.bar em{font-style:normal;color:var(--ink2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.btn{font:700 15px/1 Manrope,sans-serif;min-height:44px;padding:0 18px;border-radius:16px;border:1px solid transparent;cursor:pointer;transition:transform 120ms cubic-bezier(.2,.8,.2,1),box-shadow 200ms}
+.btn:active{transform:scale(.97)}
+.b1{background:linear-gradient(135deg,#99F6E4,#5EEAD4 40%,#2DD4BF);color:#032B29;box-shadow:0 0 0 1px rgba(94,234,212,.35),0 8px 32px -6px rgba(94,234,212,.45)}
+.b2{background:var(--glass2);color:var(--ink);border-color:var(--line)}
+.b3{background:transparent;color:var(--aqua)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{font-size:14px;padding:8px 12px;border-radius:10px;background:var(--glass);border:1px solid var(--line);color:var(--ink2);min-height:36px}
+.chip[aria-pressed=true]{background:rgba(94,234,212,.14);border-color:rgba(94,234,212,.45);color:var(--ink)}
+.bubble{position:relative;padding:14px 16px;border-radius:18px 18px 18px 6px;background:rgba(167,139,250,.14);border:1px solid rgba(167,139,250,.35);font-size:15px;margin-top:10px}
+.note{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line);font-size:14px}
+.note:first-of-type{border-top:0}
+.note p{margin:0;color:var(--ink2)}
+.note b{color:var(--ink)}
+.sample{color:var(--mute);font-size:13px;margin-top:10px}
+.arch{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:20px;position:relative}
+.zone h3{display:flex;align-items:center;gap:8px}
+.zone ul{margin:8px 0 0;padding-inline-start:18px;color:var(--ink2);font-size:14px}
+.zone li{margin-bottom:4px}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.flow div{font-size:14px;color:var(--ink2);padding:12px 14px;border-radius:14px;border:1px dashed rgba(94,234,212,.35)}
+.flow b{color:var(--aqua);display:block;font-size:13px;margin-bottom:2px}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px;font-size:14px}
+.chain code{padding:6px 10px;border-radius:10px;background:var(--glass2);border:1px solid var(--line);color:var(--ink)}
+.chain span{color:var(--mute)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:start;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--ink2);font-weight:600}
+td b{color:var(--ink)}
+td{color:var(--ink2)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:20px}
+ol.steps{margin:8px 0 0;padding-inline-start:20px;color:var(--ink2);font-size:15px}
+ol.steps li{margin-bottom:8px}
+ol.steps b{color:var(--ink)}
+footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
+@media(max-width:1000px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.arch{grid-template-columns:repeat(2,minmax(0,1fr))}.c4,.c5,.c7,.c3,.c6,.c8{grid-column:span 6}}
+@media(max-width:760px){.hero,.logo,.types,.two{grid-template-columns:minmax(0,1fr)}.hero figure{order:-1}.dash .card{grid-column:1/-1}.flow{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.grid4,.arch{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}table{font-size:13px}th,td{padding:8px 6px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute);flex:none}.nav{display:none}}
+@media(prefers-reduced-motion:reduce){.btn{transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="rwf" x1="0.3" y1="0" x2="0.7" y2="1"><stop offset="0" stop-color="#99F6E4"/><stop offset="0.45" stop-color="#5EEAD4"/><stop offset="1" stop-color="#0D9488"/></linearGradient>
+    <symbol id="mark" viewBox="0 0 64 64">
+      <path d="M32 3C27 10.5 11.5 25.5 11.5 40.5a20.5 20.5 0 0 0 41 0C52.5 25.5 37 10.5 32 3Z" fill="url(#rwf)"/>
+      <ellipse cx="20.6" cy="33" rx="2.1" ry="5.2" transform="rotate(18 20.6 33)" fill="#fff" opacity=".55"/>
+      <g fill="none" stroke="#0B1530" stroke-linecap="round" stroke-linejoin="round"><path d="M25 29V52M25 29H31a6 6 0 0 1 0 12H25M30 41L38 52" stroke-width="4.5"/><path d="M38.07 26.57A11 11 0 0 1 38.07 43.43" stroke-width="2.6" opacity=".7"/></g>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="band" style="padding-block:0">
+  <div class="wrap top">
+    <div class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#mark"/></svg>Ripplewise</div>
+    <nav class="nav" aria-label="Bagian">
+      <a href="#plip">Plip</a><a href="#logo">Logo</a><a href="#design">Design system</a><a href="#arch">Arsitektur</a><a href="#tools">Tooling</a><a href="#next">Berikutnya</a>
+    </nav>
+    <span class="stamp">Checkpoint Phase 1 · 7 Des 2026</span>
+  </div>
+</header>
+
+<main>
+<section class="band">
+  <div class="wrap hero">
+    <div>
+      <h1>Phase 1 siap untuk Anda review</h1>
+      <p class="lede">Arsitektur, design system, dan konsep 3D (logo + Plip) sudah jadi. Semua yang di halaman ini ada di repo GitHub dan bisa dibuat ulang lewat script.</p>
+      <div class="facts">
+        <div class="fact"><b>10</b><span>ADR di ARCHITECTURE.md</span></div>
+        <div class="fact"><b>47/47</b><span>cek kontras WCAG AA lulus</span></div>
+        <div class="fact"><b>139</b><span>design token (CSS vars)</span></div>
+        <div class="fact"><b>4</b><span>mood Plip dirender di Blender 5.0</span></div>
+      </div>
+      <div class="ask"><b>Yang saya perlukan:</b> persetujuan Anda (atau koreksi) untuk logo, Plip, palet, dan arsitektur. Setelah itu lima workstream Phase 2 jalan paralel: engine, Firebase, i18n, 3D, UI.</div>
+    </div>
+    <figure><img src="img/logo-hero.webp" width="1600" height="1000" alt="Render 3D logo Ripplewise: tetesan air kaca mengilap berisi huruf R dari riak bercahaya aqua, di atas permukaan air gelap dengan cincin riak."></figure>
+  </div>
+</section>
+
+<section class="band" id="plip" style="padding-top:0">
+  <div class="wrap">
+    <h2>Plip, wajah Ripplewise AI</h2>
+    <p class="lede">Tetesan air kaca (IOR 1.33, clearcoat, sedikit iridescence). Mood mengikuti hasil engine, bukan tebakan AI. Di aplikasi, gerakan (melayang, berkedip, melambai, melirik kursor) berjalan di React Three Fiber.</p>
+    <div class="grid4">
+      <article class="card mood"><img src="img/plip-calm.webp" width="1200" height="1200" loading="lazy" alt="Plip mood tenang: tetesan aqua tersenyum."><div><h3><span class="dot" style="background:var(--aqua)"></span>Calm</h3><p>Tidak ada trigger aktif; uang cukup sampai gajian.</p></div></article>
+      <article class="card mood"><img src="img/plip-worried.webp" width="1200" height="1200" loading="lazy" alt="Plip mood khawatir: tetesan amber, alis terangkat."><div><h3><span class="dot" style="background:var(--amber)"></span>Worried</h3><p>Ada trigger caution: kategori 80 %, pengeluaran 80 % pemasukan, atau prediksi habis sebelum gajian.</p></div></article>
+      <article class="card mood"><img src="img/plip-alarmed.webp" width="1200" height="1200" loading="lazy" alt="Plip mood panik: tetesan coral, tangan di pipi."><div><h3><span class="dot" style="background:var(--coral)"></span>Alarmed</h3><p>Pengeluaran melebihi pemasukan, atau uang habis dalam &lt; 3 hari.</p></div></article>
+      <article class="card mood"><img src="img/plip-celebrating.webp" width="1200" height="1200" loading="lazy" alt="Plip merayakan: tangan ke atas dengan kilau violet."><div><h3><span class="dot" style="background:var(--violet)"></span>Celebrating</h3><p>Milestone tabungan 25/50/75/100 %. Sementara, lalu kembali ke mood dasar.</p></div></article>
+    </div>
+    <p class="sample">Catatan render konsep (sudah diteruskan ke workstream 3D untuk versi real-time): bagian atas badan terlalu gelap karena memantulkan latar; kelopak oranye pada "worried" terbaca mengantuk, akan diganti alis miring ke dalam; warna celebrating/alarmed akan disamakan dengan token (violet, coral #FF7A6B).</p>
+  </div>
+</section>
+
+<section class="band" id="logo" style="padding-top:0">
+  <div class="wrap">
+    <h2>Logo: tetesan yang riaknya membentuk R</h2>
+    <p class="lede">Tiga turunan dari satu konsep: GLB untuk hero 3D, render transparan untuk header (tanpa WebGL), dan mark SVG datar untuk favicon dan ikon aplikasi.</p>
+    <div class="logo">
+      <div class="card tr"><img src="img/logo-transparent.webp" width="1024" height="1024" loading="lazy" alt="Render logo 3D transparan untuk header."></div>
+      <div class="card">
+        <h3>Mark SVG di ukuran kecil</h3>
+        <div class="sizes" id="sizes"></div>
+        <h3>Header: logo di kiri wordmark, clamp(28px … 40px)</h3>
+        <div class="lockups" id="lockups"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="design" style="padding-top:0">
+  <div class="wrap">
+    <h2>Design system: air jernih di malam hari</h2>
+    <p class="lede">Dibuat dengan ui-ux-pro-max (style Glassmorphism, cocok untuk dashboard finansial). Palet dan font saya ganti sesuai brief; alasannya ada di DECISIONS.md. Angka rasio di bawah dihitung langsung dari warna terhadap latar navy.</p>
+    <div class="pal" id="pal"></div>
+    <div class="types">
+      <div class="card spec">
+        <p style="font-size:clamp(40px,4.5vw + 10px,72px);font-weight:800;letter-spacing:-.03em;line-height:1.05;margin-bottom:14px">Small spends, big ripples.</p>
+        <p style="font-size:24px;font-weight:700;letter-spacing:-.015em">Judul: Manrope 700, -0.015em</p>
+        <p style="color:var(--ink2)">Body Manrope 400–500, 16 px, line-height 1.55. Semua angka uang memakai tabular figures supaya tidak bergoyang saat berubah: <b style="color:var(--ink);font-variant-numeric:tabular-nums">Rp1.234.500 · Rp987.000</b></p>
+      </div>
+      <div class="card">
+        <h3>Satu font per aksara, dimuat per bahasa</h3>
+        <div class="scripts">
+          <span>Uangmu aman sampai gajian <small>Manrope · id</small></span>
+          <span dir="rtl" style="font-family:'Noto Sans Arabic',sans-serif">أموالك تكفي حتى يوم الراتب <small dir="ltr">Noto Sans Arabic · ar, ur</small></span>
+          <span style="font-family:'Noto Sans Devanagari',sans-serif">आपका पैसा वेतन तक चलेगा <small>Noto Sans Devanagari · hi</small></span>
+          <span style="font-family:'Noto Sans JP',sans-serif">給料日までお金は大丈夫 <small>Noto Sans JP · ja</small></span>
+          <span style="font-family:'Noto Sans Thai',sans-serif">เงินพอใช้ถึงวันเงินเดือน <small>Noto Sans Thai · th</small></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="dash" aria-label="Contoh komponen dashboard">
+      <div class="card c5">
+        <div class="lab">Aman dibelanjakan hari ini</div>
+        <div class="big">Rp86.500</div>
+        <p class="sub">Sisa Rp52.000 setelah belanja hari ini</p>
+        <div style="margin-top:12px"><span class="state ok"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>On track</span></div>
+        <div class="btns"><button class="btn b1" type="button">Catat pengeluaran</button><button class="btn b2" type="button">Lihat rencana</button></div>
+      </div>
+      <div class="card c7">
+        <div class="meter">
+          <svg width="150" height="150" viewBox="0 0 150 150" role="img" aria-label="Ripple meter: 62 persen pemasukan sudah terpakai">
+            <circle cx="75" cy="75" r="66" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="8"/>
+            <circle cx="75" cy="75" r="66" fill="none" stroke="#FBBF24" stroke-width="8" stroke-linecap="round" stroke-dasharray="257 415" transform="rotate(-90 75 75)"/>
+            <circle cx="75" cy="75" r="50" fill="none" stroke="rgba(94,234,212,.30)" stroke-width="2"/>
+            <circle cx="75" cy="75" r="38" fill="none" stroke="rgba(94,234,212,.20)" stroke-width="2"/>
+            <text x="75" y="80" text-anchor="middle" fill="#EAF2FF" font-family="Manrope" font-weight="800" font-size="26">62%</text>
+          </svg>
+          <div>
+            <div class="lab">Prediksi uang habis</div>
+            <div class="big" style="font-size:clamp(28px,2vw + 14px,40px)">21 Des</div>
+            <p class="sub">Kemungkinan 19–23 Des · gajian 25 Des</p>
+            <div style="margin-top:10px"><span class="state warn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0zM12 9v4M12 17h.01"/></svg>Careful: 4 hari lebih awal dari gajian</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="card c7">
+        <div class="lab" style="margin-bottom:12px">Budget kategori</div>
+        <div class="bars" id="bars"></div>
+      </div>
+      <div class="card c5">
+        <div class="lab">Plip</div>
+        <div class="bubble" role="status">Pelan-pelan dulu ya minggu ini. Kalau jajan kopi turun jadi Rp15.000/hari, uangmu cukup sampai 25 Des.</div>
+        <div class="chips" aria-label="Aksi cepat"><button class="chip" type="button" aria-pressed="true">Bisa beli ini?</button><button class="chip" type="button" aria-pressed="false">Aman hari ini</button><button class="chip" type="button" aria-pressed="false">Rencana tabungan</button><button class="chip" type="button" aria-pressed="false">Bagi tagihan</button></div>
+        <div style="margin-top:14px">
+          <div class="note"><span class="state bad">!</span><p><b>Food & drinks 100 %.</b> Lebih Rp24.000 dari budget siklus ini.</p></div>
+          <div class="note"><span class="state ok">25 %</span><p><b>Laptop baru</b> mencapai 25 %. Lanjutkan Rp32.000/hari untuk tepat Juni.</p></div>
+        </div>
+      </div>
+      <p class="sample c8" style="grid-column:1/-1">Angka di atas contoh, untuk memperlihatkan komponen. Di aplikasi, teks UI mengikuti bahasa pilihan pengguna.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="arch" style="padding-top:0">
+  <div class="wrap">
+    <h2>Arsitektur: satu engine, dipakai di tiga tempat</h2>
+    <p class="lede">Engine perhitungan (TypeScript murni) jalan di browser untuk tampilan instan, di server Next.js untuk tool AI, dan di Cloud Functions untuk notifikasi saat aplikasi tertutup. AI tidak pernah menghitung sendiri.</p>
+    <div class="arch">
+      <div class="card zone"><h3><span class="dot" style="background:var(--aqua)"></span>Browser</h3><ul><li>Next.js UI per fitur</li><li>engine → saldo, aman-hari-ini, prediksi, mood</li><li>bank template AI (offline)</li><li>satu Canvas R3F persisten</li><li>FCM service worker</li></ul></div>
+      <div class="card zone"><h3><span class="dot" style="background:var(--violet)"></span>App Hosting</h3><ul><li>SSR / RSC halaman</li><li>/api/ai/chat: verifikasi ID token + App Check</li><li>tool AI → engine</li><li>Admin SDK tanpa key (ADC)</li></ul></div>
+      <div class="card zone"><h3><span class="dot" style="background:var(--sky)"></span>Firebase</h3><ul><li>Auth: Google + email</li><li>Firestore + rules per user</li><li>Functions: trigger transaksi, tick 15 menit, hapus akun</li><li>FCM, App Check</li></ul></div>
+      <div class="card zone"><h3><span class="dot" style="background:var(--amber)"></span>LLM (bisa diganti)</h3><ul><li>Claude via AI SDK 7</li><li>hanya angka, tanggal, nama kategori</li><li>gagal / &gt; 8 dtk → template</li></ul></div>
+    </div>
+    <div class="flow">
+      <div><b>Catat pengeluaran</b>Tulis ke Firestore (offline-first) → engine di browser → dashboard + Plip langsung berubah.</div>
+      <div><b>Peringatan</b>Function membaca transaksi → engine → alert dengan id unik per siklus (tidak dobel) → push sesuai bahasa user.</div>
+      <div><b>Tanya Plip</b>Server muat data → engine → LLM memanggil tool → balasan; nama goal diganti di sisi klien.</div>
+    </div>
+    <div class="chain" aria-label="Aturan dependensi modul">
+      <code>app</code><span>→</span><code>features</code><span>→</span><code>lib/ai · lib/firebase · ui</code><span>→</span><code>engine</code><span>· functions → engine + lib/ai · three → hanya tipe Mood</span>
+    </div>
+    <div class="scroll" style="margin-top:20px">
+      <table class="stack">
+        <thead><tr><th>ADR</th><th>Keputusan</th><th>Alasan utama</th></tr></thead>
+        <tbody id="adr"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="tools" style="padding-top:0">
+  <div class="wrap">
+    <h2>Tooling yang terpasang</h2>
+    <p class="lede">Dipilih dari find-skills berdasarkan jumlah install dan reputasi sumber; duplikat dilewati.</p>
+    <div class="scroll">
+      <table class="stack">
+        <thead><tr><th>Kebutuhan</th><th>Skill / plugin</th><th>Catatan</th></tr></thead>
+        <tbody id="tools-t"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="next" style="padding-top:0">
+  <div class="wrap two">
+    <div class="card">
+      <h2>Setelah Anda setuju</h2>
+      <ol class="steps">
+        <li><b>Paralel:</b> (a) engine + tes, (b) Firebase Auth/rules/Functions/FCM, (c) i18n 23 bahasa + bank respons AI, (d) 3D logo, Plip, ornamen, transisi, (e) semua halaman responsif.</li>
+        <li><b>Integrasi Ripplewise AI</b> (tool → engine, LLM + fallback template).</li>
+        <li><b>Video HyperFrames</b>: hero loop + promo.</li>
+        <li><b>QA</b>: tes, Lighthouse, aksesibilitas, viewport HP/iPad/laptop, simulasi satu siklus dalam EN, ID, AR (RTL).</li>
+        <li><b>Laporan akhir.</b> Kode di-push ke GitHub; deploy menunggu instruksi Anda.</li>
+      </ol>
+    </div>
+    <div class="card">
+      <h2>Langkah manual dari Anda</h2>
+      <ol class="steps">
+        <li>Jalankan <code>firebase login</code> di terminal (CLI di mesin ini belum login; butuh browser). Setelah itu saya bisa mendaftarkan web app lewat CLI.</li>
+        <li>Firebase Console <b>ripplewise-8cdd6</b>: aktifkan provider <b>Google</b> dan <b>Email/Password</b>.</li>
+        <li>Daftarkan <b>Web App</b>, lalu kirim/isi config ke <code>.env.local</code> (nilai NEXT_PUBLIC_FIREBASE_*).</li>
+        <li>Upgrade ke paket <b>Blaze</b> (wajib untuk Functions terjadwal dan App Hosting).</li>
+        <li>API key LLM (Anthropic) bila ingin balasan AI generatif; tanpa itu Plip tetap jalan dengan bank template.</li>
+      </ol>
+      <p class="sample">Langkah lengkap (FCM VAPID key, App Check, deploy) ada di SETUP.md. Semua bisa dikerjakan sambil Phase 2 berjalan.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band"><div class="wrap">Ripplewise · Phase 1 · sumber: ARCHITECTURE.md, DECISIONS.md, design-system/, assets-src/blender/</div></footer>
+
+<script>
+{
+  const ratio = (a, b) => {
+    const L = (h) => { const v = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255).map((x) => (x <= 0.03928 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4)); return 0.2126 * v[0] + 0.7152 * v[1] + 0.0722 * v[2]; };
+    const [x, y] = [L(a), L(b)].sort((p, q) => q - p); return (x + 0.05) / (y + 0.05);
+  };
+  const navy = '#0B1838';
+  const pal = [
+    ['Abyss', 'bg.abyss', '#040814', 'latar terdalam'], ['Navy', 'bg.navy', '#0B1838', 'latar utama'], ['Raised', 'bg.raised', '#10224A', 'cahaya bulan'],
+    ['Aqua', 'primary.base', '#5EEAD4', 'aksi utama, calm'], ['Teal', 'state.safe', '#2DD4BF', 'aman'], ['Violet', 'accent.base', '#A78BFA', 'AI, goal'],
+    ['Amber', 'state.caution', '#FBBF24', 'hati-hati'], ['Coral', 'state.alert', '#FF7A6B', 'bahaya'], ['Ink', 'text.primary', '#EAF2FF', 'teks utama'],
+    ['Ink 2', 'text.secondary', '#B3C2DB', 'teks kedua'], ['Muted', 'text.muted', '#8E9FBE', 'keterangan'], ['Focus', 'focus', '#A5F3FC', 'ring fokus'],
+  ];
+  document.getElementById('pal').innerHTML = pal.map(([n, t, h, u]) => {
+    const r = ratio(h, navy); const bg = ['#040814', '#0B1838', '#10224A'].includes(h);
+    return `<div class="sw"><i style="background:${h}"></i><div><b>${n}</b><code>${t} · ${h}</code><br>${u}${bg ? '' : ` · ${r.toFixed(1)}:1`}</div></div>`;
+  }).join('');
+
+  document.getElementById('sizes').innerHTML = [64, 40, 32, 16].map((s) => `<figure><svg width="${s}" height="${s}" viewBox="0 0 64 64" aria-hidden="true"><use href="#mark"/></svg>${s} px</figure>`).join('');
+  document.getElementById('lockups').innerHTML = [[28, 'HP'], [32, 'tablet'], [40, 'laptop']].map(([s, d]) => `<div class="lockup" style="font-size:${Math.round(s * 0.62)}px"><img src="img/logo-transparent.webp" width="${s}" height="${s}" style="height:${s}px" alt="">Ripplewise<small>${s} px · ${d}</small></div>`).join('');
+
+  const bars = [['Food & drinks', 100, '#FF7A6B', 'Rp624.000 / Rp600.000'], ['Transport', 82, '#FBBF24', 'Rp246.000 / Rp300.000'], ['Entertainment', 41, '#5EEAD4', 'Rp82.000 / Rp200.000']];
+  document.getElementById('bars').innerHTML = bars.map(([n, p, c, v]) => `<div class="bar"><span>${n}</span><em>${v}</em><div class="tr2" role="img" aria-label="${n} ${p} persen"><i style="width:${Math.min(p, 100)}%;background:${c}"></i><s style="inset-inline-start:50%"></s><s style="inset-inline-start:80%"></s></div></div>`).join('');
+
+  const adr = [
+    ['001', 'Satu app Next.js + paket functions/ (engine di-bundle esbuild)', 'firebase deploy tidak bisa workspace deps; batas modul dijaga ESLint'],
+    ['002', 'Hosting: Firebase App Hosting', 'Admin SDK tanpa service-account key, satu project; deploy hanya atas instruksi Anda'],
+    ['003', 'Firestore langsung dari klien + rules ketat', 'catat transaksi instan & offline; server hanya untuk AI, alert, hapus akun'],
+    ['004', 'Alert dibuat server saja, id deterministik', '“sekali per siklus per level” dijamin oleh data, tidak dobel'],
+    ['005', 'Scheduler 15 menit + nextTickAt per user', 'aman DST dan zona :30/:45, biaya sesuai user yang jatuh tempo'],
+    ['006', 'LLM lewat AI SDK 7 (Claude), bisa diganti', 'tool calling + streaming; template bank sebagai jalur pasti'],
+    ['007', 'Satu Canvas persisten + drei View', 'tidak reload antar halaman; Plip bisa tampil di dalam layout DOM'],
+    ['008', 'date-fns v4 + @date-fns/tz', 'kecil, aman zona waktu & DST; Temporal masih butuh polyfill di Safari'],
+    ['009', 'next-intl 4, URL berprefix bahasa', 'ICU + RSC; landing terindeks per bahasa'],
+    ['010', 'Token desain satu sumber', 'UI dan warna mood 3D tidak pernah beda'],
+  ];
+  document.getElementById('adr').innerHTML = adr.map(([n, d, w]) => `<tr><td data-l="ADR"><b>${n}</b></td><td data-l="Keputusan">${d}</td><td data-l="Alasan">${w}</td></tr>`).join('');
+
+  const tools = [
+    ['Firebase', 'plugin resmi firebase@firebase (15 skill)', 'auth, firestore, rules auditor, app hosting, ssr'],
+    ['Design', 'ui-ux-pro-max', 'sudah terpasang; dipakai untuk design system'],
+    ['Video', 'HyperFrames core set', 'sudah terpasang; remotion-to-hyperframes tidak dipakai (tidak ada Remotion)'],
+    ['Blender', 'blender-web-pipeline + scenario-blender-expert', 'Blender 5.0 ada di mesin ini → model asli, bukan fallback'],
+    ['3D web', 'threejs-react-three-fiber', 'sudah terpasang'],
+    ['Arsitektur', 'engineering:architecture / system-design', 'format ADR'],
+    ['i18n', 'next-intl-add-language (github/awesome-copilot, 9.4K)', 'baru dipasang'],
+    ['Next.js', 'vercel-react-view-transitions (216K)', 'baru dipasang; untuk transisi halaman'],
+    ['Web push', '–', 'tidak ada skill relevan; pakai dokumentasi resmi FCM'],
+  ];
+  document.getElementById('tools-t').innerHTML = tools.map(([a, b, c]) => `<tr><td data-l="Kebutuhan"><b>${a}</b></td><td data-l="Skill">${b}</td><td data-l="Catatan">${c}</td></tr>`).join('');
+
+  for (const c of document.querySelectorAll('.chip')) c.addEventListener('click', () => { for (const o of document.querySelectorAll('.chip')) o.setAttribute('aria-pressed', String(o === c)); });
+}
+</script>
+</body>
+</html>

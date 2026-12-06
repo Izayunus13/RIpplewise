@@ -1,0 +1,48 @@
+# deps & builds
+node_modules/
+.next/
+/out/
+functions/lib/
+*.tsbuildinfo
+next-env.d.ts
+
+# env & secrets (never commit service-account keys)
+.env
+.env.*
+!.env.example
+*-service-account*.json
+serviceAccount*.json
+
+# firebase
+.firebase/
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*
+database-debug.log*
+pubsub-debug.log*
+
+# tests
+coverage/
+playwright-report/
+test-results/
+blob-report/
+
+# python / blender
+__pycache__/
+*.pyc
+*.blend1
+*.blend2
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# misc
+*.pem
+.vercel
+
+# concept renders: regenerate with assets-src/blender/*.py (WebP copies live in docs/checkpoint/img)
+docs/concept/*.png

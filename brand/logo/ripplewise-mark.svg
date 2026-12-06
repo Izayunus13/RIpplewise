@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ripplewise">
+  <defs>
+    <linearGradient id="rw-fill" x1="0.3" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#99F6E4"/>
+      <stop offset="0.45" stop-color="#5EEAD4"/>
+      <stop offset="1" stop-color="#0D9488"/>
+    </linearGradient>
+  </defs>
+  <!-- droplet -->
+  <path d="M32 3C27 10.5 11.5 25.5 11.5 40.5a20.5 20.5 0 0 0 41 0C52.5 25.5 37 10.5 32 3Z" fill="url(#rw-fill)"/>
+  <!-- gloss highlight -->
+  <ellipse cx="20.6" cy="33" rx="2.1" ry="5.2" transform="rotate(18 20.6 33)" fill="#fff" opacity=".55"/>
+  <!-- the R, drawn as ripples: stem, bowl ripple, ripple echo, leg -->
+  <g fill="none" stroke="#0B1530" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 29V52M25 29H31a6 6 0 0 1 0 12H25M30 41L38 52" stroke-width="4.5"/>
+    <path d="M38.07 26.57A11 11 0 0 1 38.07 43.43" stroke-width="2.6" opacity=".7"/>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ripplewise">
+  <defs>
+    <mask id="rw-cut">
+      <rect width="64" height="64" fill="#fff"/>
+      <g fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M25 29V52M25 29H31a6 6 0 0 1 0 12H25M30 41L38 52" stroke-width="4.5"/>
+        <path d="M38.07 26.57A11 11 0 0 1 38.07 43.43" stroke-width="2.6"/>
+      </g>
+    </mask>
+  </defs>
+  <path d="M32 3C27 10.5 11.5 25.5 11.5 40.5a20.5 20.5 0 0 0 41 0C52.5 25.5 37 10.5 32 3Z" fill="currentColor" mask="url(#rw-cut)"/>
+</svg>
