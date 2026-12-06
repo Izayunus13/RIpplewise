@@ -46,7 +46,7 @@ For local development the app registers a **debug token**: copy it from the brow
 
 ## 7. Ripplewise AI (optional: without it, Plip answers from the template bank)
 1. Create an Anthropic API key. Read the provider's commercial terms / data-use policy before production.
-2. Local: `.env.local` → `ANTHROPIC_API_KEY=…` (optional `AI_MODEL=claude-sonnet-5-5`).
+2. Local: `.env.local` → `ANTHROPIC_API_KEY=…` (optional `AI_MODEL`, default `claude-opus-5-5`).
 3. Production: `firebase apphosting:secrets:set anthropic-api-key` (it is referenced from `apphosting.yaml`).
 
 ## 8. Deploy (only when you say so)

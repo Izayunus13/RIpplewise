@@ -1,0 +1,155 @@
+@import 'tailwindcss';
+@import '../styles/tokens.css';
+
+/* Tailwind names → design tokens (design-system/MASTER.md). Use these utilities, never raw hex in components. */
+@theme inline {
+  --color-abyss: var(--rw-color-bg-abyss);
+  --color-deep: var(--rw-color-bg-deep);
+  --color-navy: var(--rw-color-bg-navy);
+  --color-raised: var(--rw-color-bg-raised);
+  --color-glass: var(--rw-color-glass-fill);
+  --color-glass-strong: var(--rw-color-glass-fill-strong);
+  --color-glass-solid: var(--rw-color-glass-fill-solid);
+  --color-line: var(--rw-color-glass-border);
+  --color-highlight: var(--rw-color-glass-highlight);
+  --color-ink: var(--rw-color-text-primary);
+  --color-ink-2: var(--rw-color-text-secondary);
+  --color-muted: var(--rw-color-text-muted);
+  --color-on-primary: var(--rw-color-text-on-primary);
+  --color-on-accent: var(--rw-color-text-on-accent);
+  --color-on-caution: var(--rw-color-text-on-caution);
+  --color-on-alert: var(--rw-color-text-on-alert);
+  --color-aqua-soft: var(--rw-color-primary-soft);
+  --color-aqua: var(--rw-color-primary-base);
+  --color-teal: var(--rw-color-primary-strong);
+  --color-teal-deep: var(--rw-color-primary-deep);
+  --color-violet-soft: var(--rw-color-accent-soft);
+  --color-violet: var(--rw-color-accent-base);
+  --color-violet-strong: var(--rw-color-accent-strong);
+  --color-safe: var(--rw-color-state-safe);
+  --color-caution: var(--rw-color-state-caution);
+  --color-alert: var(--rw-color-state-alert);
+  --color-info: var(--rw-color-state-info);
+  --color-safe-tint: var(--rw-color-state-safe-tint);
+  --color-caution-tint: var(--rw-color-state-caution-tint);
+  --color-alert-tint: var(--rw-color-state-alert-tint);
+  --color-focus: var(--rw-color-focus);
+
+  --font-sans: var(--font-manrope), var(--font-script), ui-sans-serif, system-ui, sans-serif;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+
+  --shadow-e1: var(--rw-elevation-1);
+  --shadow-e2: var(--rw-elevation-2);
+  --shadow-e3: var(--rw-elevation-3);
+  --shadow-glow: var(--rw-elevation-glow-primary);
+  --shadow-glow-accent: var(--rw-elevation-glow-accent);
+
+  --ease-standard: var(--rw-motion-easing-standard);
+  --ease-emphasized: var(--rw-motion-easing-emphasized);
+  --ease-exit: var(--rw-motion-easing-exit);
+
+  --breakpoint-ipad: 73.75rem; /* 1180px */
+  --breakpoint-3xl: 120rem; /* 1920px */
+}
+
+@layer base {
+  html {
+    background: var(--rw-color-bg-abyss);
+    color-scheme: dark;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    min-height: 100dvh;
+    background: var(--rw-gradient-page) no-repeat fixed, var(--rw-color-bg-abyss);
+    color: var(--rw-color-text-primary);
+    font-family: var(--font-sans);
+    line-height: 1.55;
+    overflow-x: clip;
+  }
+  :focus-visible {
+    outline: 2px solid var(--rw-color-focus);
+    outline-offset: 2px;
+  }
+  .tabular,
+  [data-money] {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* The glass card recipe (MASTER.md §4); opaque fallback where backdrop-filter is unsupported. */
+@utility glass {
+  background: var(--rw-gradient-glass-sheen), var(--rw-color-glass-fill);
+  backdrop-filter: blur(var(--rw-blur-card)) saturate(140%);
+  border: 1px solid var(--rw-color-glass-border);
+  box-shadow: var(--rw-elevation-2);
+  @supports not (backdrop-filter: blur(1px)) {
+    background: var(--rw-color-glass-fill-solid);
+  }
+}
+
+/* --- UI workstream additions: motion keyframes (MASTER.md §7) --- */
+@keyframes sheet-in {
+  from { opacity: 0; transform: translateY(24px) scale(0.98); }
+}
+@keyframes toast-in {
+  from { opacity: 0; transform: translateY(12px); }
+}
+@keyframes rise-in {
+  from { opacity: 0; transform: translateY(14px) scale(0.97); }
+}
+@keyframes ripple {
+  0% { transform: scale(0.92); opacity: 0.9; }
+  100% { transform: scale(1.08); opacity: 0; }
+}
+
+/* Staggered entrance: children of .stagger rise in 45 ms apart. */
+.stagger > * {
+  animation: rise-in 480ms var(--rw-motion-easing-emphasized) both;
+}
+.stagger > *:nth-child(2) { animation-delay: 45ms; }
+.stagger > *:nth-child(3) { animation-delay: 90ms; }
+.stagger > *:nth-child(4) { animation-delay: 135ms; }
+.stagger > *:nth-child(5) { animation-delay: 180ms; }
+.stagger > *:nth-child(6) { animation-delay: 225ms; }
+.stagger > *:nth-child(n + 7) { animation-delay: 270ms; }
+
+/* Route content transition (React <ViewTransition> around each page; the 3D formations move at the same time). */
+::view-transition-old(.page) {
+  animation: 200ms var(--rw-motion-easing-exit) both vt-fade-out;
+}
+::view-transition-new(.page) {
+  animation: 320ms var(--rw-motion-easing-emphasized) both vt-rise-in;
+}
+@keyframes vt-fade-out {
+  to { opacity: 0; transform: translateY(-8px); }
+}
+@keyframes vt-rise-in {
+  from { opacity: 0; transform: translateY(12px); }
+}
+
+dialog::backdrop {
+  transition: opacity 200ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(.page),
+  ::view-transition-new(.page) {
+    animation-duration: 120ms;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 120ms !important;
+    scroll-behavior: auto !important;
+  }
+}

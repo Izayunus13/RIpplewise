@@ -1,0 +1,44 @@
+import type { Metadata, Viewport } from 'next';
+import { notFound } from 'next/navigation';
+import { hasLocale, NextIntlClientProvider } from 'next-intl';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { manrope, scriptFont } from '@/i18n/fonts';
+import { localeMeta } from '@/i18n/locales';
+import { routing } from '@/i18n/routing';
+import { SceneRoot } from '@/three';
+import '../globals.css';
+
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
+
+export async function generateMetadata({ params }: LayoutProps<'/[locale]'>): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: 'Metadata' });
+  return { title: { default: t('title'), template: '%s · Ripplewise' }, description: t('description') };
+}
+
+export const viewport: Viewport = {
+  themeColor: '#07112A',
+  colorScheme: 'dark',
+  viewportFit: 'cover',
+};
+
+export default async function LocaleLayout({ children, params }: LayoutProps<'/[locale]'>) {
+  const { locale } = await params;
+  if (!hasLocale(routing.locales, locale)) notFound();
+  setRequestLocale(locale);
+  const meta = localeMeta[locale];
+
+  return (
+    <html lang={locale} dir={meta.dir} className={`${manrope.variable} ${scriptFont[meta.font]}`}>
+      <body className="antialiased">
+        <NextIntlClientProvider>
+          {/* One persistent WebGL canvas behind every page (ARCHITECTURE §7). */}
+          <SceneRoot />
+          <div className="relative z-10">{children}</div>
+        </NextIntlClientProvider>
+      </body>
+    </html>
+  );
+}

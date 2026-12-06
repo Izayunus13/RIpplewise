@@ -9,7 +9,7 @@ Every default chosen instead of asking, with the reason. Newest phase at the bot
 ### Environment found
 | Tool | Version | Note |
 |---|---|---|
-| Node / npm / pnpm | 22.15.0 / 10.9.2 / 10.34.9 | Node 22 satisfies AI SDK 7 and Firebase Functions v2 |
+| Node / npm / pnpm | 22.15.0 / 10.9.2 / 10.34.9 | Node 22 satisfies vitest 5 and Firebase Functions v2 |
 | Python | 3.12.7 | needed by ui-ux-pro-max |
 | Firebase CLI | 15.20.0 | emulators + deploy |
 | Blender | **5.0.0** (`C:/Program Files/Blender Foundation/Blender 5.0/blender.exe`) | available → assets are modelled in Blender, no procedural-only fallback needed |
@@ -40,11 +40,11 @@ Every default chosen instead of asking, with the reason. Newest phase at the bot
 |---|---|---|
 | D1 | Repo = one Next.js 16 app at root + `functions/` package (esbuild bundles the engine) | [ADR-001](ARCHITECTURE.md#adr-001--single-nextjs-package--separate-functions-package) |
 | D2 | Hosting: **Firebase App Hosting**; deploys are run by the owner only (no automatic deploys from this build, and no Vercel) | [ADR-002](ARCHITECTURE.md#adr-002--hosting-firebase-app-hosting-not-vercel); owner instruction 2026-12-07 |
-| D3 | Pinned majors at start: Next 16.5, React 19.3, next-intl 4.16, firebase 13.4, firebase-admin 14.5, firebase-functions 7.4, three 0.187, @react-three/fiber 9.8, drei 10.7, postprocessing 3.2, maath 0.10, motion 15, zod 4.6, vitest 5.1, Playwright 1.65, Tailwind 4.3, date-fns 4.4 + @date-fns/tz 1.5, ai 7.1 + @ai-sdk/anthropic 4.0 | latest stable on npm on 2026-12-07 |
+| D3 | Pinned majors at start: Next 16.5, React 19.3, next-intl 4.16, firebase 13.4, firebase-admin 14.5, firebase-functions 7.4, three 0.187, @react-three/fiber 9.8, drei 10.7, postprocessing 3.2, maath 0.10, zod 4.6, vitest 5.1, Playwright 1.65, Tailwind 4.3, date-fns 4.4 + @date-fns/tz 1.5, @anthropic-ai/sdk 1.17 | latest stable on npm on 2026-12-07. Phase 3 swapped the planned `ai` + `@ai-sdk/anthropic` for the official SDK (see D6). |
 | D4 | Alerts created only by Functions with deterministic ids | [ADR-004](ARCHITECTURE.md#adr-004--alerts-are-created-server-side-only-keyed-by-a-deterministic-id) |
 | D5 | One 15-min scheduler + per-user `nextTickAt` | [ADR-005](ARCHITECTURE.md#adr-005--one-15-minute-scheduler--per-user-nexttickat) |
-| D6 | LLM: AI SDK 7 + Anthropic provider, default `claude-sonnet-5-5`, env-configurable (`AI_MODEL`); template bank is the guaranteed path | [ADR-006](ARCHITECTURE.md#adr-006--llm-through-ai-sdk-7-with-the-anthropic-provider-behind-libaiproviderts). Data-use terms must be reviewed before production (SETUP.md). |
-| D7 | Goal names never reach the LLM: sent as `goal_1…`, the client swaps `[[goal:id]]` for the real name | the privacy rule allows category names but not user-written labels |
+| D6 | LLM: official `@anthropic-ai/sdk` behind `LlmProvider`, default `claude-opus-5-5` (env `AI_MODEL`), server-side refusal fallbacks on; template bank is the guaranteed path | [ADR-006](ARCHITECTURE.md#adr-006--llm-through-the-official-anthropic-sdk-behind-libaiproviderts). Changed in Phase 3 from "AI SDK 7 + claude-sonnet-5-5": the Claude API reference recommends the official SDK and Opus 5.5 as the default model. Data-use terms must be reviewed before production (SETUP.md). |
+| D7 | Goal names never reach the LLM: tools return `[[goal:<doc id>]]` tokens (random ids), the client swaps them for the real name; recurring names likewise as `[[recurring:<id>]]` | the privacy rule allows category names but not user-written labels |
 | D8 | Without the LLM, chat offers quick-action chips + a numeric "can I afford X" parser | full NLU without an LLM in 23 languages is Phase 2 scope |
 | D9 | Default categories: Food & drinks, Transport, Shopping, Bills & utilities, Entertainment, Health, Education, Personal care, Gifts & social, Other; built-ins are i18n keys, custom ones are user text | cover a student/young-professional month; keys keep them localized |
 | D10 | Defaults: daily reminder 20:00 local, quiet hours 22:00–07:00, currency from locale region (id→IDR, ms→MYR, en→USD, …), timezone from `Intl` | sensible, all editable in onboarding/settings |
@@ -91,3 +91,41 @@ Every default chosen instead of asking, with the reason. Newest phase at the bot
 | T2 | Plip GLB = named nodes with pivots now; bone rig + blink shape keys finalised in Phase 2d | animation and mood logic live in R3F code (asset-swappable), as the brief requires |
 | T3 | Header logo = pre-rendered transparent AVIF/WebP 1x/2x/3x (+ short WebM loop), never a WebGL canvas | brief §9.1; protects LCP |
 | T4 | Scene lighting in the app = drei Lightformers (no HDR download) | keeps total 3D payload < 3 MB |
+
+---
+
+## Phase 2a — Engine (lead, 2026-12-07)
+
+| # | Decision | Reason |
+|---|---|---|
+| E1 | Goal contributions made this cycle leave the spendable balance: `B = I − S − C` (`Snapshot.saved` = C). `G_future` = each auto-goal's per-cycle amount not yet contributed this cycle, capped at what the goal still needs | otherwise safe-to-spend jumps up the moment a user moves money to savings |
+| E2 | `safeToday = floor(max(0, B + spentToday − R_future − G_future) / whole days left incl. today)`; `safeRemainingToday = safeToday − spentToday` (manual expenses only) | the brief's literal fractional `D_rem` makes the allowance grow through the day and explode in the last hours before pay day; this version is stable within a day and exact after each expense |
+| E3 | Trigger keys carry a suffix for `milestone` (the milestone) and `recurring-due` (the due day) | a 50 % milestone or the second weekly bill would otherwise be deduped by the earlier alert of the same cycle |
+| E4 | Fewer than 3 days of data → `insufficient-data`, **unless** the balance runs out before pay day even with zero further spending (then that certain date is shown) | "not enough data" must not hide a run-out that's already certain |
+| E5 | Run-out simulation: pending planned contributions and unlogged/overdue recurring items are charged on day 0; past pay day it continues without income for the ± σ range | matches §4.5; the range can honestly extend past pay day |
+| E6 | Only the highest category level reached is emitted (info / caution / alert); budgets ≤ 0 have no level | jumping from 40 % to 105 % should produce one alert, not three |
+| E7 | `canAfford` = amount ≤ `safeRemainingToday`; the run-out "after" projection books the purchase as one-time (so it doesn't distort the burn rate) | a one-off purchase is not a new spending pace |
+
+## Phase 3 — Ripplewise AI (lead, 2026-12-07)
+
+| # | Decision | Reason |
+|---|---|---|
+| A1 | `POST /api/ai/chat` `{message ≤ 500, locale}` → `{text, source: 'llm'|'template', mood}`; 400 invalid, 401 auth/App Check, 409 onboarding incomplete, 429 `{retryAfter}` | one small contract for the UI and the evals |
+| A2 | `answer()` in `lib/ai/chat.server.ts` is HTTP- and Firestore-free | the eval suite runs exactly the production path with fixtures |
+| A3 | Free text without the LLM → "AI is resting" line + the most important status line (`selectIntent(open)`); quick-action chips are answered client-side from the local engine + bank | NLU in 23 languages without an LLM is out of scope (D8); the status line is always correct and localized |
+| A4 | User text is sent with emails and 13–19-digit runs redacted; the last 6 turns are sent as history | privacy rule + enough context for follow-ups |
+| A5 | Rate limit: fixed 1-hour window, 30 messages, Admin-only doc `users/{uid}/rateLimits/ai` (transaction) | cost/abuse guard; plan quotas from `src/config/plans.ts` replace the constant in §16 |
+
+## Add-ons §15–§17 — scope notes (2026-12-07; owner may override)
+
+| # | Brief asked | Doing instead | Why |
+|---|---|---|---|
+| X1 | `pnpm eval` | `npm run eval -- …` | the repo uses npm |
+| X2 | Low temperature for evals | No sampling params; variance via `--samples` | Opus 5.5 rejects `temperature` (400) |
+| X3 | `/admin/evals` page in the app | Local tool `npm run eval:review` (localhost), same features | zero production attack surface for an internal tool |
+| X4 | A completed A/B experiment + calibrated judge | Built and runnable; the real runs need `ANTHROPIC_API_KEY` + owner approval of the cost, and the 50 human labels come from the owner | never invent results; API runs spend real money |
+| X5 | §16 plan matrix rows for features that don't exist yet (family budget, multi-currency wallets, NL input / receipt scan, what-if simulator, PDF / scheduled export, custom reports, animated VIP themes) | Shown only when built; until then marked "coming soon" honestly | no fake content |
+| X6 | Pick a payment provider | Researched recommendation in this file; sandbox checkout needs the owner's sandbox keys | the right provider depends on the owner's business entity |
+| X7 | `npx shadcn init` (§17.1) | shadcn folder conventions (`src/components/ui`, `cn` at `@/lib/utils`) without running init | init rewrites `globals.css` with its own theme variables, which conflicts with the single-source token system |
+| X8 | — | `motion` allowed for the pricing page only (amends C4); code-split to that route | owner asked for it explicitly in §17.3 |
+| X9 | Prices: §17.4 USD 1200 / 4800 / 11200 vs §16.2 Rp19k / 49k / 99k (≈ $1.2 / $3 / $6) | Both kept as per-currency placeholders in `plans.ts`; owner to confirm | the two sections disagree by ~10× |
