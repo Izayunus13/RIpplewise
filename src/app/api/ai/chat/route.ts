@@ -5,29 +5,36 @@ import type { Locale } from '@/i18n/locales';
 import { answer } from '@/lib/ai/chat.server';
 import { getProvider, type LlmTurn } from '@/lib/ai/provider';
 import { getAdminDb, HttpError, loadEngineInputAdmin, verifyRequest } from '@/lib/firebase/admin';
+import { dayKey } from '@/engine';
+import { aiPerDay, effectivePlan } from '@/lib/billing/entitlements';
+import { readSubscription } from '@/lib/billing/store.server';
 
 const Body = z.object({
   message: z.string().trim().min(1).max(500),
   locale: z.string().refine((l) => hasLocale(routing.locales, l)),
 });
 
-const LIMIT_PER_HOUR = 30; // abuse/cost guard; plan quotas come from src/config/plans.ts (§16)
+const LIMIT_PER_HOUR = 30; // burst/abuse guard on top of the daily plan quota (§16.2, src/config/plans.ts)
 const HOUR = 3_600_000;
 const HISTORY_TURNS = 6;
 
 type Db = ReturnType<typeof getAdminDb>;
 
-/** Fixed one-hour window per user; returns seconds to wait, or 0 when the message may go through. */
-function consumeQuota(db: Db, uid: string, now: number): Promise<number> {
+type Quota = { ok: true } | { ok: false; retryAfter: number; reason: 'burst' } | { ok: false; reason: 'plan-limit'; limit: number };
+
+/** Daily plan quota (user's local day) + a fixed one-hour burst window, in one transaction. */
+function consumeQuota(db: Db, uid: string, now: number, perDay: number, today: string): Promise<Quota> {
   const ref = db.doc(`users/${uid}/rateLimits/ai`);
   return db.runTransaction(async (tx) => {
-    const d = (await tx.get(ref)).data() as { windowStart?: number; count?: number } | undefined;
+    const d = (await tx.get(ref)).data() as { windowStart?: number; count?: number; day?: string; dayCount?: number } | undefined;
+    const dayCount = d?.day === today ? (d.dayCount ?? 0) : 0;
+    if (dayCount >= perDay) return { ok: false, reason: 'plan-limit', limit: perDay } as const;
     const fresh = !d?.windowStart || now - d.windowStart >= HOUR;
     const windowStart = fresh ? now : (d.windowStart as number);
     const count = fresh ? 0 : (d.count ?? 0);
-    if (count >= LIMIT_PER_HOUR) return Math.ceil((windowStart + HOUR - now) / 1000);
-    tx.set(ref, { windowStart, count: count + 1 });
-    return 0;
+    if (count >= LIMIT_PER_HOUR) return { ok: false, reason: 'burst', retryAfter: Math.ceil((windowStart + HOUR - now) / 1000) } as const;
+    tx.set(ref, { windowStart, count: count + 1, day: today, dayCount: dayCount + 1 });
+    return { ok: true } as const;
   });
 }
 
@@ -47,8 +54,12 @@ export async function POST(req: Request) {
     const now = Date.now();
     const db = getAdminDb();
 
-    const retryAfter = await consumeQuota(db, uid, now);
-    if (retryAfter) return Response.json({ retryAfter }, { status: 429, headers: { 'Retry-After': String(retryAfter) } });
+    const [sub, profile] = await Promise.all([readSubscription(db, uid), db.doc(`users/${uid}`).get()]);
+    const tz = (profile.get('timezone') as string | undefined) ?? 'UTC';
+    const plan = effectivePlan(sub, now);
+    const quota = await consumeQuota(db, uid, now, aiPerDay(plan), dayKey(now, tz));
+    if (!quota.ok && quota.reason === 'plan-limit') return Response.json({ error: 'plan-limit', limit: quota.limit, plan }, { status: 429 });
+    if (!quota.ok) return Response.json({ retryAfter: quota.retryAfter }, { status: 429, headers: { 'Retry-After': String(quota.retryAfter) } });
 
     const [data, history] = await Promise.all([loadEngineInputAdmin(db, uid, now), loadHistory(db, uid)]);
     if (!data) return Response.json({ error: 'onboarding-incomplete' }, { status: 409 });

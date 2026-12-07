@@ -15,7 +15,9 @@ export interface UserData {
   sentAlertKeys?: string[];
 }
 
-/** null until onboarding has filled income, pay day, timezone and currency. */
+const usable = <T extends { planArchived?: boolean }>(xs: T[]) => xs.filter((x) => !x.planArchived); // §16.5 archived = paused
+
+/** null until onboarding has filled income, pay day, timezone and currency. Plan-archived items are left out. */
 export function toEngineInput(u: UserData): EngineInput | null {
   const p = u.profile;
   if (!p || p.income === undefined || !p.payDay || !p.timezone || !p.currency) return null;
@@ -31,9 +33,9 @@ export function toEngineInput(u: UserData): EngineInput | null {
       source: t.source,
       recurringId: t.recurringId,
     })),
-    recurring: u.recurring.map((r) => ({ id: r.id, amount: r.amount, categoryId: r.categoryId, rule: r.rule, nextDueAt: r.nextDueAt, active: r.active })),
-    budgets: u.budgets.map((b) => ({ categoryId: b.categoryId, amount: b.amount })),
-    goals: u.goals.map((g) => ({
+    recurring: usable(u.recurring).map((r) => ({ id: r.id, amount: r.amount, categoryId: r.categoryId, rule: r.rule, nextDueAt: r.nextDueAt, active: r.active })),
+    budgets: usable(u.budgets).map((b) => ({ categoryId: b.categoryId, amount: b.amount })),
+    goals: usable(u.goals).map((g) => ({
       id: g.id,
       target: g.target,
       saved: g.saved,

@@ -25,6 +25,10 @@ rules_version = '2';
 // …/aiMessages/{id}               server only; owner read
 // …/fcmTokens/{token}             createdAt ts · lastSeenAt = request.time; write-only for the owner
 // …/rateLimits/*                  server only (no client access)
+// …/subscription/current          server only (§16.3); owner read. plan, status, … + limits{savingsGoals, recurring,
+//                                 budgetCategories: int|null} and limitsUntil ts (after it: Free limits)
+// …/subscription/usage            server only; owner read. Non-archived item counts per limit key
+// goals / recurring / budgets     planArchived bool: server only; archived items are read-only (§16.5)
 // ===============================================================
 
 service cloud.firestore {
@@ -60,6 +64,35 @@ service cloud.firestore {
     }
     function unchanged(fields) {
       return !request.resource.data.diff(resource.data).affectedKeys().hasAny(fields);
+    }
+
+    // ---------- plan limits (§16.3) ----------
+    // Free fallback when the server has not written limits yet (or they lapsed).
+    // Must equal the Free plan in src/config/plans.ts: checked by src/lib/billing/entitlements.test.ts.
+    function freeLimit(key) {
+      return {'savingsGoals': 1, 'recurring': 3, 'budgetCategories': 5}[key];
+    }
+    function limitOf(uid, key) {
+      let path = /databases/$(database)/documents/users/$(uid)/subscription/current;
+      let sub = exists(path) ? get(path).data : {};
+      return 'limits' in sub && (!('limitsUntil' in sub) || sub.limitsUntil == null || request.time < sub.limitsUntil)
+        ? sub.limits[key] : freeLimit(key);
+    }
+    function usedOf(uid, key) {
+      let path = /databases/$(database)/documents/users/$(uid)/subscription/usage;
+      return exists(path) ? get(path).data.get(key, 0) : 0;
+    }
+    // One more item fits. Usage is counted by the reconcile function; a burst that slips past is archived there.
+    function fits(uid, key) {
+      let l = limitOf(uid, key);
+      return l == null || usedOf(uid, key) < l;
+    }
+    function goalArchived(uid, goalId) {
+      let path = /databases/$(database)/documents/users/$(uid)/goals/$(goalId);
+      return exists(path) && get(path).data.get('planArchived', false) == true;
+    }
+    function notArchived() {
+      return resource.data.get('planArchived', false) == false;
     }
 
     // ---------- domain validators (used by create AND update) ----------
@@ -116,7 +149,8 @@ service cloud.firestore {
     }
 
     function validRecurring(d) {
-      return exactKeys(d, ['name', 'amount', 'categoryId', 'rule', 'nextDueAt', 'active', 'createdAt'])
+      return d.keys().hasAll(['name', 'amount', 'categoryId', 'rule', 'nextDueAt', 'active', 'createdAt'])
+        && d.keys().hasOnly(['name', 'amount', 'categoryId', 'rule', 'nextDueAt', 'active', 'createdAt', 'planArchived'])
         && str(d.name, 1, 60)
         && money(d.amount)
         && str(d.categoryId, 1, 128)
@@ -128,7 +162,7 @@ service cloud.firestore {
 
     function validGoal(d) {
       return d.keys().hasAll(['name', 'icon', 'target', 'saved', 'startingAmount', 'priority', 'milestonesHit', 'createdAt'])
-        && d.keys().hasOnly(['name', 'icon', 'target', 'saved', 'startingAmount', 'deadline', 'priority', 'auto', 'milestonesHit', 'completedAt', 'createdAt'])
+        && d.keys().hasOnly(['name', 'icon', 'target', 'saved', 'startingAmount', 'deadline', 'priority', 'auto', 'milestonesHit', 'completedAt', 'createdAt', 'planArchived'])
         && str(d.name, 1, 60)
         && str(d.icon, 1, 40)
         && money(d.target)
@@ -174,27 +208,35 @@ service cloud.firestore {
 
       match /budgets/{categoryId} {
         allow read, delete: if isOwner(uid);
-        allow create, update: if isOwner(uid) && exactKeys(request.resource.data, ['amount']) && money(request.resource.data.amount);
+        allow create: if isOwner(uid) && exactKeys(request.resource.data, ['amount']) && money(request.resource.data.amount)
+          && fits(uid, 'budgetCategories');
+        allow update: if isOwner(uid) && notArchived() && exactKeys(request.resource.data, ['amount']) && money(request.resource.data.amount);
       }
 
       match /recurring/{id} {
         allow read, delete: if isOwner(uid);
-        allow create: if isOwner(uid) && validRecurring(request.resource.data) && request.resource.data.createdAt == request.time;
-        allow update: if isOwner(uid) && validRecurring(request.resource.data) && unchanged(['createdAt']);
+        allow create: if isOwner(uid) && validRecurring(request.resource.data) && request.resource.data.createdAt == request.time
+          && !('planArchived' in request.resource.data) && fits(uid, 'recurring');
+        allow update: if isOwner(uid) && notArchived() && validRecurring(request.resource.data) && unchanged(['createdAt', 'planArchived']);
       }
 
       match /goals/{id} {
         allow read, delete: if isOwner(uid);
         allow create: if isOwner(uid) && validGoal(request.resource.data)
           && request.resource.data.saved == request.resource.data.startingAmount
-          && request.resource.data.createdAt == request.time;
-        allow update: if isOwner(uid) && validGoal(request.resource.data)
-          && unchanged(['startingAmount', 'milestonesHit', 'createdAt']);
+          && request.resource.data.createdAt == request.time
+          && !('planArchived' in request.resource.data) && fits(uid, 'savingsGoals');
+        allow update: if isOwner(uid) && notArchived() && validGoal(request.resource.data)
+          && unchanged(['startingAmount', 'milestonesHit', 'createdAt', 'planArchived']);
       }
 
       match /goalContributions/{id} {
         allow read, delete: if isOwner(uid);
-        allow create: if isOwner(uid) && validContribution(request.resource.data);
+        allow create: if isOwner(uid) && validContribution(request.resource.data) && !goalArchived(uid, request.resource.data.goalId);
+      }
+
+      match /subscription/{doc} {
+        allow read: if isOwner(uid); // written only by the server (webhooks, admin, trial, reconcile)
       }
 
       match /alerts/{id} {

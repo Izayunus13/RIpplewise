@@ -13,6 +13,9 @@ import type { Snapshot, Trigger } from '../../src/engine/types';
 import { renderNotification } from '../../src/lib/ai/notify';
 import { loadEngineInputAdmin, type AdminUserData } from '../../src/lib/firebase/admin-load';
 import { computeNextTickAt } from '../../src/lib/data/schedule';
+import { effectivePlan, limit, LIMITED, SubscriptionSchema, warningAllowed, type Subscription } from '../../src/lib/billing/entitlements';
+import { reconcileItems, rulesView } from '../../src/lib/billing/lifecycle';
+import { normalize } from '../../src/lib/firebase/schema';
 import { autoContributionsDue, dailyReminderDue, dueOccurrences, freshTriggers, milestonesUpTo, needsReschedule, pushAllowed } from './logic';
 
 // Must match the Firestore database location (SETUP.md). Firestore triggers deploy to the database's region.
@@ -52,9 +55,64 @@ async function push(uid: string, messages: Array<{ tag: string; title: string; b
   return delivered;
 }
 
+// ---------- plans (§16) ----------
+
+async function loadSubscription(uid: string): Promise<Subscription | null> {
+  const snap = await db().doc(`users/${uid}/subscription/current`).get();
+  if (!snap.exists) return null;
+  const r = SubscriptionSchema.safeParse(normalize(snap.data()));
+  if (!r.success) logger.error('invalid subscription doc', { uid, error: r.error.message });
+  return r.success ? r.data : null;
+}
+
+/**
+ * Server side of the plan limits: archives items over the limit of the plan in force (never deletes), restores them
+ * when the plan allows, and writes what firestore.rules reads (usage counts, limits, limitsUntil). Idempotent.
+ */
+async function reconcile(uid: string, now: number) {
+  const database = db();
+  const sub = await loadSubscription(uid);
+  const plan = effectivePlan(sub, now);
+  const batch = database.batch();
+  let writes = 0;
+  const usage: Record<string, number> = {};
+  for (const { collection, key } of LIMITED) {
+    const docs = (await database.collection(`users/${uid}/${collection}`).get()).docs;
+    const items = docs.map((d) => ({
+      id: d.id,
+      createdAt: (d.get('createdAt') as Timestamp | undefined)?.toMillis() ?? d.createTime.toMillis(),
+      archived: d.get('planArchived') === true,
+    }));
+    const r = reconcileItems(items, limit(plan, key));
+    for (const id of r.archive) batch.update(database.doc(`users/${uid}/${collection}/${id}`), { planArchived: true });
+    for (const id of r.restore) batch.update(database.doc(`users/${uid}/${collection}/${id}`), { planArchived: FieldValue.delete() });
+    writes += r.archive.length + r.restore.length;
+    usage[key] = r.active;
+  }
+  const usageRef = database.doc(`users/${uid}/subscription/usage`);
+  const stored = (await usageRef.get()).data() ?? {};
+  if (LIMITED.some(({ key }) => stored[key] !== usage[key])) {
+    batch.set(usageRef, usage);
+    writes++;
+  }
+  if (sub) {
+    const view = rulesView(sub, now);
+    const cur = (await database.doc(`users/${uid}/subscription/current`).get()).data() ?? {};
+    const until = view.limitsUntil === null ? null : ts(view.limitsUntil);
+    const sameUntil = (cur.limitsUntil?.toMillis?.() ?? null) === view.limitsUntil;
+    if (JSON.stringify(cur.limits ?? null) !== JSON.stringify(view.limits) || !sameUntil) {
+      batch.set(database.doc(`users/${uid}/subscription/current`), { limits: view.limits, limitsUntil: until }, { merge: true });
+      writes++;
+    }
+  }
+  if (writes) await batch.commit();
+}
+
 /** Store new triggers as alerts (idempotent by key), record milestones, push what is new. */
-async function deliver(uid: string, data: AdminUserData, triggers: Trigger[], snapshot: Snapshot | undefined, now: number) {
+async function deliver(uid: string, data: AdminUserData, all: Trigger[], snapshot: Snapshot | undefined, now: number) {
   const { profile } = data;
+  const plan = effectivePlan(await loadSubscription(uid), now);
+  const triggers = all.filter((t) => warningAllowed(plan, t)); // §16.2: Free gets the core money-safety warnings
   const created: Trigger[] = [];
   for (const t of triggers) {
     const isNew = await createOnce(db().doc(`users/${uid}/alerts/${t.key}`), {
@@ -189,6 +247,32 @@ export const scheduledTick = onSchedule({ schedule: 'every 15 minutes', timeoutS
     processed += page.size;
   }
   logger.info('tick done', { processed, ms: Date.now() - started });
+});
+
+/** Plan-limited collections: a create or delete can change what fits (§16.3). */
+const onCountChange = (collection: string) =>
+  onDocumentWritten(`users/{uid}/${collection}/{id}`, async (event) => {
+    if (event.data?.before.exists === event.data?.after.exists) return; // updates (incl. our own archive flags) don't change counts
+    await reconcile(event.params.uid, Date.now());
+  });
+export const onGoalCountChange = onCountChange('goals');
+export const onRecurringCountChange = onCountChange('recurring');
+export const onBudgetCountChange = onCountChange('budgets');
+
+export const onSubscriptionWritten = onDocumentWritten('users/{uid}/subscription/current', async (event) => {
+  if (!event.data?.after.exists) return;
+  await reconcile(event.params.uid, Date.now()); // no-op once limits / limitsUntil match
+});
+
+/** Trials, grace periods and paid-through windows end without an event: reconcile when the stored limits lapse. */
+export const billingSweep = onSchedule({ schedule: 'every 60 minutes', timeoutSeconds: 300, retryCount: 0 }, async () => {
+  const now = Date.now();
+  const due = await db().collectionGroup('subscription').where('limitsUntil', '<=', ts(now)).limit(500).get();
+  for (const d of due.docs) {
+    const uid = d.ref.parent.parent!.id;
+    await reconcile(uid, now).catch((e) => logger.error('reconcile failed', { uid, error: String(e) }));
+  }
+  logger.info('billing sweep done', { users: due.size });
 });
 
 export const onUserDeleted = functionsV1

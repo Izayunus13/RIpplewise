@@ -210,6 +210,63 @@ describe.skipIf(!process.env.FIRESTORE_EMULATOR_HOST)('firestore.rules', () => {
     });
   });
 
+  describe('plan limits (§16.3)', () => {
+    const rec = { name: 'Kos', amount: 1_200_000, categoryId: 'bills', rule: { freq: 'monthly', day: 1 }, nextDueAt: ts('2026-12-31T17:00:00Z'), active: true, createdAt: serverTimestamp() };
+    const future = ts('2099-01-01T00:00:00Z');
+
+    it('Free (no subscription doc): the 2nd goal, 4th recurring and 6th budget are rejected once counted', async () => {
+      await seed('users/alice/subscription/usage', { savingsGoals: 1, recurring: 3, budgetCategories: 5 });
+      await assertFails(alice().doc('users/alice/goals/g2').set(goal()));
+      await assertFails(alice().doc('users/alice/recurring/r4').set(rec));
+      await assertFails(alice().doc('users/alice/budgets/health').set({ amount: 100_000 }));
+    });
+
+    it('Free below the limit may create', async () => {
+      await seed('users/alice/subscription/usage', { savingsGoals: 0, recurring: 2, budgetCategories: 4 });
+      await assertSucceeds(alice().doc('users/alice/goals/g1').set(goal()));
+      await assertSucceeds(alice().doc('users/alice/recurring/r3').set(rec));
+      await assertSucceeds(alice().doc('users/alice/budgets/health').set({ amount: 100_000 }));
+    });
+
+    it('paid limits from the server-written doc apply; unlimited is null', async () => {
+      await seed('users/alice/subscription/usage', { savingsGoals: 4, recurring: 50, budgetCategories: 9 });
+      await seed('users/alice/subscription/current', { plan: 'plus', status: 'active', provider: 'paddle', limits: { savingsGoals: 5, recurring: null, budgetCategories: null }, limitsUntil: future });
+      await assertSucceeds(alice().doc('users/alice/goals/g5').set(goal()));
+      await assertSucceeds(alice().doc('users/alice/recurring/r51').set(rec));
+      await seed('users/alice/subscription/usage', { savingsGoals: 5 });
+      await assertFails(alice().doc('users/alice/goals/g6').set(goal()));
+    });
+
+    it('lapsed limits (limitsUntil in the past) fall back to Free', async () => {
+      await seed('users/alice/subscription/usage', { savingsGoals: 1 });
+      await seed('users/alice/subscription/current', { plan: 'premium', status: 'trialing', provider: 'trial', limits: { savingsGoals: null, recurring: null, budgetCategories: null }, limitsUntil: ts('2020-01-01T00:00:00Z') });
+      await assertFails(alice().doc('users/alice/goals/g2').set(goal()));
+    });
+
+    it('a user cannot write their own subscription or usage', async () => {
+      await assertFails(alice().doc('users/alice/subscription/current').set({ plan: 'vip', status: 'active', provider: 'manual', limits: { savingsGoals: null, recurring: null, budgetCategories: null } }));
+      await assertFails(alice().doc('users/alice/subscription/usage').set({ savingsGoals: 0 }));
+      await seed('users/alice/subscription/current', { plan: 'free', status: 'canceled', provider: 'manual' });
+      await assertSucceeds(alice().doc('users/alice/subscription/current').get());
+      await assertFails(bob().doc('users/alice/subscription/current').get());
+      await assertFails(alice().doc('users/alice/subscription/current').update({ plan: 'vip' }));
+    });
+
+    it('archived items are read-only; clients cannot set or clear planArchived', async () => {
+      await seed('users/alice/goals/g1', { ...goal(), createdAt: ts('2026-12-01T00:00:00Z'), planArchived: true });
+      await seed('users/alice/budgets/food', { amount: 100_000, planArchived: true });
+      await seed('users/alice/recurring/r1', { ...rec, createdAt: ts('2026-12-01T00:00:00Z'), planArchived: true });
+      await assertFails(alice().doc('users/alice/goals/g1').update({ name: 'X' }));
+      await assertFails(alice().doc('users/alice/goals/g1').update({ planArchived: false }));
+      await assertFails(alice().doc('users/alice/budgets/food').set({ amount: 200_000 }));
+      await assertFails(alice().doc('users/alice/recurring/r1').update({ active: false }));
+      await assertFails(alice().collection('users/alice/goalContributions').doc('c1').set({ goalId: 'g1', amount: 10_000, at: serverTimestamp(), source: 'manual' }));
+      await assertSucceeds(alice().doc('users/alice/goals/g1').get());
+      await assertSucceeds(alice().doc('users/alice/goals/g1').delete()); // the owner may still delete their own data
+      await assertFails(alice().doc('users/alice/goals/g2').set(goal({ planArchived: false })));
+    });
+  });
+
   describe('server-written collections', () => {
     const alert = { trigger: 'pace', level: 'caution', cycleId: '2026-11-25', vars: { daysLeft: 5 }, createdAt: ts('2026-12-07T05:00:00Z') };
 

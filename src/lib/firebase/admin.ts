@@ -35,7 +35,7 @@ export class HttpError extends Error {
  * Verifies `Authorization: Bearer <Firebase ID token>` and, when App Check is configured for the web app,
  * the `X-Firebase-AppCheck` token. Throws HttpError(401) on failure.
  */
-export async function verifyRequest(req: Request): Promise<{ uid: string }> {
+export async function verifyRequest(req: Request): Promise<{ uid: string; email?: string; admin: boolean }> {
   const idToken = req.headers.get('authorization')?.match(/^Bearer (.+)$/)?.[1];
   if (!idToken) throw new HttpError(401, 'Missing ID token');
 
@@ -51,8 +51,9 @@ export async function verifyRequest(req: Request): Promise<{ uid: string }> {
   }
 
   try {
-    const { uid } = await adminAuth().verifyIdToken(idToken);
-    return { uid };
+    const t = await adminAuth().verifyIdToken(idToken);
+    // `admin` is a custom claim set by scripts/set-admin.mjs (§16.7 admin tools).
+    return { uid: t.uid, ...(t.email && { email: t.email }), admin: t.admin === true };
   } catch {
     throw new HttpError(401, 'Invalid ID token');
   }

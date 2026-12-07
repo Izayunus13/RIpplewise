@@ -58,7 +58,7 @@ export async function loadEngineInputAdmin(db: Firestore, uid: string, now: numb
     profile,
     transactions: docs(tx, TransactionSchema),
     recurring: docs(rec, RecurringSchema),
-    budgets: docs(bud, BudgetSchema).map(({ id, amount }) => ({ categoryId: id, amount })),
+    budgets: docs(bud, BudgetSchema).map(({ id, amount, planArchived }) => ({ categoryId: id, amount, ...(planArchived && { planArchived }) })),
     goals: goalDocs,
     contributions: docs(contrib, ContributionSchema),
     sentAlertKeys: alerts.docs.map((d) => d.id),

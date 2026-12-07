@@ -52,7 +52,10 @@ export const CategorySchema = z
   })
   .refine((c) => c.key !== undefined || c.name !== undefined, 'category needs a built-in key or a custom name');
 
-export const BudgetSchema = z.object({ amount: money }); // 0 = no budget = doc deleted
+// planArchived (goals, recurring, budgets): server-only, set when the item is over the plan limit (§16.5); read-only then.
+const planArchived = z.boolean().optional();
+
+export const BudgetSchema = z.object({ amount: money, planArchived }); // 0 = no budget = doc deleted
 
 export const RecurringRuleSchema = z.discriminatedUnion('freq', [
   z.object({ freq: z.literal('monthly'), day: z.number().int().min(1).max(31) }),
@@ -68,6 +71,7 @@ export const RecurringSchema = z.object({
   nextDueAt: instant,
   active: z.boolean(),
   createdAt: instant,
+  planArchived,
 });
 
 export const MILESTONES = [25, 50, 75, 100] as const;
@@ -84,6 +88,7 @@ export const GoalSchema = z.object({
   milestonesHit: z.array(z.union([z.literal(25), z.literal(50), z.literal(75), z.literal(100)])).max(4), // server-managed after create
   completedAt: instant.optional(),
   createdAt: instant,
+  planArchived,
 });
 
 export const ContributionSchema = z.object({

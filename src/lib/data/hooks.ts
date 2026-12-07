@@ -165,8 +165,8 @@ export function useCategories(): Result<Category[]> {
 
 export function useBudgets(): Result<Budget[]> {
   const uid = useUid();
-  const r = useLive<Array<{ id: string; amount: number }>>(uid && `budgets:${uid}`, (n, f) => liveQuery(sub(uid!, 'budgets', conv.budgets))(n, f));
-  return useMemo(() => ({ ...r, data: r.data?.map(({ id, amount }) => ({ categoryId: id, amount })) }), [r]);
+  const r = useLive<Array<{ id: string; amount: number; planArchived?: boolean }>>(uid && `budgets:${uid}`, (n, f) => liveQuery(sub(uid!, 'budgets', conv.budgets))(n, f));
+  return useMemo(() => ({ ...r, data: r.data?.map(({ id, amount, planArchived }) => ({ categoryId: id, amount, ...(planArchived && { planArchived }) })) }), [r]);
 }
 
 export function useRecurring(): Result<Recurring[]> {
