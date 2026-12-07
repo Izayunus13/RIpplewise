@@ -3,1031 +3,1031 @@
   "locale": "th",
   "needsReview": true,
   "labels": {
-    "goal": "your goal",
-    "recurring": "a recurring bill",
+    "goal": "เป้าหมายของคุณ",
+    "recurring": "บิลประจำ",
     "categories": {
-      "food": "Food & drinks",
-      "transport": "Transport",
-      "shopping": "Shopping",
-      "bills": "Bills & utilities",
-      "entertainment": "Entertainment",
-      "health": "Health",
-      "education": "Education",
-      "personal": "Personal care",
-      "social": "Gifts & social",
-      "other": "Other"
+      "food": "อาหารและเครื่องดื่ม",
+      "transport": "การเดินทาง",
+      "shopping": "ช้อปปิ้ง",
+      "bills": "บิลและค่าสาธารณูปโภค",
+      "entertainment": "ความบันเทิง",
+      "health": "สุขภาพ",
+      "education": "การศึกษา",
+      "personal": "ดูแลตัวเอง",
+      "social": "ของขวัญและสังคม",
+      "other": "อื่นๆ"
     }
   },
   "titles": {
-    "category.50": "{category}: halfway",
-    "category.80": "{category} at 80%",
-    "category.100": "{category} is over budget",
-    "income.80": "80% of income used",
-    "income.over": "Spending is above income",
-    "pace.warning": "Money may run out early",
-    "pace.urgent": "Money runs out soon",
-    "goal.atRisk": "{goal} is at risk",
-    "goal.milestone25": "{goal}: 25% saved",
-    "goal.milestone50": "{goal}: halfway there",
-    "goal.milestone75": "{goal}: 75% saved",
-    "goal.milestone100": "{goal} complete! 🎉",
-    "recurring.dueTomorrow": "{name} due tomorrow",
-    "recurring.autoLogged": "{name} logged",
-    "reminder.daily": "Daily check-in"
+    "category.50": "{category}: ใช้ไปครึ่งหนึ่งแล้ว",
+    "category.80": "{category} ถึง 80%",
+    "category.100": "{category} เกินงบแล้ว",
+    "income.80": "ใช้รายได้ไปแล้ว 80%",
+    "income.over": "รายจ่ายสูงกว่ารายได้",
+    "pace.warning": "เงินอาจหมดก่อนกำหนด",
+    "pace.urgent": "เงินใกล้หมดแล้ว",
+    "goal.atRisk": "{goal} มีความเสี่ยง",
+    "goal.milestone25": "{goal}: ออมได้ 25%",
+    "goal.milestone50": "{goal}: มาได้ครึ่งทางแล้ว",
+    "goal.milestone75": "{goal}: ออมได้ 75%",
+    "goal.milestone100": "{goal} สำเร็จแล้ว! 🎉",
+    "recurring.dueTomorrow": "{name} ครบกำหนดพรุ่งนี้",
+    "recurring.autoLogged": "บันทึก {name} แล้ว",
+    "reminder.daily": "เช็กอินประจำวัน"
   },
   "intents": {
     "greeting.morning": {
       "calm": [
-        "Good morning! You can spend {amount} today and still glide to pay day.",
-        "Morning! {amount} is your safe-to-spend today. Easy waters ahead."
+        "อรุณสวัสดิ์! วันนี้ใช้ได้ {amount} และยังไปถึงวันเงินเดือนออกได้สบาย",
+        "อรุณสวัสดิ์! ยอดใช้ได้อย่างปลอดภัยวันนี้คือ {amount} ทางข้างหน้าราบรื่น"
       ],
       "caution": [
-        "Good morning! Today’s safe amount is {amount}. Let’s keep it gentle.",
-        "Morning! {amount} is the comfy limit today. Small sips, okay?"
+        "อรุณสวัสดิ์! วันนี้ใช้ได้อย่างปลอดภัย {amount} ค่อยๆ ใช้กันนะ",
+        "อรุณสวัสดิ์! วันนี้ใช้ได้สบายๆ ไม่เกิน {amount} ใช้ทีละนิดนะ"
       ],
       "alert": [
-        "Good morning. Today’s limit is {amount}. Let’s make every bit count.",
-        "Morning. Money’s tight, so {amount} is the most for today."
+        "อรุณสวัสดิ์ วันนี้ใช้ได้ไม่เกิน {amount} ใช้ให้คุ้มค่าที่สุดนะ",
+        "อรุณสวัสดิ์ เงินค่อนข้างตึง วันนี้ใช้ได้มากสุด {amount}"
       ]
     },
     "greeting.afternoon": {
       "calm": [
-        "Good afternoon! {amount} is still free to spend today.",
-        "Hey! Afternoon check: {amount} left in today’s safe zone."
+        "สวัสดีตอนบ่าย! วันนี้ยังใช้ได้อีก {amount}",
+        "เฮ้! เช็กตอนบ่าย: ยังเหลือ {amount} ในโซนปลอดภัยของวันนี้"
       ],
       "caution": [
-        "Good afternoon. {amount} left for today. Let’s pace the rest.",
-        "Afternoon check: {amount} remains. A light evening keeps you on track."
+        "สวัสดีตอนบ่าย วันนี้เหลือ {amount} ค่อยๆ ใช้ที่เหลือนะ",
+        "เช็กตอนบ่าย: เหลือ {amount} ตอนเย็นใช้น้อยๆ จะช่วยให้อยู่ในแผน"
       ],
       "alert": [
-        "Good afternoon. Only {amount} left for today. Essentials only?",
-        "Afternoon. {amount} is the rest of today’s room. Let’s hold it."
+        "สวัสดีตอนบ่าย วันนี้เหลือแค่ {amount} ใช้เฉพาะของจำเป็นดีไหม?",
+        "ตอนบ่าย {amount} คือที่เหลือของวันนี้ เก็บไว้ก่อนนะ"
       ]
     },
     "greeting.evening": {
       "calm": [
-        "Good evening! You still have {amount} for today. Nicely done.",
-        "Evening! Today went smoothly. {amount} left unspent."
+        "สวัสดีตอนเย็น! วันนี้ยังเหลือ {amount} เก่งมาก",
+        "สวัสดีตอนเย็น! วันนี้ผ่านไปด้วยดี ยังไม่ได้ใช้ {amount}"
       ],
       "caution": [
-        "Good evening. {amount} left for today. A quiet night keeps you on track.",
-        "Evening! {amount} remains. Leftovers tonight?"
+        "สวัสดีตอนเย็น วันนี้เหลือ {amount} คืนนี้อยู่เงียบๆ จะช่วยให้อยู่ในแผน",
+        "สวัสดีตอนเย็น! เหลือ {amount} คืนนี้กินของที่เหลือดีไหม?"
       ],
       "alert": [
-        "Good evening. Only {amount} left today. Let’s call it a no-spend night.",
-        "Evening. {amount} remains. Home snacks tonight would really help."
+        "สวัสดีตอนเย็น วันนี้เหลือแค่ {amount} คืนนี้งดใช้จ่ายกันนะ",
+        "ตอนเย็น เหลือ {amount} คืนนี้กินขนมที่บ้านจะช่วยได้มาก"
       ]
     },
     "greeting.night": {
       "calm": [
-        "Still up? {amount} was left today. Sleep well, you did great.",
-        "Late night hello! Today closed calm with {amount} to spare."
+        "ยังไม่นอนเหรอ? วันนี้เหลือ {amount} หลับฝันดีนะ วันนี้ทำได้ดีมาก",
+        "สวัสดีตอนดึก! วันนี้ปิดได้อย่างสงบ เหลือ {amount}"
       ],
       "caution": [
-        "Still up? {amount} left today. Late-night shopping can wait.",
-        "Night owl check: {amount} remains. Let’s sleep on any purchase."
+        "ยังไม่นอนเหรอ? วันนี้เหลือ {amount} ช้อปตอนดึกรอได้นะ",
+        "เช็กตอนดึก: เหลือ {amount} จะซื้ออะไร ขอนอนคิดก่อนนะ"
       ],
       "alert": [
-        "Still up? Only {amount} left. Please leave the cart for tomorrow.",
-        "Late night: money’s tight, {amount} left. Let’s rest the wallet."
+        "ยังไม่นอนเหรอ? เหลือแค่ {amount} ทิ้งของในตะกร้าไว้ถึงพรุ่งนี้นะ",
+        "ดึกแล้ว เงินตึง เหลือ {amount} ให้กระเป๋าเงินได้พักกันนะ"
       ]
     },
     "greeting.return": {
       "calm": [
-        "Welcome back! It’s been {days, plural, one {# day} other {# days}}. Want to catch up on spending?",
-        "Hey, you’re back! {days, plural, one {# day} other {# days}} away. Let’s log what happened."
+        "ยินดีต้อนรับกลับ! หายไป {days, plural, other {# วัน}} อยากอัปเดตรายจ่ายไหม?",
+        "เฮ้ กลับมาแล้ว! หายไป {days, plural, other {# วัน}} มาบันทึกสิ่งที่เกิดขึ้นกัน"
       ],
       "caution": [
-        "Welcome back! After {days, plural, one {# day} other {# days}}, let’s log spending so warnings stay honest.",
-        "Hi again. {days, plural, one {# day} other {# days}} away means guesses. A quick update helps a lot."
+        "ยินดีต้อนรับกลับ! หลังจาก {days, plural, other {# วัน}} มาบันทึกรายจ่ายกัน คำเตือนจะได้แม่นยำ",
+        "สวัสดีอีกครั้ง หายไป {days, plural, other {# วัน}} ทำให้ต้องเดา อัปเดตสักหน่อยช่วยได้มาก"
       ],
       "alert": [
-        "Welcome back. It’s been {days, plural, one {# day} other {# days}} and money was tight. Let’s update now.",
-        "Hi. {days, plural, one {# day} other {# days}} away. Please log what you spent so I can warn you in time."
+        "ยินดีต้อนรับกลับ หายไป {days, plural, other {# วัน}} และเงินค่อนข้างตึง มาอัปเดตกันเลย",
+        "สวัสดี หายไป {days, plural, other {# วัน}} ช่วยบันทึกสิ่งที่ใช้ไปหน่อย ฉันจะได้เตือนทันเวลา"
       ]
     },
     "checkin.daily": {
       "calm": [
-        "Quick check-in: anything spent today? Logging takes ten seconds.",
-        "How did today go? Add any spends and I’ll update your forecast."
+        "เช็กอินสั้นๆ: วันนี้ใช้อะไรไปไหม? บันทึกใช้เวลาแค่สิบวินาที",
+        "วันนี้เป็นอย่างไรบ้าง? เพิ่มรายจ่ายแล้วฉันจะอัปเดตการคาดการณ์ให้"
       ],
       "caution": [
-        "Quick check-in: log today’s spends so warnings stay early.",
-        "How did today go? A fresh log helps me spot trouble in time."
+        "เช็กอินสั้นๆ: บันทึกรายจ่ายวันนี้ คำเตือนจะได้มาเร็ว",
+        "วันนี้เป็นอย่างไรบ้าง? บันทึกล่าสุดช่วยให้ฉันเห็นปัญหาได้ทันเวลา"
       ],
       "alert": [
-        "Check-in time. Please log today’s spends. Every number counts now.",
-        "How did today go? With money tight, I need today’s spends to guide you."
+        "ถึงเวลาเช็กอิน ช่วยบันทึกรายจ่ายวันนี้ ตอนนี้ทุกตัวเลขสำคัญ",
+        "วันนี้เป็นอย่างไรบ้าง? เงินตึงแบบนี้ ฉันต้องรู้รายจ่ายวันนี้เพื่อช่วยแนะนำ"
       ]
     },
     "checkin.nothingLogged": {
       "calm": [
-        "Nothing logged today. A no-spend day? That’s a win!",
-        "No spends today yet. If you bought something, tap + to add it."
+        "วันนี้ยังไม่มีบันทึก วันไม่ใช้จ่ายเหรอ? ชนะแล้ว!",
+        "วันนี้ยังไม่มีรายจ่าย ถ้าซื้ออะไรไป แตะ + เพื่อเพิ่มได้เลย"
       ],
       "caution": [
-        "Nothing logged today. Truly no spends, or should we add some?",
-        "No entries yet today. A quick log keeps the forecast honest."
+        "วันนี้ยังไม่มีบันทึก ไม่ได้ใช้จริงๆ หรือควรเพิ่มอะไรไหม?",
+        "วันนี้ยังไม่มีรายการ บันทึกสั้นๆ ช่วยให้การคาดการณ์แม่นยำ"
       ],
       "alert": [
-        "Nothing logged today. If you spent, please add it. Accuracy matters now.",
-        "No entries today. With money tight, I need every spend."
+        "วันนี้ยังไม่มีบันทึก ถ้าใช้ไป ช่วยเพิ่มด้วยนะ ตอนนี้ความแม่นยำสำคัญมาก",
+        "วันนี้ยังไม่มีรายการ เงินตึงแบบนี้ ฉันต้องรู้ทุกรายจ่าย"
       ]
     },
     "expense.logged": {
       "calm": [
-        "Got it: {amount} on {category}. You still have {left} for today.",
-        "Logged {amount} for {category}. {left} left today, all calm."
+        "รับทราบ: {amount} หมวด {category} วันนี้ยังเหลือ {left}",
+        "บันทึก {amount} หมวด {category} แล้ว วันนี้เหลือ {left} สบายๆ"
       ],
       "caution": [
-        "Logged {amount} on {category}. {left} left today, so let’s go easy.",
-        "Got it, {amount} for {category}. {left} remains for today."
+        "บันทึก {amount} หมวด {category} แล้ว วันนี้เหลือ {left} ค่อยๆ ใช้นะ",
+        "รับทราบ {amount} หมวด {category} วันนี้เหลือ {left}"
       ],
       "alert": [
-        "Logged {amount} on {category}. Just {left} left today. Let’s pause here.",
-        "{amount} for {category} added. {left} is all that’s left today."
+        "บันทึก {amount} หมวด {category} แล้ว วันนี้เหลือแค่ {left} พักการใช้จ่ายไว้ตรงนี้ก่อนนะ",
+        "เพิ่ม {amount} หมวด {category} แล้ว วันนี้เหลือแค่ {left}"
       ]
     },
     "expense.loggedLarge": {
       "calm": [
-        "Big one: {amount} on {category}. Still fine, with {left} left today.",
-        "Logged {amount} for {category}. That’s a bigger ripple, but you’re on course."
+        "ก้อนใหญ่: {amount} หมวด {category} ยังโอเค วันนี้เหลือ {left}",
+        "บันทึก {amount} หมวด {category} แล้ว แรงกระเพื่อมใหญ่หน่อย แต่ยังอยู่ในเส้นทาง"
       ],
       "caution": [
-        "That’s a big one: {amount} on {category}. Let’s go light for a few days.",
-        "Logged {amount} for {category}. Bigger ripple, so {left} left today."
+        "ก้อนใหญ่เลย: {amount} หมวด {category} อีกไม่กี่วันใช้น้อยๆ กันนะ",
+        "บันทึก {amount} หมวด {category} แล้ว แรงกระเพื่อมใหญ่ขึ้น วันนี้เลยเหลือ {left}"
       ],
       "alert": [
-        "Big spend: {amount} on {category}. This makes the month tight. {left} left today.",
-        "Logged {amount} for {category}. Let’s plan a few no-spend days right away."
+        "ใช้ก้อนใหญ่: {amount} หมวด {category} ทำให้เดือนนี้ตึงขึ้น วันนี้เหลือ {left}",
+        "บันทึก {amount} หมวด {category} แล้ว มาวางแผนวันไม่ใช้จ่ายสักสองสามวันเลย"
       ]
     },
     "expense.loggedOneTime": {
       "calm": [
-        "Logged {amount} on {category} as one-time. It won’t skew your daily rate.",
-        "One-off noted: {amount} for {category}. Your usual pace stays the same."
+        "บันทึก {amount} หมวด {category} เป็นรายจ่ายครั้งเดียว จะไม่กระทบอัตรารายวัน",
+        "จดเป็นครั้งเดียว: {amount} หมวด {category} จังหวะการใช้ปกติของคุณยังเหมือนเดิม"
       ],
       "caution": [
-        "One-time {amount} on {category} logged. It still comes out of your balance.",
-        "Noted as one-off: {amount}. Your rate is fine, but the balance feels it."
+        "บันทึกรายจ่ายครั้งเดียว {amount} หมวด {category} แล้ว แต่ยังหักจากยอดคงเหลือ",
+        "จดเป็นครั้งเดียว: {amount} อัตรารายวันยังโอเค แต่ยอดคงเหลือลดลง"
       ],
       "alert": [
-        "One-time {amount} on {category} logged. It still hits a tight balance.",
-        "Noted: {amount}, one-off. Money is tight now, so let’s keep the rest small."
+        "บันทึกรายจ่ายครั้งเดียว {amount} หมวด {category} แล้ว ยังกระทบยอดคงเหลือที่ตึงอยู่",
+        "รับทราบ: {amount} ครั้งเดียว ตอนนี้เงินตึง ที่เหลือใช้น้อยๆ นะ"
       ]
     },
     "expense.firstEver": {
       "calm": [
-        "Your first ripple: {amount}! Logging is how the magic starts.",
-        "First spend logged: {amount}. Three days of logs and I can predict your month."
+        "แรงกระเพื่อมแรกของคุณ: {amount}! การบันทึกคือจุดเริ่มต้นของเวทมนตร์",
+        "บันทึกรายจ่ายแรกแล้ว: {amount} บันทึกสามวัน แล้วฉันจะคาดการณ์ทั้งเดือนให้ได้"
       ],
       "caution": [
-        "First spend logged: {amount}. Keep logging so I can warn you early.",
-        "Your first entry: {amount}. A few more days and forecasts kick in."
+        "บันทึกรายจ่ายแรกแล้ว: {amount} บันทึกต่อไปนะ ฉันจะได้เตือนเร็ว",
+        "รายการแรกของคุณ: {amount} อีกไม่กี่วัน การคาดการณ์จะเริ่มทำงาน"
       ],
       "alert": [
-        "First spend logged: {amount}. Let’s log everything so I can help fast.",
-        "Your first entry: {amount}. Money looks tight, so daily logs matter."
+        "บันทึกรายจ่ายแรกแล้ว: {amount} บันทึกทุกอย่างเลยนะ ฉันจะได้ช่วยได้เร็ว",
+        "รายการแรกของคุณ: {amount} เงินดูตึง การบันทึกทุกวันจึงสำคัญ"
       ]
     },
     "income.logged": {
       "calm": [
-        "Yay, {amount} came in! I’ve added it to this cycle.",
-        "Income logged: {amount}. Your forecast just got happier."
+        "เย้ ได้รับ {amount}! เพิ่มเข้ารอบนี้แล้ว",
+        "บันทึกรายได้แล้ว: {amount} การคาดการณ์ของคุณดูดีขึ้นทันที"
       ],
       "caution": [
-        "{amount} in! That eases things. Maybe keep some as a buffer?",
-        "Income logged: {amount}. Good timing, this helps the tight spot."
+        "ได้ {amount} เข้ามา! ช่วยให้สบายขึ้น เก็บไว้เป็นเงินสำรองบ้างดีไหม?",
+        "บันทึกรายได้แล้ว: {amount} มาได้จังหวะดี ช่วยช่วงที่ตึงได้"
       ],
       "alert": [
-        "{amount} came in. Let’s use it to cover essentials until pay day.",
-        "Income logged: {amount}. This really helps right now."
+        "ได้ {amount} เข้ามา ใช้กับของจำเป็นไปจนถึงวันเงินเดือนออกกัน",
+        "บันทึกรายได้แล้ว: {amount} ช่วยได้มากจริงๆ ตอนนี้"
       ]
     },
     "safe.plenty": {
       "calm": [
-        "You can spend {amount} today and still last the {days, plural, one {# day} other {# days}} to pay day.",
-        "Safe to spend today: {amount}. Pay day is {days, plural, one {# day} other {# days}} away."
+        "วันนี้ใช้ได้ {amount} และยังอยู่ได้ครบ {days, plural, other {# วัน}} จนถึงวันเงินเดือนออก",
+        "ใช้ได้อย่างปลอดภัยวันนี้: {amount} อีก {days, plural, other {# วัน}} เงินเดือนออก"
       ],
       "caution": [
-        "Today’s safe amount is {amount}, with {days, plural, one {# day} other {# days}} to pay day.",
-        "{amount} is fine today. Stick to it and you’ll make pay day."
+        "ยอดปลอดภัยวันนี้คือ {amount} อีก {days, plural, other {# วัน}} ถึงวันเงินเดือนออก",
+        "วันนี้ใช้ {amount} ได้สบาย ใช้ตามนี้แล้วจะถึงวันเงินเดือนออก"
       ],
       "alert": [
-        "Today you can spend {amount}. It has to stretch {days, plural, one {# day} other {# days}}.",
-        "{amount} is today’s cap. Pay day is {days, plural, one {# day} other {# days}} away."
+        "วันนี้ใช้ได้ {amount} ต้องใช้ให้พอ {days, plural, other {# วัน}}",
+        "เพดานวันนี้คือ {amount} อีก {days, plural, other {# วัน}} เงินเดือนออก"
       ]
     },
     "safe.low": {
       "calm": [
-        "Today’s safe amount is a bit low: {amount}. Still fine with care.",
-        "{amount} today. Not much, but you’re okay for {days, plural, one {# day} other {# days}}."
+        "ยอดปลอดภัยวันนี้ต่ำไปหน่อย: {amount} ระวังหน่อยก็ยังโอเค",
+        "วันนี้ {amount} ไม่มาก แต่ยังอยู่ได้ {days, plural, other {# วัน}}"
       ],
       "caution": [
-        "Only {amount} is safe today, with {days, plural, one {# day} other {# days}} to pay day.",
-        "{amount} today. Let’s keep it simple: essentials first."
+        "วันนี้ใช้ได้อย่างปลอดภัยแค่ {amount} อีก {days, plural, other {# วัน}} เงินเดือนออก",
+        "วันนี้ {amount} ทำให้ง่ายๆ: ของจำเป็นมาก่อน"
       ],
       "alert": [
-        "Only {amount} today, and {days, plural, one {# day} other {# days}} left. Essentials only.",
-        "{amount} is all today can take. Let’s skip anything optional."
+        "วันนี้แค่ {amount} และเหลืออีก {days, plural, other {# วัน}} เฉพาะของจำเป็นเท่านั้น",
+        "วันนี้รับได้แค่ {amount} ข้ามของที่ไม่จำเป็นไปก่อนนะ"
       ]
     },
     "safe.zero": {
       "calm": [
-        "Today’s spending room is used up. Tomorrow refills it.",
-        "Nothing left for today, and that’s okay. Let’s rest until tomorrow."
+        "วงเงินวันนี้ใช้หมดแล้ว พรุ่งนี้จะเติมใหม่",
+        "วันนี้ไม่เหลือแล้ว ไม่เป็นไรนะ พักไว้ถึงพรุ่งนี้"
       ],
       "caution": [
-        "No safe spending left today. Let’s pause until tomorrow.",
-        "Today’s room is used up, with {days, plural, one {# day} other {# days}} to pay day."
+        "วันนี้ไม่เหลือยอดใช้ได้อย่างปลอดภัยแล้ว หยุดไว้ถึงพรุ่งนี้นะ",
+        "วงเงินวันนี้หมดแล้ว อีก {days, plural, other {# วัน}} เงินเดือนออก"
       ],
       "alert": [
-        "No safe spending left, and {days, plural, one {# day} other {# days}} to go. Essentials only.",
-        "Today’s room is gone. Please hold all extras until pay day."
+        "ไม่เหลือยอดปลอดภัยแล้ว และยังอีก {days, plural, other {# วัน}} เฉพาะของจำเป็นเท่านั้น",
+        "วงเงินวันนี้หมดแล้ว งดของฟุ่มเฟือยทั้งหมดจนถึงวันเงินเดือนออกนะ"
       ]
     },
     "runout.lasts": {
       "calm": [
-        "You’re on track until pay day 🎉 ({date}).",
-        "Good news: your money lasts until pay day on {date}."
+        "คุณอยู่ในเส้นทางจนถึงวันเงินเดือนออก 🎉 ({date})",
+        "ข่าวดี: เงินของคุณพอถึงวันเงินเดือนออกวันที่ {date}"
       ],
       "caution": [
-        "You’ll reach pay day on {date}, but just barely. Let’s keep it steady.",
-        "Forecast says you make it to {date}. Small slips could change that."
+        "คุณจะถึงวันเงินเดือนออก {date} แต่แบบเฉียดฉิว ใช้ให้สม่ำเสมอนะ",
+        "การคาดการณ์บอกว่าคุณไปถึง {date} ได้ พลาดนิดเดียวก็อาจเปลี่ยนได้"
       ],
       "alert": [
-        "You can still reach {date}, but only if spending stays low.",
-        "Pay day {date} is within reach. Let’s not add any big spends."
+        "ยังไปถึง {date} ได้ แต่ต้องใช้จ่ายน้อยๆ",
+        "วันเงินเดือนออก {date} อยู่ใกล้แค่เอื้อม อย่าเพิ่มรายจ่ายก้อนใหญ่นะ"
       ]
     },
     "runout.runsOut": {
       "calm": [
-        "Heads-up: at this pace, money runs out on {date} (likely {range}).",
-        "Forecast: your money lasts until about {date} ({range}). Let’s nudge that later."
+        "แจ้งเตือน: ด้วยจังหวะนี้ เงินจะหมดวันที่ {date} (น่าจะ {range})",
+        "คาดการณ์: เงินพอถึงประมาณ {date} ({range}) มาเลื่อนให้ช้าลงกัน"
       ],
       "caution": [
-        "Your money runs out on {date} (likely {range}), before pay day.",
-        "Forecast: run-out on {date}, {days, plural, one {# day} other {# days}} from now. Let’s slow down a little."
+        "เงินของคุณจะหมดวันที่ {date} (น่าจะ {range}) ก่อนวันเงินเดือนออก",
+        "คาดการณ์: เงินหมดวันที่ {date} อีก {days, plural, other {# วัน}} จากนี้ ชะลอลงหน่อยนะ"
       ],
       "alert": [
-        "Money runs out on {date}, just {days, plural, one {# day} other {# days}} away. Let’s act now.",
-        "Run-out date: {date} (likely {range}). Essentials only from here."
+        "เงินจะหมดวันที่ {date} อีกแค่ {days, plural, other {# วัน}} ลงมือเลยตอนนี้",
+        "วันเงินหมด: {date} (น่าจะ {range}) จากนี้ไปเฉพาะของจำเป็นเท่านั้น"
       ]
     },
     "runout.insufficientData": {
       "calm": [
-        "I need a few more days of logs to predict your month. So far: {days, plural, one {# day} other {# days}}.",
-        "Not enough data yet. Keep logging and forecasts unlock soon."
+        "ฉันต้องการบันทึกอีกไม่กี่วันเพื่อคาดการณ์ทั้งเดือน ตอนนี้มี: {days, plural, other {# วัน}}",
+        "ข้อมูลยังไม่พอ บันทึกต่อไป แล้วการคาดการณ์จะปลดล็อกเร็วๆ นี้"
       ],
       "caution": [
-        "Not enough data yet to forecast. Keep logging daily.",
-        "I can’t predict yet: {days, plural, one {# day} other {# days}} of data so far. Three unlock it."
+        "ข้อมูลยังไม่พอสำหรับคาดการณ์ บันทึกทุกวันนะ",
+        "ยังคาดการณ์ไม่ได้: มีข้อมูล {days, plural, other {# วัน}} ต้องครบสามวันถึงจะปลดล็อก"
       ],
       "alert": [
-        "I can’t forecast yet, and things may be tight. Please log every spend.",
-        "Not enough data: {days, plural, one {# day} other {# days}} so far. Log daily so I can protect you."
+        "ยังคาดการณ์ไม่ได้ และอาจตึงอยู่ ช่วยบันทึกทุกรายจ่ายนะ",
+        "ข้อมูลยังไม่พอ: มี {days, plural, other {# วัน}} บันทึกทุกวันนะ ฉันจะได้ปกป้องคุณ"
       ]
     },
     "category.50": {
       "calm": [
-        "Halfway through your {category} budget. {left} left for the cycle.",
-        "{category} is at 50%. Plenty left: {left}."
+        "งบหมวด {category} ใช้ไปครึ่งหนึ่งแล้ว รอบนี้เหลือ {left}",
+        "{category} ถึง 50% แล้ว ยังเหลืออีกเยอะ: {left}"
       ],
       "caution": [
-        "{category} is at 50% already. {left} left. Let’s pace it.",
-        "Half your {category} budget is gone. {left} left for the cycle."
+        "{category} ถึง 50% แล้ว เหลือ {left} ค่อยๆ ใช้นะ",
+        "งบหมวด {category} หมดไปครึ่งหนึ่งแล้ว รอบนี้เหลือ {left}"
       ],
       "alert": [
-        "{category} is at 50%, and money is tight overall. {left} left.",
-        "Half of {category} used. Let’s keep {left} for essentials."
+        "{category} ถึง 50% และโดยรวมเงินตึง เหลือ {left}",
+        "ใช้ {category} ไปครึ่งหนึ่งแล้ว เก็บ {left} ไว้สำหรับของจำเป็นนะ"
       ]
     },
     "category.80": {
       "calm": [
-        "{category} is at 80%. {left} left. Time to pace it.",
-        "Heads-up: 80% of {category} used. {left} remaining."
+        "{category} ถึง 80% แล้ว เหลือ {left} ถึงเวลาชะลอแล้ว",
+        "แจ้งเตือน: ใช้ {category} ไปแล้ว 80% เหลือ {left}"
       ],
       "caution": [
-        "{category} is at 80%. Only {left} left this cycle.",
-        "Careful: {category} hit 80%. {left} remains."
+        "{category} ถึง 80% แล้ว รอบนี้เหลือแค่ {left}",
+        "ระวัง: {category} ถึง 80% แล้ว เหลือ {left}"
       ],
       "alert": [
-        "{category} is at 80% with {left} left, and money is tight.",
-        "80% of {category} gone. Please hold back. {left} left."
+        "{category} ถึง 80% เหลือ {left} และเงินตึงอยู่",
+        "{category} หมดไป 80% แล้ว ช่วยยั้งไว้ก่อนนะ เหลือ {left}"
       ]
     },
     "category.100": {
       "calm": [
-        "{category} has reached its budget, over by {over}. Other areas can balance it.",
-        "Your {category} budget is used up (over by {over}). Let’s rest it for now."
+        "{category} ถึงงบแล้ว เกินไป {over} หมวดอื่นช่วยถัวได้",
+        "งบหมวด {category} หมดแล้ว (เกิน {over}) พักไว้ก่อนนะ"
       ],
       "caution": [
-        "{category} is over budget by {over}. Let’s pause spends there for a bit.",
-        "You’ve gone {over} over on {category}. Let’s balance it elsewhere."
+        "{category} เกินงบ {over} หยุดใช้หมวดนี้สักพักนะ",
+        "คุณใช้ {category} เกินไป {over} มาถัวกับหมวดอื่นกัน"
       ],
       "alert": [
-        "{category} is {over} over budget, and money is tight. Let’s stop spending there.",
-        "Over budget: {category} by {over}. Please pause it until pay day."
+        "{category} เกินงบ {over} และเงินตึง หยุดใช้หมวดนี้เลยนะ",
+        "เกินงบ: {category} เกิน {over} ช่วยหยุดไว้จนถึงวันเงินเดือนออกนะ"
       ]
     },
     "income.80": {
       "calm": [
-        "You’ve used 80% of this cycle’s income. {left} left for {days, plural, one {# day} other {# days}}.",
-        "80% of income spent, {left} remaining. Still okay with care."
+        "คุณใช้รายได้รอบนี้ไปแล้ว 80% เหลือ {left} สำหรับ {days, plural, other {# วัน}}",
+        "ใช้รายได้ไป 80% เหลือ {left} ระวังหน่อยก็ยังโอเค"
       ],
       "caution": [
-        "80% of your income is gone. {left} has to last {days, plural, one {# day} other {# days}}.",
-        "Careful: 80% spent. {left} left until pay day."
+        "รายได้หมดไป 80% แล้ว {left} ต้องพอใช้ {days, plural, other {# วัน}}",
+        "ระวัง: ใช้ไป 80% แล้ว เหลือ {left} จนถึงวันเงินเดือนออก"
       ],
       "alert": [
-        "80% of income is spent, and {days, plural, one {# day} other {# days}} remain. {left} left.",
-        "Only {left} left for {days, plural, one {# day} other {# days}}. Essentials only."
+        "ใช้รายได้ไป 80% แล้ว และยังเหลืออีก {days, plural, other {# วัน}} เหลือเงิน {left}",
+        "เหลือแค่ {left} สำหรับ {days, plural, other {# วัน}} เฉพาะของจำเป็นเท่านั้น"
       ]
     },
     "income.over": {
       "calm": [
-        "You’ve spent {over} more than this cycle’s income. Let’s get back on track.",
-        "Spending is {over} above income. A few quiet days will help."
+        "คุณใช้เกินรายได้รอบนี้ไป {over} มากลับเข้าเส้นทางกัน",
+        "รายจ่ายสูงกว่ารายได้ {over} อยู่เงียบๆ สักสองสามวันจะช่วยได้"
       ],
       "caution": [
-        "You’ve spent {over} more than you earned this cycle. Let’s pause extras.",
-        "Over income by {over}. Let’s cut back until pay day."
+        "รอบนี้คุณใช้มากกว่าที่หาได้ {over} งดของฟุ่มเฟือยก่อนนะ",
+        "เกินรายได้ {over} ลดการใช้จ่ายจนถึงวันเงินเดือนออกนะ"
       ],
       "alert": [
-        "Urgent: you’ve spent {over} more than your income. Let’s stop all extras now.",
-        "You’re {over} over income. Please pause non-essential spending."
+        "ด่วน: คุณใช้เกินรายได้ไป {over} หยุดของฟุ่มเฟือยทั้งหมดเลยตอนนี้",
+        "คุณเกินรายได้ {over} ช่วยหยุดรายจ่ายที่ไม่จำเป็นนะ"
       ]
     },
     "pace.warning": {
       "calm": [
-        "At this pace, money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day.",
-        "Your pace is a bit quick: money lasts until {date}."
+        "ด้วยจังหวะนี้ เงินจะหมดวันที่ {date} ก่อนวันเงินเดือนออก {days, plural, other {# วัน}}",
+        "จังหวะการใช้เร็วไปหน่อย: เงินพอถึง {date}"
       ],
       "caution": [
-        "Your money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day. Let’s slow down.",
-        "Pace check: you’re set to run out on {date}."
+        "เงินจะหมดวันที่ {date} ก่อนวันเงินเดือนออก {days, plural, other {# วัน}} ชะลอลงนะ",
+        "เช็กจังหวะ: เงินมีแนวโน้มหมดวันที่ {date}"
       ],
       "alert": [
-        "Money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day. Let’s act now.",
-        "Fast pace alert: {date} is your run-out day."
+        "เงินจะหมดวันที่ {date} ก่อนวันเงินเดือนออก {days, plural, other {# วัน}} ลงมือเลยตอนนี้",
+        "เตือนใช้เร็ว: {date} คือวันที่เงินหมด"
       ]
     },
     "pace.urgent": {
       "calm": [
-        "Money runs out in {days, plural, one {# day} other {# days}} ({date}). Let’s plan now.",
-        "Only {days, plural, one {# day} other {# days}} of money left. Let’s be gentle with spending."
+        "เงินจะหมดใน {days, plural, other {# วัน}} ({date}) วางแผนกันเลย",
+        "เงินเหลือพอแค่ {days, plural, other {# วัน}} ค่อยๆ ใช้นะ"
       ],
       "caution": [
-        "Only {days, plural, one {# day} other {# days}} until money runs out on {date}.",
-        "Money ends on {date}. Let’s pause anything optional."
+        "อีกแค่ {days, plural, other {# วัน}} เงินจะหมดในวันที่ {date}",
+        "เงินหมดวันที่ {date} หยุดของที่ไม่จำเป็นก่อนนะ"
       ],
       "alert": [
-        "Urgent: money runs out in {days, plural, one {# day} other {# days}} ({date}).",
-        "Only {days, plural, one {# day} other {# days}} left. Please stop all extras now."
+        "ด่วน: เงินจะหมดใน {days, plural, other {# วัน}} ({date})",
+        "เหลือแค่ {days, plural, other {# วัน}} ช่วยหยุดของฟุ่มเฟือยทั้งหมดเลยตอนนี้"
       ]
     },
     "goal.created": {
       "calm": [
-        "New goal: {goal} for {target}! Let’s make it happen.",
-        "{goal} is set: {target}. Every small saving is a ripple toward it."
+        "เป้าหมายใหม่: {goal} ยอด {target}! ทำให้สำเร็จกัน",
+        "ตั้ง {goal} แล้ว: {target} เงินออมเล็กๆ ทุกก้อนคือแรงกระเพื่อมสู่เป้าหมาย"
       ],
       "caution": [
-        "{goal} is set for {target}. Money’s a bit tight, so let’s start small.",
-        "New goal: {goal}. Saving {target} takes patience. I’ll help."
+        "ตั้ง {goal} ไว้ที่ {target} แล้ว เงินตึงนิดหน่อย เริ่มจากน้อยๆ ก่อนนะ",
+        "เป้าหมายใหม่: {goal} การออม {target} ต้องใช้ความอดทน ฉันจะช่วยเอง"
       ],
       "alert": [
-        "{goal} is set for {target}. Let’s get through this cycle first, then save.",
-        "Goal created: {goal} ({target}). Saving can start once things ease up."
+        "ตั้ง {goal} ไว้ที่ {target} แล้ว ผ่านรอบนี้ไปก่อน แล้วค่อยออม",
+        "สร้างเป้าหมายแล้ว: {goal} ({target}) เริ่มออมได้เมื่อสถานการณ์ดีขึ้น"
       ]
     },
     "goal.onTrack": {
       "calm": [
-        "{goal} is on track! Save {perDay} a day to reach it by {date}.",
-        "Right on course: {perDay} a day gets {goal} done by {date}."
+        "{goal} อยู่ในเส้นทาง! ออมวันละ {perDay} เพื่อให้ถึงภายใน {date}",
+        "ตรงตามแผน: วันละ {perDay} จะทำให้ {goal} สำเร็จภายใน {date}"
       ],
       "caution": [
-        "{goal} is on track, but keep {perDay} a day going until {date}.",
-        "Still on course for {goal} by {date}: {perDay} daily."
+        "{goal} อยู่ในเส้นทาง แต่ต้องออมวันละ {perDay} ต่อไปจนถึง {date}",
+        "ยังอยู่ในเส้นทางสู่ {goal} ภายใน {date}: วันละ {perDay}"
       ],
       "alert": [
-        "{goal} is on track ({perDay} a day until {date}), but your budget is tight.",
-        "{perDay} a day keeps {goal} on track for {date}, if essentials are covered."
+        "{goal} อยู่ในเส้นทาง (วันละ {perDay} จนถึง {date}) แต่งบของคุณตึง",
+        "วันละ {perDay} ทำให้ {goal} ทัน {date} ถ้าของจำเป็นครอบคลุมแล้ว"
       ]
     },
     "goal.tight": {
       "calm": [
-        "{goal} is doable but tight: {perDay} a day until {date}.",
-        "To reach {goal} by {date}, save {perDay} daily. A stretch, but possible."
+        "{goal} ทำได้แต่ตึง: วันละ {perDay} จนถึง {date}",
+        "จะถึง {goal} ภายใน {date} ต้องออมวันละ {perDay} หนักหน่อยแต่เป็นไปได้"
       ],
       "caution": [
-        "{goal} is tight: {perDay} a day until {date} eats into your daily room.",
-        "To hit {date}, {goal} needs {perDay} daily. Consider a later date?"
+        "{goal} ตึง: วันละ {perDay} จนถึง {date} กินวงเงินรายวันของคุณ",
+        "จะทัน {date} {goal} ต้องออมวันละ {perDay} ลองเลื่อนวันออกไปดีไหม?"
       ],
       "alert": [
-        "{goal} needs {perDay} a day until {date}, which your budget can’t comfortably carry right now.",
-        "{perDay} daily for {goal} is too tight this cycle. Let’s move {date} later."
+        "{goal} ต้องออมวันละ {perDay} จนถึง {date} ซึ่งงบตอนนี้รับไม่ไหวสบายๆ",
+        "วันละ {perDay} สำหรับ {goal} ตึงเกินไปในรอบนี้ เลื่อน {date} ออกไปกัน"
       ]
     },
     "goal.notRealistic": {
       "calm": [
-        "{goal} isn’t realistic by the current deadline. How about {date}? That’s {perDay} a day.",
-        "Let’s adjust {goal}: {date} works with {perDay} daily."
+        "{goal} ไม่สมจริงกับกำหนดเดิม ลองเป็น {date} ไหม? คือวันละ {perDay}",
+        "ปรับ {goal} กัน: {date} ทำได้ด้วยวันละ {perDay}"
       ],
       "caution": [
-        "{goal} won’t make its deadline. Moving to {date} means {perDay} a day.",
-        "The current plan for {goal} doesn’t fit. Try {date}: {perDay} daily."
+        "{goal} จะไม่ทันกำหนด เลื่อนเป็น {date} หมายถึงวันละ {perDay}",
+        "แผนปัจจุบันของ {goal} ไม่เข้ากัน ลอง {date}: วันละ {perDay}"
       ],
       "alert": [
-        "{goal} isn’t possible by its deadline right now. Let’s move it to {date} ({perDay} a day).",
-        "Money is tight, so {goal} needs a later date: {date} ({perDay} a day)."
+        "ตอนนี้ {goal} ไม่ทันกำหนด เลื่อนเป็น {date} กัน (วันละ {perDay})",
+        "เงินตึง {goal} เลยต้องเลื่อนออกไป: {date} (วันละ {perDay})"
       ]
     },
     "goal.done": {
       "calm": [
-        "{goal} is complete! You did it! 🎉",
-        "Goal reached: {goal}! Every ripple paid off."
+        "{goal} สำเร็จแล้ว! คุณทำได้! 🎉",
+        "ถึงเป้าหมายแล้ว: {goal}! ทุกแรงกระเพื่อมคุ้มค่า"
       ],
       "caution": [
-        "{goal} is complete! Nice work, even in a tight month.",
-        "You reached {goal}! Take a breath, you earned it."
+        "{goal} สำเร็จแล้ว! เก่งมาก แม้ในเดือนที่ตึง",
+        "คุณถึง {goal} แล้ว! หายใจลึกๆ คุณสมควรได้รับมัน"
       ],
       "alert": [
-        "{goal} is complete! Even with money tight, you made it.",
-        "You finished {goal}! Let’s keep the rest safe for essentials."
+        "{goal} สำเร็จแล้ว! แม้เงินตึง คุณก็ทำได้",
+        "คุณทำ {goal} สำเร็จ! เก็บที่เหลือไว้สำหรับของจำเป็นนะ"
       ]
     },
     "goal.noDeadline": {
       "calm": [
-        "No deadline for {goal}, but at this pace you’ll get there around {date}.",
-        "{goal} is open-ended. Current pace: done by {date}."
+        "{goal} ไม่มีกำหนด แต่ด้วยจังหวะนี้ คุณจะถึงประมาณ {date}",
+        "{goal} ไม่มีกำหนดเวลา จังหวะปัจจุบัน: เสร็จภายใน {date}"
       ],
       "caution": [
-        "{goal} has no deadline. At this pace: {date}. Want to set one?",
-        "Forecast for {goal}: {date}. A deadline could help you focus."
+        "{goal} ไม่มีกำหนด ด้วยจังหวะนี้: {date} อยากตั้งกำหนดไหม?",
+        "คาดการณ์ {goal}: {date} การตั้งกำหนดอาจช่วยให้โฟกัส"
       ],
       "alert": [
-        "{goal} can rest for now. At this pace it reaches about {date}.",
-        "No deadline for {goal}, which is good while money is tight. Estimate: {date}."
+        "{goal} พักไว้ก่อนได้ ด้วยจังหวะนี้จะถึงประมาณ {date}",
+        "{goal} ไม่มีกำหนด ซึ่งดีตอนเงินตึง คาดว่า: {date}"
       ]
     },
     "goal.milestone25": {
       "calm": [
-        "25% of {goal} saved! {left} to go.",
-        "A quarter of the way to {goal}! Keep the ripples coming. {left} left."
+        "ออม {goal} ได้ 25% แล้ว! อีก {left}",
+        "มาได้หนึ่งในสี่ของ {goal} แล้ว! สร้างแรงกระเพื่อมต่อไป เหลือ {left}"
       ],
       "caution": [
-        "25% of {goal} saved, even in a tight month. {left} to go.",
-        "A quarter of {goal} done! Keep it steady. {left} left."
+        "ออม {goal} ได้ 25% แม้ในเดือนที่ตึง อีก {left}",
+        "{goal} สำเร็จไปหนึ่งในสี่แล้ว! รักษาจังหวะไว้ เหลือ {left}"
       ],
       "alert": [
-        "25% of {goal} saved! Let’s protect essentials while we keep going. {left} left.",
-        "A quarter of {goal} done. Great, even now. {left} to go."
+        "ออม {goal} ได้ 25%! ดูแลของจำเป็นไปพร้อมกันนะ เหลือ {left}",
+        "{goal} สำเร็จไปหนึ่งในสี่ เยี่ยมมากแม้ในตอนนี้ อีก {left}"
       ]
     },
     "goal.milestone50": {
       "calm": [
-        "Halfway to {goal}! {left} to go.",
-        "50% of {goal} saved. You’re on a roll! {left} left."
+        "ครึ่งทางสู่ {goal}! อีก {left}",
+        "ออม {goal} ได้ 50% กำลังมาแรง! เหลือ {left}"
       ],
       "caution": [
-        "Halfway to {goal}, even with a tight budget! {left} to go.",
-        "50% of {goal}: {left} left. Steady pace."
+        "ครึ่งทางสู่ {goal} แม้งบตึง! อีก {left}",
+        "{goal} 50%: เหลือ {left} จังหวะสม่ำเสมอ"
       ],
       "alert": [
-        "Halfway to {goal}! Let’s focus on essentials for now, though. {left} left.",
-        "50% of {goal} saved. Amazing in a tight month. {left} to go."
+        "ครึ่งทางสู่ {goal}! แต่ตอนนี้โฟกัสของจำเป็นก่อนนะ เหลือ {left}",
+        "ออม {goal} ได้ 50% สุดยอดในเดือนที่ตึง อีก {left}"
       ]
     },
     "goal.milestone75": {
       "calm": [
-        "75% of {goal}! Only {left} left.",
-        "Three quarters to {goal}. The finish line is close! {left} to go."
+        "{goal} 75%! เหลือแค่ {left}",
+        "สามในสี่สู่ {goal} เส้นชัยใกล้แล้ว! อีก {left}"
       ],
       "caution": [
-        "75% of {goal}! {left} left, steady does it.",
-        "Three quarters of {goal} saved. Great focus. {left} to go."
+        "{goal} 75%! เหลือ {left} ค่อยๆ ไปอย่างสม่ำเสมอ",
+        "ออม {goal} ได้สามในสี่แล้ว โฟกัสเยี่ยม อีก {left}"
       ],
       "alert": [
-        "75% of {goal} saved! Let’s finish the last {left} once money eases.",
-        "Three quarters of {goal}. Essentials first, then the final {left}."
+        "ออม {goal} ได้ 75%! ไว้ปิด {left} สุดท้ายเมื่อเงินคล่องขึ้นนะ",
+        "{goal} สามในสี่แล้ว ของจำเป็นก่อน แล้วค่อย {left} สุดท้าย"
       ]
     },
     "goal.milestone100": {
       "calm": [
-        "100%! {goal} is fully saved! 🎉",
-        "Milestone unlocked: {goal} complete!"
+        "100%! ออม {goal} ครบแล้ว! 🎉",
+        "ปลดล็อกหมุดหมาย: {goal} สำเร็จ!"
       ],
       "caution": [
-        "{goal} reached 100%! Enjoy it wisely.",
-        "Finished: {goal}! Great job staying steady."
+        "{goal} ถึง 100% แล้ว! ใช้อย่างชาญฉลาดนะ",
+        "สำเร็จ: {goal}! เก่งมากที่รักษาความสม่ำเสมอ"
       ],
       "alert": [
-        "{goal} is 100% saved! Let’s keep the rest for essentials.",
-        "You finished {goal}! Amazing, even this month."
+        "ออม {goal} ครบ 100%! เก็บที่เหลือไว้สำหรับของจำเป็นนะ",
+        "คุณทำ {goal} สำเร็จ! สุดยอด แม้ในเดือนนี้"
       ]
     },
     "goal.atRisk": {
       "calm": [
-        "{goal} is slipping: at this pace it lands on {date}. {perDay} a day fixes it.",
-        "Heads-up: {goal} may miss its deadline ({date} at this pace). Try {perDay} a day."
+        "{goal} กำลังหลุด: ด้วยจังหวะนี้จะถึง {date} ออมวันละ {perDay} จะแก้ได้",
+        "แจ้งเตือน: {goal} อาจไม่ทันกำหนด ({date} ด้วยจังหวะนี้) ลองวันละ {perDay}"
       ],
       "caution": [
-        "{goal} is at risk: current pace finishes on {date}. {perDay} a day fixes it.",
-        "To save {goal} on time, aim for {perDay} a day. Right now it lands on {date}."
+        "{goal} มีความเสี่ยง: จังหวะปัจจุบันเสร็จวันที่ {date} ออมวันละ {perDay} จะแก้ได้",
+        "จะออม {goal} ให้ทัน ตั้งเป้าวันละ {perDay} ตอนนี้จะเสร็จวันที่ {date}"
       ],
       "alert": [
-        "{goal} is at risk ({date} at this pace), and money is tight. Let’s move the deadline.",
-        "{goal} would finish on {date}. Let’s protect essentials and adjust the plan."
+        "{goal} มีความเสี่ยง ({date} ด้วยจังหวะนี้) และเงินตึง เลื่อนกำหนดกันนะ",
+        "{goal} จะเสร็จวันที่ {date} ดูแลของจำเป็นและปรับแผนกัน"
       ]
     },
     "goal.contribution": {
       "calm": [
-        "+{amount} to {goal}! Now at {percent}%.",
-        "Saved {amount} for {goal}. {percent}% done!"
+        "+{amount} เข้า {goal}! ตอนนี้ {percent}%",
+        "ออม {amount} เพื่อ {goal} แล้ว สำเร็จ {percent}%!"
       ],
       "caution": [
-        "+{amount} to {goal} ({percent}%). Mind your daily room too.",
-        "Saved {amount} for {goal}. {percent}% done. Great discipline."
+        "+{amount} เข้า {goal} ({percent}%) ดูวงเงินรายวันด้วยนะ",
+        "ออม {amount} เพื่อ {goal} แล้ว สำเร็จ {percent}% มีวินัยมาก"
       ],
       "alert": [
-        "+{amount} to {goal} ({percent}%). Make sure essentials are covered.",
-        "Saved {amount} for {goal}, {percent}% done. Pause if pay day gets tight."
+        "+{amount} เข้า {goal} ({percent}%) ดูให้แน่ใจว่าของจำเป็นครอบคลุมแล้ว",
+        "ออม {amount} เพื่อ {goal} แล้ว สำเร็จ {percent}% ถ้าใกล้วันเงินเดือนออกแล้วตึง พักไว้ก่อนนะ"
       ]
     },
     "recurring.dueTomorrow": {
       "calm": [
-        "Reminder: {name} ({amount}) is due tomorrow.",
-        "Heads-up: {name} for {amount} comes out tomorrow."
+        "เตือนความจำ: {name} ({amount}) ครบกำหนดพรุ่งนี้",
+        "แจ้งเตือน: {name} {amount} จะตัดพรุ่งนี้"
       ],
       "caution": [
-        "{name} ({amount}) is due tomorrow. Keep that money aside.",
-        "Tomorrow: {name} for {amount}. Let’s keep today light."
+        "{name} ({amount}) ครบกำหนดพรุ่งนี้ กันเงินก้อนนั้นไว้นะ",
+        "พรุ่งนี้: {name} {amount} วันนี้ใช้น้อยๆ นะ"
       ],
       "alert": [
-        "{name} ({amount}) is due tomorrow, and money is tight. Protect it today.",
-        "Tomorrow: {amount} for {name}. Please don’t spend it today."
+        "{name} ({amount}) ครบกำหนดพรุ่งนี้ และเงินตึง กันไว้ตั้งแต่วันนี้",
+        "พรุ่งนี้: {amount} สำหรับ {name} อย่าใช้วันนี้นะ"
       ]
     },
     "recurring.autoLogged": {
       "calm": [
-        "Logged {name} ({amount}) automatically.",
-        "{name}, {amount}: auto-logged. One less thing to do."
+        "บันทึก {name} ({amount}) อัตโนมัติแล้ว",
+        "{name}, {amount}: บันทึกอัตโนมัติแล้ว งานลดลงหนึ่งอย่าง"
       ],
       "caution": [
-        "{name} ({amount}) auto-logged. Today’s room adjusted.",
-        "{amount} for {name} logged. Let’s keep today light."
+        "บันทึก {name} ({amount}) อัตโนมัติแล้ว ปรับวงเงินวันนี้แล้ว",
+        "บันทึก {amount} สำหรับ {name} แล้ว วันนี้ใช้น้อยๆ นะ"
       ],
       "alert": [
-        "{name} ({amount}) auto-logged. Money is tight now. Essentials only.",
-        "Logged {name}: {amount}. Let’s protect what’s left."
+        "บันทึก {name} ({amount}) อัตโนมัติแล้ว ตอนนี้เงินตึง เฉพาะของจำเป็นเท่านั้น",
+        "บันทึก {name}: {amount} แล้ว มาปกป้องเงินที่เหลือกัน"
       ]
     },
     "afford.yes": {
       "calm": [
-        "Yes! You can afford {amount}. You’ll still have {left} for today.",
-        "Go for it: {amount} fits. {left} left after."
+        "ได้เลย! คุณจ่าย {amount} ไหว วันนี้ยังเหลือ {left}",
+        "จัดไป: {amount} อยู่ในงบ หลังจากนั้นเหลือ {left}"
       ],
       "caution": [
-        "Yes, {amount} fits, leaving {left} today. Maybe skip extras after.",
-        "You can afford {amount}. {left} left. Keep the rest of today light."
+        "ได้ {amount} อยู่ในงบ วันนี้เหลือ {left} หลังจากนั้นงดของฟุ่มเฟือยดีไหม",
+        "คุณจ่าย {amount} ไหว เหลือ {left} ที่เหลือของวันใช้น้อยๆ นะ"
       ],
       "alert": [
-        "Technically yes: {amount} leaves {left} today. But money is tight overall.",
-        "{amount} fits today, but leaves only {left}. Is it essential?"
+        "ในทางเทคนิคได้: {amount} ทำให้วันนี้เหลือ {left} แต่โดยรวมเงินตึง",
+        "{amount} อยู่ในงบวันนี้ แต่จะเหลือแค่ {left} จำเป็นไหม?"
       ]
     },
     "afford.tight": {
       "calm": [
-        "{amount} fits, but leaves just {left} today. Your call!",
-        "Possible: {amount}, then {left} left. A bit tight."
+        "{amount} อยู่ในงบ แต่วันนี้จะเหลือแค่ {left} แล้วแต่คุณ!",
+        "เป็นไปได้: {amount} แล้วเหลือ {left} ตึงนิดหน่อย"
       ],
       "caution": [
-        "{amount} would leave only {left} today. Could it wait?",
-        "Tight: {amount} uses nearly all of today. {left} left."
+        "{amount} จะทำให้วันนี้เหลือแค่ {left} รอได้ไหม?",
+        "ตึง: {amount} ใช้เกือบหมดวงเงินวันนี้ เหลือ {left}"
       ],
       "alert": [
-        "{amount} would leave {left}, and money is tight. I’d wait.",
-        "Very tight: {left} left after {amount}. Can it wait until pay day?"
+        "{amount} จะเหลือ {left} และเงินตึง ถ้าเป็นฉันจะรอ",
+        "ตึงมาก: เหลือ {left} หลังจ่าย {amount} รอถึงวันเงินเดือนออกได้ไหม?"
       ]
     },
     "afford.no": {
       "calm": [
-        "Not today: {amount} is {short} more than your safe amount. Tomorrow maybe?",
-        "Hmm, {amount} goes {short} over today’s room. Want to wait a day?"
+        "วันนี้ไม่ได้: {amount} เกินยอดปลอดภัย {short} พรุ่งนี้ดีไหม?",
+        "อืม {amount} เกินวงเงินวันนี้ {short} รอสักวันไหม?"
       ],
       "caution": [
-        "{amount} is {short} over today’s safe amount. Let’s wait.",
-        "Not today: {amount} is {short} too much. Could it wait until pay day?"
+        "{amount} เกินยอดปลอดภัยวันนี้ {short} รอก่อนนะ",
+        "วันนี้ไม่ได้: {amount} เกินไป {short} รอถึงวันเงินเดือนออกได้ไหม?"
       ],
       "alert": [
-        "No, {amount} is {short} over what’s safe, and money is tight.",
-        "Please skip it: {amount} goes {short} over."
+        "ไม่ได้ {amount} เกินยอดปลอดภัย {short} และเงินตึง",
+        "ข้ามไปก่อนนะ: {amount} เกินไป {short}"
       ]
     },
     "split.result": {
       "calm": [
-        "{total} split {people, plural, one {# way} other {# ways}}: {each} each.",
-        "Each person pays {each}. Total {total}, {people, plural, one {# person} other {# people}}."
+        "{total} หาร {people, plural, other {# คน}}: คนละ {each}",
+        "แต่ละคนจ่าย {each} รวม {total} {people, plural, other {# คน}}"
       ],
       "caution": [
-        "{total} split {people, plural, one {# way} other {# ways}}: {each} each. Log only your share!",
-        "Your share: {each} of {total}."
+        "{total} หาร {people, plural, other {# คน}}: คนละ {each} บันทึกแค่ส่วนของคุณนะ!",
+        "ส่วนของคุณ: {each} จาก {total}"
       ],
       "alert": [
-        "Your share is {each} of {total}. Make sure it fits today.",
-        "{each} each for {people, plural, one {# person} other {# people}}. Money’s tight, so let’s log just your part."
+        "ส่วนของคุณคือ {each} จาก {total} ดูให้แน่ใจว่าอยู่ในงบวันนี้",
+        "คนละ {each} สำหรับ {people, plural, other {# คน}} เงินตึง บันทึกแค่ส่วนของคุณนะ"
       ]
     },
     "summary.weekly": {
       "calm": [
-        "This week: {spent} spent. Top category: {category} ({amount}).",
-        "Weekly ripple: {spent} total, mostly {category} ({amount})."
+        "สัปดาห์นี้: ใช้ไป {spent} หมวดสูงสุด: {category} ({amount})",
+        "แรงกระเพื่อมประจำสัปดาห์: รวม {spent} ส่วนใหญ่เป็น {category} ({amount})"
       ],
       "caution": [
-        "This week: {spent}. {category} took {amount}. Let’s watch it.",
-        "Weekly recap: {spent} spent, {amount} on {category}. A little high."
+        "สัปดาห์นี้: {spent} {category} ใช้ไป {amount} คอยดูไว้นะ",
+        "สรุปสัปดาห์: ใช้ไป {spent} {category} {amount} สูงไปนิด"
       ],
       "alert": [
-        "This week: {spent}, too high for your budget. {category} was {amount}.",
-        "Weekly recap: {spent}. Let’s cut {category} ({amount}) next week."
+        "สัปดาห์นี้: {spent} สูงเกินงบของคุณ {category} {amount}",
+        "สรุปสัปดาห์: {spent} สัปดาห์หน้าลด {category} ({amount}) กันนะ"
       ]
     },
     "summary.weeklyBetter": {
       "calm": [
-        "{spent} this week, {percent}% less than last week. Lovely!",
-        "You spent {percent}% less than last week ({spent}). Calm waters!"
+        "สัปดาห์นี้ {spent} น้อยกว่าสัปดาห์ที่แล้ว {percent}% เยี่ยมมาก!",
+        "คุณใช้น้อยกว่าสัปดาห์ที่แล้ว {percent}% ({spent}) น้ำนิ่งสงบ!"
       ],
       "caution": [
-        "{percent}% less than last week ({spent}). Good direction!",
-        "Down {percent}%: {spent}. Keep it up."
+        "น้อยกว่าสัปดาห์ที่แล้ว {percent}% ({spent}) ทิศทางดี!",
+        "ลดลง {percent}%: {spent} ทำต่อไปนะ"
       ],
       "alert": [
-        "{percent}% less than last week. That really helps right now.",
-        "Down {percent}%: {spent}. Keep going, we need it."
+        "น้อยกว่าสัปดาห์ที่แล้ว {percent}% ช่วยได้มากจริงๆ ตอนนี้",
+        "ลดลง {percent}%: {spent} ไปต่อนะ เราต้องการแบบนี้"
       ]
     },
     "summary.weeklyWorse": {
       "calm": [
-        "{spent} this week, {percent}% more than last week. No worries, let’s balance.",
-        "Up {percent}% from last week ({spent}). A lighter week ahead?"
+        "สัปดาห์นี้ {spent} มากกว่าสัปดาห์ที่แล้ว {percent}% ไม่ต้องกังวล มาถัวกัน",
+        "เพิ่มขึ้น {percent}% จากสัปดาห์ที่แล้ว ({spent}) สัปดาห์หน้าเบาลงหน่อยไหม?"
       ],
       "caution": [
-        "{percent}% more than last week: {spent}. Let’s slow down.",
-        "Up {percent}% ({spent}). Let’s trim a little next week."
+        "มากกว่าสัปดาห์ที่แล้ว {percent}%: {spent} ชะลอลงนะ",
+        "เพิ่มขึ้น {percent}% ({spent}) สัปดาห์หน้าลดลงสักหน่อยนะ"
       ],
       "alert": [
-        "{percent}% more than last week, and money is tight. Let’s cut back.",
-        "Up {percent}%: {spent}. Next week needs to be lighter."
+        "มากกว่าสัปดาห์ที่แล้ว {percent}% และเงินตึง ลดลงกันนะ",
+        "เพิ่มขึ้น {percent}%: {spent} สัปดาห์หน้าต้องเบาลง"
       ]
     },
     "summary.monthly": {
       "calm": [
-        "This cycle: {spent} spent, {saved} saved. Top category: {category}.",
-        "Monthly recap: {spent} out, {saved} into goals. {category} led."
+        "รอบนี้: ใช้ไป {spent} ออมได้ {saved} หมวดสูงสุด: {category}",
+        "สรุปรายเดือน: จ่ายออก {spent} เข้าเป้าหมาย {saved} {category} นำมา"
       ],
       "caution": [
-        "This cycle: {spent} spent, {saved} saved. {category} was heavy.",
-        "Monthly recap: {spent}, {saved} saved. Let’s plan {category} better next cycle."
+        "รอบนี้: ใช้ไป {spent} ออมได้ {saved} {category} หนักไปหน่อย",
+        "สรุปรายเดือน: {spent} ออมได้ {saved} รอบหน้าวางแผน {category} ให้ดีขึ้นนะ"
       ],
       "alert": [
-        "This cycle: {spent} spent, {saved} saved. Let’s plan a calmer next cycle, starting with {category}.",
-        "Tough month: {spent}, {saved} saved. {category} needs a lower budget."
+        "รอบนี้: ใช้ไป {spent} ออมได้ {saved} มาวางแผนรอบหน้าให้สงบขึ้น เริ่มจาก {category}",
+        "เดือนที่หนัก: {spent} ออมได้ {saved} {category} ต้องลดงบลง"
       ]
     },
     "tip.general": {
       "calm": [
-        "Tip: log spends right away. Ten seconds now, a clear picture later.",
-        "Tip: a 24-hour pause before buying extras saves surprisingly much."
+        "เคล็ดลับ: บันทึกรายจ่ายทันที สิบวินาทีตอนนี้ ภาพชัดเจนในภายหลัง",
+        "เคล็ดลับ: รอ 24 ชั่วโมงก่อนซื้อของฟุ่มเฟือย ประหยัดได้มากกว่าที่คิด"
       ],
       "caution": [
-        "Tip: pick one category to trim this week.",
-        "Tip: plan meals for three days. It cuts food costs fast."
+        "เคล็ดลับ: เลือกหนึ่งหมวดเพื่อลดในสัปดาห์นี้",
+        "เคล็ดลับ: วางแผนมื้ออาหารสามวัน ลดค่าอาหารได้เร็ว"
       ],
       "alert": [
-        "Tip: list your essentials until pay day. Everything else can wait.",
-        "Tip: try a no-spend day tomorrow. It buys real breathing room."
+        "เคล็ดลับ: จดของจำเป็นจนถึงวันเงินเดือนออก อย่างอื่นรอได้",
+        "เคล็ดลับ: ลองวันไม่ใช้จ่ายพรุ่งนี้ ช่วยให้หายใจคล่องขึ้นจริงๆ"
       ]
     },
     "tip.food": {
       "calm": [
-        "Food tip: brewing coffee at home a few days a week adds up nicely.",
-        "Food tip: batch-cook once, eat well three times."
+        "เคล็ดลับอาหาร: ชงกาแฟที่บ้านสักสองสามวันต่อสัปดาห์ ประหยัดได้ไม่น้อย",
+        "เคล็ดลับอาหาร: ทำอาหารทีเดียว กินอร่อยได้สามมื้อ"
       ],
       "caution": [
-        "Food tip: delivery fees add up. Try picking up instead.",
-        "Food tip: set a weekly food amount and check it midweek."
+        "เคล็ดลับอาหาร: ค่าส่งรวมกันแล้วเยอะ ลองไปรับเองดู",
+        "เคล็ดลับอาหาร: ตั้งงบอาหารรายสัปดาห์ แล้วเช็กกลางสัปดาห์"
       ],
       "alert": [
-        "Food tip: plan meals from your pantry until pay day.",
-        "Food tip: skip delivery entirely this week."
+        "เคล็ดลับอาหาร: วางแผนมื้ออาหารจากของในครัวจนถึงวันเงินเดือนออก",
+        "เคล็ดลับอาหาร: งดสั่งเดลิเวอรีทั้งสัปดาห์นี้"
       ]
     },
     "tip.transport": {
       "calm": [
-        "Transport tip: short trips on foot are free and good for you.",
-        "Transport tip: combine errands into one trip."
+        "เคล็ดลับการเดินทาง: ระยะสั้นเดินไปฟรีและดีต่อสุขภาพ",
+        "เคล็ดลับการเดินทาง: รวมธุระไว้ในเที่ยวเดียว"
       ],
       "caution": [
-        "Transport tip: try public transport for one commute this week.",
-        "Transport tip: plan routes to avoid surge pricing."
+        "เคล็ดลับการเดินทาง: ลองขนส่งสาธารณะสักหนึ่งเที่ยวในสัปดาห์นี้",
+        "เคล็ดลับการเดินทาง: วางเส้นทางเลี่ยงช่วงราคาพุ่ง"
       ],
       "alert": [
-        "Transport tip: essential trips only until pay day.",
-        "Transport tip: public transport or walking this week."
+        "เคล็ดลับการเดินทาง: เดินทางเฉพาะที่จำเป็นจนถึงวันเงินเดือนออก",
+        "เคล็ดลับการเดินทาง: สัปดาห์นี้ใช้ขนส่งสาธารณะหรือเดิน"
       ]
     },
     "tip.subscriptions": {
       "calm": [
-        "Subscription tip: review them once a month and cancel what you don’t use.",
-        "Subscription tip: share family plans with friends or family."
+        "เคล็ดลับการสมัครสมาชิก: ทบทวนเดือนละครั้ง และยกเลิกที่ไม่ได้ใช้",
+        "เคล็ดลับการสมัครสมาชิก: แชร์แพ็กเกจครอบครัวกับเพื่อนหรือครอบครัว"
       ],
       "caution": [
-        "Subscription tip: pause one service this month.",
-        "Subscription tip: look for subscriptions you forgot about."
+        "เคล็ดลับการสมัครสมาชิก: พักบริการหนึ่งอย่างในเดือนนี้",
+        "เคล็ดลับการสมัครสมาชิก: มองหาการสมัครที่คุณลืมไปแล้ว"
       ],
       "alert": [
-        "Subscription tip: pause every non-essential subscription until pay day.",
-        "Subscription tip: cancel anything you haven’t used this month."
+        "เคล็ดลับการสมัครสมาชิก: พักทุกการสมัครที่ไม่จำเป็นจนถึงวันเงินเดือนออก",
+        "เคล็ดลับการสมัครสมาชิก: ยกเลิกอะไรก็ตามที่เดือนนี้ไม่ได้ใช้"
       ]
     },
     "tip.impulse": {
       "calm": [
-        "Impulse tip: put it in the cart, wait 24 hours, then decide.",
-        "Impulse tip: ask how many hours of work this purchase costs."
+        "เคล็ดลับห้ามใจ: ใส่ตะกร้าไว้ รอ 24 ชั่วโมง แล้วค่อยตัดสินใจ",
+        "เคล็ดลับห้ามใจ: ถามตัวเองว่าของชิ้นนี้ต้องทำงานกี่ชั่วโมง"
       ],
       "caution": [
-        "Impulse tip: wait until tomorrow before any extra purchase.",
-        "Impulse tip: ask me “Can I afford this?” before buying."
+        "เคล็ดลับห้ามใจ: รอถึงพรุ่งนี้ก่อนซื้อของเพิ่ม",
+        "เคล็ดลับห้ามใจ: ถามฉันว่า “ฉันจ่ายไหวไหม?” ก่อนซื้อ"
       ],
       "alert": [
-        "Impulse tip: no extra purchases until pay day. Wishlist it instead.",
-        "Impulse tip: delete shopping apps for a while."
+        "เคล็ดลับห้ามใจ: ไม่ซื้อของเพิ่มจนถึงวันเงินเดือนออก ใส่ไว้ในวิชลิสต์แทน",
+        "เคล็ดลับห้ามใจ: ลบแอปช้อปปิ้งออกสักพัก"
       ]
     },
     "encourage.streak": {
       "calm": [
-        "{days, plural, one {# day} other {# days}} logging streak! Love the consistency.",
-        "You’ve logged {days, plural, one {# day} other {# days}} in a row. Small habit, big clarity."
+        "บันทึกต่อเนื่อง {days, plural, other {# วัน}}! ชอบความสม่ำเสมอนี้มาก",
+        "คุณบันทึกติดต่อกัน {days, plural, other {# วัน}} นิสัยเล็กๆ ความชัดเจนใหญ่"
       ],
       "caution": [
-        "{days, plural, one {# day} other {# days}} logging streak. That’s exactly what tight weeks need.",
-        "Streak: {days, plural, one {# day} other {# days}}. Your forecasts are sharp."
+        "บันทึกต่อเนื่อง {days, plural, other {# วัน}} ตรงกับที่สัปดาห์ตึงๆ ต้องการเลย",
+        "ต่อเนื่อง: {days, plural, other {# วัน}} การคาดการณ์ของคุณแม่นยำ"
       ],
       "alert": [
-        "{days, plural, one {# day} other {# days}} streak, even when it’s hard. That matters.",
-        "Logging {days, plural, one {# day} other {# days}} in a row helps me protect you."
+        "ต่อเนื่อง {days, plural, other {# วัน}} แม้ในช่วงยาก นั่นสำคัญมาก",
+        "บันทึกติดต่อกัน {days, plural, other {# วัน}} ช่วยให้ฉันปกป้องคุณได้"
       ]
     },
     "encourage.general": {
       "calm": [
-        "You’re doing great. Calm money, calm mind.",
-        "Every small choice is a ripple in the right direction."
+        "คุณทำได้ดีมาก เงินสงบ ใจก็สงบ",
+        "ทุกการเลือกเล็กๆ คือแรงกระเพื่อมไปในทิศทางที่ถูกต้อง"
       ],
       "caution": [
-        "Tight weeks happen. You’re handling it.",
-        "One careful day at a time. You’ve got this."
+        "สัปดาห์ที่ตึงเกิดขึ้นได้ คุณรับมือได้ดี",
+        "ระวังทีละวัน คุณทำได้"
       ],
       "alert": [
-        "This is a tough stretch, but you’re not alone. Let’s go day by day.",
-        "Money’s tight, and you’re still showing up. That counts."
+        "ช่วงนี้หนักหน่อย แต่คุณไม่ได้อยู่คนเดียว ไปทีละวันกัน",
+        "เงินตึง แต่คุณยังมาเช็กอยู่ นั่นมีความหมาย"
       ]
     },
     "encourage.underBudget": {
       "calm": [
-        "{category} is under budget. Nicely done!",
-        "You kept {category} low this cycle. Great job!"
+        "{category} ต่ำกว่างบ เก่งมาก!",
+        "รอบนี้คุณคุม {category} ไว้ได้ต่ำ เยี่ยมมาก!"
       ],
       "caution": [
-        "{category} is under budget. That helps balance the rest.",
-        "Nice: {category} stays low."
+        "{category} ต่ำกว่างบ ช่วยถัวส่วนที่เหลือได้",
+        "ดีมาก: {category} ยังต่ำอยู่"
       ],
       "alert": [
-        "{category} is under budget. Great, every bit helps right now.",
-        "Good news in a tight month: {category} is low."
+        "{category} ต่ำกว่างบ เยี่ยม ทุกนิดช่วยได้ตอนนี้",
+        "ข่าวดีในเดือนที่ตึง: {category} ต่ำ"
       ]
     },
     "error.offline": {
       "calm": [
-        "You’re offline. I’ll save everything and sync later.",
-        "No internet right now. Your entries are safe on this device."
+        "คุณออฟไลน์อยู่ ฉันจะบันทึกทุกอย่างและซิงก์ภายหลัง",
+        "ตอนนี้ไม่มีอินเทอร์เน็ต รายการของคุณปลอดภัยในอุปกรณ์นี้"
       ],
       "caution": [
-        "Offline right now. Your logs are saved on this device.",
-        "Can’t reach the internet. I’ll sync your spends later."
+        "ตอนนี้ออฟไลน์ บันทึกของคุณเก็บไว้ในอุปกรณ์นี้แล้ว",
+        "เชื่อมต่ออินเทอร์เน็ตไม่ได้ ฉันจะซิงก์รายจ่ายของคุณภายหลัง"
       ],
       "alert": [
-        "You’re offline. Keep logging; the numbers matter now.",
-        "No internet. I’ll sync as soon as you’re back."
+        "คุณออฟไลน์อยู่ บันทึกต่อไปนะ ตอนนี้ตัวเลขสำคัญ",
+        "ไม่มีอินเทอร์เน็ต ฉันจะซิงก์ทันทีที่คุณกลับมาออนไลน์"
       ]
     },
     "error.aiUnavailable": {
       "calm": [
-        "My chat brain is napping. Here’s what I know from your numbers.",
-        "I can’t reach my AI helper right now, but your numbers are ready."
+        "สมองแชตของฉันงีบอยู่ นี่คือสิ่งที่ฉันรู้จากตัวเลขของคุณ",
+        "ตอนนี้ติดต่อผู้ช่วย AI ไม่ได้ แต่ตัวเลขของคุณพร้อมแล้ว"
       ],
       "caution": [
-        "AI is unavailable. Quick answers still work.",
-        "Can’t chat freely right now. Choose a question below."
+        "AI ไม่พร้อมใช้งาน คำตอบด่วนยังใช้ได้",
+        "ตอนนี้แชตอิสระไม่ได้ เลือกคำถามด้านล่างนะ"
       ],
       "alert": [
-        "AI is down, but your warnings still work. Check the quick answers.",
-        "Can’t chat right now. Your safe-to-spend is still accurate."
+        "AI ล่ม แต่คำเตือนยังทำงาน ดูคำตอบด่วนได้เลย",
+        "ตอนนี้แชตไม่ได้ ยอดใช้ได้อย่างปลอดภัยยังแม่นยำอยู่"
       ]
     },
     "error.invalidAmount": {
       "calm": [
-        "Hmm, that amount doesn’t look right. Try just the number.",
-        "I couldn’t read that amount. Something like 25000 works."
+        "อืม ยอดนี้ดูไม่ถูก ลองพิมพ์แค่ตัวเลข",
+        "ฉันอ่านยอดนั้นไม่ออก พิมพ์แบบ 25000 ได้เลย"
       ],
       "caution": [
-        "That amount didn’t work. Try digits only, like 15000.",
-        "I couldn’t understand the amount. One more try?"
+        "ยอดนั้นใช้ไม่ได้ ลองพิมพ์ตัวเลขอย่างเดียว เช่น 15000",
+        "ฉันไม่เข้าใจยอดเงิน ลองอีกครั้งไหม?"
       ],
       "alert": [
-        "That amount isn’t valid. Please enter it again so the numbers stay exact.",
-        "I couldn’t read the amount. Digits only, please."
+        "ยอดนั้นไม่ถูกต้อง ช่วยกรอกใหม่ ตัวเลขจะได้แม่นยำ",
+        "ฉันอ่านยอดเงินไม่ออก ตัวเลขอย่างเดียวนะ"
       ]
     },
     "error.notUnderstood": {
       "calm": [
-        "I didn’t catch that. Try “Can I afford 50000?” or tap a question below.",
-        "Hmm, I’m not sure what you mean. Pick a quick question?"
+        "ฉันไม่เข้าใจ ลอง “ฉันจ่าย 50000 ไหวไหม?” หรือแตะคำถามด้านล่าง",
+        "อืม ไม่แน่ใจว่าหมายถึงอะไร เลือกคำถามด่วนไหม?"
       ],
       "caution": [
-        "I didn’t understand. Try “How much can I spend today?”",
-        "Sorry, that one went over my head. Tap a quick question?"
+        "ฉันไม่เข้าใจ ลอง “วันนี้ใช้ได้เท่าไร?”",
+        "ขอโทษนะ อันนี้ฉันไม่เข้าใจ แตะคำถามด่วนไหม?"
       ],
       "alert": [
-        "I didn’t catch that. Tap “Safe today” for your most important number.",
-        "Sorry, I missed that. Try “Can I afford 20000?”"
+        "ฉันไม่เข้าใจ แตะ “ปลอดภัยวันนี้” เพื่อดูตัวเลขที่สำคัญที่สุดของคุณ",
+        "ขอโทษ ฉันพลาดไป ลอง “ฉันจ่าย 20000 ไหวไหม?”"
       ]
     },
     "onboarding.welcome": {
       "calm": [
-        "Hi, I’m Plip! I’ll help your money last until pay day.",
-        "Welcome to Ripplewise! Small spends, big ripples. Let’s set things up."
+        "สวัสดี ฉันคือ Plip! ฉันจะช่วยให้เงินของคุณพอถึงวันเงินเดือนออก",
+        "ยินดีต้อนรับสู่ Ripplewise! ใช้จ่ายเล็กๆ แรงกระเพื่อมใหญ่ มาตั้งค่ากัน"
       ],
       "caution": [
-        "Hi, I’m Plip! Let’s set up your budget so I can warn you early.",
-        "Welcome! A quick setup and I’ll start guarding your pay day."
+        "สวัสดี ฉันคือ Plip! มาตั้งงบกัน ฉันจะได้เตือนคุณได้เร็ว",
+        "ยินดีต้อนรับ! ตั้งค่าสั้นๆ แล้วฉันจะเริ่มเฝ้าวันเงินเดือนออกให้คุณ"
       ],
       "alert": [
-        "Hi, I’m Plip. Let’s set things up fast so I can help right away.",
-        "Welcome! A short setup, then we’ll get your month under control."
+        "สวัสดี ฉันคือ Plip มาตั้งค่ากันเร็วๆ ฉันจะได้ช่วยได้ทันที",
+        "ยินดีต้อนรับ! ตั้งค่าสั้นๆ แล้วเราจะคุมเดือนนี้ได้"
       ]
     },
     "onboarding.language": {
       "calm": [
-        "Pick your language. I’ll speak it everywhere, even in notifications.",
-        "Which language feels like home? Choose below."
+        "เลือกภาษาของคุณ ฉันจะพูดภาษานั้นทุกที่ แม้แต่ในการแจ้งเตือน",
+        "ภาษาไหนที่รู้สึกเหมือนบ้าน? เลือกด้านล่างเลย"
       ],
       "caution": [
-        "Choose your language so warnings are crystal clear.",
-        "Pick a language. I’ll use it for every tip and alert."
+        "เลือกภาษาของคุณ คำเตือนจะได้ชัดเจนที่สุด",
+        "เลือกภาษา ฉันจะใช้ภาษานั้นกับทุกเคล็ดลับและการแจ้งเตือน"
       ],
       "alert": [
-        "Choose your language so you never miss an important warning.",
-        "Pick a language. Alerts need to be instantly clear."
+        "เลือกภาษาของคุณ จะได้ไม่พลาดคำเตือนสำคัญ",
+        "เลือกภาษา การแจ้งเตือนต้องเข้าใจได้ทันที"
       ]
     },
     "onboarding.currency": {
       "calm": [
-        "Which currency do you use? I’ll format everything for it.",
-        "Pick your currency and timezone. I guessed them already."
+        "คุณใช้สกุลเงินอะไร? ฉันจะจัดรูปแบบทุกอย่างให้ตรงกัน",
+        "เลือกสกุลเงินและเขตเวลา ฉันเดาไว้ให้แล้ว"
       ],
       "caution": [
-        "Choose your currency so every number is exact.",
-        "Confirm your currency and timezone. Dates and amounts depend on them."
+        "เลือกสกุลเงินของคุณ ทุกตัวเลขจะได้แม่นยำ",
+        "ยืนยันสกุลเงินและเขตเวลา วันที่และยอดเงินขึ้นอยู่กับสิ่งนี้"
       ],
       "alert": [
-        "Choose your currency and timezone. Exact numbers matter.",
-        "Confirm your currency so warnings use the right amounts."
+        "เลือกสกุลเงินและเขตเวลา ตัวเลขที่แม่นยำสำคัญ",
+        "ยืนยันสกุลเงินของคุณ คำเตือนจะได้ใช้ยอดที่ถูกต้อง"
       ]
     },
     "onboarding.income": {
       "calm": [
-        "How much comes in each month, and on which day? That’s your cycle.",
-        "Tell me your monthly income and pay day. I’ll plan from there."
+        "แต่ละเดือนมีเงินเข้าเท่าไร และวันไหน? นั่นคือรอบของคุณ",
+        "บอกรายได้ต่อเดือนและวันเงินเดือนออก ฉันจะวางแผนจากตรงนั้น"
       ],
       "caution": [
-        "Enter your income and pay day so I can spot tight spots early.",
-        "Your income and pay day drive every forecast. Let’s add them."
+        "กรอกรายได้และวันเงินเดือนออก ฉันจะได้เห็นช่วงตึงได้เร็ว",
+        "รายได้และวันเงินเดือนออกขับเคลื่อนทุกการคาดการณ์ มาเพิ่มกัน"
       ],
       "alert": [
-        "Add your income and pay day so I can warn you in time.",
-        "How much comes in, and when? I need it to protect your month."
+        "เพิ่มรายได้และวันเงินเดือนออก ฉันจะได้เตือนคุณทันเวลา",
+        "มีเงินเข้าเท่าไร และเมื่อไร? ฉันต้องรู้เพื่อปกป้องเดือนของคุณ"
       ]
     },
     "onboarding.budgets": {
       "calm": [
-        "Set budgets for your main categories. You can change them anytime.",
-        "How much for food, transport and fun? Rough guesses are fine."
+        "ตั้งงบให้หมวดหลักๆ เปลี่ยนได้ตลอดเวลา",
+        "อาหาร การเดินทาง และความบันเทิงเท่าไร? กะคร่าวๆ ก็ได้"
       ],
       "caution": [
-        "Set category budgets so I can warn you before you overspend.",
-        "Food and transport budgets first. They’re the usual ripples."
+        "ตั้งงบแต่ละหมวด ฉันจะได้เตือนก่อนคุณใช้เกิน",
+        "ตั้งงบอาหารและการเดินทางก่อน นี่คือแรงกระเพื่อมที่พบบ่อย"
       ],
       "alert": [
-        "Let’s set budgets now. They’re your early warning system.",
-        "Budget food and transport first. That’s where money leaks."
+        "มาตั้งงบกันเลย นี่คือระบบเตือนภัยล่วงหน้าของคุณ",
+        "ตั้งงบอาหารและการเดินทางก่อน ตรงนั้นเงินรั่วไหลบ่อย"
       ]
     },
     "onboarding.goal": {
       "calm": [
-        "Saving for something? Add a goal and I’ll plan it with you.",
-        "Dreaming of something? Make it a goal!"
+        "กำลังเก็บเงินซื้ออะไรอยู่ไหม? เพิ่มเป้าหมายแล้วฉันจะวางแผนไปกับคุณ",
+        "มีอะไรที่ฝันถึงไหม? ทำให้เป็นเป้าหมายเลย!"
       ],
       "caution": [
-        "Want a savings goal? I’ll make sure it fits your budget.",
-        "Add a goal if you like. I’ll keep it realistic."
+        "อยากมีเป้าหมายการออมไหม? ฉันจะดูให้แน่ใจว่าอยู่ในงบ",
+        "เพิ่มเป้าหมายได้ถ้าต้องการ ฉันจะทำให้สมจริง"
       ],
       "alert": [
-        "Goals can wait if money is tight. You can add one later.",
-        "Want to add a small goal? Totally optional."
+        "ถ้าเงินตึง เป้าหมายรอได้ เพิ่มทีหลังก็ได้",
+        "อยากเพิ่มเป้าหมายเล็กๆ ไหม? ไม่บังคับเลย"
       ]
     },
     "onboarding.done": {
       "calm": [
-        "All set! Log your first spend and watch the ripples.",
-        "You’re ready! Your dashboard is waiting."
+        "พร้อมแล้ว! บันทึกรายจ่ายแรก แล้วดูแรงกระเพื่อม",
+        "คุณพร้อมแล้ว! แดชบอร์ดรอคุณอยู่"
       ],
       "caution": [
-        "All set! Log daily and I’ll warn you early.",
-        "Setup done. Check your safe-to-spend each morning."
+        "พร้อมแล้ว! บันทึกทุกวัน แล้วฉันจะเตือนคุณได้เร็ว",
+        "ตั้งค่าเสร็จแล้ว เช็กยอดใช้ได้อย่างปลอดภัยทุกเช้านะ"
       ],
       "alert": [
-        "All set. Let’s look at today’s safe amount right away.",
-        "Setup done. I’ll watch your budget closely from now on."
+        "พร้อมแล้ว มาดูยอดปลอดภัยของวันนี้กันเลย",
+        "ตั้งค่าเสร็จแล้ว จากนี้ฉันจะเฝ้างบของคุณอย่างใกล้ชิด"
       ]
     },
     "notifications.ask": {
       "calm": [
-        "Can I send you gentle warnings before you overspend?",
-        "Want a heads-up when a budget gets close? Turn on notifications."
+        "ให้ฉันส่งคำเตือนเบาๆ ก่อนคุณใช้เกินได้ไหม?",
+        "อยากได้การแจ้งเตือนเมื่องบใกล้หมดไหม? เปิดการแจ้งเตือนเลย"
       ],
       "caution": [
-        "Notifications help me warn you before budgets run out. Allow them?",
-        "Let me alert you early. Turn on notifications?"
+        "การแจ้งเตือนช่วยให้ฉันเตือนคุณก่อนงบหมด อนุญาตไหม?",
+        "ให้ฉันเตือนคุณล่วงหน้า เปิดการแจ้งเตือนไหม?"
       ],
       "alert": [
-        "Please allow notifications. Money is tight and warnings matter.",
-        "Turn on notifications so I can warn you in time."
+        "ช่วยอนุญาตการแจ้งเตือนนะ เงินตึงและคำเตือนสำคัญ",
+        "เปิดการแจ้งเตือน ฉันจะได้เตือนคุณทันเวลา"
       ]
     },
     "notifications.enabled": {
       "calm": [
-        "Notifications on! I’ll only ping you when it matters.",
-        "Done! You’ll get gentle heads-ups."
+        "เปิดการแจ้งเตือนแล้ว! ฉันจะแจ้งเฉพาะเรื่องสำคัญเท่านั้น",
+        "เรียบร้อย! คุณจะได้รับการแจ้งเตือนแบบเบาๆ"
       ],
       "caution": [
-        "Notifications on. I’ll warn you at 80% budgets and pace changes.",
-        "Enabled! You’ll hear from me before things get tight."
+        "เปิดการแจ้งเตือนแล้ว ฉันจะเตือนเมื่องบถึง 80% และเมื่อจังหวะการใช้เปลี่ยน",
+        "เปิดแล้ว! คุณจะได้ยินจากฉันก่อนที่เงินจะตึง"
       ],
       "alert": [
-        "Notifications on. I’ll alert you right away if things get worse.",
-        "Enabled. You won’t miss an urgent warning."
+        "เปิดการแจ้งเตือนแล้ว ฉันจะเตือนทันทีถ้าสถานการณ์แย่ลง",
+        "เปิดแล้ว คุณจะไม่พลาดคำเตือนด่วน"
       ]
     },
     "notifications.denied": {
       "calm": [
-        "No notifications, no problem. I’ll show warnings here instead.",
-        "Okay! You’ll find all warnings in the app."
+        "ไม่เปิดการแจ้งเตือนก็ไม่เป็นไร ฉันจะแสดงคำเตือนที่นี่แทน",
+        "โอเค! คุณจะเห็นคำเตือนทั้งหมดในแอป"
       ],
       "caution": [
-        "Okay, no notifications. Please check in daily so warnings don’t slip by.",
-        "Got it. Warnings will show in the app only."
+        "โอเค ไม่มีการแจ้งเตือน ช่วยเช็กอินทุกวันนะ คำเตือนจะได้ไม่หลุด",
+        "รับทราบ คำเตือนจะแสดงในแอปเท่านั้น"
       ],
       "alert": [
-        "Okay. Money is tight, so please open the app daily for warnings.",
-        "No notifications. Check your dashboard every day, please."
+        "โอเค เงินตึง ช่วยเปิดแอปทุกวันเพื่อดูคำเตือนนะ",
+        "ไม่มีการแจ้งเตือน ช่วยเช็กแดชบอร์ดทุกวันนะ"
       ]
     },
     "quietHours.set": {
       "calm": [
-        "Quiet hours set: no pings from {start} to {end}.",
-        "Shh! I’ll stay quiet between {start} and {end}."
+        "ตั้งช่วงเวลาเงียบแล้ว: ไม่แจ้งเตือนตั้งแต่ {start} ถึง {end}",
+        "ชู่ว! ฉันจะเงียบระหว่าง {start} ถึง {end}"
       ],
       "caution": [
-        "Quiet hours set: {start} to {end}. Warnings wait until morning.",
-        "No pings from {start} to {end}. I’ll save warnings for later."
+        "ตั้งช่วงเวลาเงียบแล้ว: {start} ถึง {end} คำเตือนจะรอถึงเช้า",
+        "ไม่แจ้งเตือนตั้งแต่ {start} ถึง {end} ฉันจะเก็บคำเตือนไว้ทีหลัง"
       ],
       "alert": [
-        "Quiet hours set: {start} to {end}. Urgent warnings will wait until {end}.",
-        "No pings from {start} to {end}. Check the app if you’re worried."
+        "ตั้งช่วงเวลาเงียบแล้ว: {start} ถึง {end} คำเตือนด่วนจะรอจนถึง {end}",
+        "ไม่แจ้งเตือนตั้งแต่ {start} ถึง {end} ถ้ากังวล เช็กในแอปได้เลย"
       ]
     },
     "reminder.daily": {
       "calm": [
-        "How was today? Logging takes ten seconds.",
-        "Daily ripple check: anything to add today?"
+        "วันนี้เป็นอย่างไรบ้าง? บันทึกใช้เวลาแค่สิบวินาที",
+        "เช็กแรงกระเพื่อมประจำวัน: วันนี้มีอะไรจะเพิ่มไหม?"
       ],
       "caution": [
-        "Quick check-in: log today’s spends so warnings stay early.",
-        "Ten seconds now keeps tomorrow’s numbers right."
+        "เช็กอินสั้นๆ: บันทึกรายจ่ายวันนี้ คำเตือนจะได้มาเร็ว",
+        "สิบวินาทีตอนนี้ ทำให้ตัวเลขพรุ่งนี้ถูกต้อง"
       ],
       "alert": [
-        "Please log today’s spends. Money is tight and every number counts.",
-        "Daily check-in: let’s keep the forecast exact."
+        "ช่วยบันทึกรายจ่ายวันนี้นะ เงินตึงและทุกตัวเลขสำคัญ",
+        "เช็กอินประจำวัน: มาทำให้การคาดการณ์แม่นยำกัน"
       ]
     }
   }

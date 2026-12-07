@@ -3,1031 +3,1031 @@
   "locale": "bn",
   "needsReview": true,
   "labels": {
-    "goal": "your goal",
-    "recurring": "a recurring bill",
+    "goal": "তোমার লক্ষ্য",
+    "recurring": "একটি নিয়মিত বিল",
     "categories": {
-      "food": "Food & drinks",
-      "transport": "Transport",
-      "shopping": "Shopping",
-      "bills": "Bills & utilities",
-      "entertainment": "Entertainment",
-      "health": "Health",
-      "education": "Education",
-      "personal": "Personal care",
-      "social": "Gifts & social",
-      "other": "Other"
+      "food": "খাবার ও পানীয়",
+      "transport": "যাতায়াত",
+      "shopping": "কেনাকাটা",
+      "bills": "বিল ও ইউটিলিটি",
+      "entertainment": "বিনোদন",
+      "health": "স্বাস্থ্য",
+      "education": "শিক্ষা",
+      "personal": "ব্যক্তিগত যত্ন",
+      "social": "উপহার ও সামাজিকতা",
+      "other": "অন্যান্য"
     }
   },
   "titles": {
-    "category.50": "{category}: halfway",
-    "category.80": "{category} at 80%",
-    "category.100": "{category} is over budget",
-    "income.80": "80% of income used",
-    "income.over": "Spending is above income",
-    "pace.warning": "Money may run out early",
-    "pace.urgent": "Money runs out soon",
-    "goal.atRisk": "{goal} is at risk",
-    "goal.milestone25": "{goal}: 25% saved",
-    "goal.milestone50": "{goal}: halfway there",
-    "goal.milestone75": "{goal}: 75% saved",
-    "goal.milestone100": "{goal} complete! 🎉",
-    "recurring.dueTomorrow": "{name} due tomorrow",
-    "recurring.autoLogged": "{name} logged",
-    "reminder.daily": "Daily check-in"
+    "category.50": "{category}: অর্ধেক শেষ",
+    "category.80": "{category} ৮০%-এ পৌঁছেছে",
+    "category.100": "{category} বাজেট ছাড়িয়েছে",
+    "income.80": "আয়ের ৮০% খরচ হয়ে গেছে",
+    "income.over": "খরচ আয়ের চেয়ে বেশি",
+    "pace.warning": "টাকা আগেভাগে ফুরিয়ে যেতে পারে",
+    "pace.urgent": "টাকা শীঘ্রই ফুরিয়ে যাবে",
+    "goal.atRisk": "{goal} ঝুঁকিতে আছে",
+    "goal.milestone25": "{goal}: ২৫% জমেছে",
+    "goal.milestone50": "{goal}: অর্ধেক পথ পেরিয়েছে",
+    "goal.milestone75": "{goal}: ৭৫% জমেছে",
+    "goal.milestone100": "{goal} সম্পূর্ণ! 🎉",
+    "recurring.dueTomorrow": "{name} কাল দিতে হবে",
+    "recurring.autoLogged": "{name} লেখা হয়েছে",
+    "reminder.daily": "দৈনিক চেক-ইন"
   },
   "intents": {
     "greeting.morning": {
       "calm": [
-        "Good morning! You can spend {amount} today and still glide to pay day.",
-        "Morning! {amount} is your safe-to-spend today. Easy waters ahead."
+        "সুপ্রভাত! আজ {amount} খরচ করেও তুমি স্বচ্ছন্দে বেতনের দিন পর্যন্ত পৌঁছাবে।",
+        "সুপ্রভাত! আজ নিরাপদে খরচ করা যায় {amount}। সামনে শান্ত জল।"
       ],
       "caution": [
-        "Good morning! Today’s safe amount is {amount}. Let’s keep it gentle.",
-        "Morning! {amount} is the comfy limit today. Small sips, okay?"
+        "সুপ্রভাত! আজকের নিরাপদ পরিমাণ {amount}। ধীরে চলি।",
+        "সুপ্রভাত! আজ আরামের সীমা {amount}। একটু একটু করে, ঠিক আছে?"
       ],
       "alert": [
-        "Good morning. Today’s limit is {amount}. Let’s make every bit count.",
-        "Morning. Money’s tight, so {amount} is the most for today."
+        "সুপ্রভাত। আজকের সীমা {amount}। প্রতিটি টাকা কাজে লাগাই।",
+        "সুপ্রভাত। টাকা টানাটানি, তাই আজ সর্বোচ্চ {amount}।"
       ]
     },
     "greeting.afternoon": {
       "calm": [
-        "Good afternoon! {amount} is still free to spend today.",
-        "Hey! Afternoon check: {amount} left in today’s safe zone."
+        "শুভ অপরাহ্ন! আজ এখনও {amount} খরচ করা যায়।",
+        "এই যে! দুপুরের চেক: আজকের নিরাপদ সীমায় {amount} বাকি।"
       ],
       "caution": [
-        "Good afternoon. {amount} left for today. Let’s pace the rest.",
-        "Afternoon check: {amount} remains. A light evening keeps you on track."
+        "শুভ অপরাহ্ন। আজ {amount} বাকি। বাকিটা মেপে চলি।",
+        "দুপুরের চেক: {amount} বাকি। হালকা সন্ধ্যা তোমাকে পথে রাখবে।"
       ],
       "alert": [
-        "Good afternoon. Only {amount} left for today. Essentials only?",
-        "Afternoon. {amount} is the rest of today’s room. Let’s hold it."
+        "শুভ অপরাহ্ন। আজ মাত্র {amount} বাকি। শুধু জরুরি জিনিস?",
+        "দুপুর। আজকের বাকি জায়গা {amount}। ধরে রাখি।"
       ]
     },
     "greeting.evening": {
       "calm": [
-        "Good evening! You still have {amount} for today. Nicely done.",
-        "Evening! Today went smoothly. {amount} left unspent."
+        "শুভ সন্ধ্যা! আজ এখনও {amount} আছে। দারুণ করেছ।",
+        "সন্ধ্যা! আজ ভালোভাবে কেটেছে। {amount} খরচ হয়নি।"
       ],
       "caution": [
-        "Good evening. {amount} left for today. A quiet night keeps you on track.",
-        "Evening! {amount} remains. Leftovers tonight?"
+        "শুভ সন্ধ্যা। আজ {amount} বাকি। শান্ত রাত তোমাকে পথে রাখবে।",
+        "সন্ধ্যা! {amount} বাকি। আজ রাতে বেঁচে যাওয়া খাবার?"
       ],
       "alert": [
-        "Good evening. Only {amount} left today. Let’s call it a no-spend night.",
-        "Evening. {amount} remains. Home snacks tonight would really help."
+        "শুভ সন্ধ্যা। আজ মাত্র {amount} বাকি। আজ রাতটা খরচহীন রাখি।",
+        "সন্ধ্যা। {amount} বাকি। আজ রাতে ঘরের নাশতা সত্যিই সাহায্য করবে।"
       ]
     },
     "greeting.night": {
       "calm": [
-        "Still up? {amount} was left today. Sleep well, you did great.",
-        "Late night hello! Today closed calm with {amount} to spare."
+        "এখনও জেগে? আজ {amount} বেঁচে গেছে। ভালো ঘুমাও, দারুণ করেছ।",
+        "গভীর রাতের শুভেচ্ছা! আজ শান্তভাবে শেষ হলো, {amount} হাতে রেখে।"
       ],
       "caution": [
-        "Still up? {amount} left today. Late-night shopping can wait.",
-        "Night owl check: {amount} remains. Let’s sleep on any purchase."
+        "এখনও জেগে? আজ {amount} বাকি। রাতের কেনাকাটা অপেক্ষা করতে পারে।",
+        "রাতজাগাদের চেক: {amount} বাকি। যেকোনো কেনাকাটা নিয়ে ঘুমিয়ে ভাবি।"
       ],
       "alert": [
-        "Still up? Only {amount} left. Please leave the cart for tomorrow.",
-        "Late night: money’s tight, {amount} left. Let’s rest the wallet."
+        "এখনও জেগে? মাত্র {amount} বাকি। কার্টটা কাল পর্যন্ত রেখে দাও, প্লিজ।",
+        "গভীর রাত: টাকা টানাটানি, {amount} বাকি। মানিব্যাগকে বিশ্রাম দিই।"
       ]
     },
     "greeting.return": {
       "calm": [
-        "Welcome back! It’s been {days, plural, one {# day} other {# days}}. Want to catch up on spending?",
-        "Hey, you’re back! {days, plural, one {# day} other {# days}} away. Let’s log what happened."
+        "ফিরে আসার জন্য স্বাগত! {days, plural, one {# দিন} other {# দিন}} হয়ে গেছে। খরচের হিসাব মিলিয়ে নেবে?",
+        "আরে, তুমি ফিরেছ! {days, plural, one {# দিন} other {# দিন}} দূরে ছিলে। যা হয়েছে লিখে রাখি।"
       ],
       "caution": [
-        "Welcome back! After {days, plural, one {# day} other {# days}}, let’s log spending so warnings stay honest.",
-        "Hi again. {days, plural, one {# day} other {# days}} away means guesses. A quick update helps a lot."
+        "ফিরে আসার জন্য স্বাগত! {days, plural, one {# দিন} other {# দিন}} পর, খরচ লিখে রাখি যাতে সতর্কবার্তা সঠিক থাকে।",
+        "আবার হাই। {days, plural, one {# দিন} other {# দিন}} দূরে থাকা মানে অনুমান। একটা ছোট আপডেট অনেক সাহায্য করে।"
       ],
       "alert": [
-        "Welcome back. It’s been {days, plural, one {# day} other {# days}} and money was tight. Let’s update now.",
-        "Hi. {days, plural, one {# day} other {# days}} away. Please log what you spent so I can warn you in time."
+        "ফিরে আসার জন্য স্বাগত। {days, plural, one {# দিন} other {# দিন}} হয়ে গেছে আর টাকা টানাটানি ছিল। এখনই আপডেট করি।",
+        "হাই। {days, plural, one {# দিন} other {# দিন}} দূরে ছিলে। যা খরচ করেছ লিখে দাও, যাতে সময়মতো সতর্ক করতে পারি।"
       ]
     },
     "checkin.daily": {
       "calm": [
-        "Quick check-in: anything spent today? Logging takes ten seconds.",
-        "How did today go? Add any spends and I’ll update your forecast."
+        "ছোট চেক-ইন: আজ কিছু খরচ হয়েছে? লিখতে মাত্র দশ সেকেন্ড লাগে।",
+        "আজ কেমন গেল? খরচ যোগ করো, আমি তোমার পূর্বাভাস আপডেট করে দেব।"
       ],
       "caution": [
-        "Quick check-in: log today’s spends so warnings stay early.",
-        "How did today go? A fresh log helps me spot trouble in time."
+        "ছোট চেক-ইন: আজকের খরচ লেখো যাতে সতর্কবার্তা আগেভাগে আসে।",
+        "আজ কেমন গেল? নতুন হিসাব আমাকে সময়মতো সমস্যা ধরতে সাহায্য করে।"
       ],
       "alert": [
-        "Check-in time. Please log today’s spends. Every number counts now.",
-        "How did today go? With money tight, I need today’s spends to guide you."
+        "চেক-ইনের সময়। আজকের খরচ লিখে দাও। এখন প্রতিটি সংখ্যা গুরুত্বপূর্ণ।",
+        "আজ কেমন গেল? টাকা টানাটানি, তাই তোমাকে পথ দেখাতে আজকের খরচ জানা দরকার।"
       ]
     },
     "checkin.nothingLogged": {
       "calm": [
-        "Nothing logged today. A no-spend day? That’s a win!",
-        "No spends today yet. If you bought something, tap + to add it."
+        "আজ কিছু লেখা হয়নি। খরচহীন দিন? এটা তো জয়!",
+        "আজ এখনও কোনো খরচ নেই। কিছু কিনলে + চেপে যোগ করো।"
       ],
       "caution": [
-        "Nothing logged today. Truly no spends, or should we add some?",
-        "No entries yet today. A quick log keeps the forecast honest."
+        "আজ কিছু লেখা হয়নি। সত্যিই খরচ নেই, নাকি কিছু যোগ করব?",
+        "আজ এখনও কোনো এন্ট্রি নেই। একটা ছোট হিসাব পূর্বাভাসকে সঠিক রাখে।"
       ],
       "alert": [
-        "Nothing logged today. If you spent, please add it. Accuracy matters now.",
-        "No entries today. With money tight, I need every spend."
+        "আজ কিছু লেখা হয়নি। খরচ করলে যোগ করে দাও। এখন নির্ভুলতা জরুরি।",
+        "আজ কোনো এন্ট্রি নেই। টাকা টানাটানি, তাই প্রতিটি খরচ জানা দরকার।"
       ]
     },
     "expense.logged": {
       "calm": [
-        "Got it: {amount} on {category}. You still have {left} for today.",
-        "Logged {amount} for {category}. {left} left today, all calm."
+        "বুঝেছি: {category}-এ {amount}। আজ এখনও {left} আছে।",
+        "{category}-এর জন্য {amount} লেখা হলো। আজ {left} বাকি, সব শান্ত।"
       ],
       "caution": [
-        "Logged {amount} on {category}. {left} left today, so let’s go easy.",
-        "Got it, {amount} for {category}. {left} remains for today."
+        "{category}-এ {amount} লেখা হলো। আজ {left} বাকি, তাই ধীরে চলি।",
+        "বুঝেছি, {category}-এর জন্য {amount}। আজ {left} বাকি।"
       ],
       "alert": [
-        "Logged {amount} on {category}. Just {left} left today. Let’s pause here.",
-        "{amount} for {category} added. {left} is all that’s left today."
+        "{category}-এ {amount} লেখা হলো। আজ মাত্র {left} বাকি। এখানেই থামি।",
+        "{category}-এর জন্য {amount} যোগ হলো। আজ শুধু {left} বাকি।"
       ]
     },
     "expense.loggedLarge": {
       "calm": [
-        "Big one: {amount} on {category}. Still fine, with {left} left today.",
-        "Logged {amount} for {category}. That’s a bigger ripple, but you’re on course."
+        "বড় খরচ: {category}-এ {amount}। তবু ঠিক আছে, আজ {left} বাকি।",
+        "{category}-এর জন্য {amount} লেখা হলো। ঢেউটা একটু বড়, তবে তুমি পথেই আছ।"
       ],
       "caution": [
-        "That’s a big one: {amount} on {category}. Let’s go light for a few days.",
-        "Logged {amount} for {category}. Bigger ripple, so {left} left today."
+        "এটা বড় খরচ: {category}-এ {amount}। কয়েক দিন হালকা চলি।",
+        "{category}-এর জন্য {amount} লেখা হলো। বড় ঢেউ, তাই আজ {left} বাকি।"
       ],
       "alert": [
-        "Big spend: {amount} on {category}. This makes the month tight. {left} left today.",
-        "Logged {amount} for {category}. Let’s plan a few no-spend days right away."
+        "বড় খরচ: {category}-এ {amount}। এতে মাসটা টানাটানি হবে। আজ {left} বাকি।",
+        "{category}-এর জন্য {amount} লেখা হলো। এখনই কয়েকটা খরচহীন দিন পরিকল্পনা করি।"
       ]
     },
     "expense.loggedOneTime": {
       "calm": [
-        "Logged {amount} on {category} as one-time. It won’t skew your daily rate.",
-        "One-off noted: {amount} for {category}. Your usual pace stays the same."
+        "{category}-এ {amount} এককালীন হিসেবে লেখা হলো। এটা তোমার দৈনিক হার বিগড়াবে না।",
+        "এককালীন লেখা হলো: {category}-এর জন্য {amount}। তোমার স্বাভাবিক গতি একই থাকবে।"
       ],
       "caution": [
-        "One-time {amount} on {category} logged. It still comes out of your balance.",
-        "Noted as one-off: {amount}. Your rate is fine, but the balance feels it."
+        "{category}-এ এককালীন {amount} লেখা হলো। তবু এটা তোমার ব্যালান্স থেকে কাটা যাবে।",
+        "এককালীন হিসেবে লেখা হলো: {amount}। হার ঠিক আছে, কিন্তু ব্যালান্সে টান পড়েছে।"
       ],
       "alert": [
-        "One-time {amount} on {category} logged. It still hits a tight balance.",
-        "Noted: {amount}, one-off. Money is tight now, so let’s keep the rest small."
+        "{category}-এ এককালীন {amount} লেখা হলো। এটা টানাটানির ব্যালান্সেও প্রভাব ফেলে।",
+        "লেখা হলো: {amount}, এককালীন। এখন টাকা টানাটানি, তাই বাকিটা ছোট রাখি।"
       ]
     },
     "expense.firstEver": {
       "calm": [
-        "Your first ripple: {amount}! Logging is how the magic starts.",
-        "First spend logged: {amount}. Three days of logs and I can predict your month."
+        "তোমার প্রথম ঢেউ: {amount}! হিসাব রাখা থেকেই জাদু শুরু।",
+        "প্রথম খরচ লেখা হলো: {amount}। তিন দিনের হিসাব পেলে তোমার মাসের পূর্বাভাস দিতে পারব।"
       ],
       "caution": [
-        "First spend logged: {amount}. Keep logging so I can warn you early.",
-        "Your first entry: {amount}. A few more days and forecasts kick in."
+        "প্রথম খরচ লেখা হলো: {amount}। লিখতে থাকো যাতে আগেভাগে সতর্ক করতে পারি।",
+        "তোমার প্রথম এন্ট্রি: {amount}। আর কয়েক দিন, তারপর পূর্বাভাস চালু হবে।"
       ],
       "alert": [
-        "First spend logged: {amount}. Let’s log everything so I can help fast.",
-        "Your first entry: {amount}. Money looks tight, so daily logs matter."
+        "প্রথম খরচ লেখা হলো: {amount}। সব লিখে রাখি যাতে দ্রুত সাহায্য করতে পারি।",
+        "তোমার প্রথম এন্ট্রি: {amount}। টাকা টানাটানি মনে হচ্ছে, তাই প্রতিদিনের হিসাব জরুরি।"
       ]
     },
     "income.logged": {
       "calm": [
-        "Yay, {amount} came in! I’ve added it to this cycle.",
-        "Income logged: {amount}. Your forecast just got happier."
+        "ইয়ে, {amount} এসেছে! এই চক্রে যোগ করে দিয়েছি।",
+        "আয় লেখা হলো: {amount}। তোমার পূর্বাভাস এখন আরও খুশি।"
       ],
       "caution": [
-        "{amount} in! That eases things. Maybe keep some as a buffer?",
-        "Income logged: {amount}. Good timing, this helps the tight spot."
+        "{amount} এসেছে! এতে স্বস্তি। কিছুটা বাফার হিসেবে রেখে দেবে?",
+        "আয় লেখা হলো: {amount}। ঠিক সময়ে এসেছে, টানাটানিতে সাহায্য করবে।"
       ],
       "alert": [
-        "{amount} came in. Let’s use it to cover essentials until pay day.",
-        "Income logged: {amount}. This really helps right now."
+        "{amount} এসেছে। বেতনের দিন পর্যন্ত জরুরি খরচ মেটাতে এটা ব্যবহার করি।",
+        "আয় লেখা হলো: {amount}। এখন এটা সত্যিই সাহায্য করবে।"
       ]
     },
     "safe.plenty": {
       "calm": [
-        "You can spend {amount} today and still last the {days, plural, one {# day} other {# days}} to pay day.",
-        "Safe to spend today: {amount}. Pay day is {days, plural, one {# day} other {# days}} away."
+        "আজ তুমি {amount} খরচ করেও বেতনের দিনের আগের {days, plural, one {# দিন} other {# দিন}} চালিয়ে নিতে পারবে।",
+        "আজ নিরাপদে খরচ: {amount}। বেতনের দিন আর {days, plural, one {# দিন} other {# দিন}} দূরে।"
       ],
       "caution": [
-        "Today’s safe amount is {amount}, with {days, plural, one {# day} other {# days}} to pay day.",
-        "{amount} is fine today. Stick to it and you’ll make pay day."
+        "আজকের নিরাপদ পরিমাণ {amount}, বেতনের দিন পর্যন্ত {days, plural, one {# দিন} other {# দিন}}।",
+        "আজ {amount} ঠিক আছে। এতে টিকে থাকলে বেতনের দিন পর্যন্ত পৌঁছাবে।"
       ],
       "alert": [
-        "Today you can spend {amount}. It has to stretch {days, plural, one {# day} other {# days}}.",
-        "{amount} is today’s cap. Pay day is {days, plural, one {# day} other {# days}} away."
+        "আজ তুমি {amount} খরচ করতে পারো। এটা দিয়ে {days, plural, one {# দিন} other {# দিন}} চালাতে হবে।",
+        "আজকের সীমা {amount}। বেতনের দিন আর {days, plural, one {# দিন} other {# দিন}} দূরে।"
       ]
     },
     "safe.low": {
       "calm": [
-        "Today’s safe amount is a bit low: {amount}. Still fine with care.",
-        "{amount} today. Not much, but you’re okay for {days, plural, one {# day} other {# days}}."
+        "আজকের নিরাপদ পরিমাণ একটু কম: {amount}। সাবধানে চললে ঠিক আছে।",
+        "আজ {amount}। বেশি নয়, তবে {days, plural, one {# দিন} other {# দিন}} তুমি ঠিক থাকবে।"
       ],
       "caution": [
-        "Only {amount} is safe today, with {days, plural, one {# day} other {# days}} to pay day.",
-        "{amount} today. Let’s keep it simple: essentials first."
+        "আজ মাত্র {amount} নিরাপদ, বেতনের দিন পর্যন্ত {days, plural, one {# দিন} other {# দিন}}।",
+        "আজ {amount}। সহজ রাখি: আগে জরুরি জিনিস।"
       ],
       "alert": [
-        "Only {amount} today, and {days, plural, one {# day} other {# days}} left. Essentials only.",
-        "{amount} is all today can take. Let’s skip anything optional."
+        "আজ মাত্র {amount}, আর {days, plural, one {# দিন} other {# দিন}} বাকি। শুধু জরুরি জিনিস।",
+        "আজ শুধু {amount} পর্যন্ত চলবে। ঐচ্ছিক সব বাদ দিই।"
       ]
     },
     "safe.zero": {
       "calm": [
-        "Today’s spending room is used up. Tomorrow refills it.",
-        "Nothing left for today, and that’s okay. Let’s rest until tomorrow."
+        "আজকের খরচের জায়গা শেষ। কাল আবার ভরবে।",
+        "আজ আর কিছু বাকি নেই, তাতে সমস্যা নেই। কাল পর্যন্ত বিশ্রাম নিই।"
       ],
       "caution": [
-        "No safe spending left today. Let’s pause until tomorrow.",
-        "Today’s room is used up, with {days, plural, one {# day} other {# days}} to pay day."
+        "আজ আর নিরাপদ খরচ বাকি নেই। কাল পর্যন্ত থামি।",
+        "আজকের জায়গা শেষ, বেতনের দিন পর্যন্ত {days, plural, one {# দিন} other {# দিন}}।"
       ],
       "alert": [
-        "No safe spending left, and {days, plural, one {# day} other {# days}} to go. Essentials only.",
-        "Today’s room is gone. Please hold all extras until pay day."
+        "নিরাপদ খরচ বাকি নেই, আর {days, plural, one {# দিন} other {# দিন}} বাকি। শুধু জরুরি জিনিস।",
+        "আজকের জায়গা শেষ। বেতনের দিন পর্যন্ত সব বাড়তি খরচ বন্ধ রাখো, প্লিজ।"
       ]
     },
     "runout.lasts": {
       "calm": [
-        "You’re on track until pay day 🎉 ({date}).",
-        "Good news: your money lasts until pay day on {date}."
+        "বেতনের দিন পর্যন্ত তুমি ঠিক পথে আছ 🎉 ({date})।",
+        "সুখবর: তোমার টাকা {date} তারিখে বেতনের দিন পর্যন্ত চলবে।"
       ],
       "caution": [
-        "You’ll reach pay day on {date}, but just barely. Let’s keep it steady.",
-        "Forecast says you make it to {date}. Small slips could change that."
+        "তুমি {date} তারিখে বেতনের দিনে পৌঁছাবে, তবে কোনোমতে। স্থির থাকি।",
+        "পূর্বাভাস বলছে তুমি {date} পর্যন্ত পৌঁছাবে। ছোট ভুলেও এটা বদলাতে পারে।"
       ],
       "alert": [
-        "You can still reach {date}, but only if spending stays low.",
-        "Pay day {date} is within reach. Let’s not add any big spends."
+        "তুমি এখনও {date} পর্যন্ত পৌঁছাতে পারো, তবে খরচ কম রাখলে তবেই।",
+        "{date}-এর বেতনের দিন হাতের নাগালে। কোনো বড় খরচ যোগ না করি।"
       ]
     },
     "runout.runsOut": {
       "calm": [
-        "Heads-up: at this pace, money runs out on {date} (likely {range}).",
-        "Forecast: your money lasts until about {date} ({range}). Let’s nudge that later."
+        "সাবধান: এই গতিতে টাকা {date} তারিখে ফুরাবে (সম্ভবত {range})।",
+        "পূর্বাভাস: তোমার টাকা প্রায় {date} পর্যন্ত চলবে ({range})। এটা একটু পিছিয়ে দিই।"
       ],
       "caution": [
-        "Your money runs out on {date} (likely {range}), before pay day.",
-        "Forecast: run-out on {date}, {days, plural, one {# day} other {# days}} from now. Let’s slow down a little."
+        "তোমার টাকা {date} তারিখে ফুরাবে (সম্ভবত {range}), বেতনের দিনের আগে।",
+        "পূর্বাভাস: {date} তারিখে ফুরাবে, এখন থেকে {days, plural, one {# দিন} other {# দিন}} পর। একটু ধীরে চলি।"
       ],
       "alert": [
-        "Money runs out on {date}, just {days, plural, one {# day} other {# days}} away. Let’s act now.",
-        "Run-out date: {date} (likely {range}). Essentials only from here."
+        "টাকা {date} তারিখে ফুরাবে, মাত্র {days, plural, one {# দিন} other {# দিন}} বাকি। এখনই পদক্ষেপ নিই।",
+        "ফুরানোর তারিখ: {date} (সম্ভবত {range})। এখন থেকে শুধু জরুরি জিনিস।"
       ]
     },
     "runout.insufficientData": {
       "calm": [
-        "I need a few more days of logs to predict your month. So far: {days, plural, one {# day} other {# days}}.",
-        "Not enough data yet. Keep logging and forecasts unlock soon."
+        "তোমার মাসের পূর্বাভাস দিতে আরও কয়েক দিনের হিসাব লাগবে। এখন পর্যন্ত: {days, plural, one {# দিন} other {# দিন}}।",
+        "এখনও যথেষ্ট ডেটা নেই। লিখতে থাকো, পূর্বাভাস শীঘ্রই চালু হবে।"
       ],
       "caution": [
-        "Not enough data yet to forecast. Keep logging daily.",
-        "I can’t predict yet: {days, plural, one {# day} other {# days}} of data so far. Three unlock it."
+        "পূর্বাভাসের জন্য এখনও যথেষ্ট ডেটা নেই। প্রতিদিন লিখতে থাকো।",
+        "এখনও পূর্বাভাস দিতে পারছি না: এখন পর্যন্ত {days, plural, one {# দিন} other {# দিন}}-এর ডেটা। তিন দিন হলে চালু হবে।"
       ],
       "alert": [
-        "I can’t forecast yet, and things may be tight. Please log every spend.",
-        "Not enough data: {days, plural, one {# day} other {# days}} so far. Log daily so I can protect you."
+        "এখনও পূর্বাভাস দিতে পারছি না, আর পরিস্থিতি টানাটানি হতে পারে। প্রতিটি খরচ লিখে দাও।",
+        "যথেষ্ট ডেটা নেই: এখন পর্যন্ত {days, plural, one {# দিন} other {# দিন}}। প্রতিদিন লেখো যাতে তোমাকে রক্ষা করতে পারি।"
       ]
     },
     "category.50": {
       "calm": [
-        "Halfway through your {category} budget. {left} left for the cycle.",
-        "{category} is at 50%. Plenty left: {left}."
+        "{category} বাজেটের অর্ধেক শেষ। এই চক্রে {left} বাকি।",
+        "{category} ৫০%-এ। এখনও অনেক বাকি: {left}।"
       ],
       "caution": [
-        "{category} is at 50% already. {left} left. Let’s pace it.",
-        "Half your {category} budget is gone. {left} left for the cycle."
+        "{category} এর মধ্যেই ৫০%-এ। {left} বাকি। মেপে চলি।",
+        "{category} বাজেটের অর্ধেক চলে গেছে। এই চক্রে {left} বাকি।"
       ],
       "alert": [
-        "{category} is at 50%, and money is tight overall. {left} left.",
-        "Half of {category} used. Let’s keep {left} for essentials."
+        "{category} ৫০%-এ, আর সব মিলিয়ে টাকা টানাটানি। {left} বাকি।",
+        "{category}-এর অর্ধেক খরচ হয়েছে। {left} জরুরি জিনিসের জন্য রাখি।"
       ]
     },
     "category.80": {
       "calm": [
-        "{category} is at 80%. {left} left. Time to pace it.",
-        "Heads-up: 80% of {category} used. {left} remaining."
+        "{category} ৮০%-এ। {left} বাকি। এবার মেপে চলার সময়।",
+        "সাবধান: {category}-এর ৮০% খরচ হয়েছে। {left} বাকি।"
       ],
       "caution": [
-        "{category} is at 80%. Only {left} left this cycle.",
-        "Careful: {category} hit 80%. {left} remains."
+        "{category} ৮০%-এ। এই চক্রে মাত্র {left} বাকি।",
+        "সাবধান: {category} ৮০% ছুঁয়েছে। {left} বাকি।"
       ],
       "alert": [
-        "{category} is at 80% with {left} left, and money is tight.",
-        "80% of {category} gone. Please hold back. {left} left."
+        "{category} ৮০%-এ, {left} বাকি, আর টাকা টানাটানি।",
+        "{category}-এর ৮০% শেষ। একটু সংযত হও, প্লিজ। {left} বাকি।"
       ]
     },
     "category.100": {
       "calm": [
-        "{category} has reached its budget, over by {over}. Other areas can balance it.",
-        "Your {category} budget is used up (over by {over}). Let’s rest it for now."
+        "{category} বাজেটে পৌঁছেছে, {over} বেশি। অন্য খাত এটা সামলাতে পারে।",
+        "তোমার {category} বাজেট শেষ ({over} বেশি)। আপাতত এটা বিশ্রামে রাখি।"
       ],
       "caution": [
-        "{category} is over budget by {over}. Let’s pause spends there for a bit.",
-        "You’ve gone {over} over on {category}. Let’s balance it elsewhere."
+        "{category} বাজেট থেকে {over} বেশি। ওখানে কিছুদিন খরচ বন্ধ রাখি।",
+        "তুমি {category}-এ {over} বেশি খরচ করেছ। অন্য জায়গায় সামলে নিই।"
       ],
       "alert": [
-        "{category} is {over} over budget, and money is tight. Let’s stop spending there.",
-        "Over budget: {category} by {over}. Please pause it until pay day."
+        "{category} বাজেট থেকে {over} বেশি, আর টাকা টানাটানি। ওখানে খরচ বন্ধ করি।",
+        "বাজেট ছাড়িয়েছে: {category}, {over} বেশি। বেতনের দিন পর্যন্ত এটা বন্ধ রাখো, প্লিজ।"
       ]
     },
     "income.80": {
       "calm": [
-        "You’ve used 80% of this cycle’s income. {left} left for {days, plural, one {# day} other {# days}}.",
-        "80% of income spent, {left} remaining. Still okay with care."
+        "এই চক্রের আয়ের ৮০% খরচ করেছ। {days, plural, one {# দিন} other {# দিন}}-এর জন্য {left} বাকি।",
+        "আয়ের ৮০% খরচ, {left} বাকি। সাবধানে চললে এখনও ঠিক আছে।"
       ],
       "caution": [
-        "80% of your income is gone. {left} has to last {days, plural, one {# day} other {# days}}.",
-        "Careful: 80% spent. {left} left until pay day."
+        "তোমার আয়ের ৮০% চলে গেছে। {left} দিয়ে {days, plural, one {# দিন} other {# দিন}} চালাতে হবে।",
+        "সাবধান: ৮০% খরচ হয়ে গেছে। বেতনের দিন পর্যন্ত {left} বাকি।"
       ],
       "alert": [
-        "80% of income is spent, and {days, plural, one {# day} other {# days}} remain. {left} left.",
-        "Only {left} left for {days, plural, one {# day} other {# days}}. Essentials only."
+        "আয়ের ৮০% খরচ হয়েছে, আর {days, plural, one {# দিন} other {# দিন}} বাকি। {left} আছে।",
+        "{days, plural, one {# দিন} other {# দিন}}-এর জন্য মাত্র {left} বাকি। শুধু জরুরি জিনিস।"
       ]
     },
     "income.over": {
       "calm": [
-        "You’ve spent {over} more than this cycle’s income. Let’s get back on track.",
-        "Spending is {over} above income. A few quiet days will help."
+        "এই চক্রের আয়ের চেয়ে {over} বেশি খরচ করেছ। আবার পথে ফিরি।",
+        "খরচ আয়ের চেয়ে {over} বেশি। কয়েকটা শান্ত দিন সাহায্য করবে।"
       ],
       "caution": [
-        "You’ve spent {over} more than you earned this cycle. Let’s pause extras.",
-        "Over income by {over}. Let’s cut back until pay day."
+        "এই চক্রে যা আয় করেছ তার চেয়ে {over} বেশি খরচ করেছ। বাড়তি খরচ থামাই।",
+        "আয় থেকে {over} বেশি। বেতনের দিন পর্যন্ত খরচ কমাই।"
       ],
       "alert": [
-        "Urgent: you’ve spent {over} more than your income. Let’s stop all extras now.",
-        "You’re {over} over income. Please pause non-essential spending."
+        "জরুরি: তুমি আয়ের চেয়ে {over} বেশি খরচ করেছ। এখনই সব বাড়তি খরচ বন্ধ করি।",
+        "তুমি আয় থেকে {over} বেশিতে আছ। অপ্রয়োজনীয় খরচ বন্ধ রাখো, প্লিজ।"
       ]
     },
     "pace.warning": {
       "calm": [
-        "At this pace, money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day.",
-        "Your pace is a bit quick: money lasts until {date}."
+        "এই গতিতে টাকা {date} তারিখে ফুরাবে, বেতনের দিনের {days, plural, one {# দিন} other {# দিন}} আগে।",
+        "তোমার গতি একটু বেশি: টাকা {date} পর্যন্ত চলবে।"
       ],
       "caution": [
-        "Your money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day. Let’s slow down.",
-        "Pace check: you’re set to run out on {date}."
+        "তোমার টাকা {date} তারিখে ফুরাবে, বেতনের দিনের {days, plural, one {# দিন} other {# দিন}} আগে। ধীরে চলি।",
+        "গতির চেক: তোমার টাকা {date} তারিখে ফুরানোর পথে।"
       ],
       "alert": [
-        "Money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day. Let’s act now.",
-        "Fast pace alert: {date} is your run-out day."
+        "টাকা {date} তারিখে ফুরাবে, বেতনের দিনের {days, plural, one {# দিন} other {# দিন}} আগে। এখনই পদক্ষেপ নিই।",
+        "দ্রুত গতির সতর্কতা: {date} তোমার টাকা ফুরানোর দিন।"
       ]
     },
     "pace.urgent": {
       "calm": [
-        "Money runs out in {days, plural, one {# day} other {# days}} ({date}). Let’s plan now.",
-        "Only {days, plural, one {# day} other {# days}} of money left. Let’s be gentle with spending."
+        "টাকা {days, plural, one {# দিন} other {# দিন}}-এর মধ্যে ফুরাবে ({date})। এখনই পরিকল্পনা করি।",
+        "মাত্র {days, plural, one {# দিন} other {# দিন}}-এর টাকা বাকি। খরচে নরম হই।"
       ],
       "caution": [
-        "Only {days, plural, one {# day} other {# days}} until money runs out on {date}.",
-        "Money ends on {date}. Let’s pause anything optional."
+        "{date} তারিখে টাকা ফুরানোর আগে মাত্র {days, plural, one {# দিন} other {# দিন}}।",
+        "টাকা {date} তারিখে শেষ। ঐচ্ছিক সব থামাই।"
       ],
       "alert": [
-        "Urgent: money runs out in {days, plural, one {# day} other {# days}} ({date}).",
-        "Only {days, plural, one {# day} other {# days}} left. Please stop all extras now."
+        "জরুরি: টাকা {days, plural, one {# দিন} other {# দিন}}-এর মধ্যে ফুরাবে ({date})।",
+        "মাত্র {days, plural, one {# দিন} other {# দিন}} বাকি। এখনই সব বাড়তি খরচ বন্ধ করো, প্লিজ।"
       ]
     },
     "goal.created": {
       "calm": [
-        "New goal: {goal} for {target}! Let’s make it happen.",
-        "{goal} is set: {target}. Every small saving is a ripple toward it."
+        "নতুন লক্ষ্য: {target}-এর জন্য {goal}! চলো করে ফেলি।",
+        "{goal} ঠিক হলো: {target}। প্রতিটি ছোট সঞ্চয় এর দিকে একটি ঢেউ।"
       ],
       "caution": [
-        "{goal} is set for {target}. Money’s a bit tight, so let’s start small.",
-        "New goal: {goal}. Saving {target} takes patience. I’ll help."
+        "{goal} {target}-এ ঠিক হলো। টাকা একটু টানাটানি, তাই ছোট করে শুরু করি।",
+        "নতুন লক্ষ্য: {goal}। {target} জমাতে ধৈর্য লাগে। আমি সাহায্য করব।"
       ],
       "alert": [
-        "{goal} is set for {target}. Let’s get through this cycle first, then save.",
-        "Goal created: {goal} ({target}). Saving can start once things ease up."
+        "{goal} {target}-এ ঠিক হলো। আগে এই চক্রটা পার করি, তারপর জমাই।",
+        "লক্ষ্য তৈরি হলো: {goal} ({target})। অবস্থা সহজ হলে জমানো শুরু করা যাবে।"
       ]
     },
     "goal.onTrack": {
       "calm": [
-        "{goal} is on track! Save {perDay} a day to reach it by {date}.",
-        "Right on course: {perDay} a day gets {goal} done by {date}."
+        "{goal} ঠিক পথে! {date}-এর মধ্যে পৌঁছাতে দিনে {perDay} জমাও।",
+        "একদম ঠিক পথে: দিনে {perDay} হলে {date}-এর মধ্যে {goal} হয়ে যাবে।"
       ],
       "caution": [
-        "{goal} is on track, but keep {perDay} a day going until {date}.",
-        "Still on course for {goal} by {date}: {perDay} daily."
+        "{goal} ঠিক পথে, তবে {date} পর্যন্ত দিনে {perDay} চালিয়ে যাও।",
+        "{date}-এর মধ্যে {goal}-এর পথে এখনও আছ: প্রতিদিন {perDay}।"
       ],
       "alert": [
-        "{goal} is on track ({perDay} a day until {date}), but your budget is tight.",
-        "{perDay} a day keeps {goal} on track for {date}, if essentials are covered."
+        "{goal} ঠিক পথে ({date} পর্যন্ত দিনে {perDay}), তবে তোমার বাজেট টানাটানি।",
+        "দিনে {perDay} হলে {goal} {date}-এর জন্য ঠিক পথে থাকবে, যদি জরুরি খরচ মেটানো থাকে।"
       ]
     },
     "goal.tight": {
       "calm": [
-        "{goal} is doable but tight: {perDay} a day until {date}.",
-        "To reach {goal} by {date}, save {perDay} daily. A stretch, but possible."
+        "{goal} সম্ভব তবে কঠিন: {date} পর্যন্ত দিনে {perDay}।",
+        "{date}-এর মধ্যে {goal}-এ পৌঁছাতে প্রতিদিন {perDay} জমাও। কঠিন, তবে সম্ভব।"
       ],
       "caution": [
-        "{goal} is tight: {perDay} a day until {date} eats into your daily room.",
-        "To hit {date}, {goal} needs {perDay} daily. Consider a later date?"
+        "{goal} টানাটানি: {date} পর্যন্ত দিনে {perDay} তোমার দৈনিক জায়গা থেকে কেটে নেয়।",
+        "{date} ছুঁতে {goal}-এর প্রতিদিন {perDay} লাগবে। তারিখটা পিছিয়ে দেবে?"
       ],
       "alert": [
-        "{goal} needs {perDay} a day until {date}, which your budget can’t comfortably carry right now.",
-        "{perDay} daily for {goal} is too tight this cycle. Let’s move {date} later."
+        "{goal}-এর {date} পর্যন্ত দিনে {perDay} লাগবে, যা তোমার বাজেট এখন স্বচ্ছন্দে বহন করতে পারবে না।",
+        "এই চক্রে {goal}-এর জন্য প্রতিদিন {perDay} খুব বেশি। {date} পিছিয়ে দিই।"
       ]
     },
     "goal.notRealistic": {
       "calm": [
-        "{goal} isn’t realistic by the current deadline. How about {date}? That’s {perDay} a day.",
-        "Let’s adjust {goal}: {date} works with {perDay} daily."
+        "বর্তমান সময়সীমায় {goal} বাস্তবসম্মত নয়। {date} কেমন? তাতে দিনে {perDay}।",
+        "{goal} একটু বদলাই: প্রতিদিন {perDay} হলে {date} সম্ভব।"
       ],
       "caution": [
-        "{goal} won’t make its deadline. Moving to {date} means {perDay} a day.",
-        "The current plan for {goal} doesn’t fit. Try {date}: {perDay} daily."
+        "{goal} সময়সীমা ধরতে পারবে না। {date}-এ সরালে দিনে {perDay}।",
+        "{goal}-এর বর্তমান পরিকল্পনা মিলছে না। {date} চেষ্টা করো: প্রতিদিন {perDay}।"
       ],
       "alert": [
-        "{goal} isn’t possible by its deadline right now. Let’s move it to {date} ({perDay} a day).",
-        "Money is tight, so {goal} needs a later date: {date} ({perDay} a day)."
+        "এখন সময়সীমার মধ্যে {goal} সম্ভব নয়। {date}-এ সরাই (দিনে {perDay})।",
+        "টাকা টানাটানি, তাই {goal}-এর পরের তারিখ দরকার: {date} (দিনে {perDay})।"
       ]
     },
     "goal.done": {
       "calm": [
-        "{goal} is complete! You did it! 🎉",
-        "Goal reached: {goal}! Every ripple paid off."
+        "{goal} সম্পূর্ণ! তুমি পেরেছ! 🎉",
+        "লক্ষ্য পূরণ: {goal}! প্রতিটি ঢেউ কাজে লেগেছে।"
       ],
       "caution": [
-        "{goal} is complete! Nice work, even in a tight month.",
-        "You reached {goal}! Take a breath, you earned it."
+        "{goal} সম্পূর্ণ! দারুণ কাজ, টানাটানির মাসেও।",
+        "তুমি {goal}-এ পৌঁছেছ! একটু শ্বাস নাও, এটা তোমার প্রাপ্য।"
       ],
       "alert": [
-        "{goal} is complete! Even with money tight, you made it.",
-        "You finished {goal}! Let’s keep the rest safe for essentials."
+        "{goal} সম্পূর্ণ! টাকা টানাটানি থাকলেও তুমি পেরেছ।",
+        "তুমি {goal} শেষ করেছ! বাকিটা জরুরি খরচের জন্য নিরাপদে রাখি।"
       ]
     },
     "goal.noDeadline": {
       "calm": [
-        "No deadline for {goal}, but at this pace you’ll get there around {date}.",
-        "{goal} is open-ended. Current pace: done by {date}."
+        "{goal}-এর কোনো সময়সীমা নেই, তবে এই গতিতে তুমি প্রায় {date}-এ পৌঁছাবে।",
+        "{goal} উন্মুক্ত। বর্তমান গতি: {date}-এর মধ্যে শেষ।"
       ],
       "caution": [
-        "{goal} has no deadline. At this pace: {date}. Want to set one?",
-        "Forecast for {goal}: {date}. A deadline could help you focus."
+        "{goal}-এর কোনো সময়সীমা নেই। এই গতিতে: {date}। একটা ঠিক করবে?",
+        "{goal}-এর পূর্বাভাস: {date}। একটা সময়সীমা মনোযোগ ধরে রাখতে সাহায্য করতে পারে।"
       ],
       "alert": [
-        "{goal} can rest for now. At this pace it reaches about {date}.",
-        "No deadline for {goal}, which is good while money is tight. Estimate: {date}."
+        "{goal} আপাতত বিশ্রামে থাকতে পারে। এই গতিতে প্রায় {date}-এ পৌঁছাবে।",
+        "{goal}-এর কোনো সময়সীমা নেই, টানাটানির সময় এটা ভালো। আনুমানিক: {date}।"
       ]
     },
     "goal.milestone25": {
       "calm": [
-        "25% of {goal} saved! {left} to go.",
-        "A quarter of the way to {goal}! Keep the ripples coming. {left} left."
+        "{goal}-এর ২৫% জমেছে! আর {left}।",
+        "{goal}-এর এক-চতুর্থাংশ পথ! ঢেউ চলতে থাকুক। {left} বাকি।"
       ],
       "caution": [
-        "25% of {goal} saved, even in a tight month. {left} to go.",
-        "A quarter of {goal} done! Keep it steady. {left} left."
+        "{goal}-এর ২৫% জমেছে, টানাটানির মাসেও। আর {left}।",
+        "{goal}-এর এক-চতুর্থাংশ হয়ে গেছে! স্থির থাকো। {left} বাকি।"
       ],
       "alert": [
-        "25% of {goal} saved! Let’s protect essentials while we keep going. {left} left.",
-        "A quarter of {goal} done. Great, even now. {left} to go."
+        "{goal}-এর ২৫% জমেছে! এগোতে এগোতে জরুরি খরচ রক্ষা করি। {left} বাকি।",
+        "{goal}-এর এক-চতুর্থাংশ শেষ। এখনও দারুণ। আর {left}।"
       ]
     },
     "goal.milestone50": {
       "calm": [
-        "Halfway to {goal}! {left} to go.",
-        "50% of {goal} saved. You’re on a roll! {left} left."
+        "{goal}-এর অর্ধেক পথ! আর {left}।",
+        "{goal}-এর ৫০% জমেছে। দারুণ চলছে! {left} বাকি।"
       ],
       "caution": [
-        "Halfway to {goal}, even with a tight budget! {left} to go.",
-        "50% of {goal}: {left} left. Steady pace."
+        "{goal}-এর অর্ধেক পথ, টানাটানির বাজেটেও! আর {left}।",
+        "{goal}-এর ৫০%: {left} বাকি। স্থির গতি।"
       ],
       "alert": [
-        "Halfway to {goal}! Let’s focus on essentials for now, though. {left} left.",
-        "50% of {goal} saved. Amazing in a tight month. {left} to go."
+        "{goal}-এর অর্ধেক পথ! তবে আপাতত জরুরি জিনিসে মন দিই। {left} বাকি।",
+        "{goal}-এর ৫০% জমেছে। টানাটানির মাসে অসাধারণ। আর {left}।"
       ]
     },
     "goal.milestone75": {
       "calm": [
-        "75% of {goal}! Only {left} left.",
-        "Three quarters to {goal}. The finish line is close! {left} to go."
+        "{goal}-এর ৭৫%! মাত্র {left} বাকি।",
+        "{goal}-এর তিন-চতুর্থাংশ পথ। শেষ রেখা কাছে! আর {left}।"
       ],
       "caution": [
-        "75% of {goal}! {left} left, steady does it.",
-        "Three quarters of {goal} saved. Great focus. {left} to go."
+        "{goal}-এর ৭৫%! {left} বাকি, স্থির থাকো।",
+        "{goal}-এর তিন-চতুর্থাংশ জমেছে। দারুণ মনোযোগ। আর {left}।"
       ],
       "alert": [
-        "75% of {goal} saved! Let’s finish the last {left} once money eases.",
-        "Three quarters of {goal}. Essentials first, then the final {left}."
+        "{goal}-এর ৭৫% জমেছে! টাকা সহজ হলে শেষ {left} পূরণ করি।",
+        "{goal}-এর তিন-চতুর্থাংশ। আগে জরুরি জিনিস, তারপর শেষ {left}।"
       ]
     },
     "goal.milestone100": {
       "calm": [
-        "100%! {goal} is fully saved! 🎉",
-        "Milestone unlocked: {goal} complete!"
+        "১০০%! {goal} পুরোপুরি জমেছে! 🎉",
+        "মাইলফলক আনলক: {goal} সম্পূর্ণ!"
       ],
       "caution": [
-        "{goal} reached 100%! Enjoy it wisely.",
-        "Finished: {goal}! Great job staying steady."
+        "{goal} ১০০% ছুঁয়েছে! বুদ্ধি করে উপভোগ করো।",
+        "শেষ: {goal}! স্থির থাকার জন্য দারুণ কাজ।"
       ],
       "alert": [
-        "{goal} is 100% saved! Let’s keep the rest for essentials.",
-        "You finished {goal}! Amazing, even this month."
+        "{goal} ১০০% জমেছে! বাকিটা জরুরি খরচের জন্য রাখি।",
+        "তুমি {goal} শেষ করেছ! অসাধারণ, এই মাসেও।"
       ]
     },
     "goal.atRisk": {
       "calm": [
-        "{goal} is slipping: at this pace it lands on {date}. {perDay} a day fixes it.",
-        "Heads-up: {goal} may miss its deadline ({date} at this pace). Try {perDay} a day."
+        "{goal} পিছিয়ে পড়ছে: এই গতিতে {date}-এ পৌঁছাবে। দিনে {perDay} হলে ঠিক হবে।",
+        "সাবধান: {goal} সময়সীমা মিস করতে পারে (এই গতিতে {date})। দিনে {perDay} চেষ্টা করো।"
       ],
       "caution": [
-        "{goal} is at risk: current pace finishes on {date}. {perDay} a day fixes it.",
-        "To save {goal} on time, aim for {perDay} a day. Right now it lands on {date}."
+        "{goal} ঝুঁকিতে: বর্তমান গতিতে {date}-এ শেষ হবে। দিনে {perDay} হলে ঠিক হবে।",
+        "সময়মতো {goal} জমাতে দিনে {perDay} লক্ষ্য রাখো। এখন এটা {date}-এ পৌঁছাবে।"
       ],
       "alert": [
-        "{goal} is at risk ({date} at this pace), and money is tight. Let’s move the deadline.",
-        "{goal} would finish on {date}. Let’s protect essentials and adjust the plan."
+        "{goal} ঝুঁকিতে (এই গতিতে {date}), আর টাকা টানাটানি। সময়সীমা পিছিয়ে দিই।",
+        "{goal} {date}-এ শেষ হবে। জরুরি খরচ রক্ষা করি আর পরিকল্পনা বদলাই।"
       ]
     },
     "goal.contribution": {
       "calm": [
-        "+{amount} to {goal}! Now at {percent}%.",
-        "Saved {amount} for {goal}. {percent}% done!"
+        "{goal}-এ +{amount}! এখন {percent}%।",
+        "{goal}-এর জন্য {amount} জমানো হলো। {percent}% শেষ!"
       ],
       "caution": [
-        "+{amount} to {goal} ({percent}%). Mind your daily room too.",
-        "Saved {amount} for {goal}. {percent}% done. Great discipline."
+        "{goal}-এ +{amount} ({percent}%)। তোমার দৈনিক জায়গার দিকেও নজর রাখো।",
+        "{goal}-এর জন্য {amount} জমানো হলো। {percent}% শেষ। দারুণ শৃঙ্খলা।"
       ],
       "alert": [
-        "+{amount} to {goal} ({percent}%). Make sure essentials are covered.",
-        "Saved {amount} for {goal}, {percent}% done. Pause if pay day gets tight."
+        "{goal}-এ +{amount} ({percent}%)। নিশ্চিত করো জরুরি খরচ মেটানো আছে।",
+        "{goal}-এর জন্য {amount} জমানো হলো, {percent}% শেষ। বেতনের দিনের আগে টানাটানি হলে থামো।"
       ]
     },
     "recurring.dueTomorrow": {
       "calm": [
-        "Reminder: {name} ({amount}) is due tomorrow.",
-        "Heads-up: {name} for {amount} comes out tomorrow."
+        "মনে করিয়ে দিচ্ছি: {name} ({amount}) কাল দিতে হবে।",
+        "সাবধান: {amount}-এর {name} কাল কাটা যাবে।"
       ],
       "caution": [
-        "{name} ({amount}) is due tomorrow. Keep that money aside.",
-        "Tomorrow: {name} for {amount}. Let’s keep today light."
+        "{name} ({amount}) কাল দিতে হবে। ওই টাকাটা আলাদা করে রাখো।",
+        "কাল: {amount}-এর {name}। আজ হালকা চলি।"
       ],
       "alert": [
-        "{name} ({amount}) is due tomorrow, and money is tight. Protect it today.",
-        "Tomorrow: {amount} for {name}. Please don’t spend it today."
+        "{name} ({amount}) কাল দিতে হবে, আর টাকা টানাটানি। আজই এটা রক্ষা করো।",
+        "কাল: {name}-এর জন্য {amount}। আজ এটা খরচ কোরো না, প্লিজ।"
       ]
     },
     "recurring.autoLogged": {
       "calm": [
-        "Logged {name} ({amount}) automatically.",
-        "{name}, {amount}: auto-logged. One less thing to do."
+        "{name} ({amount}) স্বয়ংক্রিয়ভাবে লেখা হলো।",
+        "{name}, {amount}: স্বয়ংক্রিয়ভাবে লেখা হলো। একটা কাজ কম।"
       ],
       "caution": [
-        "{name} ({amount}) auto-logged. Today’s room adjusted.",
-        "{amount} for {name} logged. Let’s keep today light."
+        "{name} ({amount}) স্বয়ংক্রিয়ভাবে লেখা হলো। আজকের জায়গা সমন্বয় করা হয়েছে।",
+        "{name}-এর জন্য {amount} লেখা হলো। আজ হালকা চলি।"
       ],
       "alert": [
-        "{name} ({amount}) auto-logged. Money is tight now. Essentials only.",
-        "Logged {name}: {amount}. Let’s protect what’s left."
+        "{name} ({amount}) স্বয়ংক্রিয়ভাবে লেখা হলো। এখন টাকা টানাটানি। শুধু জরুরি জিনিস।",
+        "{name} লেখা হলো: {amount}। যা বাকি আছে রক্ষা করি।"
       ]
     },
     "afford.yes": {
       "calm": [
-        "Yes! You can afford {amount}. You’ll still have {left} for today.",
-        "Go for it: {amount} fits. {left} left after."
+        "হ্যাঁ! তুমি {amount} খরচ করতে পারো। আজ তবু {left} থাকবে।",
+        "এগিয়ে যাও: {amount} মানিয়ে যায়। পরে {left} বাকি থাকবে।"
       ],
       "caution": [
-        "Yes, {amount} fits, leaving {left} today. Maybe skip extras after.",
-        "You can afford {amount}. {left} left. Keep the rest of today light."
+        "হ্যাঁ, {amount} মানিয়ে যায়, আজ {left} বাকি থাকবে। পরে হয়তো বাড়তি খরচ বাদ দাও।",
+        "তুমি {amount} খরচ করতে পারো। {left} বাকি। দিনের বাকিটা হালকা রাখো।"
       ],
       "alert": [
-        "Technically yes: {amount} leaves {left} today. But money is tight overall.",
-        "{amount} fits today, but leaves only {left}. Is it essential?"
+        "কারিগরিভাবে হ্যাঁ: {amount} খরচে আজ {left} বাকি থাকে। তবে সব মিলিয়ে টাকা টানাটানি।",
+        "আজ {amount} মানিয়ে যায়, তবে মাত্র {left} বাকি থাকবে। এটা কি জরুরি?"
       ]
     },
     "afford.tight": {
       "calm": [
-        "{amount} fits, but leaves just {left} today. Your call!",
-        "Possible: {amount}, then {left} left. A bit tight."
+        "{amount} মানিয়ে যায়, তবে আজ মাত্র {left} বাকি থাকবে। সিদ্ধান্ত তোমার!",
+        "সম্ভব: {amount}, তারপর {left} বাকি। একটু টানাটানি।"
       ],
       "caution": [
-        "{amount} would leave only {left} today. Could it wait?",
-        "Tight: {amount} uses nearly all of today. {left} left."
+        "{amount} খরচে আজ মাত্র {left} বাকি থাকবে। এটা কি অপেক্ষা করতে পারে?",
+        "টানাটানি: {amount} আজকের প্রায় সবটুকু নিয়ে নেয়। {left} বাকি।"
       ],
       "alert": [
-        "{amount} would leave {left}, and money is tight. I’d wait.",
-        "Very tight: {left} left after {amount}. Can it wait until pay day?"
+        "{amount} খরচে {left} বাকি থাকবে, আর টাকা টানাটানি। আমি হলে অপেক্ষা করতাম।",
+        "খুব টানাটানি: {amount}-এর পর {left} বাকি। বেতনের দিন পর্যন্ত অপেক্ষা করা যায়?"
       ]
     },
     "afford.no": {
       "calm": [
-        "Not today: {amount} is {short} more than your safe amount. Tomorrow maybe?",
-        "Hmm, {amount} goes {short} over today’s room. Want to wait a day?"
+        "আজ নয়: {amount} তোমার নিরাপদ পরিমাণের চেয়ে {short} বেশি। হয়তো কাল?",
+        "হুম, {amount} আজকের জায়গা থেকে {short} বেশি। একদিন অপেক্ষা করবে?"
       ],
       "caution": [
-        "{amount} is {short} over today’s safe amount. Let’s wait.",
-        "Not today: {amount} is {short} too much. Could it wait until pay day?"
+        "{amount} আজকের নিরাপদ পরিমাণের চেয়ে {short} বেশি। অপেক্ষা করি।",
+        "আজ নয়: {amount} {short} বেশি। বেতনের দিন পর্যন্ত অপেক্ষা করা যায়?"
       ],
       "alert": [
-        "No, {amount} is {short} over what’s safe, and money is tight.",
-        "Please skip it: {amount} goes {short} over."
+        "না, {amount} নিরাপদ সীমার চেয়ে {short} বেশি, আর টাকা টানাটানি।",
+        "এটা বাদ দাও, প্লিজ: {amount} {short} বেশি।"
       ]
     },
     "split.result": {
       "calm": [
-        "{total} split {people, plural, one {# way} other {# ways}}: {each} each.",
-        "Each person pays {each}. Total {total}, {people, plural, one {# person} other {# people}}."
+        "{total} {people, plural, one {# জনে} other {# জনে}} ভাগ: প্রত্যেকে {each}।",
+        "প্রত্যেকে {each} দেবে। মোট {total}, {people, plural, one {# জন} other {# জন}}।"
       ],
       "caution": [
-        "{total} split {people, plural, one {# way} other {# ways}}: {each} each. Log only your share!",
-        "Your share: {each} of {total}."
+        "{total} {people, plural, one {# জনে} other {# জনে}} ভাগ: প্রত্যেকে {each}। শুধু তোমার অংশটা লেখো!",
+        "তোমার অংশ: {total}-এর মধ্যে {each}।"
       ],
       "alert": [
-        "Your share is {each} of {total}. Make sure it fits today.",
-        "{each} each for {people, plural, one {# person} other {# people}}. Money’s tight, so let’s log just your part."
+        "তোমার অংশ {total}-এর মধ্যে {each}। দেখো আজকের সাথে মানায় কিনা।",
+        "{people, plural, one {# জনের} other {# জনের}} প্রত্যেকের {each}। টাকা টানাটানি, তাই শুধু তোমার অংশটা লিখি।"
       ]
     },
     "summary.weekly": {
       "calm": [
-        "This week: {spent} spent. Top category: {category} ({amount}).",
-        "Weekly ripple: {spent} total, mostly {category} ({amount})."
+        "এই সপ্তাহ: {spent} খরচ। শীর্ষ বিভাগ: {category} ({amount})।",
+        "সাপ্তাহিক ঢেউ: মোট {spent}, বেশিরভাগ {category} ({amount})।"
       ],
       "caution": [
-        "This week: {spent}. {category} took {amount}. Let’s watch it.",
-        "Weekly recap: {spent} spent, {amount} on {category}. A little high."
+        "এই সপ্তাহ: {spent}। {category} নিয়েছে {amount}। নজর রাখি।",
+        "সাপ্তাহিক সারাংশ: {spent} খরচ, {category}-এ {amount}। একটু বেশি।"
       ],
       "alert": [
-        "This week: {spent}, too high for your budget. {category} was {amount}.",
-        "Weekly recap: {spent}. Let’s cut {category} ({amount}) next week."
+        "এই সপ্তাহ: {spent}, তোমার বাজেটের জন্য বেশি। {category} ছিল {amount}।",
+        "সাপ্তাহিক সারাংশ: {spent}। আগামী সপ্তাহে {category} ({amount}) কমাই।"
       ]
     },
     "summary.weeklyBetter": {
       "calm": [
-        "{spent} this week, {percent}% less than last week. Lovely!",
-        "You spent {percent}% less than last week ({spent}). Calm waters!"
+        "এই সপ্তাহে {spent}, গত সপ্তাহের চেয়ে {percent}% কম। চমৎকার!",
+        "তুমি গত সপ্তাহের চেয়ে {percent}% কম খরচ করেছ ({spent})। শান্ত জল!"
       ],
       "caution": [
-        "{percent}% less than last week ({spent}). Good direction!",
-        "Down {percent}%: {spent}. Keep it up."
+        "গত সপ্তাহের চেয়ে {percent}% কম ({spent})। ভালো দিক!",
+        "{percent}% কম: {spent}। চালিয়ে যাও।"
       ],
       "alert": [
-        "{percent}% less than last week. That really helps right now.",
-        "Down {percent}%: {spent}. Keep going, we need it."
+        "গত সপ্তাহের চেয়ে {percent}% কম। এখন এটা সত্যিই সাহায্য করে।",
+        "{percent}% কম: {spent}। চালিয়ে যাও, আমাদের এটা দরকার।"
       ]
     },
     "summary.weeklyWorse": {
       "calm": [
-        "{spent} this week, {percent}% more than last week. No worries, let’s balance.",
-        "Up {percent}% from last week ({spent}). A lighter week ahead?"
+        "এই সপ্তাহে {spent}, গত সপ্তাহের চেয়ে {percent}% বেশি। চিন্তা নেই, সামলে নিই।",
+        "গত সপ্তাহ থেকে {percent}% বেশি ({spent})। সামনের সপ্তাহটা হালকা হবে?"
       ],
       "caution": [
-        "{percent}% more than last week: {spent}. Let’s slow down.",
-        "Up {percent}% ({spent}). Let’s trim a little next week."
+        "গত সপ্তাহের চেয়ে {percent}% বেশি: {spent}। ধীরে চলি।",
+        "{percent}% বেশি ({spent})। আগামী সপ্তাহে একটু কমাই।"
       ],
       "alert": [
-        "{percent}% more than last week, and money is tight. Let’s cut back.",
-        "Up {percent}%: {spent}. Next week needs to be lighter."
+        "গত সপ্তাহের চেয়ে {percent}% বেশি, আর টাকা টানাটানি। কমিয়ে আনি।",
+        "{percent}% বেশি: {spent}। আগামী সপ্তাহ হালকা হতে হবে।"
       ]
     },
     "summary.monthly": {
       "calm": [
-        "This cycle: {spent} spent, {saved} saved. Top category: {category}.",
-        "Monthly recap: {spent} out, {saved} into goals. {category} led."
+        "এই চক্র: {spent} খরচ, {saved} জমা। শীর্ষ বিভাগ: {category}।",
+        "মাসিক সারাংশ: {spent} খরচ, {saved} লক্ষ্যে। এগিয়ে ছিল {category}।"
       ],
       "caution": [
-        "This cycle: {spent} spent, {saved} saved. {category} was heavy.",
-        "Monthly recap: {spent}, {saved} saved. Let’s plan {category} better next cycle."
+        "এই চক্র: {spent} খরচ, {saved} জমা। {category} ভারী ছিল।",
+        "মাসিক সারাংশ: {spent}, {saved} জমা। পরের চক্রে {category} ভালোভাবে পরিকল্পনা করি।"
       ],
       "alert": [
-        "This cycle: {spent} spent, {saved} saved. Let’s plan a calmer next cycle, starting with {category}.",
-        "Tough month: {spent}, {saved} saved. {category} needs a lower budget."
+        "এই চক্র: {spent} খরচ, {saved} জমা। {category} দিয়ে শুরু করে পরের চক্র শান্তভাবে পরিকল্পনা করি।",
+        "কঠিন মাস: {spent}, {saved} জমা। {category}-এর বাজেট কমানো দরকার।"
       ]
     },
     "tip.general": {
       "calm": [
-        "Tip: log spends right away. Ten seconds now, a clear picture later.",
-        "Tip: a 24-hour pause before buying extras saves surprisingly much."
+        "টিপ: খরচ সঙ্গে সঙ্গে লেখো। এখন দশ সেকেন্ড, পরে পরিষ্কার ছবি।",
+        "টিপ: বাড়তি কিছু কেনার আগে ২৪ ঘণ্টা থামলে আশ্চর্য রকম সাশ্রয় হয়।"
       ],
       "caution": [
-        "Tip: pick one category to trim this week.",
-        "Tip: plan meals for three days. It cuts food costs fast."
+        "টিপ: এই সপ্তাহে কমানোর জন্য একটা বিভাগ বেছে নাও।",
+        "টিপ: তিন দিনের খাবার পরিকল্পনা করো। এতে খাবারের খরচ দ্রুত কমে।"
       ],
       "alert": [
-        "Tip: list your essentials until pay day. Everything else can wait.",
-        "Tip: try a no-spend day tomorrow. It buys real breathing room."
+        "টিপ: বেতনের দিন পর্যন্ত জরুরি জিনিসের তালিকা করো। বাকি সব অপেক্ষা করতে পারে।",
+        "টিপ: কাল একটা খরচহীন দিন চেষ্টা করো। এতে সত্যিকারের স্বস্তি মেলে।"
       ]
     },
     "tip.food": {
       "calm": [
-        "Food tip: brewing coffee at home a few days a week adds up nicely.",
-        "Food tip: batch-cook once, eat well three times."
+        "খাবার টিপ: সপ্তাহে কয়েক দিন বাড়িতে কফি বানালে ভালোই জমে।",
+        "খাবার টিপ: একবারে বেশি রান্না করো, তিনবার ভালো খাও।"
       ],
       "caution": [
-        "Food tip: delivery fees add up. Try picking up instead.",
-        "Food tip: set a weekly food amount and check it midweek."
+        "খাবার টিপ: ডেলিভারি চার্জ জমে যায়। নিজে গিয়ে আনার চেষ্টা করো।",
+        "খাবার টিপ: সাপ্তাহিক খাবারের পরিমাণ ঠিক করো আর সপ্তাহের মাঝে দেখে নাও।"
       ],
       "alert": [
-        "Food tip: plan meals from your pantry until pay day.",
-        "Food tip: skip delivery entirely this week."
+        "খাবার টিপ: বেতনের দিন পর্যন্ত ঘরে যা আছে তা দিয়ে খাবার পরিকল্পনা করো।",
+        "খাবার টিপ: এই সপ্তাহে ডেলিভারি পুরোপুরি বাদ দাও।"
       ]
     },
     "tip.transport": {
       "calm": [
-        "Transport tip: short trips on foot are free and good for you.",
-        "Transport tip: combine errands into one trip."
+        "যাতায়াত টিপ: ছোট দূরত্ব হেঁটে গেলে খরচ নেই, শরীরও ভালো থাকে।",
+        "যাতায়াত টিপ: কয়েকটা কাজ এক যাত্রায় সেরে নাও।"
       ],
       "caution": [
-        "Transport tip: try public transport for one commute this week.",
-        "Transport tip: plan routes to avoid surge pricing."
+        "যাতায়াত টিপ: এই সপ্তাহে একটা যাত্রা গণপরিবহনে করে দেখো।",
+        "যাতায়াত টিপ: সার্জ প্রাইসিং এড়াতে পথ পরিকল্পনা করো।"
       ],
       "alert": [
-        "Transport tip: essential trips only until pay day.",
-        "Transport tip: public transport or walking this week."
+        "যাতায়াত টিপ: বেতনের দিন পর্যন্ত শুধু জরুরি যাত্রা।",
+        "যাতায়াত টিপ: এই সপ্তাহে গণপরিবহন বা হাঁটা।"
       ]
     },
     "tip.subscriptions": {
       "calm": [
-        "Subscription tip: review them once a month and cancel what you don’t use.",
-        "Subscription tip: share family plans with friends or family."
+        "সাবস্ক্রিপশন টিপ: মাসে একবার দেখে নাও, যা ব্যবহার করো না তা বাতিল করো।",
+        "সাবস্ক্রিপশন টিপ: ফ্যামিলি প্ল্যান বন্ধু বা পরিবারের সাথে ভাগ করো।"
       ],
       "caution": [
-        "Subscription tip: pause one service this month.",
-        "Subscription tip: look for subscriptions you forgot about."
+        "সাবস্ক্রিপশন টিপ: এই মাসে একটা সেবা বিরতিতে রাখো।",
+        "সাবস্ক্রিপশন টিপ: ভুলে যাওয়া সাবস্ক্রিপশন খুঁজে দেখো।"
       ],
       "alert": [
-        "Subscription tip: pause every non-essential subscription until pay day.",
-        "Subscription tip: cancel anything you haven’t used this month."
+        "সাবস্ক্রিপশন টিপ: বেতনের দিন পর্যন্ত সব অপ্রয়োজনীয় সাবস্ক্রিপশন বিরতিতে রাখো।",
+        "সাবস্ক্রিপশন টিপ: এই মাসে যা ব্যবহার করোনি সব বাতিল করো।"
       ]
     },
     "tip.impulse": {
       "calm": [
-        "Impulse tip: put it in the cart, wait 24 hours, then decide.",
-        "Impulse tip: ask how many hours of work this purchase costs."
+        "ঝোঁকের কেনাকাটা টিপ: কার্টে রাখো, ২৪ ঘণ্টা অপেক্ষা করো, তারপর সিদ্ধান্ত নাও।",
+        "ঝোঁকের কেনাকাটা টিপ: ভাবো এই জিনিসটা কিনতে কত ঘণ্টা কাজ করতে হয়।"
       ],
       "caution": [
-        "Impulse tip: wait until tomorrow before any extra purchase.",
-        "Impulse tip: ask me “Can I afford this?” before buying."
+        "ঝোঁকের কেনাকাটা টিপ: বাড়তি কিছু কেনার আগে কাল পর্যন্ত অপেক্ষা করো।",
+        "ঝোঁকের কেনাকাটা টিপ: কেনার আগে আমাকে জিজ্ঞেস করো “আমি কি এটা কিনতে পারি?”"
       ],
       "alert": [
-        "Impulse tip: no extra purchases until pay day. Wishlist it instead.",
-        "Impulse tip: delete shopping apps for a while."
+        "ঝোঁকের কেনাকাটা টিপ: বেতনের দিন পর্যন্ত বাড়তি কেনাকাটা নয়। বরং উইশলিস্টে রাখো।",
+        "ঝোঁকের কেনাকাটা টিপ: কিছুদিনের জন্য শপিং অ্যাপ মুছে ফেলো।"
       ]
     },
     "encourage.streak": {
       "calm": [
-        "{days, plural, one {# day} other {# days}} logging streak! Love the consistency.",
-        "You’ve logged {days, plural, one {# day} other {# days}} in a row. Small habit, big clarity."
+        "{days, plural, one {# দিনের} other {# দিনের}} টানা হিসাব! এই ধারাবাহিকতা দারুণ লাগছে।",
+        "তুমি টানা {days, plural, one {# দিন} other {# দিন}} হিসাব রেখেছ। ছোট অভ্যাস, বড় স্বচ্ছতা।"
       ],
       "caution": [
-        "{days, plural, one {# day} other {# days}} logging streak. That’s exactly what tight weeks need.",
-        "Streak: {days, plural, one {# day} other {# days}}. Your forecasts are sharp."
+        "{days, plural, one {# দিনের} other {# দিনের}} টানা হিসাব। টানাটানির সপ্তাহে ঠিক এটাই দরকার।",
+        "ধারা: {days, plural, one {# দিন} other {# দিন}}। তোমার পূর্বাভাস একদম নিখুঁত।"
       ],
       "alert": [
-        "{days, plural, one {# day} other {# days}} streak, even when it’s hard. That matters.",
-        "Logging {days, plural, one {# day} other {# days}} in a row helps me protect you."
+        "{days, plural, one {# দিনের} other {# দিনের}} ধারা, কঠিন সময়েও। এটা গুরুত্বপূর্ণ।",
+        "টানা {days, plural, one {# দিন} other {# দিন}} হিসাব রাখা তোমাকে রক্ষা করতে আমাকে সাহায্য করে।"
       ]
     },
     "encourage.general": {
       "calm": [
-        "You’re doing great. Calm money, calm mind.",
-        "Every small choice is a ripple in the right direction."
+        "তুমি দারুণ করছ। শান্ত টাকা, শান্ত মন।",
+        "প্রতিটি ছোট সিদ্ধান্ত সঠিক দিকে একটি ঢেউ।"
       ],
       "caution": [
-        "Tight weeks happen. You’re handling it.",
-        "One careful day at a time. You’ve got this."
+        "টানাটানির সপ্তাহ আসে। তুমি সামলে নিচ্ছ।",
+        "একবারে একটা সাবধানী দিন। তুমি পারবে।"
       ],
       "alert": [
-        "This is a tough stretch, but you’re not alone. Let’s go day by day.",
-        "Money’s tight, and you’re still showing up. That counts."
+        "এটা কঠিন সময়, তবে তুমি একা নও। দিনে দিনে এগোই।",
+        "টাকা টানাটানি, তবু তুমি হাজির আছ। এটার মূল্য আছে।"
       ]
     },
     "encourage.underBudget": {
       "calm": [
-        "{category} is under budget. Nicely done!",
-        "You kept {category} low this cycle. Great job!"
+        "{category} বাজেটের মধ্যে। দারুণ!",
+        "এই চক্রে তুমি {category} কম রেখেছ। চমৎকার কাজ!"
       ],
       "caution": [
-        "{category} is under budget. That helps balance the rest.",
-        "Nice: {category} stays low."
+        "{category} বাজেটের মধ্যে। এতে বাকিটা সামলাতে সুবিধা হয়।",
+        "বাহ: {category} কম আছে।"
       ],
       "alert": [
-        "{category} is under budget. Great, every bit helps right now.",
-        "Good news in a tight month: {category} is low."
+        "{category} বাজেটের মধ্যে। দারুণ, এখন প্রতিটি টাকা কাজে লাগে।",
+        "টানাটানির মাসে সুখবর: {category} কম।"
       ]
     },
     "error.offline": {
       "calm": [
-        "You’re offline. I’ll save everything and sync later.",
-        "No internet right now. Your entries are safe on this device."
+        "তুমি অফলাইনে। আমি সব সেভ করে পরে সিঙ্ক করব।",
+        "এখন ইন্টারনেট নেই। তোমার এন্ট্রি এই ডিভাইসে নিরাপদ।"
       ],
       "caution": [
-        "Offline right now. Your logs are saved on this device.",
-        "Can’t reach the internet. I’ll sync your spends later."
+        "এখন অফলাইন। তোমার হিসাব এই ডিভাইসে সেভ আছে।",
+        "ইন্টারনেটে পৌঁছানো যাচ্ছে না। তোমার খরচ পরে সিঙ্ক করব।"
       ],
       "alert": [
-        "You’re offline. Keep logging; the numbers matter now.",
-        "No internet. I’ll sync as soon as you’re back."
+        "তুমি অফলাইনে। লিখতে থাকো; এখন সংখ্যাগুলো গুরুত্বপূর্ণ।",
+        "ইন্টারনেট নেই। তুমি ফিরলেই সিঙ্ক করব।"
       ]
     },
     "error.aiUnavailable": {
       "calm": [
-        "My chat brain is napping. Here’s what I know from your numbers.",
-        "I can’t reach my AI helper right now, but your numbers are ready."
+        "আমার চ্যাট-মস্তিষ্ক ঘুমাচ্ছে। তোমার সংখ্যা থেকে যা জানি তা এই।",
+        "এখন আমার AI সহকারীর কাছে পৌঁছাতে পারছি না, তবে তোমার সংখ্যা তৈরি।"
       ],
       "caution": [
-        "AI is unavailable. Quick answers still work.",
-        "Can’t chat freely right now. Choose a question below."
+        "AI এখন পাওয়া যাচ্ছে না। দ্রুত উত্তর এখনও কাজ করে।",
+        "এখন খোলাখুলি চ্যাট করা যাচ্ছে না। নিচে একটা প্রশ্ন বেছে নাও।"
       ],
       "alert": [
-        "AI is down, but your warnings still work. Check the quick answers.",
-        "Can’t chat right now. Your safe-to-spend is still accurate."
+        "AI বন্ধ, তবে তোমার সতর্কবার্তা এখনও কাজ করছে। দ্রুত উত্তর দেখো।",
+        "এখন চ্যাট করা যাচ্ছে না। তোমার নিরাপদ খরচের পরিমাণ এখনও নির্ভুল।"
       ]
     },
     "error.invalidAmount": {
       "calm": [
-        "Hmm, that amount doesn’t look right. Try just the number.",
-        "I couldn’t read that amount. Something like 25000 works."
+        "হুম, পরিমাণটা ঠিক লাগছে না। শুধু সংখ্যাটা লিখে দেখো।",
+        "পরিমাণটা পড়তে পারিনি। 25000-এর মতো লিখলে কাজ করবে।"
       ],
       "caution": [
-        "That amount didn’t work. Try digits only, like 15000.",
-        "I couldn’t understand the amount. One more try?"
+        "পরিমাণটা কাজ করেনি। শুধু অঙ্ক লিখে দেখো, যেমন 15000।",
+        "পরিমাণটা বুঝতে পারিনি। আরেকবার চেষ্টা করবে?"
       ],
       "alert": [
-        "That amount isn’t valid. Please enter it again so the numbers stay exact.",
-        "I couldn’t read the amount. Digits only, please."
+        "পরিমাণটা সঠিক নয়। আবার লেখো যাতে সংখ্যাগুলো নির্ভুল থাকে।",
+        "পরিমাণটা পড়তে পারিনি। শুধু অঙ্ক, প্লিজ।"
       ]
     },
     "error.notUnderstood": {
       "calm": [
-        "I didn’t catch that. Try “Can I afford 50000?” or tap a question below.",
-        "Hmm, I’m not sure what you mean. Pick a quick question?"
+        "বুঝতে পারিনি। “আমি কি 50000 খরচ করতে পারি?” লিখে দেখো বা নিচের প্রশ্নে চাপো।",
+        "হুম, তুমি কী বোঝাতে চাইছ নিশ্চিত নই। একটা দ্রুত প্রশ্ন বেছে নেবে?"
       ],
       "caution": [
-        "I didn’t understand. Try “How much can I spend today?”",
-        "Sorry, that one went over my head. Tap a quick question?"
+        "বুঝতে পারিনি। “আজ কত খরচ করতে পারি?” লিখে দেখো।",
+        "দুঃখিত, এটা মাথার ওপর দিয়ে গেল। একটা দ্রুত প্রশ্নে চাপবে?"
       ],
       "alert": [
-        "I didn’t catch that. Tap “Safe today” for your most important number.",
-        "Sorry, I missed that. Try “Can I afford 20000?”"
+        "বুঝতে পারিনি। তোমার সবচেয়ে জরুরি সংখ্যার জন্য “আজ নিরাপদ”-এ চাপো।",
+        "দুঃখিত, ধরতে পারিনি। “আমি কি 20000 খরচ করতে পারি?” লিখে দেখো।"
       ]
     },
     "onboarding.welcome": {
       "calm": [
-        "Hi, I’m Plip! I’ll help your money last until pay day.",
-        "Welcome to Ripplewise! Small spends, big ripples. Let’s set things up."
+        "হাই, আমি Plip! বেতনের দিন পর্যন্ত তোমার টাকা টেকাতে সাহায্য করব।",
+        "Ripplewise-এ স্বাগত! ছোট খরচ, বড় ঢেউ। চলো সব সেট করি।"
       ],
       "caution": [
-        "Hi, I’m Plip! Let’s set up your budget so I can warn you early.",
-        "Welcome! A quick setup and I’ll start guarding your pay day."
+        "হাই, আমি Plip! তোমার বাজেট সেট করি যাতে আগেভাগে সতর্ক করতে পারি।",
+        "স্বাগত! ছোট্ট একটা সেটআপ, তারপর তোমার বেতনের দিন পাহারা দেওয়া শুরু করব।"
       ],
       "alert": [
-        "Hi, I’m Plip. Let’s set things up fast so I can help right away.",
-        "Welcome! A short setup, then we’ll get your month under control."
+        "হাই, আমি Plip। দ্রুত সেট করি যাতে এখনই সাহায্য করতে পারি।",
+        "স্বাগত! ছোট সেটআপ, তারপর তোমার মাস নিয়ন্ত্রণে আনব।"
       ]
     },
     "onboarding.language": {
       "calm": [
-        "Pick your language. I’ll speak it everywhere, even in notifications.",
-        "Which language feels like home? Choose below."
+        "তোমার ভাষা বেছে নাও। আমি সব জায়গায়, এমনকি নোটিফিকেশনেও সেই ভাষায় কথা বলব।",
+        "কোন ভাষা ঘরের মতো লাগে? নিচে বেছে নাও।"
       ],
       "caution": [
-        "Choose your language so warnings are crystal clear.",
-        "Pick a language. I’ll use it for every tip and alert."
+        "তোমার ভাষা বেছে নাও যাতে সতর্কবার্তা একদম পরিষ্কার হয়।",
+        "একটা ভাষা বেছে নাও। প্রতিটি টিপ আর সতর্কতায় সেটাই ব্যবহার করব।"
       ],
       "alert": [
-        "Choose your language so you never miss an important warning.",
-        "Pick a language. Alerts need to be instantly clear."
+        "তোমার ভাষা বেছে নাও যাতে কোনো জরুরি সতর্কবার্তা মিস না করো।",
+        "একটা ভাষা বেছে নাও। সতর্কতা সঙ্গে সঙ্গে বোঝা যেতে হবে।"
       ]
     },
     "onboarding.currency": {
       "calm": [
-        "Which currency do you use? I’ll format everything for it.",
-        "Pick your currency and timezone. I guessed them already."
+        "তুমি কোন মুদ্রা ব্যবহার করো? আমি সব সেই অনুযায়ী সাজাব।",
+        "তোমার মুদ্রা আর টাইমজোন বেছে নাও। আমি আগেই অনুমান করে রেখেছি।"
       ],
       "caution": [
-        "Choose your currency so every number is exact.",
-        "Confirm your currency and timezone. Dates and amounts depend on them."
+        "তোমার মুদ্রা বেছে নাও যাতে প্রতিটি সংখ্যা নির্ভুল হয়।",
+        "তোমার মুদ্রা আর টাইমজোন নিশ্চিত করো। তারিখ আর পরিমাণ এর ওপর নির্ভর করে।"
       ],
       "alert": [
-        "Choose your currency and timezone. Exact numbers matter.",
-        "Confirm your currency so warnings use the right amounts."
+        "তোমার মুদ্রা আর টাইমজোন বেছে নাও। নির্ভুল সংখ্যা জরুরি।",
+        "তোমার মুদ্রা নিশ্চিত করো যাতে সতর্কবার্তায় সঠিক পরিমাণ থাকে।"
       ]
     },
     "onboarding.income": {
       "calm": [
-        "How much comes in each month, and on which day? That’s your cycle.",
-        "Tell me your monthly income and pay day. I’ll plan from there."
+        "প্রতি মাসে কত আসে, আর কোন দিনে? সেটাই তোমার চক্র।",
+        "তোমার মাসিক আয় আর বেতনের দিন বলো। আমি সেখান থেকে পরিকল্পনা করব।"
       ],
       "caution": [
-        "Enter your income and pay day so I can spot tight spots early.",
-        "Your income and pay day drive every forecast. Let’s add them."
+        "তোমার আয় আর বেতনের দিন লেখো যাতে টানাটানির সময় আগেভাগে ধরতে পারি।",
+        "তোমার আয় আর বেতনের দিন প্রতিটি পূর্বাভাস চালায়। চলো যোগ করি।"
       ],
       "alert": [
-        "Add your income and pay day so I can warn you in time.",
-        "How much comes in, and when? I need it to protect your month."
+        "তোমার আয় আর বেতনের দিন যোগ করো যাতে সময়মতো সতর্ক করতে পারি।",
+        "কত আসে, আর কখন? তোমার মাস রক্ষা করতে এটা জানা দরকার।"
       ]
     },
     "onboarding.budgets": {
       "calm": [
-        "Set budgets for your main categories. You can change them anytime.",
-        "How much for food, transport and fun? Rough guesses are fine."
+        "প্রধান বিভাগগুলোর বাজেট ঠিক করো। যেকোনো সময় বদলাতে পারবে।",
+        "খাবার, যাতায়াত আর বিনোদনে কত? মোটামুটি অনুমানই চলবে।"
       ],
       "caution": [
-        "Set category budgets so I can warn you before you overspend.",
-        "Food and transport budgets first. They’re the usual ripples."
+        "বিভাগভিত্তিক বাজেট ঠিক করো যাতে বেশি খরচের আগে সতর্ক করতে পারি।",
+        "আগে খাবার আর যাতায়াতের বাজেট। ওগুলোই সাধারণ ঢেউ।"
       ],
       "alert": [
-        "Let’s set budgets now. They’re your early warning system.",
-        "Budget food and transport first. That’s where money leaks."
+        "এখনই বাজেট ঠিক করি। এটাই তোমার আগাম সতর্কতা ব্যবস্থা।",
+        "আগে খাবার আর যাতায়াতের বাজেট করো। টাকা ওখানেই চুইয়ে যায়।"
       ]
     },
     "onboarding.goal": {
       "calm": [
-        "Saving for something? Add a goal and I’ll plan it with you.",
-        "Dreaming of something? Make it a goal!"
+        "কিছুর জন্য জমাচ্ছ? একটা লক্ষ্য যোগ করো, আমি তোমার সাথে পরিকল্পনা করব।",
+        "কোনো স্বপ্ন আছে? সেটাকে লক্ষ্য বানাও!"
       ],
       "caution": [
-        "Want a savings goal? I’ll make sure it fits your budget.",
-        "Add a goal if you like. I’ll keep it realistic."
+        "সঞ্চয়ের লক্ষ্য চাও? আমি নিশ্চিত করব এটা তোমার বাজেটে মানায়।",
+        "চাইলে একটা লক্ষ্য যোগ করো। আমি এটাকে বাস্তবসম্মত রাখব।"
       ],
       "alert": [
-        "Goals can wait if money is tight. You can add one later.",
-        "Want to add a small goal? Totally optional."
+        "টাকা টানাটানি হলে লক্ষ্য অপেক্ষা করতে পারে। পরে যোগ করতে পারবে।",
+        "একটা ছোট লক্ষ্য যোগ করবে? একদম ঐচ্ছিক।"
       ]
     },
     "onboarding.done": {
       "calm": [
-        "All set! Log your first spend and watch the ripples.",
-        "You’re ready! Your dashboard is waiting."
+        "সব তৈরি! প্রথম খরচ লেখো আর ঢেউ দেখো।",
+        "তুমি তৈরি! তোমার ড্যাশবোর্ড অপেক্ষা করছে।"
       ],
       "caution": [
-        "All set! Log daily and I’ll warn you early.",
-        "Setup done. Check your safe-to-spend each morning."
+        "সব তৈরি! প্রতিদিন লেখো, আমি আগেভাগে সতর্ক করব।",
+        "সেটআপ শেষ। প্রতিদিন সকালে তোমার নিরাপদ খরচ দেখে নিও।"
       ],
       "alert": [
-        "All set. Let’s look at today’s safe amount right away.",
-        "Setup done. I’ll watch your budget closely from now on."
+        "সব তৈরি। চলো এখনই আজকের নিরাপদ পরিমাণ দেখি।",
+        "সেটআপ শেষ। এখন থেকে তোমার বাজেটে কড়া নজর রাখব।"
       ]
     },
     "notifications.ask": {
       "calm": [
-        "Can I send you gentle warnings before you overspend?",
-        "Want a heads-up when a budget gets close? Turn on notifications."
+        "বেশি খরচের আগে তোমাকে নরম সতর্কবার্তা পাঠাতে পারি?",
+        "বাজেট কাছাকাছি এলে আগাম জানতে চাও? নোটিফিকেশন চালু করো।"
       ],
       "caution": [
-        "Notifications help me warn you before budgets run out. Allow them?",
-        "Let me alert you early. Turn on notifications?"
+        "নোটিফিকেশন বাজেট ফুরানোর আগে সতর্ক করতে সাহায্য করে। অনুমতি দেবে?",
+        "আমাকে আগেভাগে সতর্ক করতে দাও। নোটিফিকেশন চালু করবে?"
       ],
       "alert": [
-        "Please allow notifications. Money is tight and warnings matter.",
-        "Turn on notifications so I can warn you in time."
+        "নোটিফিকেশনের অনুমতি দাও, প্লিজ। টাকা টানাটানি আর সতর্কবার্তা জরুরি।",
+        "নোটিফিকেশন চালু করো যাতে সময়মতো সতর্ক করতে পারি।"
       ]
     },
     "notifications.enabled": {
       "calm": [
-        "Notifications on! I’ll only ping you when it matters.",
-        "Done! You’ll get gentle heads-ups."
+        "নোটিফিকেশন চালু! শুধু দরকারি সময়েই জানাব।",
+        "হয়ে গেছে! তুমি নরম আগাম বার্তা পাবে।"
       ],
       "caution": [
-        "Notifications on. I’ll warn you at 80% budgets and pace changes.",
-        "Enabled! You’ll hear from me before things get tight."
+        "নোটিফিকেশন চালু। বাজেট ৮০%-এ পৌঁছালে আর গতি বদলালে সতর্ক করব।",
+        "চালু হয়েছে! টানাটানি শুরুর আগেই আমার কথা শুনবে।"
       ],
       "alert": [
-        "Notifications on. I’ll alert you right away if things get worse.",
-        "Enabled. You won’t miss an urgent warning."
+        "নোটিফিকেশন চালু। অবস্থা খারাপ হলে সঙ্গে সঙ্গে সতর্ক করব।",
+        "চালু হয়েছে। কোনো জরুরি সতর্কবার্তা মিস করবে না।"
       ]
     },
     "notifications.denied": {
       "calm": [
-        "No notifications, no problem. I’ll show warnings here instead.",
-        "Okay! You’ll find all warnings in the app."
+        "নোটিফিকেশন নেই, সমস্যা নেই। আমি এখানেই সতর্কবার্তা দেখাব।",
+        "ঠিক আছে! সব সতর্কবার্তা অ্যাপে পাবে।"
       ],
       "caution": [
-        "Okay, no notifications. Please check in daily so warnings don’t slip by.",
-        "Got it. Warnings will show in the app only."
+        "ঠিক আছে, নোটিফিকেশন নেই। প্রতিদিন চেক-ইন করো যাতে সতর্কবার্তা ফসকে না যায়।",
+        "বুঝেছি। সতর্কবার্তা শুধু অ্যাপে দেখাবে।"
       ],
       "alert": [
-        "Okay. Money is tight, so please open the app daily for warnings.",
-        "No notifications. Check your dashboard every day, please."
+        "ঠিক আছে। টাকা টানাটানি, তাই সতর্কবার্তার জন্য প্রতিদিন অ্যাপ খুলো, প্লিজ।",
+        "নোটিফিকেশন নেই। প্রতিদিন তোমার ড্যাশবোর্ড দেখে নিও, প্লিজ।"
       ]
     },
     "quietHours.set": {
       "calm": [
-        "Quiet hours set: no pings from {start} to {end}.",
-        "Shh! I’ll stay quiet between {start} and {end}."
+        "নীরব সময় ঠিক হলো: {start} থেকে {end} পর্যন্ত কোনো বার্তা নয়।",
+        "শশ! {start} থেকে {end} পর্যন্ত আমি চুপ থাকব।"
       ],
       "caution": [
-        "Quiet hours set: {start} to {end}. Warnings wait until morning.",
-        "No pings from {start} to {end}. I’ll save warnings for later."
+        "নীরব সময় ঠিক হলো: {start} থেকে {end}। সতর্কবার্তা সকাল পর্যন্ত অপেক্ষা করবে।",
+        "{start} থেকে {end} পর্যন্ত কোনো বার্তা নয়। সতর্কবার্তা পরের জন্য রেখে দেব।"
       ],
       "alert": [
-        "Quiet hours set: {start} to {end}. Urgent warnings will wait until {end}.",
-        "No pings from {start} to {end}. Check the app if you’re worried."
+        "নীরব সময় ঠিক হলো: {start} থেকে {end}। জরুরি সতর্কবার্তা {end} পর্যন্ত অপেক্ষা করবে।",
+        "{start} থেকে {end} পর্যন্ত কোনো বার্তা নয়। চিন্তা হলে অ্যাপ দেখে নিও।"
       ]
     },
     "reminder.daily": {
       "calm": [
-        "How was today? Logging takes ten seconds.",
-        "Daily ripple check: anything to add today?"
+        "আজ কেমন গেল? লিখতে মাত্র দশ সেকেন্ড লাগে।",
+        "দৈনিক ঢেউ চেক: আজ কিছু যোগ করার আছে?"
       ],
       "caution": [
-        "Quick check-in: log today’s spends so warnings stay early.",
-        "Ten seconds now keeps tomorrow’s numbers right."
+        "ছোট চেক-ইন: আজকের খরচ লেখো যাতে সতর্কবার্তা আগেভাগে আসে।",
+        "এখন দশ সেকেন্ড মানে কালকের সংখ্যা ঠিক।"
       ],
       "alert": [
-        "Please log today’s spends. Money is tight and every number counts.",
-        "Daily check-in: let’s keep the forecast exact."
+        "আজকের খরচ লিখে দাও, প্লিজ। টাকা টানাটানি আর প্রতিটি সংখ্যা গুরুত্বপূর্ণ।",
+        "দৈনিক চেক-ইন: পূর্বাভাস নির্ভুল রাখি।"
       ]
     }
   }

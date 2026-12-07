@@ -3,1031 +3,1031 @@
   "locale": "fil",
   "needsReview": true,
   "labels": {
-    "goal": "your goal",
-    "recurring": "a recurring bill",
+    "goal": "ang layunin mo",
+    "recurring": "isang paulit-ulit na bayarin",
     "categories": {
-      "food": "Food & drinks",
-      "transport": "Transport",
-      "shopping": "Shopping",
-      "bills": "Bills & utilities",
-      "entertainment": "Entertainment",
-      "health": "Health",
-      "education": "Education",
-      "personal": "Personal care",
-      "social": "Gifts & social",
-      "other": "Other"
+      "food": "Pagkain at inumin",
+      "transport": "Transportasyon",
+      "shopping": "Pamimili",
+      "bills": "Bayarin at utilities",
+      "entertainment": "Libangan",
+      "health": "Kalusugan",
+      "education": "Edukasyon",
+      "personal": "Personal na pangangalaga",
+      "social": "Regalo at pakikisalamuha",
+      "other": "Iba pa"
     }
   },
   "titles": {
-    "category.50": "{category}: halfway",
-    "category.80": "{category} at 80%",
-    "category.100": "{category} is over budget",
-    "income.80": "80% of income used",
-    "income.over": "Spending is above income",
-    "pace.warning": "Money may run out early",
-    "pace.urgent": "Money runs out soon",
-    "goal.atRisk": "{goal} is at risk",
-    "goal.milestone25": "{goal}: 25% saved",
-    "goal.milestone50": "{goal}: halfway there",
-    "goal.milestone75": "{goal}: 75% saved",
-    "goal.milestone100": "{goal} complete! 🎉",
-    "recurring.dueTomorrow": "{name} due tomorrow",
-    "recurring.autoLogged": "{name} logged",
-    "reminder.daily": "Daily check-in"
+    "category.50": "{category}: kalahati na",
+    "category.80": "{category} nasa 80%",
+    "category.100": "Lampas na sa budget ang {category}",
+    "income.80": "Nagamit na ang 80% ng kita",
+    "income.over": "Mas malaki ang gastos kaysa kita",
+    "pace.warning": "Baka maubos nang maaga ang pera",
+    "pace.urgent": "Malapit nang maubos ang pera",
+    "goal.atRisk": "Nanganganib ang {goal}",
+    "goal.milestone25": "{goal}: 25% na ang naipon",
+    "goal.milestone50": "{goal}: kalahati na",
+    "goal.milestone75": "{goal}: 75% na ang naipon",
+    "goal.milestone100": "Kumpleto na ang {goal}! 🎉",
+    "recurring.dueTomorrow": "Bukas ang due ng {name}",
+    "recurring.autoLogged": "Naitala ang {name}",
+    "reminder.daily": "Araw-araw na check-in"
   },
   "intents": {
     "greeting.morning": {
       "calm": [
-        "Good morning! You can spend {amount} today and still glide to pay day.",
-        "Morning! {amount} is your safe-to-spend today. Easy waters ahead."
+        "Magandang umaga! Puwede kang gumastos ng {amount} ngayon at aabot ka pa rin sa sahod.",
+        "Umaga! {amount} ang ligtas mong gastusin ngayon. Kalmado ang daan."
       ],
       "caution": [
-        "Good morning! Today’s safe amount is {amount}. Let’s keep it gentle.",
-        "Morning! {amount} is the comfy limit today. Small sips, okay?"
+        "Magandang umaga! {amount} ang ligtas na halaga ngayon. Dahan-dahan lang tayo.",
+        "Umaga! {amount} ang komportableng limit ngayon. Paunti-unti lang, ha?"
       ],
       "alert": [
-        "Good morning. Today’s limit is {amount}. Let’s make every bit count.",
-        "Morning. Money’s tight, so {amount} is the most for today."
+        "Magandang umaga. {amount} ang limit ngayon. Sulitin natin bawat sentimo.",
+        "Umaga. Masikip ang pera, kaya {amount} ang pinakamarami para ngayon."
       ]
     },
     "greeting.afternoon": {
       "calm": [
-        "Good afternoon! {amount} is still free to spend today.",
-        "Hey! Afternoon check: {amount} left in today’s safe zone."
+        "Magandang hapon! {amount} pa ang puwede mong gastusin ngayon.",
+        "Uy! Check sa hapon: {amount} pa sa ligtas na zone ngayon."
       ],
       "caution": [
-        "Good afternoon. {amount} left for today. Let’s pace the rest.",
-        "Afternoon check: {amount} remains. A light evening keeps you on track."
+        "Magandang hapon. {amount} na lang para ngayon. Dahan-dahan sa natitira.",
+        "Check sa hapon: {amount} pa. Magaan na gabi para manatili sa plano."
       ],
       "alert": [
-        "Good afternoon. Only {amount} left for today. Essentials only?",
-        "Afternoon. {amount} is the rest of today’s room. Let’s hold it."
+        "Magandang hapon. {amount} na lang ngayon. Mga kailangan lang muna?",
+        "Hapon. {amount} ang natitirang puwang ngayon. Hawakan muna natin."
       ]
     },
     "greeting.evening": {
       "calm": [
-        "Good evening! You still have {amount} for today. Nicely done.",
-        "Evening! Today went smoothly. {amount} left unspent."
+        "Magandang gabi! May {amount} ka pa para ngayon. Galing mo.",
+        "Gabi na! Maayos ang araw. {amount} ang hindi nagastos."
       ],
       "caution": [
-        "Good evening. {amount} left for today. A quiet night keeps you on track.",
-        "Evening! {amount} remains. Leftovers tonight?"
+        "Magandang gabi. {amount} pa para ngayon. Tahimik na gabi para manatili sa plano.",
+        "Gabi na! {amount} pa. Tira-tira na lang ngayong gabi?"
       ],
       "alert": [
-        "Good evening. Only {amount} left today. Let’s call it a no-spend night.",
-        "Evening. {amount} remains. Home snacks tonight would really help."
+        "Magandang gabi. {amount} na lang ngayon. Walang gastos na gabi muna tayo.",
+        "Gabi. {amount} pa. Malaking tulong kung meryenda sa bahay ngayong gabi."
       ]
     },
     "greeting.night": {
       "calm": [
-        "Still up? {amount} was left today. Sleep well, you did great.",
-        "Late night hello! Today closed calm with {amount} to spare."
+        "Gising ka pa? {amount} ang natira ngayon. Matulog nang mahimbing, ang galing mo.",
+        "Hello sa hatinggabi! Kalmadong nagtapos ang araw na may {amount} na sobra."
       ],
       "caution": [
-        "Still up? {amount} left today. Late-night shopping can wait.",
-        "Night owl check: {amount} remains. Let’s sleep on any purchase."
+        "Gising ka pa? {amount} pa ngayon. Makakapaghintay ang late-night shopping.",
+        "Check ng puyat: {amount} pa. Tulugan muna natin ang anumang bibilhin."
       ],
       "alert": [
-        "Still up? Only {amount} left. Please leave the cart for tomorrow.",
-        "Late night: money’s tight, {amount} left. Let’s rest the wallet."
+        "Gising ka pa? {amount} na lang. Iwan muna ang cart hanggang bukas, please.",
+        "Hatinggabi: masikip ang pera, {amount} pa. Pagpahingahin natin ang wallet."
       ]
     },
     "greeting.return": {
       "calm": [
-        "Welcome back! It’s been {days, plural, one {# day} other {# days}}. Want to catch up on spending?",
-        "Hey, you’re back! {days, plural, one {# day} other {# days}} away. Let’s log what happened."
+        "Welcome back! {days, plural, one {# araw} other {# araw}} ka nawala. Gusto mo bang humabol sa gastos?",
+        "Uy, bumalik ka! {days, plural, one {# araw} other {# araw}} kang wala. Itala natin ang nangyari."
       ],
       "caution": [
-        "Welcome back! After {days, plural, one {# day} other {# days}}, let’s log spending so warnings stay honest.",
-        "Hi again. {days, plural, one {# day} other {# days}} away means guesses. A quick update helps a lot."
+        "Welcome back! Pagkatapos ng {days, plural, one {# araw} other {# araw}}, itala natin ang gastos para tapat ang mga babala.",
+        "Hi ulit. {days, plural, one {# araw} other {# araw}} na wala ay puro hula. Malaking tulong ang mabilis na update."
       ],
       "alert": [
-        "Welcome back. It’s been {days, plural, one {# day} other {# days}} and money was tight. Let’s update now.",
-        "Hi. {days, plural, one {# day} other {# days}} away. Please log what you spent so I can warn you in time."
+        "Welcome back. {days, plural, one {# araw} other {# araw}} na ang lumipas at masikip ang pera. Mag-update na tayo.",
+        "Hi. {days, plural, one {# araw} other {# araw}} kang wala. Pakitala ang nagastos para mababalaan kita sa oras."
       ]
     },
     "checkin.daily": {
       "calm": [
-        "Quick check-in: anything spent today? Logging takes ten seconds.",
-        "How did today go? Add any spends and I’ll update your forecast."
+        "Mabilis na check-in: may nagastos ka ba ngayon? Sampung segundo lang ang pagtatala.",
+        "Kumusta ang araw mo? Idagdag ang mga gastos at ia-update ko ang forecast mo."
       ],
       "caution": [
-        "Quick check-in: log today’s spends so warnings stay early.",
-        "How did today go? A fresh log helps me spot trouble in time."
+        "Mabilis na check-in: itala ang gastos ngayon para maaga ang mga babala.",
+        "Kumusta ang araw mo? Ang bagong tala ay tumutulong sa akin na makita ang problema sa oras."
       ],
       "alert": [
-        "Check-in time. Please log today’s spends. Every number counts now.",
-        "How did today go? With money tight, I need today’s spends to guide you."
+        "Oras na ng check-in. Pakitala ang gastos ngayon. Mahalaga ang bawat numero ngayon.",
+        "Kumusta ang araw mo? Dahil masikip ang pera, kailangan ko ang gastos ngayon para gabayan ka."
       ]
     },
     "checkin.nothingLogged": {
       "calm": [
-        "Nothing logged today. A no-spend day? That’s a win!",
-        "No spends today yet. If you bought something, tap + to add it."
+        "Walang naitala ngayon. Walang gastos na araw? Panalo yan!",
+        "Wala pang gastos ngayon. Kung may binili ka, i-tap ang + para idagdag."
       ],
       "caution": [
-        "Nothing logged today. Truly no spends, or should we add some?",
-        "No entries yet today. A quick log keeps the forecast honest."
+        "Walang naitala ngayon. Talagang walang gastos, o may idadagdag tayo?",
+        "Wala pang entry ngayon. Ang mabilis na tala ay nagpapanatiling tapat ng forecast."
       ],
       "alert": [
-        "Nothing logged today. If you spent, please add it. Accuracy matters now.",
-        "No entries today. With money tight, I need every spend."
+        "Walang naitala ngayon. Kung gumastos ka, pakidagdag. Mahalaga ang katumpakan ngayon.",
+        "Walang entry ngayon. Dahil masikip ang pera, kailangan ko ang bawat gastos."
       ]
     },
     "expense.logged": {
       "calm": [
-        "Got it: {amount} on {category}. You still have {left} for today.",
-        "Logged {amount} for {category}. {left} left today, all calm."
+        "Sige: {amount} sa {category}. May {left} ka pa para ngayon.",
+        "Naitala ang {amount} para sa {category}. {left} pa ngayon, kalmado lahat."
       ],
       "caution": [
-        "Logged {amount} on {category}. {left} left today, so let’s go easy.",
-        "Got it, {amount} for {category}. {left} remains for today."
+        "Naitala ang {amount} sa {category}. {left} pa ngayon, kaya dahan-dahan tayo.",
+        "Sige, {amount} para sa {category}. {left} pa para ngayon."
       ],
       "alert": [
-        "Logged {amount} on {category}. Just {left} left today. Let’s pause here.",
-        "{amount} for {category} added. {left} is all that’s left today."
+        "Naitala ang {amount} sa {category}. {left} na lang ngayon. Tigil muna tayo rito.",
+        "Naidagdag ang {amount} para sa {category}. {left} na lang ang natitira ngayon."
       ]
     },
     "expense.loggedLarge": {
       "calm": [
-        "Big one: {amount} on {category}. Still fine, with {left} left today.",
-        "Logged {amount} for {category}. That’s a bigger ripple, but you’re on course."
+        "Malaki: {amount} sa {category}. Ayos pa rin, may {left} pa ngayon.",
+        "Naitala ang {amount} para sa {category}. Mas malaking alon, pero nasa tamang landas ka."
       ],
       "caution": [
-        "That’s a big one: {amount} on {category}. Let’s go light for a few days.",
-        "Logged {amount} for {category}. Bigger ripple, so {left} left today."
+        "Malaki yan: {amount} sa {category}. Magaan muna tayo sa susunod na ilang araw.",
+        "Naitala ang {amount} para sa {category}. Mas malaking alon, kaya {left} pa ngayon."
       ],
       "alert": [
-        "Big spend: {amount} on {category}. This makes the month tight. {left} left today.",
-        "Logged {amount} for {category}. Let’s plan a few no-spend days right away."
+        "Malaking gastos: {amount} sa {category}. Masikip na ang buwan dahil dito. {left} pa ngayon.",
+        "Naitala ang {amount} para sa {category}. Magplano tayo ng ilang walang-gastos na araw agad."
       ]
     },
     "expense.loggedOneTime": {
       "calm": [
-        "Logged {amount} on {category} as one-time. It won’t skew your daily rate.",
-        "One-off noted: {amount} for {category}. Your usual pace stays the same."
+        "Naitala ang {amount} sa {category} bilang isang beses. Hindi nito guguluhin ang daily rate mo.",
+        "Isang beses na naitala: {amount} para sa {category}. Pareho pa rin ang karaniwang takbo mo."
       ],
       "caution": [
-        "One-time {amount} on {category} logged. It still comes out of your balance.",
-        "Noted as one-off: {amount}. Your rate is fine, but the balance feels it."
+        "Naitala ang isang beses na {amount} sa {category}. Bawas pa rin ito sa balanse mo.",
+        "Naitala bilang isang beses: {amount}. Ayos ang rate mo, pero ramdam ito ng balanse."
       ],
       "alert": [
-        "One-time {amount} on {category} logged. It still hits a tight balance.",
-        "Noted: {amount}, one-off. Money is tight now, so let’s keep the rest small."
+        "Naitala ang isang beses na {amount} sa {category}. Tinatamaan pa rin nito ang masikip na balanse.",
+        "Naitala: {amount}, isang beses. Masikip ang pera ngayon, kaya maliit lang ang iba."
       ]
     },
     "expense.firstEver": {
       "calm": [
-        "Your first ripple: {amount}! Logging is how the magic starts.",
-        "First spend logged: {amount}. Three days of logs and I can predict your month."
+        "Ang unang alon mo: {amount}! Sa pagtatala nagsisimula ang mahika.",
+        "Naitala ang unang gastos: {amount}. Tatlong araw ng tala at mahuhulaan ko ang buwan mo."
       ],
       "caution": [
-        "First spend logged: {amount}. Keep logging so I can warn you early.",
-        "Your first entry: {amount}. A few more days and forecasts kick in."
+        "Naitala ang unang gastos: {amount}. Ituloy ang pagtatala para mababalaan kita nang maaga.",
+        "Ang unang entry mo: {amount}. Ilang araw pa at gagana na ang forecast."
       ],
       "alert": [
-        "First spend logged: {amount}. Let’s log everything so I can help fast.",
-        "Your first entry: {amount}. Money looks tight, so daily logs matter."
+        "Naitala ang unang gastos: {amount}. Itala natin lahat para mabilis akong makatulong.",
+        "Ang unang entry mo: {amount}. Mukhang masikip ang pera, kaya mahalaga ang araw-araw na tala."
       ]
     },
     "income.logged": {
       "calm": [
-        "Yay, {amount} came in! I’ve added it to this cycle.",
-        "Income logged: {amount}. Your forecast just got happier."
+        "Yay, pumasok ang {amount}! Naidagdag ko na sa cycle na ito.",
+        "Naitala ang kita: {amount}. Mas masaya na ang forecast mo."
       ],
       "caution": [
-        "{amount} in! That eases things. Maybe keep some as a buffer?",
-        "Income logged: {amount}. Good timing, this helps the tight spot."
+        "Pumasok ang {amount}! Gumaan ang lahat. Itabi kaya ang ilan bilang buffer?",
+        "Naitala ang kita: {amount}. Tamang tiyempo, nakakatulong ito sa masikip na sitwasyon."
       ],
       "alert": [
-        "{amount} came in. Let’s use it to cover essentials until pay day.",
-        "Income logged: {amount}. This really helps right now."
+        "Pumasok ang {amount}. Gamitin natin ito sa mga kailangan hanggang sahod.",
+        "Naitala ang kita: {amount}. Malaking tulong ito ngayon."
       ]
     },
     "safe.plenty": {
       "calm": [
-        "You can spend {amount} today and still last the {days, plural, one {# day} other {# days}} to pay day.",
-        "Safe to spend today: {amount}. Pay day is {days, plural, one {# day} other {# days}} away."
+        "Puwede kang gumastos ng {amount} ngayon at aabot ka pa rin sa {days, plural, one {# araw} other {# araw}} bago ang sahod.",
+        "Ligtas gastusin ngayon: {amount}. {days, plural, one {# araw} other {# araw}} pa bago ang sahod."
       ],
       "caution": [
-        "Today’s safe amount is {amount}, with {days, plural, one {# day} other {# days}} to pay day.",
-        "{amount} is fine today. Stick to it and you’ll make pay day."
+        "Ang ligtas na halaga ngayon ay {amount}, {days, plural, one {# araw} other {# araw}} bago ang sahod.",
+        "Ayos ang {amount} ngayon. Sundin ito at aabot ka sa sahod."
       ],
       "alert": [
-        "Today you can spend {amount}. It has to stretch {days, plural, one {# day} other {# days}}.",
-        "{amount} is today’s cap. Pay day is {days, plural, one {# day} other {# days}} away."
+        "Puwede kang gumastos ng {amount} ngayon. Kailangan itong umabot ng {days, plural, one {# araw} other {# araw}}.",
+        "{amount} ang limit ngayon. {days, plural, one {# araw} other {# araw}} pa bago ang sahod."
       ]
     },
     "safe.low": {
       "calm": [
-        "Today’s safe amount is a bit low: {amount}. Still fine with care.",
-        "{amount} today. Not much, but you’re okay for {days, plural, one {# day} other {# days}}."
+        "Medyo mababa ang ligtas na halaga ngayon: {amount}. Ayos pa rin basta maingat.",
+        "{amount} ngayon. Hindi kalakihan, pero ayos ka sa {days, plural, one {# araw} other {# araw}}."
       ],
       "caution": [
-        "Only {amount} is safe today, with {days, plural, one {# day} other {# days}} to pay day.",
-        "{amount} today. Let’s keep it simple: essentials first."
+        "{amount} lang ang ligtas ngayon, {days, plural, one {# araw} other {# araw}} bago ang sahod.",
+        "{amount} ngayon. Simplehan natin: kailangan muna."
       ],
       "alert": [
-        "Only {amount} today, and {days, plural, one {# day} other {# days}} left. Essentials only.",
-        "{amount} is all today can take. Let’s skip anything optional."
+        "{amount} lang ngayon, at {days, plural, one {# araw} other {# araw}} pa. Mga kailangan lang.",
+        "{amount} lang ang kaya ngayon. Laktawan natin ang hindi kailangan."
       ]
     },
     "safe.zero": {
       "calm": [
-        "Today’s spending room is used up. Tomorrow refills it.",
-        "Nothing left for today, and that’s okay. Let’s rest until tomorrow."
+        "Ubos na ang puwang sa gastos ngayon. Mapupuno ulit bukas.",
+        "Wala nang natira ngayon, at ayos lang yun. Pahinga muna hanggang bukas."
       ],
       "caution": [
-        "No safe spending left today. Let’s pause until tomorrow.",
-        "Today’s room is used up, with {days, plural, one {# day} other {# days}} to pay day."
+        "Wala nang ligtas na gastusin ngayon. Tigil muna hanggang bukas.",
+        "Ubos na ang puwang ngayon, {days, plural, one {# araw} other {# araw}} pa bago ang sahod."
       ],
       "alert": [
-        "No safe spending left, and {days, plural, one {# day} other {# days}} to go. Essentials only.",
-        "Today’s room is gone. Please hold all extras until pay day."
+        "Wala nang ligtas na gastusin, at {days, plural, one {# araw} other {# araw}} pa. Mga kailangan lang.",
+        "Ubos na ang puwang ngayon. Pakihinto muna ang lahat ng extra hanggang sahod."
       ]
     },
     "runout.lasts": {
       "calm": [
-        "You’re on track until pay day 🎉 ({date}).",
-        "Good news: your money lasts until pay day on {date}."
+        "Nasa tamang landas ka hanggang sahod 🎉 ({date}).",
+        "Magandang balita: aabot ang pera mo hanggang sahod sa {date}."
       ],
       "caution": [
-        "You’ll reach pay day on {date}, but just barely. Let’s keep it steady.",
-        "Forecast says you make it to {date}. Small slips could change that."
+        "Aabot ka sa sahod sa {date}, pero halos sakto lang. Panatilihin nating steady.",
+        "Sabi ng forecast, aabot ka sa {date}. Maaaring magbago ito sa maliliit na pagkakamali."
       ],
       "alert": [
-        "You can still reach {date}, but only if spending stays low.",
-        "Pay day {date} is within reach. Let’s not add any big spends."
+        "Kaya mo pang umabot sa {date}, basta mababa ang gastos.",
+        "Abot-kamay na ang sahod sa {date}. Huwag na tayong magdagdag ng malaking gastos."
       ]
     },
     "runout.runsOut": {
       "calm": [
-        "Heads-up: at this pace, money runs out on {date} (likely {range}).",
-        "Forecast: your money lasts until about {date} ({range}). Let’s nudge that later."
+        "Paalala: sa ganitong takbo, mauubos ang pera sa {date} (malamang {range}).",
+        "Forecast: aabot ang pera mo hanggang mga {date} ({range}). Iusog natin iyan."
       ],
       "caution": [
-        "Your money runs out on {date} (likely {range}), before pay day.",
-        "Forecast: run-out on {date}, {days, plural, one {# day} other {# days}} from now. Let’s slow down a little."
+        "Mauubos ang pera mo sa {date} (malamang {range}), bago ang sahod.",
+        "Forecast: mauubos sa {date}, {days, plural, one {# araw} other {# araw}} mula ngayon. Bagalan natin nang kaunti."
       ],
       "alert": [
-        "Money runs out on {date}, just {days, plural, one {# day} other {# days}} away. Let’s act now.",
-        "Run-out date: {date} (likely {range}). Essentials only from here."
+        "Mauubos ang pera sa {date}, {days, plural, one {# araw} other {# araw}} na lang. Kumilos na tayo.",
+        "Petsa ng pagkaubos: {date} (malamang {range}). Mga kailangan na lang mula rito."
       ]
     },
     "runout.insufficientData": {
       "calm": [
-        "I need a few more days of logs to predict your month. So far: {days, plural, one {# day} other {# days}}.",
-        "Not enough data yet. Keep logging and forecasts unlock soon."
+        "Kailangan ko ng ilang araw pa ng tala para mahulaan ang buwan mo. Sa ngayon: {days, plural, one {# araw} other {# araw}}.",
+        "Kulang pa ang data. Ituloy ang pagtatala at magbubukas ang forecast sa lalong madaling panahon."
       ],
       "caution": [
-        "Not enough data yet to forecast. Keep logging daily.",
-        "I can’t predict yet: {days, plural, one {# day} other {# days}} of data so far. Three unlock it."
+        "Kulang pa ang data para mag-forecast. Magtala araw-araw.",
+        "Hindi pa ako makahula: {days, plural, one {# araw} other {# araw}} pa lang ng data. Tatlo ang kailangan."
       ],
       "alert": [
-        "I can’t forecast yet, and things may be tight. Please log every spend.",
-        "Not enough data: {days, plural, one {# day} other {# days}} so far. Log daily so I can protect you."
+        "Hindi pa ako makapag-forecast, at baka masikip. Pakitala ang bawat gastos.",
+        "Kulang ang data: {days, plural, one {# araw} other {# araw}} pa lang. Magtala araw-araw para maprotektahan kita."
       ]
     },
     "category.50": {
       "calm": [
-        "Halfway through your {category} budget. {left} left for the cycle.",
-        "{category} is at 50%. Plenty left: {left}."
+        "Kalahati na ng budget sa {category}. {left} pa para sa cycle.",
+        "Nasa 50% na ang {category}. Marami pang natitira: {left}."
       ],
       "caution": [
-        "{category} is at 50% already. {left} left. Let’s pace it.",
-        "Half your {category} budget is gone. {left} left for the cycle."
+        "Nasa 50% na agad ang {category}. {left} pa. Dahan-dahan tayo.",
+        "Ubos na ang kalahati ng budget sa {category}. {left} pa para sa cycle."
       ],
       "alert": [
-        "{category} is at 50%, and money is tight overall. {left} left.",
-        "Half of {category} used. Let’s keep {left} for essentials."
+        "Nasa 50% ang {category}, at masikip ang pera sa kabuuan. {left} pa.",
+        "Kalahati ng {category} nagamit na. Itabi natin ang {left} para sa kailangan."
       ]
     },
     "category.80": {
       "calm": [
-        "{category} is at 80%. {left} left. Time to pace it.",
-        "Heads-up: 80% of {category} used. {left} remaining."
+        "Nasa 80% na ang {category}. {left} pa. Oras nang magdahan-dahan.",
+        "Paalala: 80% ng {category} nagamit na. {left} ang natitira."
       ],
       "caution": [
-        "{category} is at 80%. Only {left} left this cycle.",
-        "Careful: {category} hit 80%. {left} remains."
+        "Nasa 80% na ang {category}. {left} na lang sa cycle na ito.",
+        "Ingat: umabot na sa 80% ang {category}. {left} ang natitira."
       ],
       "alert": [
-        "{category} is at 80% with {left} left, and money is tight.",
-        "80% of {category} gone. Please hold back. {left} left."
+        "Nasa 80% ang {category} na may {left} pa, at masikip ang pera.",
+        "80% ng {category} ubos na. Pakipigil muna. {left} pa."
       ]
     },
     "category.100": {
       "calm": [
-        "{category} has reached its budget, over by {over}. Other areas can balance it.",
-        "Your {category} budget is used up (over by {over}). Let’s rest it for now."
+        "Naabot na ng {category} ang budget, lampas ng {over}. Puwedeng bumawi ang ibang bahagi.",
+        "Ubos na ang budget mo sa {category} (lampas ng {over}). Ipahinga muna natin ito."
       ],
       "caution": [
-        "{category} is over budget by {over}. Let’s pause spends there for a bit.",
-        "You’ve gone {over} over on {category}. Let’s balance it elsewhere."
+        "Lampas sa budget ang {category} ng {over}. Tigil muna tayo sa gastos doon.",
+        "Lumampas ka ng {over} sa {category}. Bumawi tayo sa iba."
       ],
       "alert": [
-        "{category} is {over} over budget, and money is tight. Let’s stop spending there.",
-        "Over budget: {category} by {over}. Please pause it until pay day."
+        "Lampas ng {over} sa budget ang {category}, at masikip ang pera. Itigil na natin ang gastos doon.",
+        "Lampas sa budget: {category} ng {over}. Pakitigil muna hanggang sahod."
       ]
     },
     "income.80": {
       "calm": [
-        "You’ve used 80% of this cycle’s income. {left} left for {days, plural, one {# day} other {# days}}.",
-        "80% of income spent, {left} remaining. Still okay with care."
+        "Nagamit mo na ang 80% ng kita sa cycle na ito. {left} pa para sa {days, plural, one {# araw} other {# araw}}.",
+        "80% ng kita nagastos, {left} ang natitira. Ayos pa basta maingat."
       ],
       "caution": [
-        "80% of your income is gone. {left} has to last {days, plural, one {# day} other {# days}}.",
-        "Careful: 80% spent. {left} left until pay day."
+        "Ubos na ang 80% ng kita mo. Kailangang umabot ang {left} ng {days, plural, one {# araw} other {# araw}}.",
+        "Ingat: 80% nagastos na. {left} pa hanggang sahod."
       ],
       "alert": [
-        "80% of income is spent, and {days, plural, one {# day} other {# days}} remain. {left} left.",
-        "Only {left} left for {days, plural, one {# day} other {# days}}. Essentials only."
+        "80% ng kita nagastos na, at {days, plural, one {# araw} other {# araw}} pa ang natitira. {left} pa.",
+        "{left} na lang para sa {days, plural, one {# araw} other {# araw}}. Mga kailangan lang."
       ]
     },
     "income.over": {
       "calm": [
-        "You’ve spent {over} more than this cycle’s income. Let’s get back on track.",
-        "Spending is {over} above income. A few quiet days will help."
+        "Gumastos ka ng {over} higit sa kita ngayong cycle. Bumalik tayo sa landas.",
+        "Ang gastos ay {over} higit sa kita. Makakatulong ang ilang tahimik na araw."
       ],
       "caution": [
-        "You’ve spent {over} more than you earned this cycle. Let’s pause extras.",
-        "Over income by {over}. Let’s cut back until pay day."
+        "Gumastos ka ng {over} higit sa kinita mo ngayong cycle. Itigil muna ang mga extra.",
+        "Lampas sa kita ng {over}. Magbawas tayo hanggang sahod."
       ],
       "alert": [
-        "Urgent: you’ve spent {over} more than your income. Let’s stop all extras now.",
-        "You’re {over} over income. Please pause non-essential spending."
+        "Agaran: gumastos ka ng {over} higit sa kita mo. Itigil na natin ang lahat ng extra.",
+        "Lampas ka sa kita ng {over}. Pakitigil ang hindi kailangang gastos."
       ]
     },
     "pace.warning": {
       "calm": [
-        "At this pace, money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day.",
-        "Your pace is a bit quick: money lasts until {date}."
+        "Sa ganitong takbo, mauubos ang pera sa {date}, {days, plural, one {# araw} other {# araw}} bago ang sahod.",
+        "Medyo mabilis ang takbo mo: aabot ang pera hanggang {date}."
       ],
       "caution": [
-        "Your money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day. Let’s slow down.",
-        "Pace check: you’re set to run out on {date}."
+        "Mauubos ang pera mo sa {date}, {days, plural, one {# araw} other {# araw}} bago ang sahod. Bagalan natin.",
+        "Check sa takbo: mukhang mauubos ka sa {date}."
       ],
       "alert": [
-        "Money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day. Let’s act now.",
-        "Fast pace alert: {date} is your run-out day."
+        "Mauubos ang pera sa {date}, {days, plural, one {# araw} other {# araw}} bago ang sahod. Kumilos na tayo.",
+        "Alerto sa bilis: {date} ang araw ng pagkaubos."
       ]
     },
     "pace.urgent": {
       "calm": [
-        "Money runs out in {days, plural, one {# day} other {# days}} ({date}). Let’s plan now.",
-        "Only {days, plural, one {# day} other {# days}} of money left. Let’s be gentle with spending."
+        "Mauubos ang pera sa loob ng {days, plural, one {# araw} other {# araw}} ({date}). Magplano na tayo.",
+        "{days, plural, one {# araw} other {# araw}} na lang ang pera. Maging maingat tayo sa gastos."
       ],
       "caution": [
-        "Only {days, plural, one {# day} other {# days}} until money runs out on {date}.",
-        "Money ends on {date}. Let’s pause anything optional."
+        "{days, plural, one {# araw} other {# araw}} na lang bago maubos ang pera sa {date}.",
+        "Matatapos ang pera sa {date}. Itigil muna ang hindi kailangan."
       ],
       "alert": [
-        "Urgent: money runs out in {days, plural, one {# day} other {# days}} ({date}).",
-        "Only {days, plural, one {# day} other {# days}} left. Please stop all extras now."
+        "Agaran: mauubos ang pera sa loob ng {days, plural, one {# araw} other {# araw}} ({date}).",
+        "{days, plural, one {# araw} other {# araw}} na lang. Pakitigil na ang lahat ng extra."
       ]
     },
     "goal.created": {
       "calm": [
-        "New goal: {goal} for {target}! Let’s make it happen.",
-        "{goal} is set: {target}. Every small saving is a ripple toward it."
+        "Bagong layunin: {goal} para sa {target}! Gawin natin ito.",
+        "Naka-set na ang {goal}: {target}. Bawat maliit na ipon ay alon patungo rito."
       ],
       "caution": [
-        "{goal} is set for {target}. Money’s a bit tight, so let’s start small.",
-        "New goal: {goal}. Saving {target} takes patience. I’ll help."
+        "Naka-set ang {goal} sa {target}. Medyo masikip ang pera, kaya magsimula tayo nang maliit.",
+        "Bagong layunin: {goal}. Kailangan ng pasensya para makaipon ng {target}. Tutulungan kita."
       ],
       "alert": [
-        "{goal} is set for {target}. Let’s get through this cycle first, then save.",
-        "Goal created: {goal} ({target}). Saving can start once things ease up."
+        "Naka-set ang {goal} sa {target}. Lampasan muna natin ang cycle na ito, saka mag-ipon.",
+        "Nagawa ang layunin: {goal} ({target}). Puwedeng magsimula ang pag-iipon kapag gumaan na."
       ]
     },
     "goal.onTrack": {
       "calm": [
-        "{goal} is on track! Save {perDay} a day to reach it by {date}.",
-        "Right on course: {perDay} a day gets {goal} done by {date}."
+        "Nasa tamang landas ang {goal}! Mag-ipon ng {perDay} kada araw para maabot ito sa {date}.",
+        "Sakto sa landas: {perDay} kada araw para matapos ang {goal} sa {date}."
       ],
       "caution": [
-        "{goal} is on track, but keep {perDay} a day going until {date}.",
-        "Still on course for {goal} by {date}: {perDay} daily."
+        "Nasa tamang landas ang {goal}, pero ituloy ang {perDay} kada araw hanggang {date}.",
+        "Nasa landas pa rin para sa {goal} sa {date}: {perDay} araw-araw."
       ],
       "alert": [
-        "{goal} is on track ({perDay} a day until {date}), but your budget is tight.",
-        "{perDay} a day keeps {goal} on track for {date}, if essentials are covered."
+        "Nasa tamang landas ang {goal} ({perDay} kada araw hanggang {date}), pero masikip ang budget mo.",
+        "{perDay} kada araw para manatili ang {goal} sa {date}, kung sakop na ang mga kailangan."
       ]
     },
     "goal.tight": {
       "calm": [
-        "{goal} is doable but tight: {perDay} a day until {date}.",
-        "To reach {goal} by {date}, save {perDay} daily. A stretch, but possible."
+        "Kaya ang {goal} pero masikip: {perDay} kada araw hanggang {date}.",
+        "Para maabot ang {goal} sa {date}, mag-ipon ng {perDay} araw-araw. Mahirap, pero kaya."
       ],
       "caution": [
-        "{goal} is tight: {perDay} a day until {date} eats into your daily room.",
-        "To hit {date}, {goal} needs {perDay} daily. Consider a later date?"
+        "Masikip ang {goal}: {perDay} kada araw hanggang {date} ay kumakain sa araw-araw mong puwang.",
+        "Para umabot sa {date}, kailangan ng {goal} ang {perDay} araw-araw. Iusog kaya ang petsa?"
       ],
       "alert": [
-        "{goal} needs {perDay} a day until {date}, which your budget can’t comfortably carry right now.",
-        "{perDay} daily for {goal} is too tight this cycle. Let’s move {date} later."
+        "Kailangan ng {goal} ang {perDay} kada araw hanggang {date}, na hindi kaya nang komportable ng budget mo ngayon.",
+        "Masyadong masikip ang {perDay} araw-araw para sa {goal} ngayong cycle. Iusog natin ang {date}."
       ]
     },
     "goal.notRealistic": {
       "calm": [
-        "{goal} isn’t realistic by the current deadline. How about {date}? That’s {perDay} a day.",
-        "Let’s adjust {goal}: {date} works with {perDay} daily."
+        "Hindi makatotohanan ang {goal} sa kasalukuyang deadline. Paano kung {date}? {perDay} kada araw yan.",
+        "Ayusin natin ang {goal}: kaya ang {date} sa {perDay} araw-araw."
       ],
       "caution": [
-        "{goal} won’t make its deadline. Moving to {date} means {perDay} a day.",
-        "The current plan for {goal} doesn’t fit. Try {date}: {perDay} daily."
+        "Hindi aabot ang {goal} sa deadline. Kung iuusog sa {date}, {perDay} kada araw.",
+        "Hindi bagay ang kasalukuyang plano para sa {goal}. Subukan ang {date}: {perDay} araw-araw."
       ],
       "alert": [
-        "{goal} isn’t possible by its deadline right now. Let’s move it to {date} ({perDay} a day).",
-        "Money is tight, so {goal} needs a later date: {date} ({perDay} a day)."
+        "Hindi posible ang {goal} sa deadline nito ngayon. Iusog natin sa {date} ({perDay} kada araw).",
+        "Masikip ang pera, kaya kailangan ng {goal} ng mas huling petsa: {date} ({perDay} kada araw)."
       ]
     },
     "goal.done": {
       "calm": [
-        "{goal} is complete! You did it! 🎉",
-        "Goal reached: {goal}! Every ripple paid off."
+        "Kumpleto na ang {goal}! Nagawa mo! 🎉",
+        "Naabot ang layunin: {goal}! Sulit ang bawat alon."
       ],
       "caution": [
-        "{goal} is complete! Nice work, even in a tight month.",
-        "You reached {goal}! Take a breath, you earned it."
+        "Kumpleto na ang {goal}! Galing, kahit masikip ang buwan.",
+        "Naabot mo ang {goal}! Huminga ka muna, deserve mo yan."
       ],
       "alert": [
-        "{goal} is complete! Even with money tight, you made it.",
-        "You finished {goal}! Let’s keep the rest safe for essentials."
+        "Kumpleto na ang {goal}! Kahit masikip ang pera, nagawa mo.",
+        "Natapos mo ang {goal}! Itabi natin ang natitira para sa mga kailangan."
       ]
     },
     "goal.noDeadline": {
       "calm": [
-        "No deadline for {goal}, but at this pace you’ll get there around {date}.",
-        "{goal} is open-ended. Current pace: done by {date}."
+        "Walang deadline ang {goal}, pero sa takbong ito aabot ka mga {date}.",
+        "Walang takdang petsa ang {goal}. Kasalukuyang takbo: tapos sa {date}."
       ],
       "caution": [
-        "{goal} has no deadline. At this pace: {date}. Want to set one?",
-        "Forecast for {goal}: {date}. A deadline could help you focus."
+        "Walang deadline ang {goal}. Sa takbong ito: {date}. Gusto mo bang mag-set?",
+        "Forecast para sa {goal}: {date}. Makakatulong ang deadline para mag-focus."
       ],
       "alert": [
-        "{goal} can rest for now. At this pace it reaches about {date}.",
-        "No deadline for {goal}, which is good while money is tight. Estimate: {date}."
+        "Puwedeng magpahinga muna ang {goal}. Sa takbong ito, aabot ito mga {date}.",
+        "Walang deadline ang {goal}, na mabuti habang masikip ang pera. Tantiya: {date}."
       ]
     },
     "goal.milestone25": {
       "calm": [
-        "25% of {goal} saved! {left} to go.",
-        "A quarter of the way to {goal}! Keep the ripples coming. {left} left."
+        "25% ng {goal} naipon na! {left} pa.",
+        "Isang-kapat na papunta sa {goal}! Tuloy ang mga alon. {left} pa."
       ],
       "caution": [
-        "25% of {goal} saved, even in a tight month. {left} to go.",
-        "A quarter of {goal} done! Keep it steady. {left} left."
+        "25% ng {goal} naipon, kahit masikip ang buwan. {left} pa.",
+        "Isang-kapat ng {goal} tapos na! Panatilihing steady. {left} pa."
       ],
       "alert": [
-        "25% of {goal} saved! Let’s protect essentials while we keep going. {left} left.",
-        "A quarter of {goal} done. Great, even now. {left} to go."
+        "25% ng {goal} naipon! Protektahan natin ang mga kailangan habang tuloy tayo. {left} pa.",
+        "Isang-kapat ng {goal} tapos na. Ang galing, kahit ngayon. {left} pa."
       ]
     },
     "goal.milestone50": {
       "calm": [
-        "Halfway to {goal}! {left} to go.",
-        "50% of {goal} saved. You’re on a roll! {left} left."
+        "Kalahati na papunta sa {goal}! {left} pa.",
+        "50% ng {goal} naipon. Tuloy-tuloy ka! {left} pa."
       ],
       "caution": [
-        "Halfway to {goal}, even with a tight budget! {left} to go.",
-        "50% of {goal}: {left} left. Steady pace."
+        "Kalahati na papunta sa {goal}, kahit masikip ang budget! {left} pa.",
+        "50% ng {goal}: {left} pa. Steady na takbo."
       ],
       "alert": [
-        "Halfway to {goal}! Let’s focus on essentials for now, though. {left} left.",
-        "50% of {goal} saved. Amazing in a tight month. {left} to go."
+        "Kalahati na papunta sa {goal}! Pero mga kailangan muna sa ngayon. {left} pa.",
+        "50% ng {goal} naipon. Kahanga-hanga sa masikip na buwan. {left} pa."
       ]
     },
     "goal.milestone75": {
       "calm": [
-        "75% of {goal}! Only {left} left.",
-        "Three quarters to {goal}. The finish line is close! {left} to go."
+        "75% ng {goal}! {left} na lang.",
+        "Tatlong-kapat na papunta sa {goal}. Malapit na ang finish line! {left} pa."
       ],
       "caution": [
-        "75% of {goal}! {left} left, steady does it.",
-        "Three quarters of {goal} saved. Great focus. {left} to go."
+        "75% ng {goal}! {left} pa, steady lang.",
+        "Tatlong-kapat ng {goal} naipon. Magaling na focus. {left} pa."
       ],
       "alert": [
-        "75% of {goal} saved! Let’s finish the last {left} once money eases.",
-        "Three quarters of {goal}. Essentials first, then the final {left}."
+        "75% ng {goal} naipon! Tapusin natin ang huling {left} kapag gumaan ang pera.",
+        "Tatlong-kapat ng {goal}. Kailangan muna, saka ang huling {left}."
       ]
     },
     "goal.milestone100": {
       "calm": [
-        "100%! {goal} is fully saved! 🎉",
-        "Milestone unlocked: {goal} complete!"
+        "100%! Buo nang naipon ang {goal}! 🎉",
+        "Na-unlock ang milestone: kumpleto ang {goal}!"
       ],
       "caution": [
-        "{goal} reached 100%! Enjoy it wisely.",
-        "Finished: {goal}! Great job staying steady."
+        "Umabot sa 100% ang {goal}! Gamitin nang matalino.",
+        "Tapos na: {goal}! Ang galing ng pagiging steady mo."
       ],
       "alert": [
-        "{goal} is 100% saved! Let’s keep the rest for essentials.",
-        "You finished {goal}! Amazing, even this month."
+        "100% naipon ang {goal}! Itabi natin ang natitira para sa mga kailangan.",
+        "Natapos mo ang {goal}! Kahanga-hanga, kahit ngayong buwan."
       ]
     },
     "goal.atRisk": {
       "calm": [
-        "{goal} is slipping: at this pace it lands on {date}. {perDay} a day fixes it.",
-        "Heads-up: {goal} may miss its deadline ({date} at this pace). Try {perDay} a day."
+        "Dumudulas ang {goal}: sa takbong ito, sa {date} ito aabot. {perDay} kada araw ang aayos nito.",
+        "Paalala: baka hindi umabot ang {goal} sa deadline ({date} sa takbong ito). Subukan ang {perDay} kada araw."
       ],
       "caution": [
-        "{goal} is at risk: current pace finishes on {date}. {perDay} a day fixes it.",
-        "To save {goal} on time, aim for {perDay} a day. Right now it lands on {date}."
+        "Nanganganib ang {goal}: matatapos sa {date} sa kasalukuyang takbo. {perDay} kada araw ang aayos nito.",
+        "Para maipon ang {goal} sa oras, targetin ang {perDay} kada araw. Sa ngayon, sa {date} ito aabot."
       ],
       "alert": [
-        "{goal} is at risk ({date} at this pace), and money is tight. Let’s move the deadline.",
-        "{goal} would finish on {date}. Let’s protect essentials and adjust the plan."
+        "Nanganganib ang {goal} ({date} sa takbong ito), at masikip ang pera. Iusog natin ang deadline.",
+        "Matatapos ang {goal} sa {date}. Protektahan natin ang mga kailangan at ayusin ang plano."
       ]
     },
     "goal.contribution": {
       "calm": [
-        "+{amount} to {goal}! Now at {percent}%.",
-        "Saved {amount} for {goal}. {percent}% done!"
+        "+{amount} sa {goal}! Nasa {percent}% na.",
+        "Naipon ang {amount} para sa {goal}. {percent}% na!"
       ],
       "caution": [
-        "+{amount} to {goal} ({percent}%). Mind your daily room too.",
-        "Saved {amount} for {goal}. {percent}% done. Great discipline."
+        "+{amount} sa {goal} ({percent}%). Bantayan din ang araw-araw mong puwang.",
+        "Naipon ang {amount} para sa {goal}. {percent}% na. Ang galing ng disiplina."
       ],
       "alert": [
-        "+{amount} to {goal} ({percent}%). Make sure essentials are covered.",
-        "Saved {amount} for {goal}, {percent}% done. Pause if pay day gets tight."
+        "+{amount} sa {goal} ({percent}%). Siguraduhing sakop ang mga kailangan.",
+        "Naipon ang {amount} para sa {goal}, {percent}% na. Tumigil muna kung sumikip bago ang sahod."
       ]
     },
     "recurring.dueTomorrow": {
       "calm": [
-        "Reminder: {name} ({amount}) is due tomorrow.",
-        "Heads-up: {name} for {amount} comes out tomorrow."
+        "Paalala: bukas ang due ng {name} ({amount}).",
+        "Heads-up: lalabas bukas ang {name} na {amount}."
       ],
       "caution": [
-        "{name} ({amount}) is due tomorrow. Keep that money aside.",
-        "Tomorrow: {name} for {amount}. Let’s keep today light."
+        "Bukas ang due ng {name} ({amount}). Itabi ang perang iyon.",
+        "Bukas: {name} na {amount}. Magaan muna tayo ngayon."
       ],
       "alert": [
-        "{name} ({amount}) is due tomorrow, and money is tight. Protect it today.",
-        "Tomorrow: {amount} for {name}. Please don’t spend it today."
+        "Bukas ang due ng {name} ({amount}), at masikip ang pera. Protektahan ito ngayon.",
+        "Bukas: {amount} para sa {name}. Huwag mo sanang gastusin ngayon."
       ]
     },
     "recurring.autoLogged": {
       "calm": [
-        "Logged {name} ({amount}) automatically.",
-        "{name}, {amount}: auto-logged. One less thing to do."
+        "Awtomatikong naitala ang {name} ({amount}).",
+        "{name}, {amount}: auto-logged. Isang gawain na lang ang nabawas."
       ],
       "caution": [
-        "{name} ({amount}) auto-logged. Today’s room adjusted.",
-        "{amount} for {name} logged. Let’s keep today light."
+        "Auto-logged ang {name} ({amount}). Inayos na ang puwang ngayon.",
+        "Naitala ang {amount} para sa {name}. Magaan muna tayo ngayon."
       ],
       "alert": [
-        "{name} ({amount}) auto-logged. Money is tight now. Essentials only.",
-        "Logged {name}: {amount}. Let’s protect what’s left."
+        "Auto-logged ang {name} ({amount}). Masikip ang pera ngayon. Mga kailangan lang.",
+        "Naitala ang {name}: {amount}. Protektahan natin ang natitira."
       ]
     },
     "afford.yes": {
       "calm": [
-        "Yes! You can afford {amount}. You’ll still have {left} for today.",
-        "Go for it: {amount} fits. {left} left after."
+        "Oo! Kaya mo ang {amount}. May {left} ka pa rin para ngayon.",
+        "Go: pasok ang {amount}. {left} pa pagkatapos."
       ],
       "caution": [
-        "Yes, {amount} fits, leaving {left} today. Maybe skip extras after.",
-        "You can afford {amount}. {left} left. Keep the rest of today light."
+        "Oo, pasok ang {amount}, may {left} pa ngayon. Laktawan na kaya ang extra pagkatapos.",
+        "Kaya mo ang {amount}. {left} pa. Magaan na lang sa natitirang araw."
       ],
       "alert": [
-        "Technically yes: {amount} leaves {left} today. But money is tight overall.",
-        "{amount} fits today, but leaves only {left}. Is it essential?"
+        "Teknikal na oo: {amount} ay mag-iiwan ng {left} ngayon. Pero masikip ang pera sa kabuuan.",
+        "Pasok ang {amount} ngayon, pero {left} na lang ang matitira. Kailangan ba talaga?"
       ]
     },
     "afford.tight": {
       "calm": [
-        "{amount} fits, but leaves just {left} today. Your call!",
-        "Possible: {amount}, then {left} left. A bit tight."
+        "Pasok ang {amount}, pero {left} na lang ang matitira ngayon. Ikaw ang bahala!",
+        "Puwede: {amount}, tapos {left} pa. Medyo masikip."
       ],
       "caution": [
-        "{amount} would leave only {left} today. Could it wait?",
-        "Tight: {amount} uses nearly all of today. {left} left."
+        "Mag-iiwan ang {amount} ng {left} na lang ngayon. Puwede bang maghintay?",
+        "Masikip: halos ubos ng {amount} ang ngayon. {left} pa."
       ],
       "alert": [
-        "{amount} would leave {left}, and money is tight. I’d wait.",
-        "Very tight: {left} left after {amount}. Can it wait until pay day?"
+        "Mag-iiwan ang {amount} ng {left}, at masikip ang pera. Maghihintay ako kung ako sa iyo.",
+        "Sobrang sikip: {left} na lang pagkatapos ng {amount}. Puwede bang maghintay hanggang sahod?"
       ]
     },
     "afford.no": {
       "calm": [
-        "Not today: {amount} is {short} more than your safe amount. Tomorrow maybe?",
-        "Hmm, {amount} goes {short} over today’s room. Want to wait a day?"
+        "Hindi ngayon: ang {amount} ay {short} higit sa ligtas na halaga. Bukas kaya?",
+        "Hmm, lumalampas ang {amount} ng {short} sa puwang ngayon. Maghintay ng isang araw?"
       ],
       "caution": [
-        "{amount} is {short} over today’s safe amount. Let’s wait.",
-        "Not today: {amount} is {short} too much. Could it wait until pay day?"
+        "Ang {amount} ay {short} lampas sa ligtas na halaga ngayon. Maghintay muna tayo.",
+        "Hindi ngayon: sobra ang {amount} ng {short}. Puwede bang maghintay hanggang sahod?"
       ],
       "alert": [
-        "No, {amount} is {short} over what’s safe, and money is tight.",
-        "Please skip it: {amount} goes {short} over."
+        "Hindi, ang {amount} ay {short} lampas sa ligtas, at masikip ang pera.",
+        "Laktawan muna: lampas ang {amount} ng {short}."
       ]
     },
     "split.result": {
       "calm": [
-        "{total} split {people, plural, one {# way} other {# ways}}: {each} each.",
-        "Each person pays {each}. Total {total}, {people, plural, one {# person} other {# people}}."
+        "{total} hati sa {people, plural, one {# tao} other {# tao}}: {each} bawat isa.",
+        "Bawat tao ay magbabayad ng {each}. Kabuuan {total}, {people, plural, one {# tao} other {# tao}}."
       ],
       "caution": [
-        "{total} split {people, plural, one {# way} other {# ways}}: {each} each. Log only your share!",
-        "Your share: {each} of {total}."
+        "{total} hati sa {people, plural, one {# tao} other {# tao}}: {each} bawat isa. Ang bahagi mo lang ang itala!",
+        "Bahagi mo: {each} mula sa {total}."
       ],
       "alert": [
-        "Your share is {each} of {total}. Make sure it fits today.",
-        "{each} each for {people, plural, one {# person} other {# people}}. Money’s tight, so let’s log just your part."
+        "Ang bahagi mo ay {each} mula sa {total}. Siguraduhing pasok ito ngayon.",
+        "{each} bawat isa para sa {people, plural, one {# tao} other {# tao}}. Masikip ang pera, kaya bahagi mo lang ang itala."
       ]
     },
     "summary.weekly": {
       "calm": [
-        "This week: {spent} spent. Top category: {category} ({amount}).",
-        "Weekly ripple: {spent} total, mostly {category} ({amount})."
+        "Ngayong linggo: {spent} nagastos. Nangungunang kategorya: {category} ({amount}).",
+        "Lingguhang alon: {spent} kabuuan, karamihan sa {category} ({amount})."
       ],
       "caution": [
-        "This week: {spent}. {category} took {amount}. Let’s watch it.",
-        "Weekly recap: {spent} spent, {amount} on {category}. A little high."
+        "Ngayong linggo: {spent}. Kumuha ang {category} ng {amount}. Bantayan natin.",
+        "Lingguhang recap: {spent} nagastos, {amount} sa {category}. Medyo mataas."
       ],
       "alert": [
-        "This week: {spent}, too high for your budget. {category} was {amount}.",
-        "Weekly recap: {spent}. Let’s cut {category} ({amount}) next week."
+        "Ngayong linggo: {spent}, masyadong mataas para sa budget mo. {amount} ang {category}.",
+        "Lingguhang recap: {spent}. Bawasan natin ang {category} ({amount}) sa susunod na linggo."
       ]
     },
     "summary.weeklyBetter": {
       "calm": [
-        "{spent} this week, {percent}% less than last week. Lovely!",
-        "You spent {percent}% less than last week ({spent}). Calm waters!"
+        "{spent} ngayong linggo, {percent}% mas mababa kaysa noong nakaraang linggo. Ang ganda!",
+        "Gumastos ka ng {percent}% mas mababa kaysa noong nakaraang linggo ({spent}). Kalmadong tubig!"
       ],
       "caution": [
-        "{percent}% less than last week ({spent}). Good direction!",
-        "Down {percent}%: {spent}. Keep it up."
+        "{percent}% mas mababa kaysa noong nakaraang linggo ({spent}). Magandang direksyon!",
+        "Bumaba ng {percent}%: {spent}. Ituloy mo."
       ],
       "alert": [
-        "{percent}% less than last week. That really helps right now.",
-        "Down {percent}%: {spent}. Keep going, we need it."
+        "{percent}% mas mababa kaysa noong nakaraang linggo. Malaking tulong ito ngayon.",
+        "Bumaba ng {percent}%: {spent}. Tuloy lang, kailangan natin ito."
       ]
     },
     "summary.weeklyWorse": {
       "calm": [
-        "{spent} this week, {percent}% more than last week. No worries, let’s balance.",
-        "Up {percent}% from last week ({spent}). A lighter week ahead?"
+        "{spent} ngayong linggo, {percent}% mas mataas kaysa noong nakaraang linggo. Walang problema, bumawi tayo.",
+        "Tumaas ng {percent}% mula noong nakaraang linggo ({spent}). Mas magaan na linggo sa susunod?"
       ],
       "caution": [
-        "{percent}% more than last week: {spent}. Let’s slow down.",
-        "Up {percent}% ({spent}). Let’s trim a little next week."
+        "{percent}% mas mataas kaysa noong nakaraang linggo: {spent}. Bagalan natin.",
+        "Tumaas ng {percent}% ({spent}). Magbawas tayo nang kaunti sa susunod na linggo."
       ],
       "alert": [
-        "{percent}% more than last week, and money is tight. Let’s cut back.",
-        "Up {percent}%: {spent}. Next week needs to be lighter."
+        "{percent}% mas mataas kaysa noong nakaraang linggo, at masikip ang pera. Magbawas tayo.",
+        "Tumaas ng {percent}%: {spent}. Kailangang mas magaan ang susunod na linggo."
       ]
     },
     "summary.monthly": {
       "calm": [
-        "This cycle: {spent} spent, {saved} saved. Top category: {category}.",
-        "Monthly recap: {spent} out, {saved} into goals. {category} led."
+        "Ngayong cycle: {spent} nagastos, {saved} naipon. Nangungunang kategorya: {category}.",
+        "Buwanang recap: {spent} ang lumabas, {saved} sa mga layunin. Nanguna ang {category}."
       ],
       "caution": [
-        "This cycle: {spent} spent, {saved} saved. {category} was heavy.",
-        "Monthly recap: {spent}, {saved} saved. Let’s plan {category} better next cycle."
+        "Ngayong cycle: {spent} nagastos, {saved} naipon. Mabigat ang {category}.",
+        "Buwanang recap: {spent}, {saved} naipon. Planuhin natin nang mas maayos ang {category} sa susunod na cycle."
       ],
       "alert": [
-        "This cycle: {spent} spent, {saved} saved. Let’s plan a calmer next cycle, starting with {category}.",
-        "Tough month: {spent}, {saved} saved. {category} needs a lower budget."
+        "Ngayong cycle: {spent} nagastos, {saved} naipon. Magplano tayo ng mas kalmadong susunod na cycle, simula sa {category}.",
+        "Mahirap na buwan: {spent}, {saved} naipon. Kailangan ng {category} ng mas mababang budget."
       ]
     },
     "tip.general": {
       "calm": [
-        "Tip: log spends right away. Ten seconds now, a clear picture later.",
-        "Tip: a 24-hour pause before buying extras saves surprisingly much."
+        "Tip: itala agad ang gastos. Sampung segundo ngayon, malinaw na larawan mamaya.",
+        "Tip: ang 24 oras na paghinto bago bumili ng extra ay nakakatipid nang malaki."
       ],
       "caution": [
-        "Tip: pick one category to trim this week.",
-        "Tip: plan meals for three days. It cuts food costs fast."
+        "Tip: pumili ng isang kategoryang babawasan ngayong linggo.",
+        "Tip: magplano ng pagkain para sa tatlong araw. Mabilis nitong napapababa ang gastos sa pagkain."
       ],
       "alert": [
-        "Tip: list your essentials until pay day. Everything else can wait.",
-        "Tip: try a no-spend day tomorrow. It buys real breathing room."
+        "Tip: ilista ang mga kailangan hanggang sahod. Makakapaghintay ang iba.",
+        "Tip: subukan ang walang-gastos na araw bukas. Totoong ginhawa ang hatid nito."
       ]
     },
     "tip.food": {
       "calm": [
-        "Food tip: brewing coffee at home a few days a week adds up nicely.",
-        "Food tip: batch-cook once, eat well three times."
+        "Tip sa pagkain: ang pagtimpla ng kape sa bahay ilang araw sa isang linggo ay malaking tipid.",
+        "Tip sa pagkain: magluto nang marami minsan, kumain nang maayos nang tatlong beses."
       ],
       "caution": [
-        "Food tip: delivery fees add up. Try picking up instead.",
-        "Food tip: set a weekly food amount and check it midweek."
+        "Tip sa pagkain: nagdadagdag ang delivery fee. Subukang i-pick up na lang.",
+        "Tip sa pagkain: mag-set ng lingguhang halaga para sa pagkain at i-check ito sa kalagitnaan ng linggo."
       ],
       "alert": [
-        "Food tip: plan meals from your pantry until pay day.",
-        "Food tip: skip delivery entirely this week."
+        "Tip sa pagkain: magplano ng pagkain mula sa nasa kusina hanggang sahod.",
+        "Tip sa pagkain: walang delivery buong linggong ito."
       ]
     },
     "tip.transport": {
       "calm": [
-        "Transport tip: short trips on foot are free and good for you.",
-        "Transport tip: combine errands into one trip."
+        "Tip sa transportasyon: libre at mabuti sa iyo ang paglalakad sa maiikling biyahe.",
+        "Tip sa transportasyon: pagsamahin ang mga lakad sa isang biyahe."
       ],
       "caution": [
-        "Transport tip: try public transport for one commute this week.",
-        "Transport tip: plan routes to avoid surge pricing."
+        "Tip sa transportasyon: subukan ang pampublikong sasakyan para sa isang biyahe ngayong linggo.",
+        "Tip sa transportasyon: planuhin ang ruta para iwas surge pricing."
       ],
       "alert": [
-        "Transport tip: essential trips only until pay day.",
-        "Transport tip: public transport or walking this week."
+        "Tip sa transportasyon: mga kailangang biyahe lang hanggang sahod.",
+        "Tip sa transportasyon: pampublikong sasakyan o paglalakad ngayong linggo."
       ]
     },
     "tip.subscriptions": {
       "calm": [
-        "Subscription tip: review them once a month and cancel what you don’t use.",
-        "Subscription tip: share family plans with friends or family."
+        "Tip sa subscription: suriin ang mga ito buwan-buwan at i-cancel ang hindi mo ginagamit.",
+        "Tip sa subscription: ibahagi ang family plan sa kaibigan o pamilya."
       ],
       "caution": [
-        "Subscription tip: pause one service this month.",
-        "Subscription tip: look for subscriptions you forgot about."
+        "Tip sa subscription: i-pause ang isang serbisyo ngayong buwan.",
+        "Tip sa subscription: hanapin ang mga subscription na nakalimutan mo."
       ],
       "alert": [
-        "Subscription tip: pause every non-essential subscription until pay day.",
-        "Subscription tip: cancel anything you haven’t used this month."
+        "Tip sa subscription: i-pause ang lahat ng hindi kailangang subscription hanggang sahod.",
+        "Tip sa subscription: i-cancel ang anumang hindi mo nagamit ngayong buwan."
       ]
     },
     "tip.impulse": {
       "calm": [
-        "Impulse tip: put it in the cart, wait 24 hours, then decide.",
-        "Impulse tip: ask how many hours of work this purchase costs."
+        "Tip sa impulse: ilagay sa cart, maghintay ng 24 oras, saka magpasya.",
+        "Tip sa impulse: tanungin kung ilang oras ng trabaho ang halaga ng bibilhin."
       ],
       "caution": [
-        "Impulse tip: wait until tomorrow before any extra purchase.",
-        "Impulse tip: ask me “Can I afford this?” before buying."
+        "Tip sa impulse: maghintay hanggang bukas bago bumili ng anumang extra.",
+        "Tip sa impulse: tanungin mo ako ng “Kaya ko ba ito?” bago bumili."
       ],
       "alert": [
-        "Impulse tip: no extra purchases until pay day. Wishlist it instead.",
-        "Impulse tip: delete shopping apps for a while."
+        "Tip sa impulse: walang extra na bibilhin hanggang sahod. Ilagay na lang sa wishlist.",
+        "Tip sa impulse: burahin muna ang mga shopping app nang ilang panahon."
       ]
     },
     "encourage.streak": {
       "calm": [
-        "{days, plural, one {# day} other {# days}} logging streak! Love the consistency.",
-        "You’ve logged {days, plural, one {# day} other {# days}} in a row. Small habit, big clarity."
+        "{days, plural, one {# araw} other {# araw}} na sunod-sunod na pagtatala! Gustong-gusto ko ang consistency.",
+        "Nakapagtala ka nang {days, plural, one {# araw} other {# araw}} nang sunod-sunod. Maliit na gawi, malaking linaw."
       ],
       "caution": [
-        "{days, plural, one {# day} other {# days}} logging streak. That’s exactly what tight weeks need.",
-        "Streak: {days, plural, one {# day} other {# days}}. Your forecasts are sharp."
+        "{days, plural, one {# araw} other {# araw}} na streak ng pagtatala. Iyan mismo ang kailangan ng masisikip na linggo.",
+        "Streak: {days, plural, one {# araw} other {# araw}}. Matalas ang mga forecast mo."
       ],
       "alert": [
-        "{days, plural, one {# day} other {# days}} streak, even when it’s hard. That matters.",
-        "Logging {days, plural, one {# day} other {# days}} in a row helps me protect you."
+        "{days, plural, one {# araw} other {# araw}} na streak, kahit mahirap. Mahalaga iyan.",
+        "Ang pagtatala nang {days, plural, one {# araw} other {# araw}} nang sunod-sunod ay tumutulong sa akin na protektahan ka."
       ]
     },
     "encourage.general": {
       "calm": [
-        "You’re doing great. Calm money, calm mind.",
-        "Every small choice is a ripple in the right direction."
+        "Ang galing mo. Kalmadong pera, kalmadong isip.",
+        "Bawat maliit na desisyon ay alon sa tamang direksyon."
       ],
       "caution": [
-        "Tight weeks happen. You’re handling it.",
-        "One careful day at a time. You’ve got this."
+        "Nangyayari ang masisikip na linggo. Kinakaya mo ito.",
+        "Isang maingat na araw sa bawat pagkakataon. Kaya mo ito."
       ],
       "alert": [
-        "This is a tough stretch, but you’re not alone. Let’s go day by day.",
-        "Money’s tight, and you’re still showing up. That counts."
+        "Mahirap ang panahong ito, pero hindi ka nag-iisa. Isa-isang araw lang tayo.",
+        "Masikip ang pera, at nandito ka pa rin. Mahalaga iyan."
       ]
     },
     "encourage.underBudget": {
       "calm": [
-        "{category} is under budget. Nicely done!",
-        "You kept {category} low this cycle. Great job!"
+        "Pasok sa budget ang {category}. Galing!",
+        "Napanatili mong mababa ang {category} ngayong cycle. Magaling!"
       ],
       "caution": [
-        "{category} is under budget. That helps balance the rest.",
-        "Nice: {category} stays low."
+        "Pasok sa budget ang {category}. Nakakatulong ito sa pagbalanse ng iba.",
+        "Ayos: nananatiling mababa ang {category}."
       ],
       "alert": [
-        "{category} is under budget. Great, every bit helps right now.",
-        "Good news in a tight month: {category} is low."
+        "Pasok sa budget ang {category}. Ang galing, bawat kaunti ay tulong ngayon.",
+        "Magandang balita sa masikip na buwan: mababa ang {category}."
       ]
     },
     "error.offline": {
       "calm": [
-        "You’re offline. I’ll save everything and sync later.",
-        "No internet right now. Your entries are safe on this device."
+        "Offline ka. Ise-save ko lahat at isi-sync mamaya.",
+        "Walang internet ngayon. Ligtas ang mga entry mo sa device na ito."
       ],
       "caution": [
-        "Offline right now. Your logs are saved on this device.",
-        "Can’t reach the internet. I’ll sync your spends later."
+        "Offline ngayon. Naka-save ang mga tala mo sa device na ito.",
+        "Hindi maabot ang internet. Isi-sync ko ang mga gastos mo mamaya."
       ],
       "alert": [
-        "You’re offline. Keep logging; the numbers matter now.",
-        "No internet. I’ll sync as soon as you’re back."
+        "Offline ka. Ituloy ang pagtatala; mahalaga ang mga numero ngayon.",
+        "Walang internet. Isi-sync ko agad pagbalik mo."
       ]
     },
     "error.aiUnavailable": {
       "calm": [
-        "My chat brain is napping. Here’s what I know from your numbers.",
-        "I can’t reach my AI helper right now, but your numbers are ready."
+        "Natutulog ang chat brain ko. Ito ang alam ko mula sa mga numero mo.",
+        "Hindi ko maabot ang AI helper ko ngayon, pero handa na ang mga numero mo."
       ],
       "caution": [
-        "AI is unavailable. Quick answers still work.",
-        "Can’t chat freely right now. Choose a question below."
+        "Hindi available ang AI. Gumagana pa rin ang mabilis na sagot.",
+        "Hindi makapag-chat nang malaya ngayon. Pumili ng tanong sa ibaba."
       ],
       "alert": [
-        "AI is down, but your warnings still work. Check the quick answers.",
-        "Can’t chat right now. Your safe-to-spend is still accurate."
+        "Down ang AI, pero gumagana pa rin ang mga babala mo. Tingnan ang mabilis na sagot.",
+        "Hindi makapag-chat ngayon. Tumpak pa rin ang ligtas mong gastusin."
       ]
     },
     "error.invalidAmount": {
       "calm": [
-        "Hmm, that amount doesn’t look right. Try just the number.",
-        "I couldn’t read that amount. Something like 25000 works."
+        "Hmm, mukhang mali ang halagang iyan. Numero lang ang subukan.",
+        "Hindi ko mabasa ang halagang iyan. Gagana ang tulad ng 25000."
       ],
       "caution": [
-        "That amount didn’t work. Try digits only, like 15000.",
-        "I couldn’t understand the amount. One more try?"
+        "Hindi gumana ang halagang iyan. Mga digit lang ang subukan, tulad ng 15000.",
+        "Hindi ko naintindihan ang halaga. Isa pang subok?"
       ],
       "alert": [
-        "That amount isn’t valid. Please enter it again so the numbers stay exact.",
-        "I couldn’t read the amount. Digits only, please."
+        "Hindi valid ang halagang iyan. Pakilagay ulit para tumpak ang mga numero.",
+        "Hindi ko mabasa ang halaga. Mga digit lang, please."
       ]
     },
     "error.notUnderstood": {
       "calm": [
-        "I didn’t catch that. Try “Can I afford 50000?” or tap a question below.",
-        "Hmm, I’m not sure what you mean. Pick a quick question?"
+        "Hindi ko nakuha. Subukan ang “Kaya ko ba ang 50000?” o i-tap ang tanong sa ibaba.",
+        "Hmm, hindi ako sigurado sa ibig mong sabihin. Pumili ng mabilis na tanong?"
       ],
       "caution": [
-        "I didn’t understand. Try “How much can I spend today?”",
-        "Sorry, that one went over my head. Tap a quick question?"
+        "Hindi ko naintindihan. Subukan ang “Magkano ang puwede kong gastusin ngayon?”",
+        "Pasensya, hindi ko iyon nakuha. I-tap ang mabilis na tanong?"
       ],
       "alert": [
-        "I didn’t catch that. Tap “Safe today” for your most important number.",
-        "Sorry, I missed that. Try “Can I afford 20000?”"
+        "Hindi ko nakuha. I-tap ang “Ligtas ngayon” para sa pinakamahalaga mong numero.",
+        "Pasensya, nalampasan ko iyon. Subukan ang “Kaya ko ba ang 20000?”"
       ]
     },
     "onboarding.welcome": {
       "calm": [
-        "Hi, I’m Plip! I’ll help your money last until pay day.",
-        "Welcome to Ripplewise! Small spends, big ripples. Let’s set things up."
+        "Hi, ako si Plip! Tutulungan kitang paabutin ang pera mo hanggang sahod.",
+        "Welcome sa Ripplewise! Maliliit na gastos, malalaking alon. I-set up natin."
       ],
       "caution": [
-        "Hi, I’m Plip! Let’s set up your budget so I can warn you early.",
-        "Welcome! A quick setup and I’ll start guarding your pay day."
+        "Hi, ako si Plip! I-set up natin ang budget mo para mababalaan kita nang maaga.",
+        "Welcome! Mabilis na setup at sisimulan kong bantayan ang sahod mo."
       ],
       "alert": [
-        "Hi, I’m Plip. Let’s set things up fast so I can help right away.",
-        "Welcome! A short setup, then we’ll get your month under control."
+        "Hi, ako si Plip. Mabilis nating i-set up para makatulong agad ako.",
+        "Welcome! Maikling setup, tapos makokontrol na natin ang buwan mo."
       ]
     },
     "onboarding.language": {
       "calm": [
-        "Pick your language. I’ll speak it everywhere, even in notifications.",
-        "Which language feels like home? Choose below."
+        "Piliin ang wika mo. Gagamitin ko ito saanman, pati sa mga notification.",
+        "Aling wika ang parang tahanan? Pumili sa ibaba."
       ],
       "caution": [
-        "Choose your language so warnings are crystal clear.",
-        "Pick a language. I’ll use it for every tip and alert."
+        "Piliin ang wika mo para malinaw na malinaw ang mga babala.",
+        "Pumili ng wika. Gagamitin ko ito sa bawat tip at alerto."
       ],
       "alert": [
-        "Choose your language so you never miss an important warning.",
-        "Pick a language. Alerts need to be instantly clear."
+        "Piliin ang wika mo para hindi ka makaligta ng mahalagang babala.",
+        "Pumili ng wika. Kailangang agad na malinaw ang mga alerto."
       ]
     },
     "onboarding.currency": {
       "calm": [
-        "Which currency do you use? I’ll format everything for it.",
-        "Pick your currency and timezone. I guessed them already."
+        "Anong currency ang gamit mo? I-format ko ang lahat para dito.",
+        "Piliin ang currency at timezone mo. Nahulaan ko na ang mga ito."
       ],
       "caution": [
-        "Choose your currency so every number is exact.",
-        "Confirm your currency and timezone. Dates and amounts depend on them."
+        "Piliin ang currency mo para tumpak ang bawat numero.",
+        "Kumpirmahin ang currency at timezone mo. Nakadepende rito ang mga petsa at halaga."
       ],
       "alert": [
-        "Choose your currency and timezone. Exact numbers matter.",
-        "Confirm your currency so warnings use the right amounts."
+        "Piliin ang currency at timezone mo. Mahalaga ang tumpak na numero.",
+        "Kumpirmahin ang currency mo para tama ang mga halaga sa babala."
       ]
     },
     "onboarding.income": {
       "calm": [
-        "How much comes in each month, and on which day? That’s your cycle.",
-        "Tell me your monthly income and pay day. I’ll plan from there."
+        "Magkano ang pumapasok bawat buwan, at anong araw? Iyan ang cycle mo.",
+        "Sabihin ang buwanang kita at araw ng sahod mo. Doon ako magpaplano."
       ],
       "caution": [
-        "Enter your income and pay day so I can spot tight spots early.",
-        "Your income and pay day drive every forecast. Let’s add them."
+        "Ilagay ang kita at araw ng sahod mo para maaga kong makita ang masisikip na bahagi.",
+        "Ang kita at araw ng sahod ang nagpapatakbo sa bawat forecast. Idagdag natin."
       ],
       "alert": [
-        "Add your income and pay day so I can warn you in time.",
-        "How much comes in, and when? I need it to protect your month."
+        "Idagdag ang kita at araw ng sahod mo para mababalaan kita sa oras.",
+        "Magkano ang pumapasok, at kailan? Kailangan ko ito para protektahan ang buwan mo."
       ]
     },
     "onboarding.budgets": {
       "calm": [
-        "Set budgets for your main categories. You can change them anytime.",
-        "How much for food, transport and fun? Rough guesses are fine."
+        "Mag-set ng budget para sa mga pangunahing kategorya. Puwede mo itong baguhin anumang oras.",
+        "Magkano para sa pagkain, transportasyon at libangan? Ayos lang ang tantiya."
       ],
       "caution": [
-        "Set category budgets so I can warn you before you overspend.",
-        "Food and transport budgets first. They’re the usual ripples."
+        "Mag-set ng budget sa bawat kategorya para mababalaan kita bago ka lumampas.",
+        "Budget sa pagkain at transportasyon muna. Sila ang karaniwang mga alon."
       ],
       "alert": [
-        "Let’s set budgets now. They’re your early warning system.",
-        "Budget food and transport first. That’s where money leaks."
+        "Mag-set na tayo ng budget. Sila ang early warning system mo.",
+        "I-budget muna ang pagkain at transportasyon. Doon tumatagas ang pera."
       ]
     },
     "onboarding.goal": {
       "calm": [
-        "Saving for something? Add a goal and I’ll plan it with you.",
-        "Dreaming of something? Make it a goal!"
+        "May iniipunan ka ba? Magdagdag ng layunin at pagplanuhan natin ito.",
+        "May pinapangarap ka ba? Gawin itong layunin!"
       ],
       "caution": [
-        "Want a savings goal? I’ll make sure it fits your budget.",
-        "Add a goal if you like. I’ll keep it realistic."
+        "Gusto mo ba ng savings goal? Sisiguraduhin kong pasok ito sa budget mo.",
+        "Magdagdag ng layunin kung gusto mo. Pananatilihin kong makatotohanan ito."
       ],
       "alert": [
-        "Goals can wait if money is tight. You can add one later.",
-        "Want to add a small goal? Totally optional."
+        "Makakapaghintay ang mga layunin kung masikip ang pera. Puwede kang magdagdag mamaya.",
+        "Gusto mo bang magdagdag ng maliit na layunin? Opsyonal lang."
       ]
     },
     "onboarding.done": {
       "calm": [
-        "All set! Log your first spend and watch the ripples.",
-        "You’re ready! Your dashboard is waiting."
+        "Handa na! Itala ang unang gastos at panoorin ang mga alon.",
+        "Handa ka na! Naghihintay ang dashboard mo."
       ],
       "caution": [
-        "All set! Log daily and I’ll warn you early.",
-        "Setup done. Check your safe-to-spend each morning."
+        "Handa na! Magtala araw-araw at babalaan kita nang maaga.",
+        "Tapos na ang setup. I-check ang ligtas mong gastusin tuwing umaga."
       ],
       "alert": [
-        "All set. Let’s look at today’s safe amount right away.",
-        "Setup done. I’ll watch your budget closely from now on."
+        "Handa na. Tingnan natin agad ang ligtas na halaga ngayon.",
+        "Tapos na ang setup. Babantayan ko nang mabuti ang budget mo mula ngayon."
       ]
     },
     "notifications.ask": {
       "calm": [
-        "Can I send you gentle warnings before you overspend?",
-        "Want a heads-up when a budget gets close? Turn on notifications."
+        "Puwede ba kitang padalhan ng malumanay na babala bago ka lumampas?",
+        "Gusto mo ba ng paalala kapag malapit na ang budget? I-on ang notifications."
       ],
       "caution": [
-        "Notifications help me warn you before budgets run out. Allow them?",
-        "Let me alert you early. Turn on notifications?"
+        "Tumutulong ang notifications para mababalaan kita bago maubos ang budget. Payagan?",
+        "Hayaan mo akong magbabala nang maaga. I-on ang notifications?"
       ],
       "alert": [
-        "Please allow notifications. Money is tight and warnings matter.",
-        "Turn on notifications so I can warn you in time."
+        "Pakipayagan ang notifications. Masikip ang pera at mahalaga ang mga babala.",
+        "I-on ang notifications para mababalaan kita sa oras."
       ]
     },
     "notifications.enabled": {
       "calm": [
-        "Notifications on! I’ll only ping you when it matters.",
-        "Done! You’ll get gentle heads-ups."
+        "Naka-on ang notifications! Magpi-ping lang ako kapag mahalaga.",
+        "Tapos! Makakatanggap ka ng malumanay na paalala."
       ],
       "caution": [
-        "Notifications on. I’ll warn you at 80% budgets and pace changes.",
-        "Enabled! You’ll hear from me before things get tight."
+        "Naka-on ang notifications. Babalaan kita sa 80% ng budget at sa pagbabago ng takbo.",
+        "Naka-enable! Maririnig mo ako bago sumikip ang lahat."
       ],
       "alert": [
-        "Notifications on. I’ll alert you right away if things get worse.",
-        "Enabled. You won’t miss an urgent warning."
+        "Naka-on ang notifications. Aalertuhin kita agad kapag lumala ang sitwasyon.",
+        "Naka-enable. Hindi ka makakaligta ng agarang babala."
       ]
     },
     "notifications.denied": {
       "calm": [
-        "No notifications, no problem. I’ll show warnings here instead.",
-        "Okay! You’ll find all warnings in the app."
+        "Walang notifications, walang problema. Dito ko na lang ipapakita ang mga babala.",
+        "Okay! Makikita mo ang lahat ng babala sa app."
       ],
       "caution": [
-        "Okay, no notifications. Please check in daily so warnings don’t slip by.",
-        "Got it. Warnings will show in the app only."
+        "Okay, walang notifications. Pakicheck-in araw-araw para hindi makalusot ang mga babala.",
+        "Sige. Sa app lang lalabas ang mga babala."
       ],
       "alert": [
-        "Okay. Money is tight, so please open the app daily for warnings.",
-        "No notifications. Check your dashboard every day, please."
+        "Okay. Masikip ang pera, kaya pakibuksan ang app araw-araw para sa mga babala.",
+        "Walang notifications. Pakicheck ang dashboard mo araw-araw."
       ]
     },
     "quietHours.set": {
       "calm": [
-        "Quiet hours set: no pings from {start} to {end}.",
-        "Shh! I’ll stay quiet between {start} and {end}."
+        "Naka-set ang quiet hours: walang ping mula {start} hanggang {end}.",
+        "Shh! Tatahimik ako mula {start} hanggang {end}."
       ],
       "caution": [
-        "Quiet hours set: {start} to {end}. Warnings wait until morning.",
-        "No pings from {start} to {end}. I’ll save warnings for later."
+        "Naka-set ang quiet hours: {start} hanggang {end}. Maghihintay ang mga babala hanggang umaga.",
+        "Walang ping mula {start} hanggang {end}. Itatabi ko ang mga babala para mamaya."
       ],
       "alert": [
-        "Quiet hours set: {start} to {end}. Urgent warnings will wait until {end}.",
-        "No pings from {start} to {end}. Check the app if you’re worried."
+        "Naka-set ang quiet hours: {start} hanggang {end}. Maghihintay ang agarang babala hanggang {end}.",
+        "Walang ping mula {start} hanggang {end}. I-check ang app kung nag-aalala ka."
       ]
     },
     "reminder.daily": {
       "calm": [
-        "How was today? Logging takes ten seconds.",
-        "Daily ripple check: anything to add today?"
+        "Kumusta ang araw mo? Sampung segundo lang ang pagtatala.",
+        "Araw-araw na check ng alon: may idadagdag ka ba ngayon?"
       ],
       "caution": [
-        "Quick check-in: log today’s spends so warnings stay early.",
-        "Ten seconds now keeps tomorrow’s numbers right."
+        "Mabilis na check-in: itala ang gastos ngayon para maaga ang mga babala.",
+        "Sampung segundo ngayon para tama ang mga numero bukas."
       ],
       "alert": [
-        "Please log today’s spends. Money is tight and every number counts.",
-        "Daily check-in: let’s keep the forecast exact."
+        "Pakitala ang gastos ngayon. Masikip ang pera at mahalaga ang bawat numero.",
+        "Araw-araw na check-in: panatilihin nating tumpak ang forecast."
       ]
     }
   }
