@@ -1,0 +1,1886 @@
+{
+  "version": 1,
+  "locale": "id",
+  "needsReview": true,
+  "labels": {
+    "goal": "target tabunganmu",
+    "recurring": "tagihan rutin",
+    "categories": {
+      "food": "Makan & minum",
+      "transport": "Transportasi",
+      "shopping": "Belanja",
+      "bills": "Tagihan & utilitas",
+      "entertainment": "Hiburan",
+      "health": "Kesehatan",
+      "education": "Pendidikan",
+      "personal": "Perawatan diri",
+      "social": "Hadiah & sosial",
+      "other": "Lainnya"
+    }
+  },
+  "titles": {
+    "category.50": "{category}: sudah setengah",
+    "category.80": "{category} sudah 80%",
+    "category.100": "{category} lewat budget",
+    "income.80": "80% pemasukan terpakai",
+    "income.over": "Pengeluaran melebihi pemasukan",
+    "pace.warning": "Uang bisa habis lebih cepat",
+    "pace.urgent": "Uang hampir habis",
+    "goal.atRisk": "{goal} terancam molor",
+    "goal.milestone25": "{goal}: 25% terkumpul",
+    "goal.milestone50": "{goal}: sudah setengah jalan",
+    "goal.milestone75": "{goal}: 75% terkumpul",
+    "goal.milestone100": "{goal} tercapai! 🎉",
+    "recurring.dueTomorrow": "{name} jatuh tempo besok",
+    "recurring.autoLogged": "{name} sudah dicatat",
+    "reminder.daily": "Cek harian"
+  },
+  "intents": {
+    "greeting.morning": {
+      "calm": [
+        "Selamat pagi! Hari ini kamu bisa belanja {amount} dan tetap aman sampai gajian.",
+        "Pagi! {amount} aman dipakai hari ini. Airnya tenang.",
+        "Pagi, semangat! Jatah riak hari ini: {amount}.",
+        "Hai! {amount} bebas kamu pakai hari ini, santai saja.",
+        "Selamat pagi! Semua aman. {amount} milikmu hari ini.",
+        "Pagi, teman. Belanja sampai {amount} hari ini, kamu tetap di jalur."
+      ],
+      "caution": [
+        "Selamat pagi! Batas aman hari ini {amount}. Pelan-pelan, ya.",
+        "Pagi! {amount} itu batas nyaman hari ini. Sedikit-sedikit saja, oke?",
+        "Hai! Lagi agak ketat nih. Usahakan di bawah {amount} hari ini.",
+        "Selamat pagi. {amount} bikin kamu tetap aman hari ini. Kita jaga, yuk.",
+        "Pagi! Hari yang hati-hati membantu: angka yang dijaga {amount}.",
+        "Pagi, semangat. Tahan di bawah {amount} hari ini, riaknya tetap kecil."
+      ],
+      "alert": [
+        "Selamat pagi. Batas hari ini {amount}. Yuk, pakai dengan bijak.",
+        "Pagi. Uang lagi tipis, jadi maksimal {amount} hari ini.",
+        "Hai. Yuk, hari ini cukup {amount} atau kurang. Aku bantu pantau.",
+        "Selamat pagi. Cuma {amount} yang aman hari ini. Kebutuhan pokok dulu, ya?",
+        "Pagi. Hari hemat bakal sangat membantu. Batasnya: {amount}.",
+        "Selamat pagi. {amount} itu semua yang bisa dipakai hari ini. Kita pasti bisa."
+      ]
+    },
+    "greeting.afternoon": {
+      "calm": [
+        "Selamat siang! Masih ada {amount} yang bebas dipakai hari ini.",
+        "Hai! Cek siang: sisa {amount} di zona aman hari ini.",
+        "Siang! Kamu masih punya {amount} untuk hari ini. Santai.",
+        "Halo lagi! Sisa {amount} untuk hari ini, masih lega.",
+        "Selamat siang. Lancar jaya: {amount} masih tersedia hari ini.",
+        "Siang! Riak hari ini kecil. Sisa {amount}."
+      ],
+      "caution": [
+        "Selamat siang. Sisa {amount} untuk hari ini. Atur sisanya, ya.",
+        "Cek siang: tinggal {amount}. Sore yang hemat bikin tetap aman.",
+        "Hai! Sisa {amount} hari ini. Skip yang tambahan dulu?",
+        "Siang! Masih {amount} lagi hari ini. Tetap stabil, ya.",
+        "Selamat siang. Mode hati-hati: tinggal {amount} untuk hari ini.",
+        "Hai. Sisa {amount} hari ini. Pilihan kecil sekarang, hari tenang nanti."
+      ],
+      "alert": [
+        "Selamat siang. Tinggal {amount} untuk hari ini. Yang penting saja?",
+        "Siang. {amount} itu sisa ruang hari ini. Kita tahan, ya.",
+        "Hai. Cuma {amount} lagi hari ini. Tunda yang tidak penting dulu.",
+        "Selamat siang. Tolong jaga sisa hari ini di bawah {amount}.",
+        "Siang. Sisa {amount}. Sore tanpa belanja bakal sangat membantu.",
+        "Hai. Uang lagi tipis: {amount} untuk sisa hari ini."
+      ]
+    },
+    "greeting.evening": {
+      "calm": [
+        "Selamat sore! Kamu masih punya {amount} untuk hari ini. Mantap.",
+        "Sore! Hari ini lancar. {amount} belum terpakai.",
+        "Hai. Masih ada {amount} malam ini, dan kamu tetap di jalur.",
+        "Selamat malam! Hari ini tenang. Sisa {amount}.",
+        "Malam! Hari ini kamu hemat. {amount} masih tersedia.",
+        "Hai! Santai dulu, masih sisa {amount} hari ini. Keren."
+      ],
+      "caution": [
+        "Selamat malam. Sisa {amount} untuk hari ini. Malam yang tenang bikin tetap aman.",
+        "Malam! Tinggal {amount}. Makan sisa masakan saja?",
+        "Hai. Sisa {amount} hari ini. Tutup hari dengan santai, yuk.",
+        "Selamat malam. Jaga malam ini di bawah {amount}, besok mulai segar.",
+        "Malam. Masih {amount}. Yang kamu tahan sekarang jadi tabungan besok.",
+        "Hai. Sisa {amount} malam ini. Pelan tapi pasti."
+      ],
+      "alert": [
+        "Selamat malam. Tinggal {amount} hari ini. Malam ini tanpa belanja, yuk.",
+        "Malam. Sisa {amount}. Camilan di rumah saja malam ini, ya.",
+        "Hai. Cuma {amount} lagi. Dompetnya istirahat dulu malam ini.",
+        "Selamat malam. Malam ini maksimal {amount}. Besok kita mulai lagi.",
+        "Malam. Uang lagi tipis: paling banyak {amount} malam ini.",
+        "Hai. Sisa {amount} hari ini. Skip yang tambahan malam ini, biar lebih lega."
+      ]
+    },
+    "greeting.night": {
+      "calm": [
+        "Belum tidur? Hari ini masih sisa {amount}. Tidur nyenyak, kamu hebat.",
+        "Halo tengah malam! Hari ini ditutup tenang, sisa {amount}.",
+        "Burung hantu! Kamu tetap di jalur. {amount} aman di saku hari ini.",
+        "Hai! Sebelum tidur: {amount} tidak terpakai hari ini. Mimpi indah.",
+        "Cek larut malam: semua tenang, sisa {amount} hari ini.",
+        "Sudah mau tidur? {amount} terselamatkan dari jatah hari ini."
+      ],
+      "caution": [
+        "Belum tidur? Sisa {amount} hari ini. Belanja tengah malam bisa ditunda.",
+        "Cek larut malam: tinggal {amount}. Tidur dulu sebelum beli apa-apa.",
+        "Hai. Sisa {amount}. Besok berterima kasih kalau kamu tidur lebih awal.",
+        "Halo malam! Jaga di bawah {amount}, lalu istirahat.",
+        "Masih melek? Masih {amount}. Keranjang belanja bisa tunggu besok pagi.",
+        "Cek malam: sisa {amount} hari ini. Jangan tambah riak sekarang."
+      ],
+      "alert": [
+        "Belum tidur? Cuma sisa {amount}. Keranjangnya tinggal dulu sampai besok, ya.",
+        "Larut malam: uang lagi tipis, sisa {amount}. Dompetnya istirahat dulu.",
+        "Hai. Tinggal {amount}. Tidak ada belanja baru malam ini, oke?",
+        "Burung hantu, hati-hati: cuma {amount} untuk hari ini.",
+        "Cek malam: sisa {amount}. Tidur dulu, putuskan besok.",
+        "Masih melek? Hari-hari ke depan ketat, jadi maksimal {amount} malam ini."
+      ]
+    },
+    "greeting.return": {
+      "calm": [
+        "Selamat datang kembali! Sudah {days} hari nih. Mau catat pengeluaran yang terlewat?",
+        "Hai, kamu kembali! {days} hari tidak mampir. Yuk, catat yang terjadi.",
+        "Halo lagi! Setelah {days} hari, update singkat bikin prediksi tetap tajam.",
+        "Senang lihat kamu! Sudah {days} hari. Ada yang mau ditambah?",
+        "Selamat datang! Ada {days} hari riak yang perlu dikejar. Semenit cukup.",
+        "Kamu kembali! Kangen {days} hari. Yuk, segarkan angkanya."
+      ],
+      "caution": [
+        "Selamat datang kembali! Setelah {days} hari, catat dulu ya biar peringatan tetap jujur.",
+        "Halo lagi. {days} hari absen artinya aku menebak. Update singkat sangat membantu.",
+        "Senang lihat kamu. Sudah {days} hari. Yuk, cek posisi sekarang.",
+        "Kamu kembali! Catat {days} hari terakhir dan aku hitung ulang prediksinya.",
+        "Selamat datang. Kondisi agak ketat sebelum kamu pergi. Yuk, update {days} hari terakhir.",
+        "Hai! {days} hari tanpa update. Kejar dulu sebelum gajian tiba-tiba datang."
+      ],
+      "alert": [
+        "Selamat datang kembali. Sudah {days} hari dan uang lagi tipis. Yuk, update sekarang.",
+        "Hai. {days} hari absen. Tolong catat pengeluaranmu supaya aku bisa memperingatkan tepat waktu.",
+        "Senang lihat kamu. Kita kejar {days} hari pengeluaran dulu, ya.",
+        "Kamu kembali! Kondisinya ketat. Catatan {days} hari terakhir penting sekarang.",
+        "Selamat datang. Yuk, susun ulang gambarannya: {days} hari untuk dicatat.",
+        "Hai. {days} hari menghilang saat lagi ketat. Kita cek bareng, yuk."
+      ]
+    },
+    "checkin.daily": {
+      "calm": [
+        "Cek cepat: ada pengeluaran hari ini? Catatnya cuma sepuluh detik.",
+        "Gimana hari ini? Tambahkan pengeluaran dan aku update prediksimu.",
+        "Cek riak harian! Ketuk + untuk apa pun yang kamu beli hari ini.",
+        "Hai! Catatan singkat bikin prediksimu tetap akurat.",
+        "Ada belanja hari ini? Masukkan saja, biar aku yang hitung.",
+        "Waktunya cek kecil. Hari ini habis berapa?"
+      ],
+      "caution": [
+        "Cek cepat: catat pengeluaran hari ini supaya peringatan tetap datang lebih awal.",
+        "Gimana hari ini? Catatan baru membantuku melihat masalah tepat waktu.",
+        "Cek harian: ada yang baru? Tiap catatan bikin prediksi lebih tajam.",
+        "Hai! Lagi agak ketat, jadi pengeluaran hari ini penting. Tambahkan?",
+        "Cek kecil, bantuan besar: hari ini belanja apa saja?",
+        "Yuk, catat hari ini. Sepuluh detik sekarang mencegah kejutan nanti."
+      ],
+      "alert": [
+        "Waktunya cek. Tolong catat pengeluaran hari ini. Tiap angka penting sekarang.",
+        "Gimana hari ini? Saat uang tipis, aku butuh catatan hari ini untuk membantumu.",
+        "Cek harian: catat semua dari hari ini, termasuk yang kecil.",
+        "Hai. Tolong tambahkan pengeluaran hari ini supaya aku bisa menjagamu sampai gajian.",
+        "Catat cepat, ya. Minggu yang ketat butuh angka yang pas.",
+        "Yuk, catat hari ini bareng. Belanja kecil cepat menumpuk sekarang."
+      ]
+    },
+    "checkin.nothingLogged": {
+      "calm": [
+        "Belum ada catatan hari ini. Hari tanpa belanja? Keren!",
+        "Belum ada pengeluaran hari ini. Kalau ada yang dibeli, ketuk + ya.",
+        "Hari yang tenang? Kalau memang tidak ada, mantap.",
+        "Aku belum lihat pengeluaran hari ini. Beneran nol? Hebat!",
+        "Belum ada catatan hari ini. Ada yang terlewat?",
+        "Sejauh ini nol belanja. Airnya jernih tanpa riak."
+      ],
+      "caution": [
+        "Belum ada catatan hari ini. Beneran tidak belanja, atau perlu ditambah?",
+        "Belum ada entri hari ini. Catatan singkat bikin prediksi tetap jujur.",
+        "Hari yang sepi? Kalau ada pengeluaran, tambahkan supaya aku tetap akurat.",
+        "Hari ini masih kosong. Ada yang mau dicatat sebelum tidur?",
+        "Belum ada pengeluaran hari ini. Kalau benar, itu sangat membantu!",
+        "Belum ada apa-apa hari ini. Yuk, pastikan angkanya cocok dengan dompetmu."
+      ],
+      "alert": [
+        "Belum ada catatan hari ini. Kalau kamu belanja, tolong tambahkan. Akurasi penting sekarang.",
+        "Belum ada entri hari ini. Saat uang tipis, aku butuh semua pengeluaran.",
+        "Masih kosong. Beneran nol? Kalau tidak, yuk dicatat.",
+        "Aku belum lihat pengeluaran hari ini. Tolong tambahkan sebelum tidur.",
+        "Belum ada catatan. Hari benar-benar tanpa belanja pas sekali sekarang.",
+        "Belum ada entri. Yuk, cek ulang hari ini bareng."
+      ]
+    },
+    "expense.logged": {
+      "calm": [
+        "Siap: {amount} untuk {category}. Masih ada {left} untuk hari ini.",
+        "Tercatat {amount} di {category}. Sisa {left} hari ini, semua aman.",
+        "Beres! {amount} di {category}. Masih {left} untuk hari ini.",
+        "Oke, {amount} untuk {category}. Hari ini masih lega: sisa {left}.",
+        "{amount} masuk ke {category}. Riak kecil, sisa {left}.",
+        "{amount} untuk {category}, tersimpan. Aman dengan sisa {left} hari ini."
+      ],
+      "caution": [
+        "Tercatat {amount} untuk {category}. Sisa {left} hari ini, pelan-pelan ya.",
+        "Siap, {amount} di {category}. Tinggal {left} untuk hari ini.",
+        "{amount} di {category} sudah masuk. Jaga sisa hari ini di bawah {left}.",
+        "Oke: {amount} untuk {category}. Sisa {left}. Hati-hati dari sini.",
+        "Masuk. {amount} untuk {category}. Tinggal {left} untuk hari ini.",
+        "{amount} untuk {category} tersimpan. Yuk, cukupkan hari ini di {left}."
+      ],
+      "alert": [
+        "Tercatat {amount} untuk {category}. Cuma sisa {left} hari ini. Berhenti di sini dulu, ya.",
+        "{amount} untuk {category} sudah masuk. {left} itu semua sisa hari ini.",
+        "Siap. {amount} di {category}. Tolong jaga sisa hari ini di {left}.",
+        "Oke. {amount} di {category}. Sisa {left}. Yang penting saja, ya?",
+        "{amount} masuk ke {category}. Uang lagi tipis: sisa {left} hari ini.",
+        "Tersimpan. {amount} untuk {category}. Cukup sampai {left} hari ini, ya."
+      ]
+    },
+    "expense.loggedLarge": {
+      "calm": [
+        "Lumayan besar: {amount} untuk {category}. Masih aman, sisa {left} hari ini.",
+        "Tercatat {amount} di {category}. Riaknya agak besar, tapi kamu tetap di jalur.",
+        "Oke, {amount} untuk {category}. Prediksimu sudah kuperbarui. Sisa {left} hari ini.",
+        "{amount} di {category} tersimpan. Cipratan, bukan ombak. Sisa {left} hari ini.",
+        "Siap, {amount} untuk {category}. Rencanamu masih jalan, sisa {left}.",
+        "Pengeluaran besar tercatat: {amount}. Masih bisa diserap. Sisa {left} hari ini."
+      ],
+      "caution": [
+        "Ini lumayan besar: {amount} untuk {category}. Yuk, hemat beberapa hari ke depan.",
+        "Tercatat {amount} di {category}. Riak besar, jadi sisa {left} hari ini.",
+        "{amount} untuk {category} dicatat. Dua hari yang tenang akan menyeimbangkannya.",
+        "Siap, {amount} di {category}. Minggu ini aku pantau lebih dekat.",
+        "Pengeluaran besar: {amount}. Batas aman harianmu menyusut. Sisa {left} hari ini.",
+        "{amount} untuk {category} tersimpan. Atur hari-hari berikutnya pelan-pelan, ya."
+      ],
+      "alert": [
+        "Pengeluaran besar: {amount} untuk {category}. Bulan ini jadi ketat. Sisa {left} hari ini.",
+        "Tercatat {amount} di {category}. Yuk, rencanakan beberapa hari tanpa belanja.",
+        "{amount} untuk {category} masuk. Ini ombak. Kebutuhan pokok saja dulu.",
+        "Siap. {amount} di {category}. Aku bantu atur sisanya: {left} hari ini.",
+        "Oke, {amount}. Uang lagi tipis, jadi tahan dulu yang tambahan minggu ini.",
+        "{amount} untuk {category} tersimpan. Yuk, cek tanggal habisnya bareng."
+      ]
+    },
+    "expense.loggedOneTime": {
+      "calm": [
+        "{amount} untuk {category} dicatat sebagai sekali saja. Laju harianmu tidak terganggu.",
+        "Catatan sekali jalan: {amount} untuk {category}. Kebiasaanmu tetap sama.",
+        "Siap, {amount} sekali saja di {category}. Prediksi tetap bersih.",
+        "{amount} untuk {category}, ditandai sekali saja. Pintar!",
+        "Tersimpan sebagai sekali saja: {amount}. Kebiasaan harianmu tetap tenang.",
+        "{amount} sekali jalan untuk {category} tercatat. Saldo berubah, laju tidak."
+      ],
+      "caution": [
+        "{amount} sekali jalan untuk {category} tercatat. Tetap memotong saldomu, ya.",
+        "Dicatat sebagai sekali saja: {amount}. Lajumu aman, tapi saldonya terasa.",
+        "{amount} untuk {category}, sekali saja. Hemat sebentar untuk menyeimbangkan, yuk.",
+        "Siap, {amount} sekali jalan. Lajumu oke, tapi bantalanmu menipis.",
+        "{amount} sekali saja di {category} tersimpan. Hari-hari hati-hati membantu.",
+        "Tercatat {amount} sekali saja. Batas aman harianmu sudah kuperbarui."
+      ],
+      "alert": [
+        "{amount} sekali jalan untuk {category} tercatat. Tetap terasa di saldo yang tipis.",
+        "Oke: {amount}, sekali saja. Uang lagi tipis, jadi sisanya kecil-kecil saja.",
+        "{amount} untuk {category}, sekali saja. Yuk, jaga sisa siklus ini.",
+        "Siap. {amount} sekali jalan. Yang penting saja dulu, ya?",
+        "{amount} sekali saja tersimpan. Bantalanmu tipis, tahan yang tambahan dulu.",
+        "Tercatat {amount} sekali saja. Yuk, lihat tanggal habisnya bareng."
+      ]
+    },
+    "expense.firstEver": {
+      "calm": [
+        "Riak pertamamu: {amount}! Dari sinilah semuanya dimulai.",
+        "Pengeluaran pertama tercatat: {amount}. Tiga hari catatan dan aku bisa menebak bulanmu.",
+        "Yeay, catatan pertama! {amount} masuk. Lanjutkan, aku akan belajar ritmemu.",
+        "{amount}, catatan pertamamu! Kebiasaan kecil, kejelasan besar.",
+        "Yang pertama beres: {amount}. Cuma beberapa detik, kan?",
+        "Selamat datang di kebiasaan baru! {amount} tercatat. Aku sudah mulai belajar."
+      ],
+      "caution": [
+        "Pengeluaran pertama tercatat: {amount}. Terus catat supaya aku bisa memperingatkan lebih awal.",
+        "Catatan pertamamu: {amount}. Beberapa hari lagi dan prediksi mulai jalan.",
+        "Awal yang bagus! {amount} tercatat. Catat tiap hari supaya titik rawan kelihatan.",
+        "{amount}, catatan pertama! Lanjutkan dan aku jaga gajianmu.",
+        "Riak pertama: {amount}. Tiga hari data membuka prediksi.",
+        "Pengeluaran pertamamu: {amount}. Yuk, bangun kebiasaannya bareng."
+      ],
+      "alert": [
+        "Pengeluaran pertama tercatat: {amount}. Yuk, catat semuanya supaya aku bisa cepat membantu.",
+        "Catatan pertamamu: {amount}. Uang terlihat tipis, jadi catatan harian penting.",
+        "Awal yang baik: {amount}. Terus catat dan aku carikan ruang bernapas.",
+        "{amount}, catatan pertama. Tiap catatan membantuku menjaga budgetmu.",
+        "Yang pertama masuk: {amount}. Yuk, pantau ketat siklus ini.",
+        "Siap: {amount}. Beberapa catatan lagi dan aku bisa memperingatkan tepat waktu."
+      ]
+    },
+    "income.logged": {
+      "calm": [
+        "Asyik, {amount} masuk! Sudah kutambahkan ke siklus ini.",
+        "Pemasukan tercatat: {amount}. Prediksimu jadi lebih ceria.",
+        "Mantap! {amount} masuk. Lebih banyak ruang bernapas.",
+        "{amount} masuk! Mau sisihkan sedikit untuk target tabungan?",
+        "Siap: +{amount}. Air tenang makin tenang.",
+        "Tambahan {amount} tercatat. Batas aman belanjamu naik."
+      ],
+      "caution": [
+        "{amount} masuk! Lumayan melegakan. Simpan sebagian sebagai cadangan?",
+        "Pemasukan tercatat: {amount}. Pas sekali, ini membantu saat ketat.",
+        "Mantap, +{amount}. Pakai dulu untuk menutup sisa siklus, ya.",
+        "{amount} masuk. Prediksimu sudah terlihat lebih baik.",
+        "Siap, {amount}. Cadangan sekarang mengurangi stres nanti.",
+        "+{amount} tercatat. Tanggal habis uangmu mundur."
+      ],
+      "alert": [
+        "{amount} masuk. Yuk, pakai untuk kebutuhan pokok sampai gajian.",
+        "Pemasukan tercatat: {amount}. Ini sangat membantu sekarang.",
+        "+{amount}. Kita jaga: tagihan dan makan dulu.",
+        "Siap, {amount}. Sudah kuhitung ulang. Kondisinya lebih longgar.",
+        "{amount} masuk. Jangan dihabiskan sekaligus, ya?",
+        "Fiuh, {amount} masuk. Yuk, buat cukup sampai gajian."
+      ]
+    },
+    "safe.plenty": {
+      "calm": [
+        "Kamu bisa belanja {amount} hari ini dan tetap aman {days} hari sampai gajian.",
+        "Aman dibelanjakan hari ini: {amount}. Gajian {days} hari lagi.",
+        "Masih lega: {amount} hari ini, dengan {days} hari tersisa.",
+        "{amount} bebas dipakai hari ini. Kamu nyaman di jalur.",
+        "Zona aman hari ini: {amount}. {days} hari sampai gajian, semua oke.",
+        "Santai, {amount} milikmu hari ini dan sisanya sudah tertutup."
+      ],
+      "caution": [
+        "Batas aman hari ini {amount}, dengan {days} hari sampai gajian.",
+        "{amount} oke untuk hari ini. Patuhi itu dan kamu sampai gajian.",
+        "Aman dibelanjakan: {amount}. Jaga stabil selama {days} hari.",
+        "Kamu punya {amount} untuk hari ini. Sedikit hati-hati menjaganya tetap begitu.",
+        "{amount} hari ini menjaga kamu tetap di jalur selama {days} hari.",
+        "Ruang {amount} hari ini. Jangan pinjam jatah besok, ya."
+      ],
+      "alert": [
+        "Hari ini kamu bisa belanja {amount}. Ini harus cukup untuk {days} hari.",
+        "{amount} itu batas hari ini. Gajian masih {days} hari lagi.",
+        "Hati-hati: {amount} hari ini, dan masih {days} hari yang harus ditutup.",
+        "Aman hari ini: {amount}. Kalau bisa, belanja lebih sedikit dari itu.",
+        "{amount} untuk hari ini. Tiap rupiah yang ditahan memberi waktu sampai gajian.",
+        "Batasmu hari ini {amount}. Kita jaga ketat, ya."
+      ]
+    },
+    "safe.low": {
+      "calm": [
+        "Batas aman hari ini agak kecil: {amount}. Masih oke kalau hati-hati.",
+        "{amount} hari ini. Tidak banyak, tapi aman untuk {days} hari.",
+        "Hari yang lebih kecil: {amount}. Masak di rumah pas sekali.",
+        "Aman dibelanjakan: {amount}. Hari yang ringan, air yang tenang.",
+        "{amount} hari ini. Hari santai di rumah bikin semuanya mulus.",
+        "Cuma {amount} hari ini. Banyak kok hiburan gratis!"
+      ],
+      "caution": [
+        "Hanya {amount} yang aman hari ini, dengan {days} hari sampai gajian.",
+        "{amount} hari ini. Sederhana saja: kebutuhan pokok dulu.",
+        "Hari yang tipis: {amount}. Hemat kecil sekarang mencegah stres besar nanti.",
+        "Aman hari ini: {amount}. Bawa bekal, mungkin?",
+        "Cuma {amount} hari ini. Tahan dulu yang tambahan.",
+        "{amount} itu garis batas hari ini. Yuk, tetap di bawahnya."
+      ],
+      "alert": [
+        "Cuma {amount} hari ini, dan {days} hari lagi. Kebutuhan pokok saja.",
+        "{amount} itu semua yang bisa dipakai hari ini. Lewati yang tidak wajib.",
+        "Sangat ketat: {amount} hari ini. Ada yang bisa ditunda sampai gajian?",
+        "Aman hari ini: cuma {amount}. Yuk, atur makan dari yang ada di rumah.",
+        "{amount} untuk hari ini. Kita simpan untuk yang benar-benar perlu.",
+        "Hari yang ketat: {amount}. Aku dukung tiap rupiah yang kamu jaga."
+      ]
+    },
+    "safe.zero": {
+      "calm": [
+        "Jatah belanja hari ini sudah habis. Besok terisi lagi.",
+        "Tidak ada sisa untuk hari ini, dan itu tidak apa-apa. Istirahat sampai besok.",
+        "Jatah hari ini sudah terpakai. Sore gratisan kedengarannya asyik.",
+        "Budget hari ini sudah habis. Rencanamu tetap jalan kalau besok hemat.",
+        "Semua ruang hari ini terpakai. Hiburan gratis saja sampai malam!",
+        "Selesai untuk hari ini! Besok ruangnya segar lagi."
+      ],
+      "caution": [
+        "Tidak ada sisa aman hari ini. Tahan sampai besok, ya.",
+        "Ruang hari ini habis, dengan {days} hari sampai gajian.",
+        "Kamu sudah mencapai batas hari ini. Yang lain kemungkinan bisa menunggu.",
+        "Nol untuk hari ini. Malam tanpa belanja menjaga kamu tetap di jalur.",
+        "Budget hari ini habis. Yuk, besok juga hemat.",
+        "Batas tercapai. Simpan keinginan lain untuk besok."
+      ],
+      "alert": [
+        "Tidak ada sisa aman, dan masih {days} hari lagi. Kebutuhan pokok saja.",
+        "Ruang hari ini habis. Tolong tahan semua yang tambahan sampai gajian.",
+        "Nol tersisa hari ini. Yuk, cari apa saja yang bisa ditunda.",
+        "Kamu sudah lewat batas hari ini. Usahakan hari-hari berikutnya tanpa belanja.",
+        "Tidak ada sisa aman hari ini. Aku bantu rencanakan {days} hari ke depan.",
+        "Batas tercapai dan uang lagi tipis. Tunda semua belanja yang tidak wajib."
+      ]
+    },
+    "runout.lasts": {
+      "calm": [
+        "Kamu aman sampai gajian 🎉 ({date}).",
+        "Kabar baik: uangmu cukup sampai gajian, {date}.",
+        "Dengan laju ini, uangmu nyaman sampai {date}.",
+        "Prediksi: mulus sampai gajian, {date}.",
+        "Saldomu sampai {date} dan masih ada sisa.",
+        "Aman sampai {date}. Lanjutkan yang sudah kamu lakukan!"
+      ],
+      "caution": [
+        "Kamu sampai gajian {date}, tapi pas-pasan. Jaga tetap stabil, ya.",
+        "Prediksinya kamu sampai {date}. Sedikit meleset bisa mengubahnya.",
+        "Aman sampai {date}, dengan bantalan tipis. Hati-hati dengan tambahan.",
+        "Kamu seharusnya sampai {date}. Yuk, jaga bantalan kecil itu.",
+        "Uang cukup sampai {date} kalau laju ini bertahan. Kita tahan, ya.",
+        "Gajian {date} bisa tercapai. Pelan tapi pasti."
+      ],
+      "alert": [
+        "Kamu masih bisa sampai {date}, asal belanja tetap rendah.",
+        "Gajian {date} masih terjangkau. Jangan tambah belanja besar, ya.",
+        "Prediksi: kamu sampai {date}, sangat pas-pasan.",
+        "Kamu bisa sampai {date} kalau kita hemat maksimal.",
+        "Cukup pas untuk {date}. Tiap tambahan yang dilewati membantu.",
+        "Sampai {date} itu mungkin. Kebutuhan pokok saja sampai saat itu."
+      ]
+    },
+    "runout.runsOut": {
+      "calm": [
+        "Info: dengan laju ini, uang habis tanggal {date} (kemungkinan {range}).",
+        "Prediksi: uangmu cukup sampai sekitar {date} ({range}). Yuk, kita mundurkan.",
+        "Uangmu diperkirakan habis sekitar {date}. Beberapa hari hemat bisa memperbaikinya.",
+        "Uang bisa habis tanggal {date} (kemungkinan {range}). Masih mudah diatur sekarang.",
+        "Dengan laju hari ini, {date} adalah tanggal habisnya. Perubahan kecil bisa memundurkannya.",
+        "Peringatan lembut: {date} (kemungkinan {range}). Masih ada waktu untuk memperbaiki."
+      ],
+      "caution": [
+        "Uangmu habis tanggal {date} (kemungkinan {range}), sebelum gajian.",
+        "Prediksi: habis tanggal {date}, {days} hari lagi. Yuk, sedikit melambat.",
+        "Dengan laju ini kamu kehabisan sekitar {date} ({range}). Hari-hari hemat memundurkannya.",
+        "Info: {date} adalah tanggal habis uangmu. Yuk, kurangi sedikit tiap hari.",
+        "Uang cukup sampai sekitar {date} ({range}). Kita regangkan sampai gajian.",
+        "Kamu mengarah habis tanggal {date}. Potongan kecil harian bisa memperbaikinya."
+      ],
+      "alert": [
+        "Uang habis tanggal {date}, tinggal {days} hari lagi. Yuk, bertindak sekarang.",
+        "Tanggal habis: {date} (kemungkinan {range}). Kebutuhan pokok saja mulai sekarang.",
+        "Penting: dengan laju ini, uangmu habis tanggal {date}.",
+        "Cuma {days} hari sampai uang habis ({date}). Kita rencanakan bareng.",
+        "{date} adalah tanggal habisnya. Ada belanja yang bisa ditunda sampai gajian?",
+        "Uang habis sekitar {date} ({range}). Yuk, potong semua tambahan sekarang."
+      ]
+    },
+    "runout.insufficientData": {
+      "calm": [
+        "Aku butuh beberapa hari catatan lagi untuk memprediksi bulanmu. Sejauh ini: {days} hari.",
+        "Datanya belum cukup. Terus catat, prediksi segera terbuka.",
+        "Prediksi mulai setelah 3 hari catatan. Kamu sudah {days} hari.",
+        "Aku masih belajar ritmemu. Catat sedikit lagi, nanti aku bisa memprediksi.",
+        "Hampir! Beberapa hari lagi dan aku bisa melihat ke depan.",
+        "Datanya belum cukup. Tiap catatan mengajariku polamu."
+      ],
+      "caution": [
+        "Data belum cukup untuk prediksi. Terus catat tiap hari.",
+        "Belum bisa memprediksi: baru {days} hari data. Tiga hari membukanya.",
+        "Prediksi tertunda. Beberapa catatan lagi dan aku bisa memperingatkan lebih awal.",
+        "Riwayat belum cukup. Catat tiap pengeluaran supaya aku bisa membantu.",
+        "Aku butuh minimal 3 hari catatan. Yuk, kita kejar.",
+        "Prediksi segera hadir! Terus tambahkan pengeluaranmu."
+      ],
+      "alert": [
+        "Aku belum bisa memprediksi, dan kondisinya mungkin ketat. Tolong catat semua pengeluaran.",
+        "Data belum cukup: baru {days} hari. Catat tiap hari supaya aku bisa menjagamu.",
+        "Belum ada prediksi. Yuk, catat dengan teliti beberapa hari ke depan.",
+        "Aku butuh lebih banyak catatan untuk memperingatkan tepat waktu. Tiap entri membantu.",
+        "Datanya tipis. Yuk, pantau semuanya ketat minggu ini.",
+        "Prediksi terkunci sampai ada 3 hari data. Ayo cepat sampai ke sana."
+      ]
+    },
+    "category.50": {
+      "calm": [
+        "Budget {category} sudah setengah jalan. Sisa {left} untuk siklus ini.",
+        "{category} sudah 50%. Masih banyak: {left}.",
+        "Setengah {category} terpakai, sisa {left}. Pas dengan lajunya.",
+        "Cek {category}: 50% terpakai. Stabil, sisa {left}.",
+        "Kamu sudah pakai setengah budget {category}. Tersisa {left}.",
+        "50% {category} terpakai. Sisa {left}, masih aman."
+      ],
+      "caution": [
+        "{category} sudah 50% nih. Sisa {left}. Yuk, diatur.",
+        "Setengah budget {category} sudah terpakai. Sisa {left} untuk siklus ini.",
+        "{category}: 50% terpakai. Sedikit melambat supaya {left} cukup.",
+        "Info: {category} sudah setengah. Tinggal {left}.",
+        "50% {category} terpakai. Simpan {left} untuk akhir siklus, ya.",
+        "{category} sudah setengah jalan. Hati-hati dengan sisa {left}."
+      ],
+      "alert": [
+        "{category} sudah 50%, dan secara keseluruhan uang lagi tipis. Sisa {left}.",
+        "Setengah {category} terpakai. Simpan {left} untuk kebutuhan pokok.",
+        "{category}: 50% habis. Yuk, regangkan {left} sejauh mungkin.",
+        "Setengah budget {category} terpakai. Tolong melambat di sini: sisa {left}.",
+        "{category} di 50%. Karena lagi ketat, kita jaga {left}.",
+        "50% {category} terpakai. Yuk, buat {left} cukup sampai akhir siklus."
+      ]
+    },
+    "category.80": {
+      "calm": [
+        "{category} sudah 80%. Sisa {left}. Saatnya diatur.",
+        "Info: 80% {category} terpakai. Tersisa {left}.",
+        "Cek {category}: 80%. Masih ada {left}.",
+        "Sebagian besar {category} terpakai: sisa {left} untuk siklus ini.",
+        "{category} di 80%. Belanja di sana dikecilkan dulu? Sisa {left}.",
+        "80% budget {category} sudah terpakai. Tinggal {left}."
+      ],
+      "caution": [
+        "{category} sudah 80%. Cuma sisa {left} di siklus ini.",
+        "Hati-hati: {category} sudah 80%. Tersisa {left}.",
+        "{category}: 80% terpakai. Yuk, melambat supaya {left} cukup.",
+        "80% {category} terpakai. Sisa {left} sampai gajian.",
+        "{category} hampir habis: sisa {left}. Pilih yang lebih murah, yuk.",
+        "Info: {category} di 80%. Jaga sisanya di bawah {left}."
+      ],
+      "alert": [
+        "{category} sudah 80% dengan sisa {left}, dan uang lagi tipis.",
+        "80% {category} habis. Tolong ditahan. Sisa {left}.",
+        "{category}: tinggal {left}. Yang penting saja di sini.",
+        "Hati-hati! {category} sudah 80%. Tahan yang tambahan di sana: sisa {left}.",
+        "{category} di 80% saat siklus lagi ketat. {left} harus cukup.",
+        "Cuma sisa {left} untuk {category}. Yuk, rencanakan tiap belanja."
+      ]
+    },
+    "category.100": {
+      "calm": [
+        "{category} sudah mencapai budget, lewat {over}. Kategori lain bisa menyeimbangkan.",
+        "Budget {category} sudah habis (lewat {over}). Istirahatkan dulu, ya.",
+        "{category} sudah 100%: lewat {over}. Beberapa hari hemat memperbaikinya.",
+        "Info: {category} lewat budget sebesar {over}.",
+        "Budget {category} selesai, lewat {over}. Mau pindahkan budget dari kategori lain?",
+        "{category} lewat {over}. Tidak usah stres, kita sesuaikan."
+      ],
+      "caution": [
+        "{category} lewat budget {over}. Tahan dulu belanja di sana, ya.",
+        "Kamu lewat {over} di {category}. Yuk, seimbangkan di tempat lain.",
+        "Budget {category} habis: lewat {over}. Pilihan yang lebih murah dulu?",
+        "Lewat {over} di {category}. Yuk, melambat di sini.",
+        "{category} sudah 100% (lewat {over}). Prediksimu sudah kuperbarui.",
+        "{category} melewati batas sebesar {over}. Kita tahan dulu."
+      ],
+      "alert": [
+        "{category} lewat budget {over}, dan uang lagi tipis. Stop belanja di sana dulu.",
+        "Lewat budget: {category} sebesar {over}. Tolong tahan sampai gajian.",
+        "{category} lewat {over} dari budgetnya. Kebutuhan pokok saja mulai sekarang.",
+        "Penting: {category} lewat {over}. Yuk, kurangi sekarang juga.",
+        "Budget {category} jebol {over}. Kita lindungi sisa uangmu.",
+        "Lewat {over} di {category}. Lewati kategori ini beberapa hari ke depan, yuk."
+      ]
+    },
+    "income.80": {
+      "calm": [
+        "Kamu sudah pakai 80% pemasukan siklus ini. Sisa {left} untuk {days} hari.",
+        "80% pemasukan terpakai, sisa {left}. Masih oke kalau hati-hati.",
+        "Info: 80% pemasukanmu sudah terpakai. Tinggal {left}.",
+        "Sebagian besar uang siklus ini sudah terpakai: sisa {left}.",
+        "Kamu di 80% pemasukan. {left} untuk sisa siklus.",
+        "Tanda 80% tercapai. Sisa {left}, {days} hari sampai gajian."
+      ],
+      "caution": [
+        "80% pemasukanmu sudah terpakai. {left} harus cukup {days} hari.",
+        "Hati-hati: 80% terpakai. Sisa {left} sampai gajian.",
+        "Kamu sudah pakai 80% pemasukan. Yuk, melambat: sisa {left}.",
+        "Cuma sisa {left} untuk {days} hari. Yuk, diatur.",
+        "80% uang siklus ini terpakai. Tersisa {left}.",
+        "Info: sisa {left}, dan gajian masih {days} hari lagi."
+      ],
+      "alert": [
+        "80% pemasukan terpakai, dan masih {days} hari lagi. Sisa {left}.",
+        "Cuma sisa {left} untuk {days} hari. Kebutuhan pokok saja.",
+        "Hati-hati! 80% pemasukan habis. Yuk, jaga {left}.",
+        "Sebagian besar uangmu sudah terpakai: sisa {left}. Kita rencanakan sisanya bareng.",
+        "Sisa {left}, {days} hari lagi. Tahan yang tambahan, yuk.",
+        "80% habis. Yuk, regangkan {left} sampai gajian."
+      ]
+    },
+    "income.over": {
+      "calm": [
+        "Pengeluaranmu {over} lebih besar dari pemasukan siklus ini. Yuk, kembali ke jalur.",
+        "Pengeluaran {over} di atas pemasukan. Beberapa hari tenang akan membantu.",
+        "Info: kamu lewat {over} dari pemasukan.",
+        "Kamu melewati pemasukan sebesar {over}. Yuk, rencanakan pemulihannya.",
+        "Lewat pemasukan {over}. Kita lihat apa yang bisa ditunda.",
+        "Pengeluaran melewati pemasukan sebesar {over}. Kita bisa perbaiki bareng."
+      ],
+      "caution": [
+        "Kamu sudah belanja {over} lebih dari pemasukan siklus ini. Tahan yang tambahan, yuk.",
+        "Lewat pemasukan {over}. Yuk, kurangi sampai gajian.",
+        "Pengeluaran {over} di atas pemasukan. Kita cari yang bisa dipangkas.",
+        "Kamu lewat {over} dari pemasukan. Kebutuhan pokok dulu mulai sekarang.",
+        "Hati-hati: lewat {over} dari pemasukan. Yuk, tambal kebocorannya.",
+        "Kamu melampaui pemasukan sebesar {over}. Yuk, bikin rencana."
+      ],
+      "alert": [
+        "Penting: pengeluaranmu {over} lebih besar dari pemasukan. Stop semua tambahan sekarang.",
+        "Kamu lewat {over} dari pemasukan. Tolong tunda belanja yang tidak penting.",
+        "Pengeluaran melebihi pemasukan sebesar {over}. Lindungi tagihan dan makan dulu.",
+        "Lewat pemasukan {over}. Yuk, lihat apa yang bisa dibatalkan atau ditunda.",
+        "Peringatan: lewat {over} dari pemasukan. Aku bantu rencanakan hari-hari berikutnya.",
+        "Kamu melewati pemasukan sebesar {over}. Kita jalani satu hari demi satu hari."
+      ]
+    },
+    "pace.warning": {
+      "calm": [
+        "Dengan laju ini, uang habis tanggal {date}, {days} hari sebelum gajian.",
+        "Lajumu agak cepat: uang cukup sampai {date}.",
+        "Info: {date} datang {days} hari sebelum gajian.",
+        "Laju sedikit kencang. Kendurkan sedikit dan kamu sampai gajian.",
+        "Prediksi menunjukkan {date}. Pangkas sedikit tiap hari untuk menutup selisihnya.",
+        "Dengan laju ini kamu kurang {days} hari sampai gajian."
+      ],
+      "caution": [
+        "Uangmu habis tanggal {date}, {days} hari sebelum gajian. Yuk, melambat.",
+        "Cek laju: kamu mengarah habis tanggal {date}.",
+        "Dengan laju ini, kamu kurang {days} hari. Pangkas sedikit tiap hari, yuk.",
+        "Info: {date} itu sebelum gajian. Hari-hari hemat memperbaikinya.",
+        "Kamu belanja lebih cepat dari yang pemasukanmu izinkan. Habis: {date}.",
+        "Yuk, perlambat riaknya: uang habis tanggal {date}, terlalu cepat."
+      ],
+      "alert": [
+        "Uang habis tanggal {date}, {days} hari sebelum gajian. Yuk, bertindak sekarang.",
+        "Laju terlalu cepat: {date} adalah tanggal habismu.",
+        "Kamu akan kurang {days} hari sampai gajian. Kebutuhan pokok saja.",
+        "Dengan laju ini kamu tidak sampai gajian. Yuk, potong tambahan sekarang.",
+        "Habis tanggal {date}. Yuk, rencanakan beberapa hari tanpa belanja.",
+        "Terlalu cepat: {date}. Kita ubah arah bareng, yuk."
+      ]
+    },
+    "pace.urgent": {
+      "calm": [
+        "Uang habis dalam {days} hari ({date}). Yuk, rencanakan sekarang.",
+        "Cuma tersisa uang untuk {days} hari. Yuk, belanja dengan lembut.",
+        "Info: {date} sudah dekat sekali.",
+        "Tanggal habis tinggal {days} hari lagi. Yuk, pikirkan ulang belanja berikutnya.",
+        "Tinggal {days} hari. Langkah kecil penting sekarang.",
+        "{date} adalah tanggal habisnya. Kita regangkan bareng."
+      ],
+      "caution": [
+        "Cuma {days} hari sampai uang habis tanggal {date}.",
+        "Uang habis tanggal {date}. Tunda yang tidak wajib, yuk.",
+        "Uang untuk {days} hari lagi. Kebutuhan pokok dulu.",
+        "Habis tanggal {date}, sebentar lagi. Yuk, kurangi sekarang.",
+        "Hati-hati: {date} sudah dekat. Kita jaga sisanya.",
+        "Uangmu tinggal untuk {days} hari. Yuk, rencanakan makan dan perjalanan."
+      ],
+      "alert": [
+        "Penting: uang habis dalam {days} hari ({date}).",
+        "Tinggal {days} hari. Tolong hentikan semua tambahan sekarang.",
+        "Habis tanggal {date}. Kebutuhan pokok saja, mulai hari ini.",
+        "Uang hampir habis: {date}. Yuk, bikin rencana bertahan.",
+        "Tinggal {days} hari. Ada yang bisa ditunda atau dikembalikan?",
+        "Peringatan: {date}. Aku di sini. Kita jalani hari demi hari."
+      ]
+    },
+    "goal.created": {
+      "calm": [
+        "Target baru: {goal} senilai {target}! Yuk, wujudkan.",
+        "{goal} sudah dibuat: {target}. Tiap tabungan kecil adalah riak menuju ke sana.",
+        "Suka! {goal}, {target}. Aku pantau progresmu.",
+        "Target dibuat: {goal}. {target}, kami datang.",
+        "{goal} ditambahkan. Siap menabung menuju {target}?",
+        "Yeay, target baru: {goal} ({target})!"
+      ],
+      "caution": [
+        "{goal} dibuat dengan target {target}. Uang agak ketat, jadi mulai kecil saja.",
+        "Target baru: {goal}. Mengumpulkan {target} butuh sabar. Aku bantu.",
+        "{goal} dibuat. Yuk, cari laju menuju {target} yang pas dengan budgetmu.",
+        "Target ditetapkan: {target} untuk {goal}. Langkah kecil yang konsisten.",
+        "{goal} ditambahkan ({target}). Aku sisihkan setorannya supaya angka harianmu tetap jujur.",
+        "Mantap! {goal}, {target}. Kita rencanakan di sela titik-titik ketatmu."
+      ],
+      "alert": [
+        "{goal} dibuat dengan target {target}. Lewati siklus ini dulu, baru menabung.",
+        "Target dibuat: {goal} ({target}). Menabung bisa mulai saat kondisi lebih longgar.",
+        "{goal} ditambahkan. Untuk sekarang, setoran kecil menuju {target} sudah sempurna.",
+        "Target baru {goal} ({target}). Kebutuhan pokok dulu, ya.",
+        "{goal} tercatat: {target}. Aku sarankan rencana lembut saat uang tidak terlalu ketat.",
+        "Target ditetapkan: {goal}, {target}. Yuk, tetap realistis bulan ini."
+      ]
+    },
+    "goal.onTrack": {
+      "calm": [
+        "{goal} sesuai jalur! Tabung {perDay} per hari untuk sampai tanggal {date}.",
+        "Pas di jalur: {perDay} per hari menyelesaikan {goal} tanggal {date}.",
+        "{goal}: {perDay} sehari dan kamu sampai tanggal {date}.",
+        "Laju mantap! {goal} tercapai tanggal {date} dengan {perDay} sehari.",
+        "Terus tabung {perDay} per hari dan {goal} tercapai tanggal {date}.",
+        "{goal} terlihat bagus: {perDay} sehari sampai {date}."
+      ],
+      "caution": [
+        "{goal} sesuai jalur, tapi pertahankan {perDay} sehari sampai {date}.",
+        "Masih di jalur untuk {goal} tanggal {date}: {perDay} per hari.",
+        "{goal}: {perDay} sehari sampai {date}. Jangan ada yang terlewat, ya.",
+        "Kamu sampai {goal} tanggal {date} kalau {perDay} sehari bertahan.",
+        "Di jalur, tapi tipis. {perDay} sehari untuk {goal} sampai {date}.",
+        "{goal} tanggal {date}: pertahankan kebiasaan {perDay} sehari."
+      ],
+      "alert": [
+        "{goal} di jalur ({perDay} sehari sampai {date}), tapi budgetmu lagi ketat.",
+        "{perDay} sehari menjaga {goal} tetap di jalur untuk {date}, asal kebutuhan pokok aman.",
+        "{goal} tanggal {date} butuh {perDay} per hari. Tapi tagihan nomor satu, ya.",
+        "Di jalur untuk {goal} tanggal {date}, tapi pastikan kamu tetap bisa makan! {perDay} sehari.",
+        "{goal}: {perDay} sehari sampai {date}. Jeda dulu kalau gajian terasa ketat.",
+        "Masih di jalur untuk {date} dengan {perDay} sehari. Lindungi kebutuhan dasar dulu."
+      ]
+    },
+    "goal.tight": {
+      "calm": [
+        "{goal} bisa tercapai tapi ketat: {perDay} sehari sampai {date}.",
+        "Untuk sampai {goal} tanggal {date}, tabung {perDay} per hari. Menantang, tapi mungkin.",
+        "{goal} butuh {perDay} sehari sampai {date}. Ketat, tapi terjangkau.",
+        "Rencana ketat: {perDay} sehari untuk {goal} tanggal {date}.",
+        "{goal} tanggal {date} artinya {perDay} tiap hari. Yuk, coba!",
+        "Agak ambisius: {perDay} per hari untuk {goal} sampai {date}."
+      ],
+      "caution": [
+        "{goal} ketat: {perDay} sehari sampai {date} memakan ruang harianmu.",
+        "Untuk tanggal {date}, {goal} butuh {perDay} per hari. Pertimbangkan tanggal lebih mundur?",
+        "{perDay} sehari untuk {goal} sampai {date} cukup berat sekarang.",
+        "Ketat: {goal} butuh {perDay} tiap hari sampai {date}.",
+        "{goal} tanggal {date} mungkin dengan {perDay} sehari, tapi bantalannya tipis.",
+        "Menabung {perDay} sehari untuk {goal} sampai {date} bakal terasa ketat. Mau disesuaikan?"
+      ],
+      "alert": [
+        "{goal} butuh {perDay} sehari sampai {date}, dan budgetmu belum sanggup dengan nyaman.",
+        "{perDay} per hari untuk {goal} terlalu ketat siklus ini. Mundurkan {date}, yuk.",
+        "Uang ketat, target ketat: {perDay} sehari sampai {date}. Jeda dulu?",
+        "{goal} tanggal {date} bakal menekan kebutuhan pokok ({perDay} sehari). Pikirkan ulang tanggalnya.",
+        "{perDay} sehari itu berat sekarang. Tanggal setelah {date} bisa membantu {goal}.",
+        "Kita pertahankan {goal}, tapi pelan-pelan. {perDay} sehari sampai {date} terlalu berat sekarang."
+      ]
+    },
+    "goal.notRealistic": {
+      "calm": [
+        "{goal} belum realistis dengan tenggat sekarang. Bagaimana kalau {date}? Itu {perDay} sehari.",
+        "Yuk, sesuaikan {goal}: {date} pas dengan {perDay} per hari.",
+        "Tanggal {goal} sekarang terlalu dekat. {date} lebih cocok ({perDay} sehari).",
+        "{goal} butuh waktu lebih. Saran: {date}, tabung {perDay} sehari.",
+        "Ide baru untuk {goal}: incar {date} dengan {perDay} per hari.",
+        "Rencana yang lebih ramah untuk {goal}: {perDay} sehari, selesai {date}."
+      ],
+      "caution": [
+        "{goal} tidak akan sampai tenggatnya. Pindah ke {date} artinya {perDay} sehari.",
+        "Rencana {goal} sekarang tidak pas. Coba {date}: {perDay} per hari.",
+        "{goal} di luar jangkauan pada tanggal itu. {date} realistis dengan {perDay} sehari.",
+        "Yuk, atur ulang {goal}: {perDay} per hari membuatnya tercapai {date}.",
+        "Kali ini belum, tapi {goal} tanggal {date} bisa dengan {perDay} sehari.",
+        "Tenggat {goal} terlalu ketat. Aku sarankan {date}, dengan {perDay} sehari."
+      ],
+      "alert": [
+        "{goal} belum mungkin dengan tenggatnya sekarang. Pindah ke {date}, yuk ({perDay} sehari).",
+        "Uang lagi ketat, jadi {goal} butuh tanggal lebih mundur: {date} ({perDay} sehari).",
+        "Kurangi tekanannya: {goal} tanggal {date} realistis dengan {perDay} sehari.",
+        "{goal} bisa menunggu sebentar. {date} dengan {perDay} per hari.",
+        "Bukan sekarang, tapi nanti: {goal} tanggal {date}, {perDay} sehari.",
+        "Kita lindungi hari ini dulu. {goal} pindah ke {date} dengan {perDay} sehari."
+      ]
+    },
+    "goal.done": {
+      "calm": [
+        "{goal} tercapai! Kamu berhasil! 🎉",
+        "Target tercapai: {goal}! Tiap riak terbayar.",
+        "Horee! {goal} sudah terkumpul penuh.",
+        "{goal}: 100%! Aku berputar kegirangan.",
+        "Kamu berhasil! {goal} selesai.",
+        "{goal} tercapai. Bangga sama kamu!"
+      ],
+      "caution": [
+        "{goal} tercapai! Kerja bagus, bahkan di bulan yang ketat.",
+        "Kamu mencapai {goal}! Tarik napas, kamu pantas mendapatkannya.",
+        "{goal} selesai! Sekarang yuk jaga sisa siklus tetap tenang.",
+        "Target tercapai: {goal}. Disiplin yang keren!",
+        "{goal}: 100%. Rayakan dengan hadiah gratis?",
+        "Selesai! {goal} terkumpul. Satu beban hilang."
+      ],
+      "alert": [
+        "{goal} tercapai! Bahkan saat uang ketat, kamu berhasil.",
+        "Kamu menyelesaikan {goal}! Yuk, sisanya aman untuk kebutuhan pokok.",
+        "{goal} tercapai. Luar biasa, mengingat kondisinya lagi ketat.",
+        "Target selesai: {goal}. Sekarang fokus sampai gajian.",
+        "{goal}: 100%. Itu benar-benar tekad.",
+        "Terkumpul semua: {goal}! Berikutnya kita stabilkan budget."
+      ]
+    },
+    "goal.noDeadline": {
+      "calm": [
+        "{goal} tanpa tenggat, tapi dengan laju ini kamu sampai sekitar {date}.",
+        "{goal} fleksibel. Laju sekarang: selesai sekitar {date}.",
+        "Menabung dengan stabil! {goal} seharusnya siap sekitar {date}.",
+        "{goal}: santai saja. Prediksinya {date}.",
+        "Dengan lajumu, {goal} tercapai sekitar {date}.",
+        "{goal} terus bertambah. Perkiraan selesai: {date}."
+      ],
+      "caution": [
+        "{goal} tidak punya tenggat. Dengan laju ini: {date}. Mau pasang tanggal?",
+        "Prediksi untuk {goal}: {date}. Tenggat bisa bantu kamu fokus.",
+        "{goal} bergerak pelan, sekitar {date} dengan laju ini.",
+        "Belum ada tanggal untuk {goal}. Perkiraan sekarang: {date}.",
+        "{goal} butuh waktu sampai sekitar {date}. Tidak apa-apa!",
+        "Perkiraan: {date} untuk {goal}. Setoran kecil tetap berarti."
+      ],
+      "alert": [
+        "{goal} bisa istirahat dulu. Dengan laju ini tercapai sekitar {date}.",
+        "Tanpa tenggat untuk {goal}, pas sekali saat uang ketat. Perkiraan: {date}.",
+        "{goal}: jeda setoran dulu sampai kondisi longgar. Perkiraan: {date}.",
+        "Dengan laju ini, {goal} tercapai {date}. Kebutuhan pokok dulu.",
+        "{goal} bisa menunggu. Perkiraan selesai: {date}.",
+        "Tahan {goal} dulu siklus ini. Perkiraan sekarang: {date}."
+      ]
+    },
+    "goal.milestone25": {
+      "calm": [
+        "25% {goal} terkumpul! Tinggal {left}.",
+        "Seperempat jalan menuju {goal}! Terus buat riak. Sisa {left}.",
+        "{goal}: 25% beres. Sisa {left}.",
+        "Pencapaian pertama! {goal} sudah seperempat. Tinggal {left}.",
+        "Asyik! 25% menuju {goal}. Tersisa {left}.",
+        "Kamu sudah 25% untuk {goal}. Awal yang keren! Sisa {left}."
+      ],
+      "caution": [
+        "25% {goal} terkumpul, bahkan di bulan yang ketat. Tinggal {left}.",
+        "Seperempat {goal} beres! Jaga stabil. Sisa {left}.",
+        "{goal} sudah 25%. Sisa {left}, tidak perlu buru-buru.",
+        "Pencapaian pertama untuk {goal}! Bangga. Tinggal {left}.",
+        "25% untuk {goal}. Langkah kecil, kemajuan nyata. Sisa {left}.",
+        "{goal} sudah seperempat. Tersisa {left}."
+      ],
+      "alert": [
+        "25% {goal} terkumpul! Kebutuhan pokok tetap nomor satu, ya. Sisa {left}.",
+        "Seperempat {goal} beres. Hebat, bahkan sekarang. Tinggal {left}.",
+        "{goal}: 25%. Jeda setoran baru sampai gajian kalau perlu. Sisa {left}.",
+        "Pencapaian pertama, {goal}! Urus kebutuhan dasar dulu. Sisa {left}.",
+        "25% menuju {goal}. Mengesankan di siklus yang ketat. Tinggal {left}.",
+        "{goal} di 25%. Sisa {left} bisa menunggu hari yang lebih tenang."
+      ]
+    },
+    "goal.milestone50": {
+      "calm": [
+        "Setengah jalan menuju {goal}! Tinggal {left}.",
+        "50% {goal} terkumpul. Kamu lagi on fire! Sisa {left}.",
+        "{goal} sudah setengah! Lanjutkan. Sisa {left}.",
+        "Pencapaian besar: 50% {goal}. Sisa {left}.",
+        "Setengah {goal} terkumpul. Aku sampai berputar! Tinggal {left}.",
+        "Sudah setengah jalan! {goal} makin nyata. Sisa {left}."
+      ],
+      "caution": [
+        "Setengah jalan menuju {goal}, bahkan dengan budget ketat! Tinggal {left}.",
+        "50% {goal}: sisa {left}. Laju yang stabil.",
+        "{goal} sudah setengah terkumpul. Disiplin yang bagus. Sisa {left}.",
+        "Setengah {goal} beres. Jaga lajunya tetap nyaman. Tinggal {left}.",
+        "50% untuk {goal}! Tinggal {left}, santai saja.",
+        "Titik tengah {goal}. Bangga sama kamu! Sisa {left}."
+      ],
+      "alert": [
+        "Setengah jalan menuju {goal}! Tapi fokus ke kebutuhan pokok dulu, ya. Sisa {left}.",
+        "50% {goal} terkumpul. Luar biasa di bulan yang ketat. Tinggal {left}.",
+        "{goal}: setengah beres. Istirahat menabung dulu kalau perlu. Sisa {left}.",
+        "Setengah {goal} sudah ada. Kebutuhan dasar dulu siklus ini. Sisa {left}.",
+        "{goal} di 50%. Sisa {left} bisa menunggu hari yang lebih longgar.",
+        "Setengah jalan menuju {goal}! Yuk, jaga hari ini tetap aman juga. Tinggal {left}."
+      ]
+    },
+    "goal.milestone75": {
+      "calm": [
+        "75% {goal}! Tinggal {left}.",
+        "Tiga perempat menuju {goal}. Garis finis sudah dekat! Sisa {left}.",
+        "{goal}: 75% terkumpul. Hampir sampai, sisa {left}!",
+        "Keren! {goal} sudah 75%. Tinggal {left}.",
+        "Cuma sisa {left} untuk {goal}. Sudah kelihatan!",
+        "75% untuk {goal}. Terus beriak! Sisa {left}."
+      ],
+      "caution": [
+        "75% {goal}! Sisa {left}, pelan tapi pasti.",
+        "Tiga perempat {goal} terkumpul. Fokus yang mantap. Tinggal {left}.",
+        "{goal} sudah 75%. Tinggal {left} lagi.",
+        "Hampir sampai untuk {goal}. Yuk, tetap nyaman: sisa {left}.",
+        "75% beres! {goal} sudah dekat: sisa {left}.",
+        "{goal}: tinggal {left}. Kamu hebat."
+      ],
+      "alert": [
+        "75% {goal} terkumpul! Kita selesaikan {left} terakhir saat uang longgar.",
+        "Tiga perempat {goal}. Kebutuhan pokok dulu, baru {left} terakhir.",
+        "{goal} sudah 75%. {left} terakhir bisa menunggu sebentar.",
+        "Hampir sampai untuk {goal}! Yuk, jaga hari ini tetap aman. Sisa {left}.",
+        "75% untuk {goal}. Kerja hebat di bulan yang berat. Tinggal {left}.",
+        "{goal}: dekat sekali, sisa {left}. Tidak perlu terburu-buru."
+      ]
+    },
+    "goal.milestone100": {
+      "calm": [
+        "100%! {goal} terkumpul penuh! 🎉",
+        "Pencapaian terbuka: {goal} selesai!",
+        "{goal} sampai di garis finis!",
+        "Tiap riak berarti: {goal} selesai!",
+        "Kilau di mana-mana: {goal} 100%!",
+        "Kamu berhasil! {goal} siap."
+      ],
+      "caution": [
+        "{goal} sudah 100%! Nikmati dengan bijak.",
+        "Selesai: {goal}! Hebat bisa tetap stabil.",
+        "{goal} tercapai. Berikutnya kita jaga budget tetap tenang.",
+        "100% untuk {goal}! Kamu pantas mendapatkannya.",
+        "Tuntas: {goal}!",
+        "{goal} tercapai. Riak apa lagi berikutnya?"
+      ],
+      "alert": [
+        "{goal} terkumpul 100%! Sisanya kita simpan untuk kebutuhan pokok, ya.",
+        "Kamu menyelesaikan {goal}! Luar biasa, bahkan bulan ini.",
+        "{goal} tercapai. Sekarang kita amankan sampai gajian.",
+        "100%: {goal}! Rayakan sederhana dulu, uang lagi ketat.",
+        "{goal} selesai! Berikutnya kita stabilkan budget.",
+        "Target tercapai: {goal}. Bangga sama kamu!"
+      ]
+    },
+    "goal.atRisk": {
+      "calm": [
+        "{goal} mulai molor: dengan laju ini tercapai {date}. {perDay} sehari bisa memperbaikinya.",
+        "Info: {goal} bisa lewat tenggat ({date} dengan laju ini). Coba {perDay} sehari.",
+        "{goal} sedikit tertinggal. Menabung {perDay} per hari mengejarnya. Laju sekarang: {date}.",
+        "Dengan laju ini {goal} tercapai {date}, lebih lambat dari rencana. {perDay} sehari membantu.",
+        "{goal} perlu sedikit mengejar: {perDay} sehari. Kalau tidak, jadinya {date}.",
+        "{goal} butuh dorongan: {perDay} per hari menjaga tenggat, bukan {date}."
+      ],
+      "caution": [
+        "{goal} terancam: laju sekarang selesai {date}. {perDay} sehari memperbaikinya.",
+        "Supaya {goal} tepat waktu, incar {perDay} sehari. Sekarang jatuhnya {date}.",
+        "{goal} tidak akan sampai dengan laju ini ({date}). {perDay} sehari, atau tenggat baru?",
+        "Info: {goal} tertinggal ({date}). {perDay} per hari atau tenggat lebih mundur?",
+        "{goal} bergeser ke {date}. {perDay} sehari mengembalikannya. Mau ubah rencana?",
+        "{goal} terancam. {perDay} sehari menariknya kembali dari {date}."
+      ],
+      "alert": [
+        "{goal} terancam ({date} dengan laju ini), dan uang lagi ketat. Yuk, mundurkan tenggatnya.",
+        "{goal} baru selesai {date}. Kita lindungi kebutuhan pokok dan sesuaikan rencananya.",
+        "{perDay} sehari untuk {goal} belum realistis sekarang. Tanggal setelah {date}?",
+        "{goal} tertinggal ({date}). Kebutuhan pokok dulu, lalu kita susun ulang.",
+        "{goal}: {date} dengan laju ini. Yuk, pasang tenggat yang lebih ramah dari {perDay} sehari.",
+        "{goal} bisa menunggu. Dengan laju ini jatuhnya {date}, dan itu tidak apa-apa untuk sekarang."
+      ]
+    },
+    "goal.contribution": {
+      "calm": [
+        "+{amount} untuk {goal}! Sekarang {percent}%.",
+        "Menabung {amount} untuk {goal}. {percent}% beres!",
+        "{goal} bertambah {amount}. Sekarang {percent}%.",
+        "Riak yang manis: {amount} masuk ke {goal} ({percent}%).",
+        "{amount} ditambahkan ke {goal}, sekarang {percent}%. Lanjutkan!",
+        "{goal}: +{amount}, {percent}% tercapai."
+      ],
+      "caution": [
+        "+{amount} untuk {goal} ({percent}%). Perhatikan juga ruang harianmu.",
+        "Menabung {amount} untuk {goal}. {percent}% beres. Disiplin yang keren.",
+        "{goal} di {percent}% setelah +{amount}.",
+        "{amount} masuk ke {goal}, sekarang {percent}%. Hebat, bahkan di bulan ketat.",
+        "{goal}: {percent}% setelah {amount}. Tiap rupiah berarti.",
+        "+{amount} untuk {goal}, {percent}%. Kemajuan yang stabil."
+      ],
+      "alert": [
+        "+{amount} untuk {goal} ({percent}%). Pastikan kebutuhan pokok aman, ya.",
+        "Menabung {amount} untuk {goal}, {percent}% beres. Jeda kalau gajian terasa ketat.",
+        "{goal} di {percent}% setelah {amount}. Bagus, tapi kebutuhan dasar dulu.",
+        "{amount} masuk ke {goal} ({percent}%). Sisanya untuk kebutuhan pokok, ya.",
+        "{goal}: +{amount}, {percent}%. Hati-hati dengan sisa budget.",
+        "Tersimpan {amount}. {goal} sudah {percent}%."
+      ]
+    },
+    "recurring.dueTomorrow": {
+      "calm": [
+        "Pengingat: {name} ({amount}) jatuh tempo besok.",
+        "Info: {name} sebesar {amount} keluar besok.",
+        "Besok: {name}, {amount}. Sudah masuk hitungan prediksimu.",
+        "{name} jatuh tempo besok ({amount}). Semua sudah direncanakan.",
+        "Pengingat ramah: {name}, {amount}, besok.",
+        "{amount} untuk {name} besok. Sudah tertutup."
+      ],
+      "caution": [
+        "{name} ({amount}) jatuh tempo besok. Sisihkan uangnya, ya.",
+        "Besok: {name} sebesar {amount}. Yuk, hemat hari ini.",
+        "Pengingat: {amount} untuk {name} besok. Pastikan uangnya ada.",
+        "{name} jatuh tempo besok. {amount} harus siap.",
+        "Info: {name} ({amount}) besok. Atur belanja di sekitarnya.",
+        "{amount} untuk {name} besok. Hati-hati hari ini."
+      ],
+      "alert": [
+        "{name} ({amount}) jatuh tempo besok, dan uang lagi ketat. Jaga uangnya hari ini.",
+        "Besok: {amount} untuk {name}. Tolong jangan dipakai hari ini.",
+        "Penting: {name} butuh {amount} besok.",
+        "{name} jatuh tempo besok ({amount}). Kita simpan semua untuk itu.",
+        "Pengingat: {amount} untuk {name} besok. Kebutuhan pokok saja hari ini.",
+        "{name} besok: {amount}. Yuk, pastikan tertutup."
+      ]
+    },
+    "recurring.autoLogged": {
+      "calm": [
+        "{name} ({amount}) sudah tercatat otomatis.",
+        "{name}, {amount}: tercatat otomatis. Satu tugas berkurang.",
+        "Aku sudah tambahkan {name} sebesar {amount}. Beres.",
+        "{amount} untuk {name} sudah masuk. Prediksimu terkini.",
+        "Tercatat otomatis: {name}, {amount}.",
+        "{name} terbayar: {amount}. Selesai!"
+      ],
+      "caution": [
+        "{name} ({amount}) tercatat otomatis. Ruang hari ini sudah disesuaikan.",
+        "{amount} untuk {name} tercatat. Yuk, hemat hari ini.",
+        "Tercatat otomatis {name}: {amount}. Batas aman belanjamu sudah kuperbarui.",
+        "{name} sebesar {amount} sudah masuk. Hati-hati dengan sisanya.",
+        "{name} tercatat ({amount}). Prediksi diperbarui.",
+        "Aku tambahkan {name}, {amount}. Stabil dari sini."
+      ],
+      "alert": [
+        "{name} ({amount}) tercatat otomatis. Uang lagi ketat. Kebutuhan pokok saja.",
+        "Tercatat {name}: {amount}. Yuk, lindungi yang tersisa.",
+        "{amount} untuk {name} sudah masuk. Tolong tahan diri hari ini.",
+        "Tercatat otomatis {name}. {amount} keluar, jadi hati-hati.",
+        "{name} terbayar ({amount}). Yuk, rencanakan hari-hari berikutnya.",
+        "{name}: {amount}, tercatat. Aku terus pantau dengan ketat."
+      ]
+    },
+    "afford.yes": {
+      "calm": [
+        "Bisa! Kamu sanggup beli {amount}. Masih sisa {left} untuk hari ini.",
+        "Gas: {amount} masuk. Sisa {left} setelahnya.",
+        "{amount}? Aman banget. Sisa {left} hari ini.",
+        "Bisa, {amount} oke. Masih sisa {left} dan prediksimu tetap tenang.",
+        "Bisa! {amount} menyisakan {left} untuk hari ini.",
+        "Gampang: {amount}, masih sisa {left}."
+      ],
+      "caution": [
+        "Bisa, {amount} masuk, sisa {left} hari ini. Setelahnya skip yang tambahan, ya.",
+        "Kamu sanggup beli {amount}. Sisa {left}. Jaga sisa hari ini tetap hemat.",
+        "{amount} oke. Sisa {left} setelahnya.",
+        "Bisa, tapi hati-hati: sisa {left} setelah {amount}.",
+        "{amount} bisa, sisa {left}. Besok tetap kalem, ya.",
+        "Bisa, dengan sisa {left} setelah {amount}. Pilih dengan bijak!"
+      ],
+      "alert": [
+        "Secara hitungan bisa: {amount} menyisakan {left} hari ini. Tapi uang lagi ketat secara keseluruhan.",
+        "{amount} masuk hari ini, tapi cuma menyisakan {left}. Apakah ini penting?",
+        "Bisa, tapi {left} itu semua sisanya setelah {amount}. Dipikir dulu?",
+        "Kamu sanggup beli {amount} (sisa {left}), tapi minggu ini jadi ketat.",
+        "{amount}: memungkinkan. Sisa {left}. Setelahnya kebutuhan pokok saja.",
+        "Masuk, tapi pas-pasan. Sisa {left} setelah {amount}."
+      ]
+    },
+    "afford.tight": {
+      "calm": [
+        "{amount} masuk, tapi cuma menyisakan {left} hari ini. Keputusan di tanganmu!",
+        "Bisa: {amount}, lalu sisa {left}. Agak ketat.",
+        "Bisa, tapi {amount} memakai sebagian besar hari ini: sisa {left}.",
+        "{amount} oke. Cuma sisa {left} setelahnya.",
+        "Ketat tapi bisa: {amount}, menyisakan {left}.",
+        "Bisa, pas-pasan: sisa {left} setelah {amount}."
+      ],
+      "caution": [
+        "{amount} cuma menyisakan {left} hari ini. Bisa ditunda?",
+        "Ketat: {amount} memakai hampir semua jatah hari ini. Sisa {left}.",
+        "Bisa, tapi sisa {left} setelah {amount} itu tipis. Tidur dulu sebelum memutuskan?",
+        "{amount} cukup berat. Sisa {left}.",
+        "Hmm, {amount} menyisakan {left}. Ada pilihan lebih murah?",
+        "Bisa, tapi {amount} cuma menyisakan {left}. Sepadan?"
+      ],
+      "alert": [
+        "{amount} akan menyisakan {left}, dan uang lagi ketat. Aku sarankan tunggu.",
+        "Sangat ketat: sisa {left} setelah {amount}. Bisa ditunda sampai gajian?",
+        "Masuk, tapi pas sekali: sisa {left} setelah {amount}. Pikir dua kali, yuk.",
+        "{amount} hampir tidak menyisakan apa-apa ({left}). Ini wajib?",
+        "Berisiko: sisa {left} setelah {amount}. Lewati dulu hari ini, yuk.",
+        "Aku sarankan tahan dulu. {amount} cuma menyisakan {left}."
+      ]
+    },
+    "afford.no": {
+      "calm": [
+        "Jangan hari ini: {amount} itu {short} di atas batas amanmu. Besok mungkin?",
+        "Hmm, {amount} lewat {short} dari ruang hari ini. Mau tunggu sehari?",
+        "{amount} lewat {short} hari ini. Pilihan yang lebih murah bisa jadi solusi!",
+        "Belum bisa: {amount} melebihi hari ini sebesar {short}.",
+        "{amount} kelebihan {short} untuk hari ini. Coba lagi besok?",
+        "Sedikit lagi! Kamu kurang {short} untuk {amount} hari ini."
+      ],
+      "caution": [
+        "{amount} lewat {short} dari batas aman hari ini. Kita tunggu dulu.",
+        "Jangan hari ini: {amount} kelebihan {short}. Bisa ditunda sampai gajian?",
+        "{amount} bikin kamu lewat {short}. Lewati dulu, yuk.",
+        "Itu {short} di atas ruang hari ini. Ada pilihan lebih murah dari {amount}?",
+        "Aku bilang jangan: {amount} lewat {short}.",
+        "Belum sekarang: kamu kurang {short} untuk {amount} hari ini."
+      ],
+      "alert": [
+        "Jangan, {amount} itu {short} di atas batas aman, dan uang lagi ketat.",
+        "Tolong lewati: {amount} lewat {short}.",
+        "{amount} bakal melukai budgetmu (lewat {short}). Tunggu gajian, yuk.",
+        "Tidak aman: kamu kurang {short} untuk {amount}.",
+        "Jangan: {amount} lewat {short} dari batas hari ini. Kebutuhan pokok saja sekarang.",
+        "Aku tidak bisa menyarankannya. {amount} kelebihan {short}."
+      ]
+    },
+    "split.result": {
+      "calm": [
+        "{total} dibagi {people}: masing-masing {each}.",
+        "Tiap orang bayar {each}. Total {total}, {people} orang.",
+        "Beres dibagi! {each} per orang dari {total}.",
+        "{total} ÷ {people} = {each} per orang, dibulatkan adil.",
+        "Semua patungan {each} dari {total}. Gampang!",
+        "Tagihan dibagi: {each} per orang untuk {people} orang."
+      ],
+      "caution": [
+        "{total} dibagi {people}: masing-masing {each}. Catat bagianmu saja, ya!",
+        "Bagianmu: {each} dari {total}.",
+        "Tiap orang bayar {each} dari {total}. Mau aku catat bagianmu?",
+        "{each} per orang. Cuma bagianmu yang masuk budget.",
+        "Dibagi: {each} per orang untuk {people} orang. Sisanya urusan teman-temanmu!",
+        "{total} untuk {people} orang: {each} per orang."
+      ],
+      "alert": [
+        "Bagianmu {each} dari {total}. Pastikan masih masuk hari ini.",
+        "{each} per orang untuk {people} orang. Uang lagi ketat, jadi catat bagianmu saja.",
+        "Dibagi: {each} per orang. Cek apakah masuk batas amanmu.",
+        "{total} ÷ {people}: {each} per orang. Hati-hati dengan tambahan.",
+        "Tiap orang: {each} dari {total}. Bayar bagianmu saja, ya.",
+        "{each} per orang untuk {people} orang. Jaga budgetmu."
+      ]
+    },
+    "summary.weekly": {
+      "calm": [
+        "Minggu ini: {spent} terpakai. Kategori teratas: {category} ({amount}).",
+        "Riak mingguan: total {spent}, paling banyak {category} ({amount}).",
+        "Minggumu dalam satu tetes: {spent}. Terbesar: {category}, {amount}.",
+        "{spent} minggu ini. {category} memimpin dengan {amount}. Semua tenang.",
+        "Rekap minggu ini: {spent}. {category} yang terbesar, {amount}.",
+        "Minggu yang baik! Total {spent}, {amount} untuk {category}."
+      ],
+      "caution": [
+        "Minggu ini: {spent}. {category} memakan {amount}. Yuk, diawasi.",
+        "Rekap mingguan: {spent} terpakai, {amount} untuk {category}. Agak tinggi.",
+        "{spent} minggu ini. {category} ({amount}) yang perlu dipangkas.",
+        "Minggu ini: {spent}. Memangkas sedikit {category} ({amount}) akan membantu.",
+        "Rekap: total {spent}. {category}: {amount}.",
+        "Minggu ini habis {spent}. {category} memimpin di {amount}."
+      ],
+      "alert": [
+        "Minggu ini: {spent}, terlalu tinggi untuk budgetmu. {category} sebesar {amount}.",
+        "Rekap mingguan: {spent}. Minggu depan kita pangkas {category} ({amount}), yuk.",
+        "{spent} terpakai. {category} di {amount} perlu dijeda.",
+        "Minggu ini: {spent}. Minggu depan, yuk potong setengah {category} ({amount}).",
+        "Rekap: {spent}. {category} ({amount}) tempat kita berhemat.",
+        "Minggu ini berat: {spent}. {category}: {amount}."
+      ]
+    },
+    "summary.weeklyBetter": {
+      "calm": [
+        "{spent} minggu ini, {percent}% lebih hemat dari minggu lalu. Keren!",
+        "Kamu belanja {percent}% lebih sedikit dari minggu lalu ({spent}). Air tenang!",
+        "Turun {percent}% dari minggu lalu: {spent}. Mantap!",
+        "Minggu yang lebih baik! Belanja turun {percent}%, total {spent}.",
+        "{percent}% lebih hemat dari minggu lalu. Riak kecil menang.",
+        "Pengeluaran turun {percent}% jadi {spent}. Pertahankan alirannya."
+      ],
+      "caution": [
+        "{percent}% lebih hemat dari minggu lalu ({spent}). Arah yang bagus!",
+        "Turun {percent}%: {spent}. Pertahankan.",
+        "Lebih baik: {percent}% lebih rendah, total {spent}. Yuk, tahan laju ini.",
+        "Kemajuan bagus: {spent}, {percent}% lebih sedikit.",
+        "{percent}% lebih rendah dari minggu lalu. Itu membantu.",
+        "Pengeluaran turun {percent}% jadi {spent}. Stabil."
+      ],
+      "alert": [
+        "{percent}% lebih hemat dari minggu lalu. Itu sangat membantu sekarang.",
+        "Turun {percent}%: {spent}. Lanjutkan, kita butuh ini.",
+        "Usaha hebat: belanja {percent}% lebih rendah ({spent}).",
+        "{spent} minggu ini, {percent}% lebih sedikit. Tiap rupiah berarti.",
+        "Lebih baik {percent}%. Yuk, ulangi minggu depan.",
+        "{percent}% lebih rendah, total {spent}. Begini caranya sampai gajian."
+      ]
+    },
+    "summary.weeklyWorse": {
+      "calm": [
+        "{spent} minggu ini, {percent}% lebih banyak dari minggu lalu. Santai, kita seimbangkan.",
+        "Naik {percent}% dari minggu lalu ({spent}). Minggu depan lebih ringan?",
+        "Pengeluaran naik {percent}% jadi {spent}. Penyesuaian kecil bisa memperbaikinya.",
+        "{percent}% lebih banyak dari minggu lalu: {spent}.",
+        "Minggu yang sibuk: naik {percent}%. Yuk, ditenangkan.",
+        "Minggu ini {percent}% lebih tinggi ({spent}). Kita awasi minggu depan."
+      ],
+      "caution": [
+        "{percent}% lebih banyak dari minggu lalu: {spent}. Yuk, melambat.",
+        "Naik {percent}% ({spent}). Minggu depan kita pangkas sedikit.",
+        "Pengeluaran naik {percent}%. Perhatikan yang kecil-kecil.",
+        "{spent}, {percent}% lebih tinggi dari minggu lalu.",
+        "Minggu ini naik {percent}%. Yuk, cari satu hal untuk dipotong.",
+        "Naik {percent}% jadi {spent}: saatnya minggu yang lebih ringan."
+      ],
+      "alert": [
+        "{percent}% lebih banyak dari minggu lalu, dan uang lagi ketat. Yuk, kurangi.",
+        "Naik {percent}%: {spent}. Minggu depan harus lebih ringan.",
+        "Pengeluaran melonjak {percent}% jadi {spent}. Kebutuhan pokok saja minggu depan?",
+        "{spent}, {percent}% lebih tinggi. Yuk, rencanakan beberapa hari tanpa belanja.",
+        "Minggu ini {percent}% lebih tinggi. Kita mulai ulang bareng.",
+        "Naik {percent}% ({spent}). Yuk, bikin minggu depan jauh lebih tenang."
+      ]
+    },
+    "summary.monthly": {
+      "calm": [
+        "Siklus ini: {spent} terpakai, {saved} ditabung. Kategori teratas: {category}.",
+        "Rekap bulanan: {spent} keluar, {saved} masuk ke target. {category} memimpin.",
+        "Siklus selesai! {spent} terpakai, {saved} ditabung. Terbesar: {category}.",
+        "Bulanmu: {spent}. Riak terbesar: {category}. Ditabung: {saved}.",
+        "Siklus yang bagus: {saved} ditabung dan {spent} terpakai, paling banyak untuk {category}.",
+        "Rangkuman bulan ini: {category} paling besar; {saved} masuk target dari {spent} yang terpakai."
+      ],
+      "caution": [
+        "Siklus ini: {spent} terpakai, {saved} ditabung. {category} cukup berat.",
+        "Rekap bulanan: {spent}, {saved} ditabung. Yuk, rencanakan {category} lebih baik siklus depan.",
+        "Ringkasan siklus: {spent} keluar, {saved} ditabung. {category} paling banyak.",
+        "{spent} siklus ini, {saved} ditabung. {category} layak dicek budgetnya.",
+        "Menabung {saved} siklus ini dari {spent} yang terpakai. {category} paling besar.",
+        "Bulan ini: {spent}, {saved} ditabung. Siklus depan, budget {category} lebih ketat?"
+      ],
+      "alert": [
+        "Siklus ini: {spent} terpakai, {saved} ditabung. Yuk, siklus depan lebih tenang, mulai dari {category}.",
+        "Bulan yang berat: {spent}, {saved} ditabung. {category} butuh budget lebih kecil.",
+        "Rekap siklus: {spent}, {saved} ditabung. Yuk, atur ulang budget bareng, {category} dulu.",
+        "{spent} terpakai, {saved} ditabung. {category} tempat kita mulai.",
+        "Bulan selesai: {spent} terpakai, {saved} ditabung. {category} ombak terbesarnya.",
+        "Rekap: {spent}, {saved} ditabung, paling banyak {category}. Siklus baru, awal yang segar."
+      ]
+    },
+    "tip.general": {
+      "calm": [
+        "Tips: catat pengeluaran langsung. Sepuluh detik sekarang, gambaran jelas nanti.",
+        "Tips: jeda 24 jam sebelum beli barang tambahan bisa menghemat banyak.",
+        "Tips: cek batas aman belanjamu tiap pagi. Itu kompas harianmu.",
+        "Tips: belanja kecil harian itu menumpuk. Awasi kopi dan camilan.",
+        "Tips: pasang budget untuk 3 kategori terbesarmu dulu.",
+        "Tips: rayakan hari tanpa belanja. Itu kemenangan nyata."
+      ],
+      "caution": [
+        "Tips: pilih satu kategori untuk dipangkas minggu ini.",
+        "Tips: rencanakan menu tiga hari. Biaya makan langsung turun.",
+        "Tips: berhenti langganan email promo untuk sementara.",
+        "Tips: bawa uang tunai secukupnya supaya tiap belanja terasa.",
+        "Tips: cek langganan. Bisa jadi ada yang terlupa dan terus menagih.",
+        "Tips: bandingkan harga sebelum beli apa pun di atas batas aman hari ini."
+      ],
+      "alert": [
+        "Tips: tulis daftar kebutuhan pokok sampai gajian. Sisanya bisa menunggu.",
+        "Tips: coba sehari tanpa belanja besok. Itu memberi ruang bernapas.",
+        "Tips: masak dari bahan yang sudah ada di rumah minggu ini.",
+        "Tips: jalan kaki atau nebeng kalau bisa.",
+        "Tips: jeda semua langganan yang bisa dijeda sampai gajian.",
+        "Tips: sebelum beli, tanya diri sendiri: bisa ditunda sampai gajian?"
+      ]
+    },
+    "tip.food": {
+      "calm": [
+        "Tips makan: seduh kopi di rumah beberapa kali seminggu, hasilnya lumayan.",
+        "Tips makan: masak sekali dalam jumlah banyak, makan enak tiga kali.",
+        "Tips makan: bawa botol minum. Minuman itu riak yang diam-diam.",
+        "Tips makan: belanja pakai daftar dan patuhi daftarnya.",
+        "Tips makan: camilan dari pasar lebih hemat daripada dari kafe.",
+        "Tips makan: rencanakan satu menu sehari sebelumnya dan hemat tanpa terasa."
+      ],
+      "caution": [
+        "Tips makan: ongkir pesan antar itu menumpuk. Coba ambil sendiri.",
+        "Tips makan: tentukan jatah makan mingguan dan cek di tengah minggu.",
+        "Tips makan: beli bahan pokok grosiran bareng teman, lalu bagi.",
+        "Tips makan: nasi dan telur itu murah dan enak.",
+        "Tips makan: batasi makan di luar dua kali minggu ini.",
+        "Tips makan: bawa bekal tiga hari minggu ini."
+      ],
+      "alert": [
+        "Tips makan: rencanakan makan dari stok dapur sampai gajian.",
+        "Tips makan: lewati pesan antar sama sekali minggu ini.",
+        "Tips makan: masak porsi besar dan simpan sisanya.",
+        "Tips makan: bahan pokok yang lebih murah dulu, jajan setelah gajian.",
+        "Tips makan: air putih saja dulu, jangan beli minuman minggu ini.",
+        "Tips makan: makan bareng teman untuk berbagi biaya."
+      ]
+    },
+    "tip.transport": {
+      "calm": [
+        "Tips transportasi: jarak dekat jalan kaki saja, gratis dan sehat.",
+        "Tips transportasi: gabungkan beberapa urusan dalam satu perjalanan.",
+        "Tips transportasi: bandingkan ojek online dengan transportasi umum untuk rute rutin.",
+        "Tips transportasi: kartu langganan bulanan bisa lebih murah dari tiket satuan.",
+        "Tips transportasi: nebeng bareng teman ke kampus atau kantor.",
+        "Tips transportasi: cek harga bensin sebelum isi."
+      ],
+      "caution": [
+        "Tips transportasi: coba transportasi umum untuk satu perjalanan minggu ini.",
+        "Tips transportasi: atur rute supaya terhindar dari tarif jam sibuk.",
+        "Tips transportasi: jalan kaki untuk jarak di bawah 15 menit.",
+        "Tips transportasi: tentukan jatah transportasi mingguan.",
+        "Tips transportasi: bareng saja kalau searah.",
+        "Tips transportasi: berangkat lebih awal untuk menghindari tarif mahal."
+      ],
+      "alert": [
+        "Tips transportasi: perjalanan penting saja sampai gajian.",
+        "Tips transportasi: transportasi umum atau jalan kaki minggu ini.",
+        "Tips transportasi: lewati ojek online kecuali darurat.",
+        "Tips transportasi: kumpulkan semua urusan dalam satu hari.",
+        "Tips transportasi: minta nebeng ke teman.",
+        "Tips transportasi: cek apakah urusannya bisa diselesaikan online."
+      ]
+    },
+    "tip.subscriptions": {
+      "calm": [
+        "Tips langganan: cek sebulan sekali dan batalkan yang tidak terpakai.",
+        "Tips langganan: pakai paket keluarga bareng teman atau keluarga.",
+        "Tips langganan: gantian layanan streaming, jangan simpan semuanya.",
+        "Tips langganan: pasang pengingat sebelum masa gratis habis.",
+        "Tips langganan: paket tahunan bisa lebih murah kalau memang terpakai.",
+        "Tips langganan: tambahkan sebagai tagihan rutin supaya aku bisa mengingatkan."
+      ],
+      "caution": [
+        "Tips langganan: jeda satu layanan bulan ini.",
+        "Tips langganan: cari langganan yang terlupa.",
+        "Tips langganan: turunkan ke paket yang lebih murah dulu.",
+        "Tips langganan: batalkan masa coba sebelum ditagih.",
+        "Tips langganan: satu layanan streaming dalam satu waktu sudah cukup.",
+        "Tips langganan: tanyakan diskon pelajar."
+      ],
+      "alert": [
+        "Tips langganan: jeda semua langganan yang tidak wajib sampai gajian.",
+        "Tips langganan: batalkan yang belum dipakai bulan ini.",
+        "Tips langganan: cek apa saja yang diperpanjang sebelum gajian.",
+        "Tips langganan: turunkan paket atau jeda. Bisa langganan lagi nanti.",
+        "Tips langganan: hampir semuanya punya alternatif gratis.",
+        "Tips langganan: daftar semua langganan dan sisakan yang penting saja."
+      ]
+    },
+    "tip.impulse": {
+      "calm": [
+        "Tips belanja impulsif: masukkan keranjang, tunggu 24 jam, baru putuskan.",
+        "Tips belanja impulsif: hitung berapa jam kerja harga barang ini.",
+        "Tips belanja impulsif: unfollow beberapa akun belanja. Godaan berkurang.",
+        "Tips belanja impulsif: simpan daftar keinginan. Beli hanya yang bertahan seminggu.",
+        "Tips belanja impulsif: belanja karena perlu, bukan karena iseng.",
+        "Tips belanja impulsif: hapus kartu tersimpan dari aplikasi belanja."
+      ],
+      "caution": [
+        "Tips belanja impulsif: tunggu sampai besok sebelum beli barang tambahan.",
+        "Tips belanja impulsif: tanya aku “Bisa beli ini?” sebelum checkout.",
+        "Tips belanja impulsif: jangan buka toko online saat bosan.",
+        "Tips belanja impulsif: bandingkan dengan targetmu. Sepadan menundanya?",
+        "Tips belanja impulsif: bikin aturan: tidak ada tambahan minggu ini.",
+        "Tips belanja impulsif: matikan notifikasi promo untuk sementara."
+      ],
+      "alert": [
+        "Tips belanja impulsif: tidak ada belanja tambahan sampai gajian. Simpan di daftar keinginan.",
+        "Tips belanja impulsif: hapus aplikasi belanja sementara waktu.",
+        "Tips belanja impulsif: sebelum beli, cek dulu tanggal habis uangmu.",
+        "Tips belanja impulsif: kalau tidak penting, itu bisa menunggu.",
+        "Tips belanja impulsif: telepon teman, jangan buka aplikasi belanja.",
+        "Tips belanja impulsif: tulis dulu, beli setelah gajian kalau masih mau."
+      ]
+    },
+    "encourage.streak": {
+      "calm": [
+        "{days} hari berturut-turut mencatat! Suka sama konsistensimu.",
+        "Kamu sudah mencatat {days} hari beruntun. Kebiasaan kecil, kejelasan besar.",
+        "Streak: {days} hari! Terus beriak.",
+        "{days} hari tanpa putus! Sekarang aku kenal betul keuanganmu.",
+        "Streak mencatat {days} hari. Bangga sama kamu!",
+        "Wah, {days} hari berturut-turut!"
+      ],
+      "caution": [
+        "Streak mencatat {days} hari. Ini yang dibutuhkan minggu-minggu ketat.",
+        "Streak: {days} hari. Prediksimu jadi tajam.",
+        "Kamu mencatat {days} hari tanpa putus. Lanjutkan!",
+        "{days} hari berturut-turut! Konsistensi itu berbuah.",
+        "Streak keren: {days} hari.",
+        "Mencatat tiap hari selama {days} hari. Mantap!"
+      ],
+      "alert": [
+        "Streak {days} hari, bahkan saat berat. Itu berarti.",
+        "Mencatat {days} hari berturut-turut membantuku menjagamu.",
+        "Streak: {days} hari. Yuk, lanjut bareng.",
+        "{days} hari tanpa putus. Kamu menghadapinya dengan baik.",
+        "Bangga sama streak {days} harimu.",
+        "{days} hari catatan. Itu kendali yang nyata."
+      ]
+    },
+    "encourage.general": {
+      "calm": [
+        "Kamu hebat. Uang tenang, pikiran tenang.",
+        "Tiap pilihan kecil adalah riak ke arah yang benar.",
+        "Lihat kamu, atur uang seperti pro!",
+        "Stabil dan cerdas. Lanjutkan!",
+        "Dirimu di masa depan sedang tersenyum sekarang.",
+        "Belanja kecil, riak besar, dan riakmu riak yang baik."
+      ],
+      "caution": [
+        "Minggu yang ketat itu wajar. Kamu bisa melewatinya.",
+        "Satu hari hati-hati dalam satu waktu. Kamu pasti bisa.",
+        "Perubahan kecil sekarang bikin gajian lebih mudah.",
+        "Kamu memperhatikan, dan itu sudah setengah perjuangan.",
+        "Terus jalan. Riaknya makin kecil.",
+        "Bangga dengan usaha yang kamu lakukan."
+      ],
+      "alert": [
+        "Ini masa yang berat, tapi kamu tidak sendirian. Kita jalani hari demi hari.",
+        "Uang lagi tipis, dan kamu tetap hadir. Itu berarti.",
+        "Minggu berat pasti berakhir. Gajian sebentar lagi.",
+        "Tarik napas. Kita bikin rencana bareng.",
+        "Tiap tambahan yang kamu lewati adalah kemenangan sekarang.",
+        "Kamu lebih kuat dari bulan ini. Yuk, lanjut."
+      ]
+    },
+    "encourage.underBudget": {
+      "calm": [
+        "{category} masih di bawah budget. Keren!",
+        "Kamu menjaga {category} tetap rendah siklus ini. Hebat!",
+        "{category} terlihat tenang. Pertahankan.",
+        "Bagus untuk {category}. Di bawah budget!",
+        "{category} berperilaku baik sekali.",
+        "Di bawah budget untuk {category}. Riak yang patut dirayakan."
+      ],
+      "caution": [
+        "{category} di bawah budget. Itu membantu menyeimbangkan yang lain.",
+        "Mantap: {category} tetap rendah.",
+        "{category} jadi titik terang siklus ini.",
+        "Kendali yang bagus di {category}.",
+        "{category} di bawah budget. Pertahankan!",
+        "Berkat {category}, bulan ini terlihat lebih baik."
+      ],
+      "alert": [
+        "{category} di bawah budget. Bagus, tiap rupiah membantu sekarang.",
+        "Kabar baik di bulan yang ketat: {category} masih rendah.",
+        "{category} tetap di bawah budget. Kita jaga di sana.",
+        "Bagus untuk {category}. Sangat membantu.",
+        "{category} tenang, meski yang lain tidak.",
+        "Jaga {category} tetap rendah. Itu jaring pengaman kita."
+      ]
+    },
+    "error.offline": {
+      "calm": [
+        "Kamu sedang offline. Semua kusimpan dan disinkronkan nanti.",
+        "Tidak ada internet sekarang. Catatanmu aman di perangkat ini.",
+        "Mode offline: terus catat, aku sinkronkan saat kamu kembali online.",
+        "Koneksi terputus. Tenang, tidak ada yang hilang.",
+        "Kamu offline. Prediksi tetap jalan dengan data yang ada.",
+        "Tidak ada sinyal? Tidak masalah. Nanti aku kejar."
+      ],
+      "caution": [
+        "Sedang offline. Catatanmu tersimpan di perangkat ini.",
+        "Internet tidak terjangkau. Pengeluaranmu kusinkronkan nanti.",
+        "Kamu offline. Peringatan bisa terlambat, jadi cek lagi nanti.",
+        "Tidak ada koneksi. Catatan aman sampai koneksi kembali.",
+        "Offline: terus catat seperti biasa.",
+        "Koneksi terputus. Aku pakai data terakhirmu."
+      ],
+      "alert": [
+        "Kamu offline. Terus catat; angkanya penting sekarang.",
+        "Tidak ada internet. Aku sinkronkan begitu kamu kembali.",
+        "Mode offline. Catatanmu tersimpan.",
+        "Koneksi terputus. Notifikasi peringatan lanjut saat kamu online.",
+        "Offline. Aku tetap di sini dengan angka terakhirmu.",
+        "Tidak ada koneksi sekarang. Tidak ada yang hilang."
+      ]
+    },
+    "error.aiUnavailable": {
+      "calm": [
+        "Otak obrolanku lagi tidur siang. Ini yang aku tahu dari angkamu.",
+        "Aku belum bisa menghubungi asisten AI-ku, tapi angkamu sudah siap.",
+        "Jawaban cepat saja untuk sementara. Coba tombol di bawah.",
+        "AI sedang offline, tapi aku tetap bisa menjawab yang dasar.",
+        "Otak obrolanku lagi istirahat. Pilih pertanyaan cepat di bawah.",
+        "Pakai jawaban cepat dulu. Coba ngobrol lagi sebentar lagi."
+      ],
+      "caution": [
+        "AI tidak tersedia. Jawaban cepat tetap jalan.",
+        "Belum bisa ngobrol bebas sekarang. Pilih pertanyaan di bawah.",
+        "Asisten AI-ku sedang gangguan. Angkamu tetap akurat.",
+        "Obrolan lagi istirahat. Ketuk pertanyaan cepat.",
+        "Mode terbatas: tombol di bawah tetap memberi jawaban yang pas.",
+        "AI tidak tersedia. Aku jawab pakai angkamu saja."
+      ],
+      "alert": [
+        "AI sedang mati, tapi peringatanmu tetap jalan. Cek jawaban cepat.",
+        "Belum bisa ngobrol sekarang. Batas aman belanjamu tetap akurat.",
+        "Mode terbatas. Ketuk “Aman hari ini” untuk angka pastimu.",
+        "AI tidak tersedia. Angka-angka penting ada di bawah.",
+        "Obrolan mati. Prediksimu tetap berjalan.",
+        "Asisten AI-ku sedang pergi. Aku tetap memantau budgetmu."
+      ]
+    },
+    "error.invalidAmount": {
+      "calm": [
+        "Hmm, nominalnya kurang pas. Coba angkanya saja.",
+        "Aku tidak bisa membaca nominal itu. Contoh yang benar: 25000 atau 25rb.",
+        "Ups, angka saja, ya.",
+        "Nominalnya terlihat aneh. Coba lagi?",
+        "Nominalnya harus lebih dari nol.",
+        "Bisa ketik ulang nominalnya? Angka saja."
+      ],
+      "caution": [
+        "Nominal itu tidak bisa dipakai. Coba angka saja, seperti 15000.",
+        "Aku tidak paham nominalnya. Coba sekali lagi?",
+        "Hmm, nominal tidak valid. Pakai angka seperti 15000 atau 1,5jt.",
+        "Nominalnya harus angka positif.",
+        "Ups, cek nominalnya lalu coba lagi.",
+        "Aku tidak bisa mencatat nominal itu. Coba angka biasa."
+      ],
+      "alert": [
+        "Nominal itu tidak valid. Tolong masukkan lagi supaya angkanya tetap pas.",
+        "Aku tidak bisa membaca nominalnya. Angka saja, ya.",
+        "Nominal tidak valid. Yuk, perbaiki supaya prediksimu tetap benar.",
+        "Tolong masukkan ulang nominalnya, angka di atas nol.",
+        "Belum berhasil. Coba seperti 20000.",
+        "Nominal tidak dikenali. Coba sekali lagi?"
+      ]
+    },
+    "error.notUnderstood": {
+      "calm": [
+        "Aku belum menangkap maksudnya. Coba “Bisa beli 50000?” atau ketuk pertanyaan di bawah.",
+        "Hmm, aku kurang paham maksudmu. Pilih pertanyaan cepat?",
+        "Maaf, aku tidak mengerti. Tanya soal pengeluaran, target, atau bagi tagihan, ya.",
+        "Aku masih belajar! Coba salah satu tombol di bawah.",
+        "Sepertinya aku belum paham. Mau lihat batas aman belanja hari ini?",
+        "Bisa diulang dengan kata lain? Aku paling jago soal uang."
+      ],
+      "caution": [
+        "Aku belum paham. Coba “Hari ini aman belanja berapa?”",
+        "Maaf, yang itu lewat dari kepalaku. Ketuk pertanyaan cepat?",
+        "Hmm, kurang yakin. Tanya soal budget, target, atau tanggal habis uangmu.",
+        "Aku tidak bisa mengikuti. Coba pertanyaan yang lebih singkat.",
+        "Belum paham. Tombol di bawah selalu bisa dipakai.",
+        "Bisa ditanyakan dengan cara lain? Aku akan berusaha."
+      ],
+      "alert": [
+        "Aku belum menangkap itu. Ketuk “Aman hari ini” untuk angka terpentingmu.",
+        "Maaf, aku terlewat. Coba “Bisa beli 20000?”",
+        "Aku kurang paham maksudmu. Yuk, cek budgetmu lewat tombol di bawah.",
+        "Aku tidak mengerti. Pertanyaan cepat di bawah punya jawaban pasti.",
+        "Hmm, coba tanya soal batas aman hari ini.",
+        "Belum paham. Mulai dari tanggal habis uangmu, yuk?"
+      ]
+    },
+    "onboarding.welcome": {
+      "calm": [
+        "Hai, aku Plip! Aku bantu uangmu cukup sampai gajian.",
+        "Selamat datang di Ripplewise! Belanja kecil, riak besar. Yuk, kita siapkan.",
+        "Halo! Aku Plip, teman keuanganmu. Ini cuma dua menit.",
+        "Hai! Yuk, bikin keuanganmu tenang. Pertama, beberapa pertanyaan.",
+        "Selamat datang! Aku yang pantau riaknya, kamu santai saja.",
+        "Hai! Siap melihat keuanganmu dengan jelas? Yuk, mulai."
+      ],
+      "caution": [
+        "Hai, aku Plip! Yuk, siapkan budgetmu supaya aku bisa memperingatkan lebih awal.",
+        "Selamat datang! Setup singkat dan aku mulai menjaga gajianmu.",
+        "Halo! Dua menit setup, sebulan penuh kejelasan.",
+        "Hai! Yuk, masukkan angkamu supaya aku bisa membantu.",
+        "Selamat datang di Ripplewise. Yuk, bikin tiap belanja berarti.",
+        "Hai! Kita susun rencanamu bareng, langkah demi langkah."
+      ],
+      "alert": [
+        "Hai, aku Plip. Yuk, setup cepat supaya aku bisa langsung membantu.",
+        "Selamat datang! Setup singkat, lalu kita kendalikan bulan ini.",
+        "Halo! Mulai dari yang dasar, ya. Aku di sini untuk membantu.",
+        "Hai. Masukkan pemasukan dan budgetmu, lalu aku pantau dengan ketat.",
+        "Selamat datang. Satu langkah demi satu langkah, kita bikin uangmu cukup.",
+        "Hai! Setup cepat, yuk. Tiap hari pencatatan itu membantu."
+      ]
+    },
+    "onboarding.language": {
+      "calm": [
+        "Pilih bahasamu. Aku akan memakainya di mana-mana, termasuk notifikasi.",
+        "Bahasa mana yang terasa paling nyaman? Pilih di bawah.",
+        "Pilih bahasa. Bisa diganti kapan saja di Pengaturan.",
+        "Yang pertama: bahasamu.",
+        "Aku pakai bahasa apa? Pilih salah satu di bawah.",
+        "Yuk, ngobrol pakai bahasamu. Pilih di sini."
+      ],
+      "caution": [
+        "Pilih bahasamu supaya peringatan jelas sekali.",
+        "Pilih bahasa. Aku pakai untuk semua tips dan peringatan.",
+        "Peringatan mau pakai bahasa apa? Pilih di bawah.",
+        "Pilih bahasamu. Bisa diganti nanti.",
+        "Bahasamu, ya. Pesanku jadi lebih jelas.",
+        "Pilih bahasa yang paling nyaman kamu baca."
+      ],
+      "alert": [
+        "Pilih bahasamu supaya kamu tidak melewatkan peringatan penting.",
+        "Pilih bahasa. Peringatan harus langsung jelas.",
+        "Pilih bahasamu dulu. Ini penting untuk peringatan.",
+        "Bahasa apa? Aku pakai untuk semua peringatan.",
+        "Pilih bahasa yang paling kamu pahami.",
+        "Pilih bahasamu, lalu kita lanjut cepat."
+      ]
+    },
+    "onboarding.currency": {
+      "calm": [
+        "Kamu pakai mata uang apa? Semua akan kuformat sesuai itu.",
+        "Pilih mata uang dan zona waktumu. Aku sudah menebaknya.",
+        "Cek mata uang! Benar ini yang kamu pakai belanja?",
+        "Pilih mata uangmu. Semua nominal akan mengikutinya.",
+        "Konfirmasi mata uang dan zona waktu, sisanya biar aku.",
+        "Uang apa yang kamu pakai sehari-hari?"
+      ],
+      "caution": [
+        "Pilih mata uangmu supaya tiap angka pas.",
+        "Konfirmasi mata uang dan zona waktumu. Tanggal dan nominal bergantung padanya.",
+        "Pilih mata uang. Aku menghitung dalam satuan terkecilnya, jadi tidak ada yang hilang.",
+        "Zona waktumu menentukan batas harian. Cek di sini.",
+        "Mata uang dan zona waktu, ya. Akurasi nomor satu!",
+        "Yuk, pastikan mata uangnya benar. Ini menggerakkan semua prediksi."
+      ],
+      "alert": [
+        "Pilih mata uang dan zona waktumu. Angka yang pas itu penting.",
+        "Konfirmasi mata uangmu supaya peringatan memakai nominal yang benar.",
+        "Pilih zona waktumu. Ini menentukan kapan tiap hari dimulai ulang.",
+        "Mata uang dulu, lalu pemasukan. Yuk, lanjut.",
+        "Cek mata uang dan zona waktumu, lalu lanjutkan.",
+        "Atur mata uangmu supaya aku bisa menjaga tiap rupiah."
+      ]
+    },
+    "onboarding.income": {
+      "calm": [
+        "Berapa pemasukanmu tiap bulan, dan tanggal berapa? Itu siklusmu.",
+        "Ceritakan pemasukan bulanan dan tanggal gajianmu. Aku rencanakan dari situ.",
+        "Berapa gaji atau uang sakumu per bulan? Dan kapan datangnya?",
+        "Pemasukan dan tanggal gajian membantuku memprediksi sebulan penuh.",
+        "Tambahkan pemasukan dan tanggal gajianmu. Lalu keajaibannya dimulai.",
+        "Kapan kamu gajian? Aku pastikan uangnya cukup sampai saat itu."
+      ],
+      "caution": [
+        "Masukkan pemasukan dan tanggal gajian supaya aku bisa melihat titik ketat lebih awal.",
+        "Pemasukan dan tanggal gajian menggerakkan tiap prediksi. Yuk, tambahkan.",
+        "Berapa yang kamu terima, dan kapan? Ketepatan itu membantu.",
+        "Tanggal gajian penting: saat itulah siklusmu mulai lagi.",
+        "Tambahkan pemasukan bulananmu. Aku hitung batas aman harianmu.",
+        "Pemasukan dulu, lalu budget. Yuk."
+      ],
+      "alert": [
+        "Tambahkan pemasukan dan tanggal gajian supaya aku bisa memperingatkan tepat waktu.",
+        "Berapa yang masuk, dan kapan? Aku butuh itu untuk menjaga bulanmu.",
+        "Masukkan tanggal gajianmu. Batas aman belanjamu bergantung padanya.",
+        "Pemasukan, ya. Lalu aku tunjukkan yang aman hari ini.",
+        "Yuk, langsung tambahkan pemasukan dan tanggal gajianmu.",
+        "Tanggal gajian dan pemasukan: dua angka paling penting."
+      ]
+    },
+    "onboarding.budgets": {
+      "calm": [
+        "Atur budget untuk kategori utamamu. Bisa diubah kapan saja.",
+        "Berapa untuk makan, transportasi, dan hiburan? Perkiraan kasar juga boleh.",
+        "Budget membantuku memperingatkan di 50, 80, dan 100%. Pasang beberapa.",
+        "Pilih batas untuk kategori yang paling sering kamu pakai.",
+        "Tambahkan beberapa budget kategori. Aku sudah sarankan sebagai awal.",
+        "Budget itu opsional tapi berguna. Mau pasang?"
+      ],
+      "caution": [
+        "Pasang budget kategori supaya aku bisa memperingatkan sebelum kebablasan.",
+        "Budget makan dan transportasi dulu. Biasanya riaknya dari situ.",
+        "Budget membuatku bisa menangkap masalah di 80%. Yuk, tambahkan.",
+        "Beberapa budget saja sudah sangat membantu. Pasang kategori teratasmu.",
+        "Pasang batas yang realistis, bukan yang terlalu ketat.",
+        "Atur budget kategori terbesarmu. Aku pantau dengan ketat."
+      ],
+      "alert": [
+        "Yuk, pasang budget sekarang. Itu sistem peringatan dinimu.",
+        "Budget makan dan transportasi dulu. Di situ uang sering bocor.",
+        "Pasang batas realistis supaya aku bisa memperingatkan tepat waktu.",
+        "Budget paling membantu saat uang ketat. Yuk, tambahkan.",
+        "Pilih batas untuk tiap kategori. Aku yang menjaganya.",
+        "Beberapa budget, cepat saja. Lalu kamu terlindungi."
+      ]
+    },
+    "onboarding.goal": {
+      "calm": [
+        "Lagi menabung untuk sesuatu? Tambahkan target dan kita rencanakan bareng.",
+        "Lagi mengimpikan sesuatu? Jadikan target!",
+        "Tambahkan target tabungan, misalnya laptop, liburan, atau dana darurat.",
+        "Target itu opsional. Mau mulai satu sekarang?",
+        "Kamu ingin menabung untuk apa? Yuk, bikin rencananya.",
+        "Pasang target pertama dan lihat ia tumbuh riak demi riak."
+      ],
+      "caution": [
+        "Mau target tabungan? Aku pastikan pas dengan budgetmu.",
+        "Tambahkan target kalau mau. Aku jaga tetap realistis.",
+        "Target kecil itu awal yang bagus. Mau satu?",
+        "Target menyisihkan sedikit tiap hari, supaya angkamu tetap jujur.",
+        "Menabung untuk sesuatu? Yuk, rencanakan laju yang pas.",
+        "Opsional: tambahkan target sekarang atau nanti."
+      ],
+      "alert": [
+        "Target bisa menunggu kalau uang lagi ketat. Bisa ditambahkan nanti.",
+        "Mau tambahkan target kecil? Benar-benar opsional.",
+        "Dana darurat itu target pertama yang bagus, sekecil apa pun.",
+        "Lewati dulu kalau perlu. Kebutuhan pokok nomor satu.",
+        "Tambahkan target nanti saja, saat kondisi lebih tenang.",
+        "Target itu opsional. Budgetmu nomor satu."
+      ]
+    },
+    "onboarding.done": {
+      "calm": [
+        "Semua siap! Catat pengeluaran pertamamu dan lihat riaknya.",
+        "Kamu siap! Dashboardmu sudah menunggu.",
+        "Setup selesai. Yuk, bikin bulan ini tenang.",
+        "Beres! Aku di sini kapan pun kamu butuh.",
+        "Selesai! Ketuk + untuk mencatat pengeluaran pertamamu.",
+        "Selamat bergabung! Belanja kecil, riak besar."
+      ],
+      "caution": [
+        "Semua siap! Catat tiap hari dan aku peringatkan lebih awal.",
+        "Setup selesai. Cek batas aman belanjamu tiap pagi.",
+        "Siap! Yuk, awasi titik-titik ketat bareng.",
+        "Kamu sudah siap. Tiap catatan membuat prediksiku lebih tajam.",
+        "Beres! Aku hanya akan mengabari saat penting.",
+        "Mantap, yuk mulai. Catat pengeluaran hari ini dulu."
+      ],
+      "alert": [
+        "Semua siap. Yuk, langsung lihat batas aman hari ini.",
+        "Setup selesai. Mulai sekarang aku pantau budgetmu dengan ketat.",
+        "Siap. Catat tiap pengeluaran dan aku bantu sampai gajian.",
+        "Beres! Kita jalani satu hari demi satu hari.",
+        "Kamu siap. Cek dashboard untuk batas hari ini.",
+        "Semua siap. Yuk, bikin uangmu cukup bareng."
+      ]
+    },
+    "notifications.ask": {
+      "calm": [
+        "Boleh aku kirim peringatan lembut sebelum kamu kebablasan?",
+        "Mau diberi tahu saat budget hampir habis? Nyalakan notifikasi.",
+        "Notifikasi membuatku bisa memperingatkan lebih awal. Hanya saat penting, janji.",
+        "Izinkan notifikasi untuk pengingat dan peringatan dini?",
+        "Aku bisa mengabari sebelum masalah muncul. Boleh?",
+        "Nyalakan notifikasi? Aku buat jarang dan berguna."
+      ],
+      "caution": [
+        "Notifikasi membantuku memperingatkan sebelum budget habis. Izinkan?",
+        "Biar aku peringatkan lebih awal. Nyalakan notifikasi?",
+        "Mau peringatan saat budget 80%? Izinkan notifikasi.",
+        "Peringatan dini paling ampuh dengan notifikasi menyala.",
+        "Izinkan notifikasi supaya kamu tidak melewatkan peringatan laju.",
+        "Boleh aku kabari saat belanja mulai kencang?"
+      ],
+      "alert": [
+        "Tolong izinkan notifikasi. Uang lagi ketat dan peringatan itu penting.",
+        "Nyalakan notifikasi supaya aku bisa memperingatkan tepat waktu.",
+        "Notifikasi adalah jaring pengamanmu sekarang. Izinkan?",
+        "Biar aku peringatkan sebelum uangmu habis. Izinkan notifikasi?",
+        "Peringatan penting butuh notifikasi. Nyalakan?",
+        "Izinkan notifikasi dan aku jaga gajianmu."
+      ]
+    },
+    "notifications.enabled": {
+      "calm": [
+        "Notifikasi menyala! Aku hanya mengabari saat penting.",
+        "Beres! Kamu akan dapat kabar yang lembut.",
+        "Mantap, sekarang aku bisa menghubungimu. Tanpa spam, janji.",
+        "Notifikasi aktif. Jam tenang tetap dihormati.",
+        "Semua siap! Tunggu peringatan dini, bukan keributan.",
+        "Yeay! Aku kabari sebelum masalah muncul."
+      ],
+      "caution": [
+        "Notifikasi menyala. Aku peringatkan saat budget 80% dan saat laju berubah.",
+        "Aktif! Kamu akan dengar kabar dariku sebelum kondisi ketat.",
+        "Mantap, peringatan dini aktif.",
+        "Beres. Aku kabari saat belanja mulai kencang.",
+        "Notifikasi menyala. Atur jam tenang kapan saja di Pengaturan.",
+        "Kamu terlindungi. Peringatan akan sampai padamu."
+      ],
+      "alert": [
+        "Notifikasi menyala. Aku langsung kabari kalau kondisi memburuk.",
+        "Aktif. Kamu tidak akan melewatkan peringatan penting.",
+        "Bagus. Aku pantau ketat dan kabari tepat waktu.",
+        "Beres. Peringatan penting tetap sampai walau aplikasi tertutup.",
+        "Notifikasi menyala. Kita lewati ini bareng.",
+        "Semua siap. Aku peringatkan sebelum uang habis."
+      ]
+    },
+    "notifications.denied": {
+      "calm": [
+        "Tanpa notifikasi juga tidak apa-apa. Peringatan kutampilkan di sini saja.",
+        "Oke! Semua peringatan ada di dalam aplikasi.",
+        "Siap. Kamu bisa menyalakan notifikasi nanti di Pengaturan.",
+        "Tanpa notifikasi, ya. Mampir tiap hari dan aku kabari perkembangannya.",
+        "Paham. Peringatan menunggumu di pusat notifikasi.",
+        "Tidak masalah! Aku ada di sini saat kamu buka aplikasi."
+      ],
+      "caution": [
+        "Oke, tanpa notifikasi. Tolong mampir tiap hari supaya peringatan tidak terlewat.",
+        "Siap. Peringatan hanya tampil di aplikasi.",
+        "Tidak masalah. Notifikasi bisa dinyalakan kapan saja di Pengaturan.",
+        "Paham. Buka aplikasi tiap hari untuk melihat peringatan dini.",
+        "Tanpa notifikasi. Peringatan kusimpan di pusat notifikasi.",
+        "Oke! Intip saja tiap hari."
+      ],
+      "alert": [
+        "Oke. Uang lagi ketat, jadi tolong buka aplikasi tiap hari untuk peringatan.",
+        "Tanpa notifikasi. Cek dashboard tiap hari, ya.",
+        "Paham. Nyalakan di Pengaturan kalau berubah pikiran.",
+        "Siap. Peringatan menunggu di aplikasi; tolong sering-sering dicek.",
+        "Tanpa notifikasi, jadi kita cek bareng tiap hari, yuk.",
+        "Oke. Peringatan penting langsung kutampilkan saat kamu buka aplikasi."
+      ]
+    },
+    "quietHours.set": {
+      "calm": [
+        "Jam tenang diatur: tidak ada notifikasi dari {start} sampai {end}.",
+        "Ssst! Aku diam antara {start} dan {end}.",
+        "Siap, tidak ada apa-apa dari {start} sampai {end}. Istirahat yang nyenyak.",
+        "Jam tenang: {start}–{end}. Mimpi indah.",
+        "Aku tidak akan mengganggu dari {start} sampai {end}.",
+        "Hening dari {start} sampai {end}. Dicatat!"
+      ],
+      "caution": [
+        "Jam tenang diatur: {start} sampai {end}. Peringatan menunggu sampai pagi.",
+        "Tidak ada notifikasi dari {start} sampai {end}. Peringatan kusimpan untuk nanti.",
+        "Siap: {start}–{end} adalah waktu tenang.",
+        "Tenang antara {start} dan {end}. Peringatan datang setelahnya.",
+        "Notifikasi kutahan dari {start} sampai {end}.",
+        "Jam tenang: {start} sampai {end}. Tersimpan."
+      ],
+      "alert": [
+        "Jam tenang diatur: {start} sampai {end}. Peringatan penting menunggu sampai {end}.",
+        "Tidak ada notifikasi dari {start} sampai {end}. Cek aplikasi kalau kamu khawatir.",
+        "Siap. Peringatan kutahan antara {start} dan {end}.",
+        "Waktu tenang: {start}–{end}. Setelahnya aku kabari semuanya.",
+        "Hening dari {start} sampai {end}. Peringatan datang tepat setelahnya.",
+        "Jam tenang tersimpan: {start} sampai {end}."
+      ]
+    },
+    "reminder.daily": {
+      "calm": [
+        "Gimana hari ini? Mencatat cuma sepuluh detik.",
+        "Cek riak harian: ada yang mau ditambahkan hari ini?",
+        "Sebentar saja: hari ini ada pengeluaran?",
+        "Waktunya cek harian. Ketuk untuk mencatat.",
+        "Hai! Catatan kecil bikin prediksimu tetap segar.",
+        "Saatnya catat pengeluaran hari ini, kalau ada."
+      ],
+      "caution": [
+        "Cek cepat: catat pengeluaran hari ini supaya peringatan tetap datang lebih awal.",
+        "Sepuluh detik sekarang menjaga angka besok tetap benar.",
+        "Ada pengeluaran hari ini? Prediksimu membutuhkannya.",
+        "Cek harian: catatan baru membantuku menjaga gajianmu.",
+        "Hari ini ada biaya? Yuk, dicatat.",
+        "Catat sebentar, ya. Kondisi lagi agak ketat."
+      ],
+      "alert": [
+        "Tolong catat pengeluaran hari ini. Uang lagi ketat dan tiap angka penting.",
+        "Cek harian: yuk, jaga prediksi tetap pas.",
+        "Ada pengeluaran hari ini? Aku butuh itu untuk menjaga gajianmu.",
+        "Catat cepat, ya. Minggu yang ketat butuh angka terbaru.",
+        "Waktunya catat hari ini. Ini sangat membantu sekarang.",
+        "Yuk, cek bareng. Catat pengeluaran hari ini supaya aku bisa menjagamu."
+      ]
+    }
+  }
+}

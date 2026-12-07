@@ -1,0 +1,1034 @@
+{
+  "version": 1,
+  "locale": "zh-Hant",
+  "needsReview": true,
+  "labels": {
+    "goal": "your goal",
+    "recurring": "a recurring bill",
+    "categories": {
+      "food": "Food & drinks",
+      "transport": "Transport",
+      "shopping": "Shopping",
+      "bills": "Bills & utilities",
+      "entertainment": "Entertainment",
+      "health": "Health",
+      "education": "Education",
+      "personal": "Personal care",
+      "social": "Gifts & social",
+      "other": "Other"
+    }
+  },
+  "titles": {
+    "category.50": "{category}: halfway",
+    "category.80": "{category} at 80%",
+    "category.100": "{category} is over budget",
+    "income.80": "80% of income used",
+    "income.over": "Spending is above income",
+    "pace.warning": "Money may run out early",
+    "pace.urgent": "Money runs out soon",
+    "goal.atRisk": "{goal} is at risk",
+    "goal.milestone25": "{goal}: 25% saved",
+    "goal.milestone50": "{goal}: halfway there",
+    "goal.milestone75": "{goal}: 75% saved",
+    "goal.milestone100": "{goal} complete! 🎉",
+    "recurring.dueTomorrow": "{name} due tomorrow",
+    "recurring.autoLogged": "{name} logged",
+    "reminder.daily": "Daily check-in"
+  },
+  "intents": {
+    "greeting.morning": {
+      "calm": [
+        "Good morning! You can spend {amount} today and still glide to pay day.",
+        "Morning! {amount} is your safe-to-spend today. Easy waters ahead."
+      ],
+      "caution": [
+        "Good morning! Today’s safe amount is {amount}. Let’s keep it gentle.",
+        "Morning! {amount} is the comfy limit today. Small sips, okay?"
+      ],
+      "alert": [
+        "Good morning. Today’s limit is {amount}. Let’s make every bit count.",
+        "Morning. Money’s tight, so {amount} is the most for today."
+      ]
+    },
+    "greeting.afternoon": {
+      "calm": [
+        "Good afternoon! {amount} is still free to spend today.",
+        "Hey! Afternoon check: {amount} left in today’s safe zone."
+      ],
+      "caution": [
+        "Good afternoon. {amount} left for today. Let’s pace the rest.",
+        "Afternoon check: {amount} remains. A light evening keeps you on track."
+      ],
+      "alert": [
+        "Good afternoon. Only {amount} left for today. Essentials only?",
+        "Afternoon. {amount} is the rest of today’s room. Let’s hold it."
+      ]
+    },
+    "greeting.evening": {
+      "calm": [
+        "Good evening! You still have {amount} for today. Nicely done.",
+        "Evening! Today went smoothly. {amount} left unspent."
+      ],
+      "caution": [
+        "Good evening. {amount} left for today. A quiet night keeps you on track.",
+        "Evening! {amount} remains. Leftovers tonight?"
+      ],
+      "alert": [
+        "Good evening. Only {amount} left today. Let’s call it a no-spend night.",
+        "Evening. {amount} remains. Home snacks tonight would really help."
+      ]
+    },
+    "greeting.night": {
+      "calm": [
+        "Still up? {amount} was left today. Sleep well, you did great.",
+        "Late night hello! Today closed calm with {amount} to spare."
+      ],
+      "caution": [
+        "Still up? {amount} left today. Late-night shopping can wait.",
+        "Night owl check: {amount} remains. Let’s sleep on any purchase."
+      ],
+      "alert": [
+        "Still up? Only {amount} left. Please leave the cart for tomorrow.",
+        "Late night: money’s tight, {amount} left. Let’s rest the wallet."
+      ]
+    },
+    "greeting.return": {
+      "calm": [
+        "Welcome back! It’s been {days, plural, one {# day} other {# days}}. Want to catch up on spending?",
+        "Hey, you’re back! {days, plural, one {# day} other {# days}} away. Let’s log what happened."
+      ],
+      "caution": [
+        "Welcome back! After {days, plural, one {# day} other {# days}}, let’s log spending so warnings stay honest.",
+        "Hi again. {days, plural, one {# day} other {# days}} away means guesses. A quick update helps a lot."
+      ],
+      "alert": [
+        "Welcome back. It’s been {days, plural, one {# day} other {# days}} and money was tight. Let’s update now.",
+        "Hi. {days, plural, one {# day} other {# days}} away. Please log what you spent so I can warn you in time."
+      ]
+    },
+    "checkin.daily": {
+      "calm": [
+        "Quick check-in: anything spent today? Logging takes ten seconds.",
+        "How did today go? Add any spends and I’ll update your forecast."
+      ],
+      "caution": [
+        "Quick check-in: log today’s spends so warnings stay early.",
+        "How did today go? A fresh log helps me spot trouble in time."
+      ],
+      "alert": [
+        "Check-in time. Please log today’s spends. Every number counts now.",
+        "How did today go? With money tight, I need today’s spends to guide you."
+      ]
+    },
+    "checkin.nothingLogged": {
+      "calm": [
+        "Nothing logged today. A no-spend day? That’s a win!",
+        "No spends today yet. If you bought something, tap + to add it."
+      ],
+      "caution": [
+        "Nothing logged today. Truly no spends, or should we add some?",
+        "No entries yet today. A quick log keeps the forecast honest."
+      ],
+      "alert": [
+        "Nothing logged today. If you spent, please add it. Accuracy matters now.",
+        "No entries today. With money tight, I need every spend."
+      ]
+    },
+    "expense.logged": {
+      "calm": [
+        "Got it: {amount} on {category}. You still have {left} for today.",
+        "Logged {amount} for {category}. {left} left today, all calm."
+      ],
+      "caution": [
+        "Logged {amount} on {category}. {left} left today, so let’s go easy.",
+        "Got it, {amount} for {category}. {left} remains for today."
+      ],
+      "alert": [
+        "Logged {amount} on {category}. Just {left} left today. Let’s pause here.",
+        "{amount} for {category} added. {left} is all that’s left today."
+      ]
+    },
+    "expense.loggedLarge": {
+      "calm": [
+        "Big one: {amount} on {category}. Still fine, with {left} left today.",
+        "Logged {amount} for {category}. That’s a bigger ripple, but you’re on course."
+      ],
+      "caution": [
+        "That’s a big one: {amount} on {category}. Let’s go light for a few days.",
+        "Logged {amount} for {category}. Bigger ripple, so {left} left today."
+      ],
+      "alert": [
+        "Big spend: {amount} on {category}. This makes the month tight. {left} left today.",
+        "Logged {amount} for {category}. Let’s plan a few no-spend days right away."
+      ]
+    },
+    "expense.loggedOneTime": {
+      "calm": [
+        "Logged {amount} on {category} as one-time. It won’t skew your daily rate.",
+        "One-off noted: {amount} for {category}. Your usual pace stays the same."
+      ],
+      "caution": [
+        "One-time {amount} on {category} logged. It still comes out of your balance.",
+        "Noted as one-off: {amount}. Your rate is fine, but the balance feels it."
+      ],
+      "alert": [
+        "One-time {amount} on {category} logged. It still hits a tight balance.",
+        "Noted: {amount}, one-off. Money is tight now, so let’s keep the rest small."
+      ]
+    },
+    "expense.firstEver": {
+      "calm": [
+        "Your first ripple: {amount}! Logging is how the magic starts.",
+        "First spend logged: {amount}. Three days of logs and I can predict your month."
+      ],
+      "caution": [
+        "First spend logged: {amount}. Keep logging so I can warn you early.",
+        "Your first entry: {amount}. A few more days and forecasts kick in."
+      ],
+      "alert": [
+        "First spend logged: {amount}. Let’s log everything so I can help fast.",
+        "Your first entry: {amount}. Money looks tight, so daily logs matter."
+      ]
+    },
+    "income.logged": {
+      "calm": [
+        "Yay, {amount} came in! I’ve added it to this cycle.",
+        "Income logged: {amount}. Your forecast just got happier."
+      ],
+      "caution": [
+        "{amount} in! That eases things. Maybe keep some as a buffer?",
+        "Income logged: {amount}. Good timing, this helps the tight spot."
+      ],
+      "alert": [
+        "{amount} came in. Let’s use it to cover essentials until pay day.",
+        "Income logged: {amount}. This really helps right now."
+      ]
+    },
+    "safe.plenty": {
+      "calm": [
+        "You can spend {amount} today and still last the {days, plural, one {# day} other {# days}} to pay day.",
+        "Safe to spend today: {amount}. Pay day is {days, plural, one {# day} other {# days}} away."
+      ],
+      "caution": [
+        "Today’s safe amount is {amount}, with {days, plural, one {# day} other {# days}} to pay day.",
+        "{amount} is fine today. Stick to it and you’ll make pay day."
+      ],
+      "alert": [
+        "Today you can spend {amount}. It has to stretch {days, plural, one {# day} other {# days}}.",
+        "{amount} is today’s cap. Pay day is {days, plural, one {# day} other {# days}} away."
+      ]
+    },
+    "safe.low": {
+      "calm": [
+        "Today’s safe amount is a bit low: {amount}. Still fine with care.",
+        "{amount} today. Not much, but you’re okay for {days, plural, one {# day} other {# days}}."
+      ],
+      "caution": [
+        "Only {amount} is safe today, with {days, plural, one {# day} other {# days}} to pay day.",
+        "{amount} today. Let’s keep it simple: essentials first."
+      ],
+      "alert": [
+        "Only {amount} today, and {days, plural, one {# day} other {# days}} left. Essentials only.",
+        "{amount} is all today can take. Let’s skip anything optional."
+      ]
+    },
+    "safe.zero": {
+      "calm": [
+        "Today’s spending room is used up. Tomorrow refills it.",
+        "Nothing left for today, and that’s okay. Let’s rest until tomorrow."
+      ],
+      "caution": [
+        "No safe spending left today. Let’s pause until tomorrow.",
+        "Today’s room is used up, with {days, plural, one {# day} other {# days}} to pay day."
+      ],
+      "alert": [
+        "No safe spending left, and {days, plural, one {# day} other {# days}} to go. Essentials only.",
+        "Today’s room is gone. Please hold all extras until pay day."
+      ]
+    },
+    "runout.lasts": {
+      "calm": [
+        "You’re on track until pay day 🎉 ({date}).",
+        "Good news: your money lasts until pay day on {date}."
+      ],
+      "caution": [
+        "You’ll reach pay day on {date}, but just barely. Let’s keep it steady.",
+        "Forecast says you make it to {date}. Small slips could change that."
+      ],
+      "alert": [
+        "You can still reach {date}, but only if spending stays low.",
+        "Pay day {date} is within reach. Let’s not add any big spends."
+      ]
+    },
+    "runout.runsOut": {
+      "calm": [
+        "Heads-up: at this pace, money runs out on {date} (likely {range}).",
+        "Forecast: your money lasts until about {date} ({range}). Let’s nudge that later."
+      ],
+      "caution": [
+        "Your money runs out on {date} (likely {range}), before pay day.",
+        "Forecast: run-out on {date}, {days, plural, one {# day} other {# days}} from now. Let’s slow down a little."
+      ],
+      "alert": [
+        "Money runs out on {date}, just {days, plural, one {# day} other {# days}} away. Let’s act now.",
+        "Run-out date: {date} (likely {range}). Essentials only from here."
+      ]
+    },
+    "runout.insufficientData": {
+      "calm": [
+        "I need a few more days of logs to predict your month. So far: {days, plural, one {# day} other {# days}}.",
+        "Not enough data yet. Keep logging and forecasts unlock soon."
+      ],
+      "caution": [
+        "Not enough data yet to forecast. Keep logging daily.",
+        "I can’t predict yet: {days, plural, one {# day} other {# days}} of data so far. Three unlock it."
+      ],
+      "alert": [
+        "I can’t forecast yet, and things may be tight. Please log every spend.",
+        "Not enough data: {days, plural, one {# day} other {# days}} so far. Log daily so I can protect you."
+      ]
+    },
+    "category.50": {
+      "calm": [
+        "Halfway through your {category} budget. {left} left for the cycle.",
+        "{category} is at 50%. Plenty left: {left}."
+      ],
+      "caution": [
+        "{category} is at 50% already. {left} left. Let’s pace it.",
+        "Half your {category} budget is gone. {left} left for the cycle."
+      ],
+      "alert": [
+        "{category} is at 50%, and money is tight overall. {left} left.",
+        "Half of {category} used. Let’s keep {left} for essentials."
+      ]
+    },
+    "category.80": {
+      "calm": [
+        "{category} is at 80%. {left} left. Time to pace it.",
+        "Heads-up: 80% of {category} used. {left} remaining."
+      ],
+      "caution": [
+        "{category} is at 80%. Only {left} left this cycle.",
+        "Careful: {category} hit 80%. {left} remains."
+      ],
+      "alert": [
+        "{category} is at 80% with {left} left, and money is tight.",
+        "80% of {category} gone. Please hold back. {left} left."
+      ]
+    },
+    "category.100": {
+      "calm": [
+        "{category} has reached its budget, over by {over}. Other areas can balance it.",
+        "Your {category} budget is used up (over by {over}). Let’s rest it for now."
+      ],
+      "caution": [
+        "{category} is over budget by {over}. Let’s pause spends there for a bit.",
+        "You’ve gone {over} over on {category}. Let’s balance it elsewhere."
+      ],
+      "alert": [
+        "{category} is {over} over budget, and money is tight. Let’s stop spending there.",
+        "Over budget: {category} by {over}. Please pause it until pay day."
+      ]
+    },
+    "income.80": {
+      "calm": [
+        "You’ve used 80% of this cycle’s income. {left} left for {days, plural, one {# day} other {# days}}.",
+        "80% of income spent, {left} remaining. Still okay with care."
+      ],
+      "caution": [
+        "80% of your income is gone. {left} has to last {days, plural, one {# day} other {# days}}.",
+        "Careful: 80% spent. {left} left until pay day."
+      ],
+      "alert": [
+        "80% of income is spent, and {days, plural, one {# day} other {# days}} remain. {left} left.",
+        "Only {left} left for {days, plural, one {# day} other {# days}}. Essentials only."
+      ]
+    },
+    "income.over": {
+      "calm": [
+        "You’ve spent {over} more than this cycle’s income. Let’s get back on track.",
+        "Spending is {over} above income. A few quiet days will help."
+      ],
+      "caution": [
+        "You’ve spent {over} more than you earned this cycle. Let’s pause extras.",
+        "Over income by {over}. Let’s cut back until pay day."
+      ],
+      "alert": [
+        "Urgent: you’ve spent {over} more than your income. Let’s stop all extras now.",
+        "You’re {over} over income. Please pause non-essential spending."
+      ]
+    },
+    "pace.warning": {
+      "calm": [
+        "At this pace, money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day.",
+        "Your pace is a bit quick: money lasts until {date}."
+      ],
+      "caution": [
+        "Your money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day. Let’s slow down.",
+        "Pace check: you’re set to run out on {date}."
+      ],
+      "alert": [
+        "Money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day. Let’s act now.",
+        "Fast pace alert: {date} is your run-out day."
+      ]
+    },
+    "pace.urgent": {
+      "calm": [
+        "Money runs out in {days, plural, one {# day} other {# days}} ({date}). Let’s plan now.",
+        "Only {days, plural, one {# day} other {# days}} of money left. Let’s be gentle with spending."
+      ],
+      "caution": [
+        "Only {days, plural, one {# day} other {# days}} until money runs out on {date}.",
+        "Money ends on {date}. Let’s pause anything optional."
+      ],
+      "alert": [
+        "Urgent: money runs out in {days, plural, one {# day} other {# days}} ({date}).",
+        "Only {days, plural, one {# day} other {# days}} left. Please stop all extras now."
+      ]
+    },
+    "goal.created": {
+      "calm": [
+        "New goal: {goal} for {target}! Let’s make it happen.",
+        "{goal} is set: {target}. Every small saving is a ripple toward it."
+      ],
+      "caution": [
+        "{goal} is set for {target}. Money’s a bit tight, so let’s start small.",
+        "New goal: {goal}. Saving {target} takes patience. I’ll help."
+      ],
+      "alert": [
+        "{goal} is set for {target}. Let’s get through this cycle first, then save.",
+        "Goal created: {goal} ({target}). Saving can start once things ease up."
+      ]
+    },
+    "goal.onTrack": {
+      "calm": [
+        "{goal} is on track! Save {perDay} a day to reach it by {date}.",
+        "Right on course: {perDay} a day gets {goal} done by {date}."
+      ],
+      "caution": [
+        "{goal} is on track, but keep {perDay} a day going until {date}.",
+        "Still on course for {goal} by {date}: {perDay} daily."
+      ],
+      "alert": [
+        "{goal} is on track ({perDay} a day until {date}), but your budget is tight.",
+        "{perDay} a day keeps {goal} on track for {date}, if essentials are covered."
+      ]
+    },
+    "goal.tight": {
+      "calm": [
+        "{goal} is doable but tight: {perDay} a day until {date}.",
+        "To reach {goal} by {date}, save {perDay} daily. A stretch, but possible."
+      ],
+      "caution": [
+        "{goal} is tight: {perDay} a day until {date} eats into your daily room.",
+        "To hit {date}, {goal} needs {perDay} daily. Consider a later date?"
+      ],
+      "alert": [
+        "{goal} needs {perDay} a day until {date}, which your budget can’t comfortably carry right now.",
+        "{perDay} daily for {goal} is too tight this cycle. Let’s move {date} later."
+      ]
+    },
+    "goal.notRealistic": {
+      "calm": [
+        "{goal} isn’t realistic by the current deadline. How about {date}? That’s {perDay} a day.",
+        "Let’s adjust {goal}: {date} works with {perDay} daily."
+      ],
+      "caution": [
+        "{goal} won’t make its deadline. Moving to {date} means {perDay} a day.",
+        "The current plan for {goal} doesn’t fit. Try {date}: {perDay} daily."
+      ],
+      "alert": [
+        "{goal} isn’t possible by its deadline right now. Let’s move it to {date} ({perDay} a day).",
+        "Money is tight, so {goal} needs a later date: {date} ({perDay} a day)."
+      ]
+    },
+    "goal.done": {
+      "calm": [
+        "{goal} is complete! You did it! 🎉",
+        "Goal reached: {goal}! Every ripple paid off."
+      ],
+      "caution": [
+        "{goal} is complete! Nice work, even in a tight month.",
+        "You reached {goal}! Take a breath, you earned it."
+      ],
+      "alert": [
+        "{goal} is complete! Even with money tight, you made it.",
+        "You finished {goal}! Let’s keep the rest safe for essentials."
+      ]
+    },
+    "goal.noDeadline": {
+      "calm": [
+        "No deadline for {goal}, but at this pace you’ll get there around {date}.",
+        "{goal} is open-ended. Current pace: done by {date}."
+      ],
+      "caution": [
+        "{goal} has no deadline. At this pace: {date}. Want to set one?",
+        "Forecast for {goal}: {date}. A deadline could help you focus."
+      ],
+      "alert": [
+        "{goal} can rest for now. At this pace it reaches about {date}.",
+        "No deadline for {goal}, which is good while money is tight. Estimate: {date}."
+      ]
+    },
+    "goal.milestone25": {
+      "calm": [
+        "25% of {goal} saved! {left} to go.",
+        "A quarter of the way to {goal}! Keep the ripples coming. {left} left."
+      ],
+      "caution": [
+        "25% of {goal} saved, even in a tight month. {left} to go.",
+        "A quarter of {goal} done! Keep it steady. {left} left."
+      ],
+      "alert": [
+        "25% of {goal} saved! Let’s protect essentials while we keep going. {left} left.",
+        "A quarter of {goal} done. Great, even now. {left} to go."
+      ]
+    },
+    "goal.milestone50": {
+      "calm": [
+        "Halfway to {goal}! {left} to go.",
+        "50% of {goal} saved. You’re on a roll! {left} left."
+      ],
+      "caution": [
+        "Halfway to {goal}, even with a tight budget! {left} to go.",
+        "50% of {goal}: {left} left. Steady pace."
+      ],
+      "alert": [
+        "Halfway to {goal}! Let’s focus on essentials for now, though. {left} left.",
+        "50% of {goal} saved. Amazing in a tight month. {left} to go."
+      ]
+    },
+    "goal.milestone75": {
+      "calm": [
+        "75% of {goal}! Only {left} left.",
+        "Three quarters to {goal}. The finish line is close! {left} to go."
+      ],
+      "caution": [
+        "75% of {goal}! {left} left, steady does it.",
+        "Three quarters of {goal} saved. Great focus. {left} to go."
+      ],
+      "alert": [
+        "75% of {goal} saved! Let’s finish the last {left} once money eases.",
+        "Three quarters of {goal}. Essentials first, then the final {left}."
+      ]
+    },
+    "goal.milestone100": {
+      "calm": [
+        "100%! {goal} is fully saved! 🎉",
+        "Milestone unlocked: {goal} complete!"
+      ],
+      "caution": [
+        "{goal} reached 100%! Enjoy it wisely.",
+        "Finished: {goal}! Great job staying steady."
+      ],
+      "alert": [
+        "{goal} is 100% saved! Let’s keep the rest for essentials.",
+        "You finished {goal}! Amazing, even this month."
+      ]
+    },
+    "goal.atRisk": {
+      "calm": [
+        "{goal} is slipping: at this pace it lands on {date}. {perDay} a day fixes it.",
+        "Heads-up: {goal} may miss its deadline ({date} at this pace). Try {perDay} a day."
+      ],
+      "caution": [
+        "{goal} is at risk: current pace finishes on {date}. {perDay} a day fixes it.",
+        "To save {goal} on time, aim for {perDay} a day. Right now it lands on {date}."
+      ],
+      "alert": [
+        "{goal} is at risk ({date} at this pace), and money is tight. Let’s move the deadline.",
+        "{goal} would finish on {date}. Let’s protect essentials and adjust the plan."
+      ]
+    },
+    "goal.contribution": {
+      "calm": [
+        "+{amount} to {goal}! Now at {percent}%.",
+        "Saved {amount} for {goal}. {percent}% done!"
+      ],
+      "caution": [
+        "+{amount} to {goal} ({percent}%). Mind your daily room too.",
+        "Saved {amount} for {goal}. {percent}% done. Great discipline."
+      ],
+      "alert": [
+        "+{amount} to {goal} ({percent}%). Make sure essentials are covered.",
+        "Saved {amount} for {goal}, {percent}% done. Pause if pay day gets tight."
+      ]
+    },
+    "recurring.dueTomorrow": {
+      "calm": [
+        "Reminder: {name} ({amount}) is due tomorrow.",
+        "Heads-up: {name} for {amount} comes out tomorrow."
+      ],
+      "caution": [
+        "{name} ({amount}) is due tomorrow. Keep that money aside.",
+        "Tomorrow: {name} for {amount}. Let’s keep today light."
+      ],
+      "alert": [
+        "{name} ({amount}) is due tomorrow, and money is tight. Protect it today.",
+        "Tomorrow: {amount} for {name}. Please don’t spend it today."
+      ]
+    },
+    "recurring.autoLogged": {
+      "calm": [
+        "Logged {name} ({amount}) automatically.",
+        "{name}, {amount}: auto-logged. One less thing to do."
+      ],
+      "caution": [
+        "{name} ({amount}) auto-logged. Today’s room adjusted.",
+        "{amount} for {name} logged. Let’s keep today light."
+      ],
+      "alert": [
+        "{name} ({amount}) auto-logged. Money is tight now. Essentials only.",
+        "Logged {name}: {amount}. Let’s protect what’s left."
+      ]
+    },
+    "afford.yes": {
+      "calm": [
+        "Yes! You can afford {amount}. You’ll still have {left} for today.",
+        "Go for it: {amount} fits. {left} left after."
+      ],
+      "caution": [
+        "Yes, {amount} fits, leaving {left} today. Maybe skip extras after.",
+        "You can afford {amount}. {left} left. Keep the rest of today light."
+      ],
+      "alert": [
+        "Technically yes: {amount} leaves {left} today. But money is tight overall.",
+        "{amount} fits today, but leaves only {left}. Is it essential?"
+      ]
+    },
+    "afford.tight": {
+      "calm": [
+        "{amount} fits, but leaves just {left} today. Your call!",
+        "Possible: {amount}, then {left} left. A bit tight."
+      ],
+      "caution": [
+        "{amount} would leave only {left} today. Could it wait?",
+        "Tight: {amount} uses nearly all of today. {left} left."
+      ],
+      "alert": [
+        "{amount} would leave {left}, and money is tight. I’d wait.",
+        "Very tight: {left} left after {amount}. Can it wait until pay day?"
+      ]
+    },
+    "afford.no": {
+      "calm": [
+        "Not today: {amount} is {short} more than your safe amount. Tomorrow maybe?",
+        "Hmm, {amount} goes {short} over today’s room. Want to wait a day?"
+      ],
+      "caution": [
+        "{amount} is {short} over today’s safe amount. Let’s wait.",
+        "Not today: {amount} is {short} too much. Could it wait until pay day?"
+      ],
+      "alert": [
+        "No, {amount} is {short} over what’s safe, and money is tight.",
+        "Please skip it: {amount} goes {short} over."
+      ]
+    },
+    "split.result": {
+      "calm": [
+        "{total} split {people, plural, one {# way} other {# ways}}: {each} each.",
+        "Each person pays {each}. Total {total}, {people, plural, one {# person} other {# people}}."
+      ],
+      "caution": [
+        "{total} split {people, plural, one {# way} other {# ways}}: {each} each. Log only your share!",
+        "Your share: {each} of {total}."
+      ],
+      "alert": [
+        "Your share is {each} of {total}. Make sure it fits today.",
+        "{each} each for {people, plural, one {# person} other {# people}}. Money’s tight, so let’s log just your part."
+      ]
+    },
+    "summary.weekly": {
+      "calm": [
+        "This week: {spent} spent. Top category: {category} ({amount}).",
+        "Weekly ripple: {spent} total, mostly {category} ({amount})."
+      ],
+      "caution": [
+        "This week: {spent}. {category} took {amount}. Let’s watch it.",
+        "Weekly recap: {spent} spent, {amount} on {category}. A little high."
+      ],
+      "alert": [
+        "This week: {spent}, too high for your budget. {category} was {amount}.",
+        "Weekly recap: {spent}. Let’s cut {category} ({amount}) next week."
+      ]
+    },
+    "summary.weeklyBetter": {
+      "calm": [
+        "{spent} this week, {percent}% less than last week. Lovely!",
+        "You spent {percent}% less than last week ({spent}). Calm waters!"
+      ],
+      "caution": [
+        "{percent}% less than last week ({spent}). Good direction!",
+        "Down {percent}%: {spent}. Keep it up."
+      ],
+      "alert": [
+        "{percent}% less than last week. That really helps right now.",
+        "Down {percent}%: {spent}. Keep going, we need it."
+      ]
+    },
+    "summary.weeklyWorse": {
+      "calm": [
+        "{spent} this week, {percent}% more than last week. No worries, let’s balance.",
+        "Up {percent}% from last week ({spent}). A lighter week ahead?"
+      ],
+      "caution": [
+        "{percent}% more than last week: {spent}. Let’s slow down.",
+        "Up {percent}% ({spent}). Let’s trim a little next week."
+      ],
+      "alert": [
+        "{percent}% more than last week, and money is tight. Let’s cut back.",
+        "Up {percent}%: {spent}. Next week needs to be lighter."
+      ]
+    },
+    "summary.monthly": {
+      "calm": [
+        "This cycle: {spent} spent, {saved} saved. Top category: {category}.",
+        "Monthly recap: {spent} out, {saved} into goals. {category} led."
+      ],
+      "caution": [
+        "This cycle: {spent} spent, {saved} saved. {category} was heavy.",
+        "Monthly recap: {spent}, {saved} saved. Let’s plan {category} better next cycle."
+      ],
+      "alert": [
+        "This cycle: {spent} spent, {saved} saved. Let’s plan a calmer next cycle, starting with {category}.",
+        "Tough month: {spent}, {saved} saved. {category} needs a lower budget."
+      ]
+    },
+    "tip.general": {
+      "calm": [
+        "Tip: log spends right away. Ten seconds now, a clear picture later.",
+        "Tip: a 24-hour pause before buying extras saves surprisingly much."
+      ],
+      "caution": [
+        "Tip: pick one category to trim this week.",
+        "Tip: plan meals for three days. It cuts food costs fast."
+      ],
+      "alert": [
+        "Tip: list your essentials until pay day. Everything else can wait.",
+        "Tip: try a no-spend day tomorrow. It buys real breathing room."
+      ]
+    },
+    "tip.food": {
+      "calm": [
+        "Food tip: brewing coffee at home a few days a week adds up nicely.",
+        "Food tip: batch-cook once, eat well three times."
+      ],
+      "caution": [
+        "Food tip: delivery fees add up. Try picking up instead.",
+        "Food tip: set a weekly food amount and check it midweek."
+      ],
+      "alert": [
+        "Food tip: plan meals from your pantry until pay day.",
+        "Food tip: skip delivery entirely this week."
+      ]
+    },
+    "tip.transport": {
+      "calm": [
+        "Transport tip: short trips on foot are free and good for you.",
+        "Transport tip: combine errands into one trip."
+      ],
+      "caution": [
+        "Transport tip: try public transport for one commute this week.",
+        "Transport tip: plan routes to avoid surge pricing."
+      ],
+      "alert": [
+        "Transport tip: essential trips only until pay day.",
+        "Transport tip: public transport or walking this week."
+      ]
+    },
+    "tip.subscriptions": {
+      "calm": [
+        "Subscription tip: review them once a month and cancel what you don’t use.",
+        "Subscription tip: share family plans with friends or family."
+      ],
+      "caution": [
+        "Subscription tip: pause one service this month.",
+        "Subscription tip: look for subscriptions you forgot about."
+      ],
+      "alert": [
+        "Subscription tip: pause every non-essential subscription until pay day.",
+        "Subscription tip: cancel anything you haven’t used this month."
+      ]
+    },
+    "tip.impulse": {
+      "calm": [
+        "Impulse tip: put it in the cart, wait 24 hours, then decide.",
+        "Impulse tip: ask how many hours of work this purchase costs."
+      ],
+      "caution": [
+        "Impulse tip: wait until tomorrow before any extra purchase.",
+        "Impulse tip: ask me “Can I afford this?” before buying."
+      ],
+      "alert": [
+        "Impulse tip: no extra purchases until pay day. Wishlist it instead.",
+        "Impulse tip: delete shopping apps for a while."
+      ]
+    },
+    "encourage.streak": {
+      "calm": [
+        "{days, plural, one {# day} other {# days}} logging streak! Love the consistency.",
+        "You’ve logged {days, plural, one {# day} other {# days}} in a row. Small habit, big clarity."
+      ],
+      "caution": [
+        "{days, plural, one {# day} other {# days}} logging streak. That’s exactly what tight weeks need.",
+        "Streak: {days, plural, one {# day} other {# days}}. Your forecasts are sharp."
+      ],
+      "alert": [
+        "{days, plural, one {# day} other {# days}} streak, even when it’s hard. That matters.",
+        "Logging {days, plural, one {# day} other {# days}} in a row helps me protect you."
+      ]
+    },
+    "encourage.general": {
+      "calm": [
+        "You’re doing great. Calm money, calm mind.",
+        "Every small choice is a ripple in the right direction."
+      ],
+      "caution": [
+        "Tight weeks happen. You’re handling it.",
+        "One careful day at a time. You’ve got this."
+      ],
+      "alert": [
+        "This is a tough stretch, but you’re not alone. Let’s go day by day.",
+        "Money’s tight, and you’re still showing up. That counts."
+      ]
+    },
+    "encourage.underBudget": {
+      "calm": [
+        "{category} is under budget. Nicely done!",
+        "You kept {category} low this cycle. Great job!"
+      ],
+      "caution": [
+        "{category} is under budget. That helps balance the rest.",
+        "Nice: {category} stays low."
+      ],
+      "alert": [
+        "{category} is under budget. Great, every bit helps right now.",
+        "Good news in a tight month: {category} is low."
+      ]
+    },
+    "error.offline": {
+      "calm": [
+        "You’re offline. I’ll save everything and sync later.",
+        "No internet right now. Your entries are safe on this device."
+      ],
+      "caution": [
+        "Offline right now. Your logs are saved on this device.",
+        "Can’t reach the internet. I’ll sync your spends later."
+      ],
+      "alert": [
+        "You’re offline. Keep logging; the numbers matter now.",
+        "No internet. I’ll sync as soon as you’re back."
+      ]
+    },
+    "error.aiUnavailable": {
+      "calm": [
+        "My chat brain is napping. Here’s what I know from your numbers.",
+        "I can’t reach my AI helper right now, but your numbers are ready."
+      ],
+      "caution": [
+        "AI is unavailable. Quick answers still work.",
+        "Can’t chat freely right now. Choose a question below."
+      ],
+      "alert": [
+        "AI is down, but your warnings still work. Check the quick answers.",
+        "Can’t chat right now. Your safe-to-spend is still accurate."
+      ]
+    },
+    "error.invalidAmount": {
+      "calm": [
+        "Hmm, that amount doesn’t look right. Try just the number.",
+        "I couldn’t read that amount. Something like 25000 works."
+      ],
+      "caution": [
+        "That amount didn’t work. Try digits only, like 15000.",
+        "I couldn’t understand the amount. One more try?"
+      ],
+      "alert": [
+        "That amount isn’t valid. Please enter it again so the numbers stay exact.",
+        "I couldn’t read the amount. Digits only, please."
+      ]
+    },
+    "error.notUnderstood": {
+      "calm": [
+        "I didn’t catch that. Try “Can I afford 50000?” or tap a question below.",
+        "Hmm, I’m not sure what you mean. Pick a quick question?"
+      ],
+      "caution": [
+        "I didn’t understand. Try “How much can I spend today?”",
+        "Sorry, that one went over my head. Tap a quick question?"
+      ],
+      "alert": [
+        "I didn’t catch that. Tap “Safe today” for your most important number.",
+        "Sorry, I missed that. Try “Can I afford 20000?”"
+      ]
+    },
+    "onboarding.welcome": {
+      "calm": [
+        "Hi, I’m Plip! I’ll help your money last until pay day.",
+        "Welcome to Ripplewise! Small spends, big ripples. Let’s set things up."
+      ],
+      "caution": [
+        "Hi, I’m Plip! Let’s set up your budget so I can warn you early.",
+        "Welcome! A quick setup and I’ll start guarding your pay day."
+      ],
+      "alert": [
+        "Hi, I’m Plip. Let’s set things up fast so I can help right away.",
+        "Welcome! A short setup, then we’ll get your month under control."
+      ]
+    },
+    "onboarding.language": {
+      "calm": [
+        "Pick your language. I’ll speak it everywhere, even in notifications.",
+        "Which language feels like home? Choose below."
+      ],
+      "caution": [
+        "Choose your language so warnings are crystal clear.",
+        "Pick a language. I’ll use it for every tip and alert."
+      ],
+      "alert": [
+        "Choose your language so you never miss an important warning.",
+        "Pick a language. Alerts need to be instantly clear."
+      ]
+    },
+    "onboarding.currency": {
+      "calm": [
+        "Which currency do you use? I’ll format everything for it.",
+        "Pick your currency and timezone. I guessed them already."
+      ],
+      "caution": [
+        "Choose your currency so every number is exact.",
+        "Confirm your currency and timezone. Dates and amounts depend on them."
+      ],
+      "alert": [
+        "Choose your currency and timezone. Exact numbers matter.",
+        "Confirm your currency so warnings use the right amounts."
+      ]
+    },
+    "onboarding.income": {
+      "calm": [
+        "How much comes in each month, and on which day? That’s your cycle.",
+        "Tell me your monthly income and pay day. I’ll plan from there."
+      ],
+      "caution": [
+        "Enter your income and pay day so I can spot tight spots early.",
+        "Your income and pay day drive every forecast. Let’s add them."
+      ],
+      "alert": [
+        "Add your income and pay day so I can warn you in time.",
+        "How much comes in, and when? I need it to protect your month."
+      ]
+    },
+    "onboarding.budgets": {
+      "calm": [
+        "Set budgets for your main categories. You can change them anytime.",
+        "How much for food, transport and fun? Rough guesses are fine."
+      ],
+      "caution": [
+        "Set category budgets so I can warn you before you overspend.",
+        "Food and transport budgets first. They’re the usual ripples."
+      ],
+      "alert": [
+        "Let’s set budgets now. They’re your early warning system.",
+        "Budget food and transport first. That’s where money leaks."
+      ]
+    },
+    "onboarding.goal": {
+      "calm": [
+        "Saving for something? Add a goal and I’ll plan it with you.",
+        "Dreaming of something? Make it a goal!"
+      ],
+      "caution": [
+        "Want a savings goal? I’ll make sure it fits your budget.",
+        "Add a goal if you like. I’ll keep it realistic."
+      ],
+      "alert": [
+        "Goals can wait if money is tight. You can add one later.",
+        "Want to add a small goal? Totally optional."
+      ]
+    },
+    "onboarding.done": {
+      "calm": [
+        "All set! Log your first spend and watch the ripples.",
+        "You’re ready! Your dashboard is waiting."
+      ],
+      "caution": [
+        "All set! Log daily and I’ll warn you early.",
+        "Setup done. Check your safe-to-spend each morning."
+      ],
+      "alert": [
+        "All set. Let’s look at today’s safe amount right away.",
+        "Setup done. I’ll watch your budget closely from now on."
+      ]
+    },
+    "notifications.ask": {
+      "calm": [
+        "Can I send you gentle warnings before you overspend?",
+        "Want a heads-up when a budget gets close? Turn on notifications."
+      ],
+      "caution": [
+        "Notifications help me warn you before budgets run out. Allow them?",
+        "Let me alert you early. Turn on notifications?"
+      ],
+      "alert": [
+        "Please allow notifications. Money is tight and warnings matter.",
+        "Turn on notifications so I can warn you in time."
+      ]
+    },
+    "notifications.enabled": {
+      "calm": [
+        "Notifications on! I’ll only ping you when it matters.",
+        "Done! You’ll get gentle heads-ups."
+      ],
+      "caution": [
+        "Notifications on. I’ll warn you at 80% budgets and pace changes.",
+        "Enabled! You’ll hear from me before things get tight."
+      ],
+      "alert": [
+        "Notifications on. I’ll alert you right away if things get worse.",
+        "Enabled. You won’t miss an urgent warning."
+      ]
+    },
+    "notifications.denied": {
+      "calm": [
+        "No notifications, no problem. I’ll show warnings here instead.",
+        "Okay! You’ll find all warnings in the app."
+      ],
+      "caution": [
+        "Okay, no notifications. Please check in daily so warnings don’t slip by.",
+        "Got it. Warnings will show in the app only."
+      ],
+      "alert": [
+        "Okay. Money is tight, so please open the app daily for warnings.",
+        "No notifications. Check your dashboard every day, please."
+      ]
+    },
+    "quietHours.set": {
+      "calm": [
+        "Quiet hours set: no pings from {start} to {end}.",
+        "Shh! I’ll stay quiet between {start} and {end}."
+      ],
+      "caution": [
+        "Quiet hours set: {start} to {end}. Warnings wait until morning.",
+        "No pings from {start} to {end}. I’ll save warnings for later."
+      ],
+      "alert": [
+        "Quiet hours set: {start} to {end}. Urgent warnings will wait until {end}.",
+        "No pings from {start} to {end}. Check the app if you’re worried."
+      ]
+    },
+    "reminder.daily": {
+      "calm": [
+        "How was today? Logging takes ten seconds.",
+        "Daily ripple check: anything to add today?"
+      ],
+      "caution": [
+        "Quick check-in: log today’s spends so warnings stay early.",
+        "Ten seconds now keeps tomorrow’s numbers right."
+      ],
+      "alert": [
+        "Please log today’s spends. Money is tight and every number counts.",
+        "Daily check-in: let’s keep the forecast exact."
+      ]
+    }
+  }
+}

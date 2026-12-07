@@ -1,0 +1,1034 @@
+{
+  "version": 1,
+  "locale": "zh-Hans",
+  "needsReview": true,
+  "labels": {
+    "goal": "你的目标",
+    "recurring": "一笔定期账单",
+    "categories": {
+      "food": "餐饮",
+      "transport": "交通",
+      "shopping": "购物",
+      "bills": "账单与水电",
+      "entertainment": "娱乐",
+      "health": "医疗健康",
+      "education": "教育",
+      "personal": "个人护理",
+      "social": "礼物与社交",
+      "other": "其他"
+    }
+  },
+  "titles": {
+    "category.50": "{category}：已用一半",
+    "category.80": "{category}已用80%",
+    "category.100": "{category}超出预算",
+    "income.80": "收入已用80%",
+    "income.over": "支出超过收入",
+    "pace.warning": "钱可能会提前花完",
+    "pace.urgent": "钱快花完了",
+    "goal.atRisk": "{goal}有落后风险",
+    "goal.milestone25": "{goal}：已存25%",
+    "goal.milestone50": "{goal}：已经过半",
+    "goal.milestone75": "{goal}：已存75%",
+    "goal.milestone100": "{goal}完成啦！",
+    "recurring.dueTomorrow": "{name}明天到期",
+    "recurring.autoLogged": "{name}已记账",
+    "reminder.daily": "每日小检查"
+  },
+  "intents": {
+    "greeting.morning": {
+      "calm": [
+        "早上好！今天可以花{amount}，照样稳稳撑到发薪日。",
+        "早呀！今天的安心额度是{amount}，一路风平浪静。"
+      ],
+      "caution": [
+        "早上好！今天的安心额度是{amount}，咱们悠着点花。",
+        "早！手头有点紧，今天争取别超过{amount}。"
+      ],
+      "alert": [
+        "早上好。今天最多花{amount}，每一分都用在刀刃上。",
+        "早。今天只有{amount}是安全的，先顾好必需品，好吗？"
+      ]
+    },
+    "greeting.afternoon": {
+      "calm": [
+        "下午好！今天还有{amount}可以自由支配。",
+        "下午好！今天还剩{amount}，空间很充足。"
+      ],
+      "caution": [
+        "下午好。今天还剩{amount}，剩下的时间慢慢来。",
+        "嗨！今天还剩{amount}，额外的开销要不先省省？"
+      ],
+      "alert": [
+        "下午好。今天只剩{amount}了，只买必需品好吗？",
+        "下午好。今天就剩{amount}，非必要的先暂停吧。"
+      ]
+    },
+    "greeting.evening": {
+      "calm": [
+        "晚上好！今天还剩{amount}，干得漂亮。",
+        "晚上好！今天风平浪静，还有{amount}没花。"
+      ],
+      "caution": [
+        "晚上好。今天还剩{amount}，安安静静过个晚上就很稳。",
+        "晚上好！还剩{amount}，今晚吃点剩菜怎么样？"
+      ],
+      "alert": [
+        "晚上好。今天只剩{amount}，今晚就当零消费之夜吧。",
+        "晚上好。今晚最多花{amount}，明天我们重新开始。"
+      ]
+    },
+    "greeting.night": {
+      "calm": [
+        "还没睡呀？今天还剩{amount}。睡个好觉，你做得很棒。",
+        "夜猫子你好！一切顺利，今天有{amount}留在口袋里。"
+      ],
+      "caution": [
+        "还没睡？今天还剩{amount}，深夜购物可以等等。",
+        "夜深了，还剩{amount}。想买的东西，睡一觉再说吧。"
+      ],
+      "alert": [
+        "还没睡？只剩{amount}了，购物车留到明天再看好吗？",
+        "夜深了，手头紧，只剩{amount}。先睡觉，明天再决定。"
+      ]
+    },
+    "greeting.return": {
+      "calm": [
+        "欢迎回来！已经{days, plural, other {#天}}没见啦，要不要补记一下开销？",
+        "你回来啦！离开了{days, plural, other {#天}}，补记一下，预测会更准。"
+      ],
+      "caution": [
+        "欢迎回来！隔了{days, plural, other {#天}}，补记一下开销，提醒才靠得住。",
+        "你回来啦！把这{days, plural, other {#天}}的开销记上，我来重新预测。"
+      ],
+      "alert": [
+        "欢迎回来。已经{days, plural, other {#天}}了，而且手头偏紧，我们现在就更新一下吧。",
+        "你好。离开了{days, plural, other {#天}}，请补记花销，我才能及时提醒你。"
+      ]
+    },
+    "checkin.daily": {
+      "calm": [
+        "小小检查：今天花钱了吗？记一笔只要十秒钟。",
+        "今天过得怎么样？把花销加进来，我帮你更新预测。"
+      ],
+      "caution": [
+        "每日检查：记下今天的开销，提醒才能来得早。",
+        "小小检查，大大帮助：今天花了多少？"
+      ],
+      "alert": [
+        "该检查啦。请记下今天的开销，现在每一笔都很重要。",
+        "我们一起把今天记上吧。最近小钱也会很快积少成多。"
+      ]
+    },
+    "checkin.nothingLogged": {
+      "calm": [
+        "今天还没记账。零消费的一天？那可太棒了！",
+        "今天还没有花销记录。如果买了东西，点 + 添加就好。"
+      ],
+      "caution": [
+        "今天还没记录。真的没花钱，还是要补一笔？",
+        "今天还空着。睡前有要记的吗？"
+      ],
+      "alert": [
+        "今天还没记录。如果花了钱，请记上，现在准确很重要。",
+        "还没看到今天的开销。睡前记得补上哦。"
+      ]
+    },
+    "expense.logged": {
+      "calm": [
+        "记好了：{category}花了{amount}。今天还剩{left}。",
+        "完成！{amount}记到{category}。今天还有{left}可以用。"
+      ],
+      "caution": [
+        "已记下{category}的{amount}。今天还剩{left}，咱们省着点。",
+        "记好了，{category}花了{amount}。今天剩下的别超过{left}。"
+      ],
+      "alert": [
+        "已记下{category}的{amount}。今天只剩{left}，先停一停吧。",
+        "记好了。{category}花了{amount}，还剩{left}。只买必需品，好吗？"
+      ]
+    },
+    "expense.loggedLarge": {
+      "calm": [
+        "一笔大的：{category}花了{amount}。还好，今天还剩{left}。",
+        "{category}花了{amount}，只是朵水花，不是大浪。今天还剩{left}。"
+      ],
+      "caution": [
+        "这笔不小：{category}花了{amount}。接下来几天轻一点吧。",
+        "大额支出：{amount}。每日安心额度变小了，今天还剩{left}。"
+      ],
+      "alert": [
+        "大额支出：{category}花了{amount}，这个月会比较紧。今天还剩{left}。",
+        "记下了，{category}花了{amount}。我们马上安排几天零消费吧。"
+      ]
+    },
+    "expense.loggedOneTime": {
+      "calm": [
+        "已把{category}的{amount}记为一次性支出，不会影响你的日常节奏。",
+        "记为一次性：{category}花了{amount}。预测依然干净准确。"
+      ],
+      "caution": [
+        "一次性支出{amount}（{category}）已记录，不过余额还是会减少哦。",
+        "记好了，一次性{amount}。节奏没问题，只是缓冲变薄了。"
+      ],
+      "alert": [
+        "一次性支出{amount}（{category}）已记录，本来就紧的余额又少了一些。",
+        "记下了，一次性{amount}。缓冲不多了，先暂停额外开销吧。"
+      ]
+    },
+    "expense.firstEver": {
+      "calm": [
+        "你的第一朵涟漪：{amount}！记账就是魔法的开始。",
+        "第一笔记好了：{amount}。只花了几秒钟，对吧？"
+      ],
+      "caution": [
+        "第一笔记录：{amount}。继续记，我就能提前提醒你。",
+        "开了个好头！{amount}已记下。每天记账，我就能发现手头紧的时候。"
+      ],
+      "alert": [
+        "第一笔记好了：{amount}。我们把每一笔都记上，我好尽快帮你。",
+        "收到：{amount}。再多记几笔，我就能及时提醒你。"
+      ]
+    },
+    "income.logged": {
+      "calm": [
+        "耶，进账{amount}！已加到这个周期里。",
+        "收入已记录：{amount}。你的预测更开心了。"
+      ],
+      "caution": [
+        "进账{amount}！手头宽松了些，要不要留一点当缓冲？",
+        "收入已记录：{amount}。来得正是时候。"
+      ],
+      "alert": [
+        "进账{amount}。先用它保障必需开销，撑到发薪日。",
+        "呼，进账{amount}。我们让它撑到发薪日吧。"
+      ]
+    },
+    "safe.plenty": {
+      "calm": [
+        "今天可以花{amount}，照样能撑过离发薪日的{days, plural, other {#天}}。",
+        "空间很充足：今天{amount}，还有{days, plural, other {#天}}到发薪日。"
+      ],
+      "caution": [
+        "今天的安心额度是{amount}，离发薪日还有{days, plural, other {#天}}。",
+        "今天花{amount}没问题。守住它，就能撑到发薪日。"
+      ],
+      "alert": [
+        "今天可以花{amount}，但它要撑{days, plural, other {#天}}。",
+        "今天上限{amount}，离发薪日还有{days, plural, other {#天}}。"
+      ]
+    },
+    "safe.low": {
+      "calm": [
+        "今天的安心额度有点少：{amount}。小心点就没问题。",
+        "今天{amount}。在家做饭正合适。"
+      ],
+      "caution": [
+        "今天只有{amount}是安全的，离发薪日还有{days, plural, other {#天}}。",
+        "今天{amount}。简单点，先顾必需品。"
+      ],
+      "alert": [
+        "今天只有{amount}，还剩{days, plural, other {#天}}。只买必需品。",
+        "今天只有{amount}，我们用家里现有的东西安排三餐吧。"
+      ]
+    },
+    "safe.zero": {
+      "calm": [
+        "今天的额度用完啦。明天会重新补满。",
+        "今天收工！明天又是新的空间。"
+      ],
+      "caution": [
+        "今天的额度用完了，离发薪日还有{days, plural, other {#天}}。",
+        "今天已经到上限，别的应该都能等一等。"
+      ],
+      "alert": [
+        "没有可以安心花的钱了，还有{days, plural, other {#天}}要撑。只买必需品。",
+        "今天的额度没了。我来帮你规划接下来的{days, plural, other {#天}}。"
+      ]
+    },
+    "runout.lasts": {
+      "calm": [
+        "好消息：你的钱能撑到{date}发薪日。",
+        "按这个节奏，钱可以稳稳撑到{date}。"
+      ],
+      "caution": [
+        "你能撑到{date}发薪日，不过有点勉强，保持稳定哦。",
+        "预计能撑到{date}，一点小失误就可能改变结果。"
+      ],
+      "alert": [
+        "还是能撑到{date}，前提是花得少。",
+        "刚好够撑到{date}。每少一笔额外开销，就多一份把握。"
+      ]
+    },
+    "runout.runsOut": {
+      "calm": [
+        "提醒一下：按这个节奏，钱会在{date}花完（大约{range}）。",
+        "照今天的节奏，{date}会花完。小小调整就能往后推。"
+      ],
+      "caution": [
+        "你的钱会在{date}花完（大约{range}），比发薪日早。",
+        "预计{date}花完，还有{days, plural, other {#天}}。我们稍微放慢一点吧。"
+      ],
+      "alert": [
+        "钱会在{date}花完，只剩{days, plural, other {#天}}了。现在就行动吧。",
+        "花完日期：{date}（大约{range}）。从现在起只买必需品。"
+      ]
+    },
+    "runout.insufficientData": {
+      "calm": [
+        "再记几天，我就能预测这个月。目前已有{days, plural, other {#天}}的记录。",
+        "还在熟悉你的节奏。多记一点，我就能开始预测。"
+      ],
+      "caution": [
+        "数据还不够，暂时无法预测。坚持每天记账吧。",
+        "还没法预测：目前只有{days, plural, other {#天}}的数据，满3天就能解锁。"
+      ],
+      "alert": [
+        "还无法预测，而手头可能偏紧。请把每一笔都记上。",
+        "数据不够：目前{days, plural, other {#天}}。每天记账，我才能保护你。"
+      ]
+    },
+    "category.50": {
+      "calm": [
+        "{category}预算用了一半，这个周期还剩{left}。",
+        "{category}已用50%，还剩{left}，节奏刚刚好。"
+      ],
+      "caution": [
+        "{category}已经用了50%，还剩{left}，咱们匀着点花。",
+        "注意：{category}已用一半，还剩{left}。"
+      ],
+      "alert": [
+        "{category}已用50%，整体又比较紧，还剩{left}。",
+        "{category}用掉一半了，剩下的{left}留给必需品吧。"
+      ]
+    },
+    "category.80": {
+      "calm": [
+        "{category}已用80%，还剩{left}，该放慢节奏了。",
+        "{category}检查：80%。你还有{left}。"
+      ],
+      "caution": [
+        "{category}已用80%，这个周期只剩{left}。",
+        "{category}快用完了，还剩{left}，选便宜点的吧。"
+      ],
+      "alert": [
+        "{category}已用80%，只剩{left}，而且手头很紧。",
+        "{category}只剩{left}了，这里只花必需的。"
+      ]
+    },
+    "category.100": {
+      "calm": [
+        "{category}超出预算{over}，别的地方可以平衡回来。",
+        "{category}超了{over}。别担心，调整一下就好。"
+      ],
+      "caution": [
+        "{category}超出预算{over}，这里先暂停一阵吧。",
+        "{category}超了{over}，我们在别处平衡一下。"
+      ],
+      "alert": [
+        "{category}超出预算{over}，手头又紧，这里先停手吧。",
+        "超预算：{category}超了{over}。请暂停到发薪日。"
+      ]
+    },
+    "income.80": {
+      "calm": [
+        "这个周期的收入已用掉80%，还剩{left}，要撑{days, plural, other {#天}}。",
+        "收入已用80%，还剩{left}。小心一点就没问题。"
+      ],
+      "caution": [
+        "收入已用掉80%，{left}要撑{days, plural, other {#天}}。",
+        "只剩{left}要撑{days, plural, other {#天}}，我们匀着花。"
+      ],
+      "alert": [
+        "收入已用80%，还有{days, plural, other {#天}}，只剩{left}。",
+        "只剩{left}要撑{days, plural, other {#天}}，只买必需品。"
+      ]
+    },
+    "income.over": {
+      "calm": [
+        "这个周期的支出比收入多了{over}，我们慢慢调整回来。",
+        "支出超过收入{over}，安静几天就会好起来。"
+      ],
+      "caution": [
+        "这个周期比收入多花了{over}，先暂停额外开销吧。",
+        "超出收入{over}，我们看看能在哪里省一点。"
+      ],
+      "alert": [
+        "紧急：支出比收入多了{over}，现在暂停所有额外开销吧。",
+        "支出超过收入{over}，先保住账单和吃饭的钱。"
+      ]
+    },
+    "pace.warning": {
+      "calm": [
+        "按这个节奏，钱会在{date}花完，比发薪日早{days, plural, other {#天}}。",
+        "节奏有点快：钱能撑到{date}。"
+      ],
+      "caution": [
+        "你的钱会在{date}花完，比发薪日早{days, plural, other {#天}}，放慢一点吧。",
+        "照这个速度，你会差{days, plural, other {#天}}。每天稍微省一点吧。"
+      ],
+      "alert": [
+        "钱会在{date}花完，比发薪日早{days, plural, other {#天}}。现在就行动吧。",
+        "离发薪日还差{days, plural, other {#天}}，只买必需品。"
+      ]
+    },
+    "pace.urgent": {
+      "calm": [
+        "钱还能撑{days, plural, other {#天}}（到{date}），我们现在就规划一下。",
+        "{date}就是花完的日子，我们一起把它往后推。"
+      ],
+      "caution": [
+        "只剩{days, plural, other {#天}}，钱就会在{date}花完。",
+        "钱会在{date}花完，非必要的先暂停吧。"
+      ],
+      "alert": [
+        "紧急：钱只够撑{days, plural, other {#天}}（{date}）。",
+        "{date}就花完了。我在这儿，我们一天一天来。"
+      ]
+    },
+    "goal.created": {
+      "calm": [
+        "新目标：{goal}，{target}！一起实现它吧。",
+        "{goal}设好了：{target}。每一笔小储蓄都是朝它荡开的涟漪。"
+      ],
+      "caution": [
+        "已设定{goal}：{target}。手头有点紧，从小额开始吧。",
+        "目标已设：{goal}，{target}。小步慢慢走。"
+      ],
+      "alert": [
+        "已设定{goal}：{target}。先撑过这个周期，再开始存。",
+        "已记下{goal}：{target}。等手头宽松些，我再给你一个温和的计划。"
+      ]
+    },
+    "goal.onTrack": {
+      "calm": [
+        "{goal}进展顺利！每天存{perDay}，{date}就能达成。",
+        "保持每天存{perDay}，{goal}会在{date}到手。"
+      ],
+      "caution": [
+        "{goal}按计划进行，但每天{perDay}要坚持到{date}。",
+        "只要每天{perDay}不断，{date}就能完成{goal}。"
+      ],
+      "alert": [
+        "{goal}还在正轨上（每天{perDay}，到{date}），但你的预算很紧。",
+        "{goal}：每天{perDay}到{date}。发薪日前手头紧的话，就先暂停。"
+      ]
+    },
+    "goal.tight": {
+      "calm": [
+        "{goal}能做到，但有点紧：每天{perDay}，到{date}。",
+        "想在{date}前完成{goal}，每天要存{perDay}。有挑战，但可行。"
+      ],
+      "caution": [
+        "{goal}有点紧：每天{perDay}到{date}，会挤占你的日常额度。",
+        "每天为{goal}存{perDay}到{date}会有点吃力，要调整一下吗？"
+      ],
+      "alert": [
+        "{goal}需要每天{perDay}到{date}，现在的预算很难轻松承担。",
+        "{goal}先保留，但放慢一点吧。每天{perDay}到{date}现在太多了。"
+      ]
+    },
+    "goal.notRealistic": {
+      "calm": [
+        "按现在的期限，{goal}不太现实。改到{date}怎么样？每天{perDay}就够。",
+        "给{goal}一个更温柔的计划：每天{perDay}，{date}完成。"
+      ],
+      "caution": [
+        "{goal}赶不上原定期限了。改到{date}，每天{perDay}。",
+        "重新安排{goal}吧：每天{perDay}，{date}就能达成。"
+      ],
+      "alert": [
+        "手头紧，{goal}需要往后推：{date}（每天{perDay}）。",
+        "先顾好今天。{goal}改到{date}，每天{perDay}。"
+      ]
+    },
+    "goal.done": {
+      "calm": [
+        "{goal}完成啦！你做到了！",
+        "目标达成：{goal}！每一朵涟漪都没白费。"
+      ],
+      "caution": [
+        "{goal}完成了！手头紧的月份也做到了，真棒。",
+        "完成！{goal}存够了，少了一件心事。"
+      ],
+      "alert": [
+        "{goal}完成了！就算手头紧，你也做到了。",
+        "目标达成：{goal}。接下来我们专心撑到发薪日。"
+      ]
+    },
+    "goal.noDeadline": {
+      "calm": [
+        "{goal}没有截止日期，按这个节奏大约{date}能达成。",
+        "{goal}不着急，预测是{date}。"
+      ],
+      "caution": [
+        "{goal}没有截止日期，按这个节奏是{date}。要设一个吗？",
+        "{goal}预计要到{date}左右，没关系的！"
+      ],
+      "alert": [
+        "{goal}可以先放一放，按这个节奏大约{date}达成。",
+        "这个周期{goal}先暂停吧，目前预计{date}。"
+      ]
+    },
+    "goal.milestone25": {
+      "calm": [
+        "{goal}已存25%！还差{left}。",
+        "第一个里程碑！{goal}存了四分之一，还差{left}。"
+      ],
+      "caution": [
+        "手头紧也存到了{goal}的25%，还差{left}。",
+        "{goal}达到25%，还差{left}，不着急。"
+      ],
+      "alert": [
+        "{goal}存了25%！继续的同时先顾好必需品，还差{left}。",
+        "{goal}到25%了。剩下的{left}可以等宽松些再说。"
+      ]
+    },
+    "goal.milestone50": {
+      "calm": [
+        "{goal}已经过半！还差{left}。",
+        "{goal}存了一半，我开心得转了个圈！还差{left}。"
+      ],
+      "caution": [
+        "预算紧也存到{goal}的一半了！还差{left}。",
+        "{goal}已存一半，很自律。还差{left}。"
+      ],
+      "alert": [
+        "{goal}已经过半！不过现在先顾必需品，还差{left}。",
+        "{goal}到50%了。剩下的{left}可以等宽松的日子。"
+      ]
+    },
+    "goal.milestone75": {
+      "calm": [
+        "{goal}已存75%！只差{left}了。",
+        "离{goal}只差{left}，已经能看到终点啦！"
+      ],
+      "caution": [
+        "{goal}已存75%！还差{left}，稳稳来。",
+        "{goal}到75%了，只差{left}。"
+      ],
+      "alert": [
+        "{goal}已存75%！等手头宽松了再存最后的{left}。",
+        "{goal}：只差{left}了，不着急。"
+      ]
+    },
+    "goal.milestone100": {
+      "calm": [
+        "100%！{goal}全部存够啦！",
+        "每一朵涟漪都算数：{goal}完成了！"
+      ],
+      "caution": [
+        "{goal}达到100%！好好享受，也聪明地用。",
+        "{goal}完成。接下来让预算保持平稳吧。"
+      ],
+      "alert": [
+        "{goal}存够100%！剩下的钱留给必需品吧。",
+        "100%：{goal}！小小庆祝一下就好，最近手头紧。"
+      ]
+    },
+    "goal.atRisk": {
+      "calm": [
+        "{goal}有点落后：按这个节奏要到{date}，每天{perDay}就能追上。",
+        "{goal}需要推一把：每天{perDay}就能守住期限，不用拖到{date}。"
+      ],
+      "caution": [
+        "{goal}有风险：按目前节奏要到{date}，每天{perDay}就能补救。",
+        "{goal}按这个节奏赶不上（{date}）。每天{perDay}，还是换个期限？"
+      ],
+      "alert": [
+        "{goal}有风险（按这个节奏要到{date}），手头又紧，我们调整期限吧。",
+        "{goal}可以等一等。按这个节奏{date}达成，现在这样也没关系。"
+      ]
+    },
+    "goal.contribution": {
+      "calm": [
+        "{goal}存入{amount}！现在{percent}%。",
+        "{goal}又长大了{amount}，已完成{percent}%，继续加油！"
+      ],
+      "caution": [
+        "{goal}存入{amount}（{percent}%）。也要留意每日额度哦。",
+        "存入{amount}后，{goal}到{percent}%了。每一点都算数。"
+      ],
+      "alert": [
+        "{goal}存入{amount}（{percent}%）。先确认必需开销够用。",
+        "已为{goal}存{amount}，完成{percent}%。发薪日前手头紧就先暂停。"
+      ]
+    },
+    "recurring.dueTomorrow": {
+      "calm": [
+        "提醒：{name}（{amount}）明天到期。",
+        "明天：{name}，{amount}。已经算进预测里了。"
+      ],
+      "caution": [
+        "{name}（{amount}）明天到期，先把这笔钱留好。",
+        "明天要付{name}：{amount}。今天花少一点吧。"
+      ],
+      "alert": [
+        "{name}（{amount}）明天到期，手头紧，今天先护住这笔钱。",
+        "明天{name}要{amount}，今天请别动这笔钱。"
+      ]
+    },
+    "recurring.autoLogged": {
+      "calm": [
+        "已自动记录{name}（{amount}）。",
+        "{name}，{amount}：已自动记账，又少一件事。"
+      ],
+      "caution": [
+        "{name}（{amount}）已自动记录，今天的额度已调整。",
+        "已自动记录{name}：{amount}。安心额度已更新。"
+      ],
+      "alert": [
+        "{name}（{amount}）已自动记录。手头紧，只买必需品。",
+        "已记录{name}：{amount}。我们护好剩下的钱。"
+      ]
+    },
+    "afford.yes": {
+      "calm": [
+        "可以！买{amount}没问题，今天还剩{left}。",
+        "放心买：{amount}没问题，之后还剩{left}。"
+      ],
+      "caution": [
+        "可以，{amount}没问题，今天还剩{left}。之后就别再加额外开销啦。",
+        "能买{amount}，还剩{left}。今天剩下的时间轻一点。"
+      ],
+      "alert": [
+        "严格说可以：{amount}之后今天还剩{left}。不过整体很紧。",
+        "{amount}今天放得下，但只剩{left}。这是必需的吗？"
+      ]
+    },
+    "afford.tight": {
+      "calm": [
+        "{amount}可以，但今天只剩{left}了。你来决定！",
+        "勉强可以：{amount}之后剩{left}。"
+      ],
+      "caution": [
+        "{amount}之后今天只剩{left}，能等等吗？",
+        "嗯，{amount}之后剩{left}。要不选个便宜点的？"
+      ],
+      "alert": [
+        "{amount}之后剩{left}，手头又紧，我建议等等。",
+        "很紧：{amount}之后只剩{left}。能等到发薪日吗？"
+      ]
+    },
+    "afford.no": {
+      "calm": [
+        "今天不行：{amount}超出安心额度{short}。明天再看看？",
+        "{amount}超出今天{short}，换个便宜点的也许可以！"
+      ],
+      "caution": [
+        "{amount}超出今天的安心额度{short}，我们等等吧。",
+        "我觉得不行：{amount}超了{short}。"
+      ],
+      "alert": [
+        "不行，{amount}超出安全范围{short}，手头又紧。",
+        "{amount}会伤到预算（超出{short}），等发薪日吧。"
+      ]
+    },
+    "split.result": {
+      "calm": [
+        "{total}分成{people, plural, other {#份}}：每人{each}。",
+        "分好了！{total}，每人{each}。"
+      ],
+      "caution": [
+        "{total}由{people, plural, other {#人}}平分：每人{each}。只记你自己那份哦！",
+        "你的份额：{total}中的{each}。"
+      ],
+      "alert": [
+        "你的份额是{each}（共{total}）。确认今天放得下。",
+        "{people, plural, other {#人}}每人{each}。手头紧，只记你那份吧。"
+      ]
+    },
+    "summary.weekly": {
+      "calm": [
+        "本周花了{spent}，最多的是{category}（{amount}）。",
+        "本周回顾：{spent}。{category}最多，{amount}。一切平稳。"
+      ],
+      "caution": [
+        "本周：{spent}。{category}花了{amount}，要留意一下。",
+        "本周花了{spent}，{category}（{amount}）是该省的地方。"
+      ],
+      "alert": [
+        "本周花了{spent}，超出预算承受范围。{category}花了{amount}。",
+        "本周回顾：{spent}。下周我们把{category}（{amount}）减下来吧。"
+      ]
+    },
+    "summary.weeklyBetter": {
+      "calm": [
+        "本周花了{spent}，比上周少{percent}%。真棒！",
+        "比上周少{percent}%：{spent}。涟漪越来越小啦！"
+      ],
+      "caution": [
+        "比上周少{percent}%（{spent}），方向对了！",
+        "降了{percent}%：{spent}。继续保持。"
+      ],
+      "alert": [
+        "比上周少{percent}%，这在现在真的很有帮助。",
+        "支出降了{percent}%，共{spent}。我们就这样走到发薪日。"
+      ]
+    },
+    "summary.weeklyWorse": {
+      "calm": [
+        "本周花了{spent}，比上周多{percent}%。别担心，平衡一下就好。",
+        "比上周多{percent}%（{spent}），下周轻松一点？"
+      ],
+      "caution": [
+        "比上周多{percent}%：{spent}。放慢一点吧。",
+        "涨了{percent}%（{spent}），下周稍微省一点。"
+      ],
+      "alert": [
+        "比上周多{percent}%，手头又紧，我们得收一收了。",
+        "支出涨了{percent}%，到了{spent}。下周只买必需品？"
+      ]
+    },
+    "summary.monthly": {
+      "calm": [
+        "本周期：花了{spent}，存了{saved}。花得最多的是{category}。",
+        "周期结束！花了{spent}，存了{saved}。最大的涟漪是{category}。"
+      ],
+      "caution": [
+        "本周期：花了{spent}，存了{saved}。{category}偏多。",
+        "本周期花了{spent}，存了{saved}。{category}值得重新看看预算。"
+      ],
+      "alert": [
+        "本周期：花了{spent}，存了{saved}。下个周期从{category}开始，过得平稳些吧。",
+        "花了{spent}，存了{saved}。我们从{category}着手。"
+      ]
+    },
+    "tip.general": {
+      "calm": [
+        "小贴士：花了钱马上记。现在十秒钟，之后一目了然。",
+        "小贴士：买额外的东西前先等24小时，能省下不少。"
+      ],
+      "caution": [
+        "小贴士：这周挑一个类别来省。",
+        "小贴士：检查一下订阅，忘掉的那个可能一直在扣钱。"
+      ],
+      "alert": [
+        "小贴士：列出发薪日前的必需品，其他的都可以等。",
+        "小贴士：明天试试零消费日，能换来实实在在的喘息空间。"
+      ]
+    },
+    "tip.food": {
+      "calm": [
+        "饮食小贴士：一周几天在家冲咖啡，积少成多。",
+        "饮食小贴士：一次做好几顿，吃得好又省钱。"
+      ],
+      "caution": [
+        "饮食小贴士：外卖配送费越积越多，试试自己去取。",
+        "饮食小贴士：这周带三天饭。"
+      ],
+      "alert": [
+        "饮食小贴士：发薪日前，用家里现有的食材安排三餐。",
+        "饮食小贴士：这周完全不点外卖。"
+      ]
+    },
+    "tip.transport": {
+      "calm": [
+        "出行小贴士：短距离走路，免费又健康。",
+        "出行小贴士：把几件事合成一趟办完。"
+      ],
+      "caution": [
+        "出行小贴士：这周试一次坐公共交通上班。",
+        "出行小贴士：15分钟以内的路程就走路吧。"
+      ],
+      "alert": [
+        "出行小贴士：发薪日前只出必要的门。",
+        "出行小贴士：除非紧急，先别打车。"
+      ]
+    },
+    "tip.subscriptions": {
+      "calm": [
+        "订阅小贴士：每月检查一次，不用的就取消。",
+        "订阅小贴士：免费试用结束前设个提醒。"
+      ],
+      "caution": [
+        "订阅小贴士：这个月暂停一项服务。",
+        "订阅小贴士：先降到便宜一点的套餐。"
+      ],
+      "alert": [
+        "订阅小贴士：发薪日前暂停所有非必要订阅。",
+        "订阅小贴士：看看哪些会在发薪日前续费。"
+      ]
+    },
+    "tip.impulse": {
+      "calm": [
+        "冲动消费小贴士：先加购物车，等24小时再决定。",
+        "冲动消费小贴士：建个心愿单，放满一周还想要再买。"
+      ],
+      "caution": [
+        "冲动消费小贴士：任何额外购物都等到明天再说。",
+        "冲动消费小贴士：无聊的时候别去逛网店。"
+      ],
+      "alert": [
+        "冲动消费小贴士：发薪日前不买额外的东西，先放进心愿单。",
+        "冲动消费小贴士：不是必需的，就先等等。"
+      ]
+    },
+    "encourage.streak": {
+      "calm": [
+        "连续记账{days, plural, other {#天}}！好喜欢你的坚持。",
+        "已经连续记了{days, plural, other {#天}}。小习惯，大清晰。"
+      ],
+      "caution": [
+        "连续记账{days, plural, other {#天}}，这正是紧日子需要的。",
+        "连续{days, plural, other {#天}}！坚持就有回报。"
+      ],
+      "alert": [
+        "连续{days, plural, other {#天}}，再难也没停，这很重要。",
+        "连续记账{days, plural, other {#天}}，让我能更好地保护你。"
+      ]
+    },
+    "encourage.general": {
+      "calm": [
+        "你做得很好。钱稳了，心也静了。",
+        "每个小选择，都是朝对的方向荡开的涟漪。"
+      ],
+      "caution": [
+        "紧日子总会有，你应付得很好。",
+        "一天一天小心过，你可以的。"
+      ],
+      "alert": [
+        "这段日子不容易，但你不是一个人。我们一天一天来。",
+        "深呼吸。我们一起想办法。"
+      ]
+    },
+    "encourage.underBudget": {
+      "calm": [
+        "{category}没超预算，做得好！",
+        "这个周期{category}控制得很好，真棒！"
+      ],
+      "caution": [
+        "{category}还在预算内，帮你平衡了其他开销。",
+        "{category}是这个周期的亮点。"
+      ],
+      "alert": [
+        "{category}还在预算内。太好了，现在每一点都有帮助。",
+        "手头紧的月份也有好消息：{category}花得很少。"
+      ]
+    },
+    "error.offline": {
+      "calm": [
+        "你现在离线。我会保存好一切，稍后同步。",
+        "没网？没关系，我之后再跟上。"
+      ],
+      "caution": [
+        "现在离线，你的记录都保存在这台设备上。",
+        "你离线了，提醒可能会晚到，记得早点回来看看。"
+      ],
+      "alert": [
+        "你离线了。继续记账吧，现在每个数字都很重要。",
+        "没有网络。一联网我就同步。"
+      ]
+    },
+    "error.aiUnavailable": {
+      "calm": [
+        "我的聊天大脑在打盹。先看看我从你的数字里知道些什么吧。",
+        "暂时只能快速回答，试试下面的按钮吧。"
+      ],
+      "caution": [
+        "AI 暂时不可用，快速回答仍然能用。",
+        "我的 AI 助手掉线了，不过你的数字依然准确。"
+      ],
+      "alert": [
+        "AI 掉线了，但提醒照常工作。看看快速回答吧。",
+        "我的 AI 助手暂时离开，但我还在盯着你的预算。"
+      ]
+    },
+    "error.invalidAmount": {
+      "calm": [
+        "嗯，这个金额好像不对。只输入数字试试。",
+        "哎呀，请只输入数字哦。"
+      ],
+      "caution": [
+        "这个金额不行，试试只输入数字，比如 35。",
+        "金额需要是大于零的数字。"
+      ],
+      "alert": [
+        "这个金额无效，请重新输入，让数字保持准确。",
+        "请重新输入金额，要大于零。"
+      ]
+    },
+    "error.notUnderstood": {
+      "calm": [
+        "我没听懂。点一下下面的问题试试？",
+        "抱歉，没明白。可以问我花销、目标或者分账的事。"
+      ],
+      "caution": [
+        "我没理解。试试问“今天能花多少？”",
+        "能换个说法吗？我会尽力的。"
+      ],
+      "alert": [
+        "我不太明白你的意思。用下面的按钮看看预算吧。",
+        "嗯，试试问问今天的安心额度。"
+      ]
+    },
+    "onboarding.welcome": {
+      "calm": [
+        "你好，我是 Plip！我会帮你的钱撑到发薪日。",
+        "欢迎来到 Ripplewise！小花销，大涟漪。我们来设置一下吧。"
+      ],
+      "caution": [
+        "你好，我是 Plip！先把预算设好，我就能早点提醒你。",
+        "你好！两分钟设置，换来一整个月的清晰。"
+      ],
+      "alert": [
+        "你好，我是 Plip。我们快速设置好，我马上就能帮上忙。",
+        "欢迎。一步一步来，我们会让钱撑下去。"
+      ]
+    },
+    "onboarding.language": {
+      "calm": [
+        "选择你的语言。我在所有地方都会用它，包括通知。",
+        "选一种语言吧，随时可以在设置里更改。"
+      ],
+      "caution": [
+        "选择你的语言，让提醒清清楚楚。",
+        "选一种语言，每条小贴士和提醒都会用它。"
+      ],
+      "alert": [
+        "选择你的语言，重要提醒一条都不会错过。",
+        "选你最能看懂的语言吧。"
+      ]
+    },
+    "onboarding.currency": {
+      "calm": [
+        "你用哪种货币？我会按它来显示所有金额。",
+        "选择你的货币和时区，我已经帮你猜好了。"
+      ],
+      "caution": [
+        "选择你的货币，让每个数字都精确。",
+        "时区会影响每日额度，在这里确认一下。"
+      ],
+      "alert": [
+        "选择你的货币和时区，准确的数字很重要。",
+        "选好时区，它决定每天什么时候重置。"
+      ]
+    },
+    "onboarding.income": {
+      "calm": [
+        "每个月收入多少，哪天到账？这就是你的周期。",
+        "你哪天发薪？我会确保钱撑到那天。"
+      ],
+      "caution": [
+        "填写收入和发薪日，我就能早早发现手头紧的时候。",
+        "发薪日很重要：你的周期就从那天重新开始。"
+      ],
+      "alert": [
+        "填写收入和发薪日，我才能及时提醒你。",
+        "发薪日和收入：最重要的两个数字。"
+      ]
+    },
+    "onboarding.budgets": {
+      "calm": [
+        "为主要类别设个预算吧，随时都能修改。",
+        "餐饮、交通、娱乐各花多少？大概估一下就行。"
+      ],
+      "caution": [
+        "设置类别预算，我就能在你超支前提醒你。",
+        "设一个现实的上限，不用太严格。"
+      ],
+      "alert": [
+        "现在就设预算吧，它们是你的预警系统。",
+        "先给餐饮和交通设预算，钱常常从那里溜走。"
+      ]
+    },
+    "onboarding.goal": {
+      "calm": [
+        "在为什么存钱吗？添加一个目标，我陪你一起规划。",
+        "有想要的东西？把它变成目标吧！"
+      ],
+      "caution": [
+        "想设个储蓄目标吗？我会确保它适合你的预算。",
+        "可选：现在或以后再添加目标都可以。"
+      ],
+      "alert": [
+        "手头紧的话，目标可以先等等，以后再加。",
+        "应急基金是很棒的第一个目标，哪怕很小。"
+      ]
+    },
+    "onboarding.done": {
+      "calm": [
+        "全部设置好啦！记下第一笔花销，看看涟漪吧。",
+        "完成！有需要随时找我。"
+      ],
+      "caution": [
+        "设置好了！每天记账，我会早早提醒你。",
+        "设置完成。每天早上看看你的安心额度。"
+      ],
+      "alert": [
+        "设置好了。我们马上看看今天的安心额度。",
+        "一切就绪。我们一起让钱撑下去。"
+      ]
+    },
+    "notifications.ask": {
+      "calm": [
+        "可以在你超支前给你温柔的提醒吗？",
+        "开启通知吗？我会让它们少而有用。"
+      ],
+      "caution": [
+        "通知能帮我在预算用完前提醒你。允许吗？",
+        "预算用到80%时想收到提醒吗？请允许通知。"
+      ],
+      "alert": [
+        "请允许通知。手头紧，提醒很重要。",
+        "开启通知，我才能及时提醒你。"
+      ]
+    },
+    "notifications.enabled": {
+      "calm": [
+        "通知已开启！只在重要的时候打扰你。",
+        "太好了，现在我能联系到你了。不刷屏，保证。"
+      ],
+      "caution": [
+        "通知已开启。预算到80%或节奏变化时我会提醒你。",
+        "已开启！情况变紧之前，你就会收到我的消息。"
+      ],
+      "alert": [
+        "通知已开启。情况变糟我会立刻提醒你。",
+        "设置好了。钱花完之前我会提醒你。"
+      ]
+    },
+    "notifications.denied": {
+      "calm": [
+        "不开通知也没关系，我会在这里显示提醒。",
+        "好的。之后可以在设置里打开通知。"
+      ],
+      "caution": [
+        "好的，不开通知。请每天来看看，别让提醒溜走。",
+        "没问题，随时可以在设置里开启通知。"
+      ],
+      "alert": [
+        "好的。手头紧，请每天打开应用看看提醒。",
+        "明白。改变主意的话，可以在设置里打开。"
+      ]
+    },
+    "quietHours.set": {
+      "calm": [
+        "免打扰时段已设好：{start}到{end}不会打扰你。",
+        "嘘！{start}到{end}之间我会保持安静。"
+      ],
+      "caution": [
+        "免打扰时段：{start}到{end}，提醒会等到之后再发。",
+        "{start}到{end}之间暂停通知。"
+      ],
+      "alert": [
+        "免打扰时段已设好：{start}到{end}，紧急提醒会等到{end}。",
+        "{start}到{end}不打扰你，担心的话可以打开应用看看。"
+      ]
+    },
+    "reminder.daily": {
+      "calm": [
+        "今天过得怎么样？记一笔只要十秒钟。",
+        "小问题：今天花钱了吗？"
+      ],
+      "caution": [
+        "小小检查：记下今天的开销，提醒才能来得早。",
+        "今天花钱了吗？我们记上吧。"
+      ],
+      "alert": [
+        "请记下今天的开销。手头紧，每个数字都很重要。",
+        "我们来打个卡吧。记下今天的开销，我好帮你守住钱包。"
+      ]
+    }
+  }
+}
