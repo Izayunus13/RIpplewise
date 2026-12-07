@@ -10,6 +10,10 @@ firebase projects:list   # must show ripplewise-8cdd6
 ```
 Once this works, the build can register the web app and fetch its config via CLI (`firebase apps:create web`, `firebase apps:sdkconfig`), so you may be able to skip step 3.
 
+## 1b. Create the Firestore database (now)
+*Build → Firestore Database → Create database* → **Standard edition**, location **`asia-southeast2` (Jakarta)**, start in production mode (our rules replace the defaults on deploy).
+The Cloud Functions are pinned to the same region (`REGION` in `functions/src/index.ts`). If you pick another location, change `REGION` to match before deploying.
+
 ## 2. Firebase Console → Authentication (now)
 Project **ripplewise-8cdd6** → *Build → Authentication → Get started* (if not yet enabled) → *Sign-in method*:
 1. Enable **Google**: set the public-facing project name ("Ripplewise") and a support email, then save.
@@ -27,6 +31,7 @@ NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=
 NEXT_PUBLIC_FIREBASE_APP_ID=
 ```
 These values are public by design (security comes from rules + App Check). `.env.local` is git-ignored anyway.
+The same values go into `apphosting.yaml` (replace each `REPLACE_ME`), because App Hosting does not read `.env.local`. `.env.example` lists every variable.
 
 ## 4. Blaze plan (needed before deploying Functions / App Hosting)
 *Upgrade* → Blaze (pay-as-you-go). Scheduled Cloud Functions and App Hosting both require it. Set a budget alert (for example USD 5) under *Usage and billing*. Local development with the emulators needs no billing.
@@ -52,8 +57,21 @@ For local development the app registers a **debug token**: copy it from the brow
 ## 8. Deploy (only when you say so)
 Nothing is deployed automatically. When you decide to deploy:
 ```powershell
-firebase deploy --only firestore:rules,firestore:indexes,functions
+firebase deploy --only firestore:rules,firestore:indexes,functions   # builds functions first (predeploy)
 firebase apphosting:backends:create   # first time: connect the GitHub repo, branch main
 ```
----
-_This file grows during Phase 2 (emulator commands, test commands, troubleshooting)._
+The first deploy of the v2 Firestore triggers may ask you to enable the Eventarc, Cloud Scheduler and Pub/Sub APIs. If it fails with an Eventarc permission error right after enabling them, wait a few minutes and run it again.
+
+## 9. Local development and tests
+| Task | Command |
+|---|---|
+| Dev server against the **emulators** (no Firebase project needed) | `.env.local`: `NEXT_PUBLIC_USE_EMULATORS=1`, then `npm --prefix functions run build` and `npx firebase emulators:start --only auth,firestore,functions --project demo-ripplewise`; in another terminal `npm run dev` |
+| Dev server against the real project | fill `.env.local` (steps 3, 5, 6, 7), `npm run dev` |
+| Unit tests (engine, format, data, functions logic) | `npm test` (includes `functions/src/*.test.ts`) |
+| Firestore rules tests (starts the emulator itself) | `npm run test:rules` |
+| Functions end-to-end smoke test | `npm --prefix functions run build`, then `npx firebase emulators:exec --only firestore,functions,auth --project demo-ripplewise "node functions/scripts/emulator-smoke.cjs"` |
+| Type-check | `npm run typecheck` (app) · `npm --prefix functions run typecheck` (functions; install once with `npm --prefix functions ci`) |
+| i18n completeness (keys, placeholders, plurals) | `npm run check:i18n` |
+
+## 10. Not verifiable without the real project
+FCM delivery and dead-token pruning, the 15-minute schedule on Cloud Scheduler (tested only in-process), App Check / reCAPTCHA, the Google sign-in popup/redirect, and the offline multi-tab cache in a real browser. Check these after the first deploy.

@@ -1,0 +1,35 @@
+# Firebase App Hosting backend config (Next.js). Local .env* files are NOT uploaded: everything the build or
+# runtime needs is declared here. NEXT_PUBLIC_* values are public web-app config (safe to commit) and are inlined
+# at BUILD time. Fill the REPLACE_ME values from Console → Project settings → Your apps → ripplewise-web.
+runConfig:
+  cpu: 1
+  memoryMiB: 512
+  minInstances: 0
+  maxInstances: 4 # cost cap for the MVP; raise when traffic needs it
+  concurrency: 80
+
+env:
+  - variable: NEXT_PUBLIC_FIREBASE_API_KEY
+    value: REPLACE_ME
+  - variable: NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN
+    value: ripplewise-8cdd6.firebaseapp.com
+  - variable: NEXT_PUBLIC_FIREBASE_PROJECT_ID
+    value: ripplewise-8cdd6
+  - variable: NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET
+    value: REPLACE_ME
+  - variable: NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID
+    value: REPLACE_ME
+  - variable: NEXT_PUBLIC_FIREBASE_APP_ID
+    value: REPLACE_ME
+  # Cloud Messaging → Web Push certificates → public key
+  - variable: NEXT_PUBLIC_FIREBASE_VAPID_KEY
+    value: REPLACE_ME
+  # App Check → reCAPTCHA Enterprise site key. While set, /api/ai/chat requires a valid X-Firebase-AppCheck token.
+  - variable: NEXT_PUBLIC_RECAPTCHA_ENTERPRISE_SITE_KEY
+    value: REPLACE_ME
+
+  # Server-only. Create with: firebase apphosting:secrets:set anthropic-api-key
+  - variable: ANTHROPIC_API_KEY
+    secret: anthropic-api-key
+    availability:
+      - RUNTIME

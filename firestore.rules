@@ -1,0 +1,219 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed data model (mirrors src/lib/firebase/schema.ts — change both together)
+// All amounts are integer minor units: money = int, 0 < x < 1e13; money0 allows 0.
+// Instants are timestamps. "server" = Admin SDK (Cloud Functions / Next route), which bypasses these rules.
+//
+// users/{uid}                     profile, every field optional while onboarding fills it step by step:
+//   locale str 2–10 · currency /^[A-Z]{3}$/ · timezone str 1–64 · timezoneSource auto|manual · payDay int 1–31
+//   income money0 · notify{enabled bool, dailyTime/quietStart/quietEnd HH:MM} · onboarding{step enum, done bool}
+//   updatedAt ts · nextTickAt ts (server only)
+// …/transactions/{id}             kind expense|income · amount money · categoryId str ≤128 · note? str 1–280
+//                                 occurredAt ts · oneTime bool · source manual (recurring: server) · recurringId? (server)
+//                                 createdAt = request.time, immutable
+// …/categories/{id}               key? built-in enum | name? str 1–40 (one required) · icon str ≤40 · color str ≤16
+//                                 archived bool · order int 0–999 · no delete (archive instead)
+// …/budgets/{categoryId}          amount money (0 = delete the doc)
+// …/recurring/{id}                name str 1–60 · amount money · categoryId · rule{freq monthly(day)|weekly(weekday)|yearly(month,day)}
+//                                 nextDueAt ts · active bool · createdAt = request.time, immutable
+// …/goals/{id}                    name str 1–60 · icon str ≤40 · target money · saved/startingAmount money0 (equal at create)
+//                                 deadline? ts · priority int 1–5 · auto?{amount money} · milestonesHit [25|50|75|100] (server after create)
+//                                 completedAt? ts · createdAt = request.time, immutable
+// …/goalContributions/{id}        goalId · amount money · at = request.time · source manual (auto: server) · immutable
+// …/alerts/{dedupeKey}            server only; owner may only set readAt = request.time
+// …/aiMessages/{id}               server only; owner read
+// …/fcmTokens/{token}             createdAt ts · lastSeenAt = request.time; write-only for the owner
+// …/rateLimits/*                  server only (no client access)
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ---------- helpers ----------
+    function isOwner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+    function money(v) {
+      return v is int && v > 0 && v < 10000000000000;
+    }
+    function money0(v) {
+      return v is int && v >= 0 && v < 10000000000000;
+    }
+    function str(v, minLen, maxLen) {
+      return v is string && v.size() >= minLen && v.size() <= maxLen;
+    }
+    function optStr(d, f, minLen, maxLen) {
+      return !(f in d) || str(d[f], minLen, maxLen);
+    }
+    function optTs(d, f) {
+      return !(f in d) || d[f] is timestamp;
+    }
+    function hhmm(v) {
+      return v is string && v.matches('^([01][0-9]|2[0-3]):[0-5][0-9]$');
+    }
+    function intIn(v, lo, hi) {
+      return v is int && v >= lo && v <= hi;
+    }
+    function exactKeys(m, keys) {
+      return m is map && m.keys().hasAll(keys) && m.keys().hasOnly(keys);
+    }
+    function unchanged(fields) {
+      return !request.resource.data.diff(resource.data).affectedKeys().hasAny(fields);
+    }
+
+    // ---------- domain validators (used by create AND update) ----------
+    function validProfile(d) {
+      return d.keys().hasOnly(['locale', 'currency', 'timezone', 'timezoneSource', 'payDay', 'income', 'notify', 'onboarding', 'nextTickAt', 'updatedAt'])
+        && optStr(d, 'locale', 2, 10)
+        && (!('currency' in d) || (d.currency is string && d.currency.matches('^[A-Z]{3}$')))
+        && optStr(d, 'timezone', 1, 64)
+        && (!('timezoneSource' in d) || d.timezoneSource in ['auto', 'manual'])
+        && (!('payDay' in d) || intIn(d.payDay, 1, 31))
+        && (!('income' in d) || money0(d.income))
+        && (!('notify' in d) || (exactKeys(d.notify, ['enabled', 'dailyTime', 'quietStart', 'quietEnd'])
+              && d.notify.enabled is bool && hhmm(d.notify.dailyTime) && hhmm(d.notify.quietStart) && hhmm(d.notify.quietEnd)))
+        && (!('onboarding' in d) || (exactKeys(d.onboarding, ['step', 'done'])
+              && d.onboarding.step in ['language', 'currency', 'income', 'categories', 'goal', 'notifications', 'done']
+              && d.onboarding.done is bool))
+        && optTs(d, 'updatedAt');
+    }
+
+    function validTransaction(d) {
+      return d.keys().hasAll(['kind', 'amount', 'categoryId', 'occurredAt', 'oneTime', 'source', 'createdAt'])
+        && d.keys().hasOnly(['kind', 'amount', 'categoryId', 'note', 'occurredAt', 'oneTime', 'source', 'recurringId', 'createdAt'])
+        && d.kind in ['expense', 'income']
+        && money(d.amount)
+        && str(d.categoryId, 1, 128)
+        && optStr(d, 'note', 1, 280)
+        && d.occurredAt is timestamp
+        && d.oneTime is bool
+        && d.source in ['manual', 'recurring']
+        && optStr(d, 'recurringId', 1, 128)
+        && d.createdAt is timestamp;
+    }
+
+    function validCategory(d) {
+      return d.keys().hasAll(['icon', 'color', 'archived', 'order'])
+        && d.keys().hasOnly(['key', 'name', 'icon', 'color', 'archived', 'order'])
+        && ('key' in d || 'name' in d)
+        && (!('key' in d) || d.key in ['food', 'transport', 'shopping', 'bills', 'entertainment', 'health', 'education', 'personal', 'social', 'other'])
+        && optStr(d, 'name', 1, 40)
+        && str(d.icon, 1, 40)
+        && str(d.color, 1, 16)
+        && d.archived is bool
+        && intIn(d.order, 0, 999);
+    }
+
+    function validRule(r) {
+      return r is map && (
+        (r.freq == 'monthly' && exactKeys(r, ['freq', 'day']) && intIn(r.day, 1, 31))
+        || (r.freq == 'weekly' && exactKeys(r, ['freq', 'weekday']) && intIn(r.weekday, 0, 6))
+        || (r.freq == 'yearly' && exactKeys(r, ['freq', 'month', 'day']) && intIn(r.month, 1, 12) && intIn(r.day, 1, 31))
+      );
+    }
+
+    function validRecurring(d) {
+      return exactKeys(d, ['name', 'amount', 'categoryId', 'rule', 'nextDueAt', 'active', 'createdAt'])
+        && str(d.name, 1, 60)
+        && money(d.amount)
+        && str(d.categoryId, 1, 128)
+        && validRule(d.rule)
+        && d.nextDueAt is timestamp
+        && d.active is bool
+        && d.createdAt is timestamp;
+    }
+
+    function validGoal(d) {
+      return d.keys().hasAll(['name', 'icon', 'target', 'saved', 'startingAmount', 'priority', 'milestonesHit', 'createdAt'])
+        && d.keys().hasOnly(['name', 'icon', 'target', 'saved', 'startingAmount', 'deadline', 'priority', 'auto', 'milestonesHit', 'completedAt', 'createdAt'])
+        && str(d.name, 1, 60)
+        && str(d.icon, 1, 40)
+        && money(d.target)
+        && money0(d.saved)
+        && money0(d.startingAmount)
+        && optTs(d, 'deadline')
+        && intIn(d.priority, 1, 5)
+        && (!('auto' in d) || (exactKeys(d.auto, ['amount']) && money(d.auto.amount)))
+        && d.milestonesHit is list && d.milestonesHit.size() <= 4 && d.milestonesHit.hasOnly([25, 50, 75, 100])
+        && optTs(d, 'completedAt')
+        && d.createdAt is timestamp;
+    }
+
+    function validContribution(d) {
+      return exactKeys(d, ['goalId', 'amount', 'at', 'source'])
+        && str(d.goalId, 1, 128)
+        && money(d.amount)
+        && d.at == request.time
+        && d.source == 'manual';
+    }
+
+    // ---------- tenant tree ----------
+    match /users/{uid} {
+      allow read: if isOwner(uid);
+      allow create: if isOwner(uid) && validProfile(request.resource.data) && !('nextTickAt' in request.resource.data);
+      allow update: if isOwner(uid) && validProfile(request.resource.data) && unchanged(['nextTickAt']);
+      // no delete: deleteUser → onUserDeleted removes the whole tree server-side
+
+      match /transactions/{id} {
+        allow read, delete: if isOwner(uid);
+        allow create: if isOwner(uid) && validTransaction(request.resource.data)
+          && request.resource.data.source == 'manual'
+          && !('recurringId' in request.resource.data)
+          && request.resource.data.createdAt == request.time;
+        allow update: if isOwner(uid) && validTransaction(request.resource.data)
+          && unchanged(['source', 'recurringId', 'createdAt']);
+      }
+
+      match /categories/{id} {
+        allow read: if isOwner(uid);
+        allow create, update: if isOwner(uid) && validCategory(request.resource.data);
+      }
+
+      match /budgets/{categoryId} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid) && exactKeys(request.resource.data, ['amount']) && money(request.resource.data.amount);
+      }
+
+      match /recurring/{id} {
+        allow read, delete: if isOwner(uid);
+        allow create: if isOwner(uid) && validRecurring(request.resource.data) && request.resource.data.createdAt == request.time;
+        allow update: if isOwner(uid) && validRecurring(request.resource.data) && unchanged(['createdAt']);
+      }
+
+      match /goals/{id} {
+        allow read, delete: if isOwner(uid);
+        allow create: if isOwner(uid) && validGoal(request.resource.data)
+          && request.resource.data.saved == request.resource.data.startingAmount
+          && request.resource.data.createdAt == request.time;
+        allow update: if isOwner(uid) && validGoal(request.resource.data)
+          && unchanged(['startingAmount', 'milestonesHit', 'createdAt']);
+      }
+
+      match /goalContributions/{id} {
+        allow read, delete: if isOwner(uid);
+        allow create: if isOwner(uid) && validContribution(request.resource.data);
+      }
+
+      match /alerts/{id} {
+        allow read: if isOwner(uid);
+        allow update: if isOwner(uid)
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['readAt'])
+          && request.resource.data.readAt == request.time;
+      }
+
+      match /aiMessages/{id} {
+        allow read: if isOwner(uid);
+      }
+
+      match /fcmTokens/{token} {
+        allow create, update: if isOwner(uid)
+          && exactKeys(request.resource.data, ['createdAt', 'lastSeenAt'])
+          && request.resource.data.createdAt is timestamp
+          && request.resource.data.lastSeenAt == request.time;
+        allow delete: if isOwner(uid);
+      }
+      // rateLimits and anything else: denied (no match)
+    }
+  }
+}
