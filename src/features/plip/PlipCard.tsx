@@ -39,7 +39,7 @@ export function PlipCard({ snapshot, size = 'md', className }: { snapshot: Snaps
 
   return (
     <div className={cn('flex items-center gap-4', className)}>
-      <PlipView size={size} className={size === 'lg' ? 'size-40 shrink-0 sm:size-48' : 'size-28 shrink-0 sm:size-36'} />
+      <PlipView size={size} className={size === 'lg' ? 'size-40 shrink-0 sm:size-48' : 'size-36 shrink-0 sm:size-44 lg:size-52'} />
       <SpeechBubble className="min-w-0 flex-1">
         <span className="sr-only">{t('says')} </span>
         <span role="status" aria-live="polite">

@@ -66,7 +66,10 @@ export function Assistant() {
     return [...stored, ...local.filter((m) => !seen.has(`${m.role}:${m.text}`))];
   }, [history.data, local]);
 
-  useEffect(() => endRef.current?.scrollIntoView({ block: 'end', behavior: 'smooth' }), [messages.length, waiting]);
+  // braces matter: newer browsers return a Promise from scrollIntoView, and React would take it for a cleanup
+  useEffect(() => {
+    endRef.current?.scrollIntoView({ block: 'end', behavior: 'smooth' });
+  }, [messages.length, waiting]);
 
   const say = (reply: string) => {
     const resolved = resolve(reply);

@@ -22,7 +22,6 @@ const POSE: Record<
 > = {
   calm: {
     armL: [0.45, -1, 0.15],
-    armR: [-1, 0.6, 0.3],
     leg: [0.12, -1, 0.12],
     brow: [0, -4],
     pupil: 1,
@@ -49,6 +48,25 @@ const BROW_REST_TILT = -4; // the GLB is exported in the calm pose
 const MOOD_TIME = 0.14; // damping smooth time: mood changes settle in about 0.5 s (brief: ≤ 600 ms)
 const FLOOR_Y = -1.5;
 const SPARKS = 10;
+const WAVE_ARM: V3 = [-0.95, 0.75, 0.35]; // Plip's right arm raised (not mirrored)
+const HOP_TIME = 0.95; // s: anticipation dip → air → landing squash
+// Every idle beat runs on fixed cycles (no randomness), so Plip's loop looks the same however long the page is open.
+const HOP_EVERY = 8; // s, first hop at HOP_EVERY - HOP_OFFSET
+const HOP_OFFSET = 5;
+const GLANCES: [number, number][] = [[0, 0], [0.5, 0.12], [-0.45, -0.08], [0.2, 0.25], [-0.55, 0.05], [0.1, -0.2]];
+const GLANCE_EVERY = 2.2; // s per glance → a 13.2 s cycle
+const BLINKS = [3.4, 7.9, 8.2, 12.6]; // s within a 16 s cycle (7.9 + 8.2 is a double blink)
+const BLINK_EVERY = 16;
+
+/** Vertical offset over one hop, h in [0, 1): a dip to wind up, a parabola in the air, a soft landing dip. */
+function hopCurve(h: number) {
+  if (h < 0.18) return -0.07 * Math.sin((h / 0.18) * (Math.PI / 2));
+  if (h < 0.78) {
+    const u = (h - 0.18) / 0.6;
+    return -0.07 * (1 - u) ** 2 + 0.34 * 4 * u * (1 - u);
+  }
+  return -0.05 * Math.sin(Math.PI * ((h - 0.78) / 0.22));
+}
 
 const DOWN = new THREE.Vector3(0, -1, 0);
 const Z = new THREE.Vector3(0, 0, 1);
@@ -78,9 +96,9 @@ export function Plip() {
   const anim = useRef({
     seenParty: useScene.getState().celebratedAt,
     partyAt: -10,
-    nextBlink: 2,
-    blinkAt: -1,
-    double: false,
+    px: -1,
+    py: -1,
+    movedAt: -10,
   });
 
   useEffect(() => {
@@ -106,41 +124,66 @@ export function Plip() {
     const pose = POSE[shown];
     const g = outer.current!;
 
-    // bob: a damped follower on a layered target (springy, not a bare sine) with squash & stretch from its speed
-    const prevY = g.position.y;
-    easing.damp(g.position, 'y', 0.07 * Math.sin(t * 1.4) + 0.025 * Math.sin(t * 3.1 + 1.3), 0.18, dt);
-    const vy = (g.position.y - prevY) / Math.max(dt, 1e-3);
-    const squash = THREE.MathUtils.clamp(vy * 0.35, -0.04, 0.04);
-    easing.damp3(g.scale, [1 - squash / 2, 1 + squash, 1 - squash / 2], 0.08, dt);
-    const spin = partyAge < 0.9 ? Math.PI * 2 * (1 - (1 - partyAge / 0.9) ** 3) : 0;
-    g.rotation.y = spin;
-
-    // lean toward the mood pose, idle sway, and a little yaw toward the cursor
+    // where to look: follow the cursor while it moves, otherwise glance around now and then
     const view = state.size as typeof state.size & { left?: number; top?: number };
     const cx = (view.left ?? 0) + view.width / 2;
     const cy = (view.top ?? 0) + view.height / 2;
-    const gx = pointer.clientX < 0 ? 0 : THREE.MathUtils.clamp((pointer.clientX - cx) / (window.innerWidth / 2), -1, 1);
-    const gy =
-      pointer.clientY < 0 ? 0 : THREE.MathUtils.clamp((cy - pointer.clientY) / (window.innerHeight / 2), -1, 1);
+    if (pointer.clientX !== a.px || pointer.clientY !== a.py) {
+      a.px = pointer.clientX;
+      a.py = pointer.clientY;
+      a.movedAt = t;
+    }
+    const following = pointer.clientX >= 0 && t - a.movedAt < 2.5;
+    const glance = GLANCES[Math.floor(t / GLANCE_EVERY) % GLANCES.length];
+    const gx = following ? THREE.MathUtils.clamp((pointer.clientX - cx) / (window.innerWidth / 2), -1, 1) : glance[0];
+    const gy = following ? THREE.MathUtils.clamp((cy - pointer.clientY) / (window.innerHeight / 2), -1, 1) : glance[1];
+
+    // hop: once per HOP_EVERY cycle when content, never while worried or alarmed; touch-down splashes one ripple
+    const happy = shown === 'calm' || shown === 'celebrating';
+    const cycle = (t + HOP_OFFSET) % HOP_EVERY;
+    const h = happy ? cycle / HOP_TIME : -1;
+    const hopping = h >= 0 && h < 1;
+    const hopY = hopping ? hopCurve(h) : 0;
+    const sinceTouch = cycle - 0.78 * HOP_TIME;
+    const splash = happy && sinceTouch >= 0 && sinceTouch < 0.9 ? sinceTouch / 0.9 : -1;
+    const air = hopping && h > 0.18 && h < 0.78 ? Math.sin(Math.PI * ((h - 0.18) / 0.6)) : 0;
+
+    // bob: a damped follower on a layered target (springy, not a bare sine); squash & stretch from its speed,
+    // the hop's wind-up and landing, and a slow breath
+    const prevY = g.position.y;
+    const bob = 0.07 * Math.sin(t * 1.4) + 0.025 * Math.sin(t * 3.1 + 1.3);
+    easing.damp(g.position, 'y', bob * (hopping ? 0.3 : 1) + hopY, hopping ? 0.035 : 0.18, dt);
+    const vy = (g.position.y - prevY) / Math.max(dt, 1e-3);
+    const squash = THREE.MathUtils.clamp(vy * 0.3 + Math.min(0, hopY) * 1.5 + 0.012 * Math.sin(t * 2.1), -0.12, 0.1);
+    easing.damp3(g.scale, [1 - squash / 2, 1 + squash, 1 - squash / 2], 0.06, dt);
+    const spin = partyAge < 0.9 ? Math.PI * 2 * (1 - (1 - partyAge / 0.9) ** 3) : 0;
+    g.rotation.y = spin;
+
+    // lean toward the mood pose, idle sway, a little yaw toward the gaze and a curious head tilt
     easing.dampE(
       scene.rotation,
       [
         pose.tilt[0] * D2R + 0.03 * Math.sin(t * 1.1) - gy * 0.08,
         pose.tilt[1] * D2R + gx * 0.28,
-        pose.tilt[2] * D2R + 0.05 * Math.sin(t * 0.8),
+        pose.tilt[2] * D2R + 0.05 * Math.sin(t * 0.8) - gx * 0.07,
       ],
       0.25,
       dt,
     );
 
-    // limbs: arms ease into the mood pose (calm waves now and then); legs dangle with a lagged swing
-    const wave = shown === 'calm' ? Math.max(0, Math.sin(t * 0.7)) ** 4 * 0.5 * Math.sin(t * 10) : 0;
+    // limbs: arms ease into the mood pose, lag behind the body (they rise as it falls) and flare out mid-hop;
+    // when calm, the right arm now and then lifts into a wave; legs dangle with a lagged swing
+    const lift = THREE.MathUtils.clamp(-vy * 0.35, -0.35, 0.5) + 0.06 * Math.sin(t * 1.4 - 0.9);
+    const wave = shown === 'calm' && !hopping ? Math.max(0, Math.sin(t * 0.45 - 1)) ** 6 : 0;
     parts.arms.forEach(([arm, rest], i) => {
       const mirror = i === 0 ? 1 : -1;
-      const d = i === 1 && pose.armR ? pose.armR : pose.armL;
-      aim(q, d, i === 1 && pose.armR ? 1 : mirror);
-      if (i === 1 && wave) q.premultiply(q2.setFromAxisAngle(Z, wave));
-      easing.dampQ(arm.quaternion, q, MOOD_TIME, dt);
+      const own = i === 1 && pose.armR;
+      const base = own ? pose.armR! : pose.armL;
+      const d: V3 = [(own ? base[0] : base[0] * mirror) + air * 0.45 * mirror, base[1] + lift + air * 0.7, base[2]];
+      if (i === 1 && wave) for (let k = 0; k < 3; k++) d[k] += (WAVE_ARM[k] - d[k]) * wave;
+      aim(q, d, 1);
+      if (i === 1 && wave > 0.05) q.premultiply(q2.setFromAxisAngle(Z, wave * 0.45 * Math.sin(t * 11)));
+      easing.dampQ(arm.quaternion, q, hopping ? 0.07 : MOOD_TIME, dt);
       easing.damp(arm.scale, 'y', rest.y * (pose.reach ?? 1), MOOD_TIME, dt);
     });
     parts.legs.forEach((leg, i) => {
@@ -167,13 +210,9 @@ export function Plip() {
       easing.damp3(m.scale, on ? [1, 1, 1] : [0.001, 0.001, 0.001], 0.07, dt);
       m.visible = m.scale.x > 0.01;
     });
-    if (t > a.nextBlink) {
-      a.blinkAt = t;
-      a.double = !a.double && Math.random() < 0.15;
-      a.nextBlink = t + (a.double ? 0.28 : 3 + Math.random() * 3);
-    }
-    const bp = (t - a.blinkAt) / 0.16;
-    const blink = bp >= 0 && bp <= 1 ? Math.sin(Math.PI * bp) : 0;
+    const bt = t % BLINK_EVERY;
+    const bp = BLINKS.reduce((m, at) => (bt >= at && bt <= at + 0.16 ? (bt - at) / 0.16 : m), -1);
+    const blink = bp >= 0 ? Math.sin(Math.PI * bp) : 0;
     parts.lids.forEach(([lid, idx]) => (lid.morphTargetInfluences![idx] = blink));
 
     // colour: body, core, limbs and floor rings ease to the mood tint
@@ -198,12 +237,13 @@ export function Plip() {
         ((child as THREE.Mesh).material as THREE.MeshBasicMaterial).opacity = (0.42 - g.position.y * 0.6) * mixLook(1, 0.55);
         return;
       }
-      const p = (t / 3.2 + i / 3) % 1;
-      child.scale.setScalar(0.5 + p * 1.1); // stays inside the PlipView rect
+      const s = i === 1 ? splash : -1;
+      const p = s >= 0 ? s : (t / 3.2 + i / 3) % 1;
+      child.scale.setScalar(s >= 0 ? 0.35 + s * 1.25 : 0.5 + p * 1.1); // stays inside the PlipView rect
       const mat = (child as THREE.Mesh).material as THREE.MeshBasicMaterial;
       mat.blending = blending;
       easing.dampC(mat.color, col, MOOD_TIME, dt);
-      mat.opacity = 0.55 * Math.sin(Math.PI * p);
+      mat.opacity = s >= 0 ? 0.9 * (1 - s) : 0.55 * Math.sin(Math.PI * p);
     });
 
     // sparkles: orbit while celebrating, burst outward on celebrate()

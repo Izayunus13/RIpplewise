@@ -17,7 +17,9 @@ export function SceneRoot() {
   const quality = useScene((s) => s.quality);
   const { resolvedTheme } = useTheme();
 
-  useEffect(() => useScene.getState().setTheme(resolvedTheme === 'light' ? 'light' : 'dark'), [resolvedTheme]);
+  useEffect(() => {
+    useScene.getState().setTheme(resolvedTheme === 'light' ? 'light' : 'dark');
+  }, [resolvedTheme]);
 
   useEffect(() => {
     const { setQuality } = useScene.getState();

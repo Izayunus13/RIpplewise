@@ -56,7 +56,9 @@ function Wizard({ profile }: { profile: PartialProfile }) {
   const heading = useRef<HTMLHeadingElement>(null);
 
   // Move focus to the new step's heading so keyboard and screen-reader users land on it.
-  useEffect(() => heading.current?.focus(), [step]);
+  useEffect(() => {
+    heading.current?.focus();
+  }, [step]);
 
   const go = (next: Step, patch: Omit<PartialProfile, 'onboarding'> = {}) =>
     saveProfile({ ...patch, onboarding: { step: next, done: false } }).catch(() => toast({ message: t('saveFailed'), tone: 'alert' }));

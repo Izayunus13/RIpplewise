@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-require-imports -- a plain CommonJS node script */
 // E2E smoke for the Functions on the emulators (build first: npm --prefix functions run build). Run from the repo root:
 //   npx firebase emulators:exec --only firestore,functions,auth --project demo-ripplewise "node functions/scripts/emulator-smoke.cjs"
 const { createRequire } = require('node:module');

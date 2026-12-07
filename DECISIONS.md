@@ -144,7 +144,7 @@ Every default chosen instead of asking, with the reason. Newest phase at the bot
 | T7 | 3D | Store gets `theme` (SceneRoot mirrors next-themes). One shared `look.light` blend (0 night … 1 dawn) is damped per frame (smooth time 0.15 s ≈ 600 ms): bloom 0.9 → 0.35, key light cool → warm and brighter, rim lights weaker, blade cores lose the white-hot boost, rings / halos / sparkles switch from additive to normal blending with deeper light-theme mood colors, Plip's contact shadow × 0.55 | additive light is invisible on a pale page |
 | T8 | Plip under light glass | Any `.glass` card that holds a PlipView gets no backdrop blur and a clear fill token (`glass.fillClear`, 24 % white in light) | Plip is drawn on the canvas behind the page; the frosted light fill washed it out |
 | T9 | Category colors | Stored category colors stay as data (pastels); in light the chip icon mixes the color 50 % with ink | user data must not change with the theme; keeps icons ≥ 3:1 |
-| T10 | Static assets | Not done: light variants of Plip WebP fallbacks (shown on the static tier and for a moment while the GLB loads), logo glow, hero poster, OG images | need Blender renders; no faked assets |
+| T10 | Static assets | Plip WebP fallbacks: checked on the light and dark page, the opaque glossy body reads well on both, so no light variants. Still not done: light logo glow, hero poster, OG images | need Blender renders; no faked assets |
 
 ## §18 Landing — template re-implementation (2026-12-07)
 

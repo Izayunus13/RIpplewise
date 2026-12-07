@@ -1,6 +1,6 @@
 'use client';
 
-import { PerformanceMonitor, View } from '@react-three/drei';
+import { View } from '@react-three/drei';
 import { Canvas, useFrame } from '@react-three/fiber';
 import { Bloom, EffectComposer } from '@react-three/postprocessing';
 import { usePathname } from 'next/navigation';
@@ -8,7 +8,6 @@ import type { BloomEffect } from 'postprocessing';
 import { Suspense, useMemo, useRef, type RefObject } from 'react';
 import { Ornaments } from './background/Ornaments';
 import { useRouteFormation } from './background/useRouteFormation';
-import { stepDown, stepUp } from './capability';
 import { HeroCamera } from './HeroCamera';
 import { stepLook } from './shared';
 import { useScene } from './store';
@@ -21,10 +20,11 @@ import { useScene } from './store';
  *   3. each PlipView via drei View (scissored)   priority 3
  * Tiers (ARCHITECTURE §7 + cut C6): high = bloom, DPR ≤ 2 · medium = no post, DPR ≤ 1.5 · low = DPR 1, fewer
  * ornaments · static = no canvas (SceneRoot unmounts this; PlipView shows its WebP).
+ * The tier is picked once at load (detectQuality) and never switched mid-session, so nothing on screen changes
+ * while the page stays open.
  */
 export default function Scene() {
   const quality = useScene((s) => s.quality);
-  const ceiling = useRef(quality); // never climb above the tier the device started with
   const formation = useRouteFormation();
   const bloom = useRef<BloomEffect>(null);
   const pathname = usePathname();
@@ -42,12 +42,6 @@ export default function Scene() {
       dpr={quality === 'high' ? [1, 2] : quality === 'medium' ? [1, 1.5] : 1}
       gl={{ alpha: true, antialias: quality !== 'low', powerPreference: 'high-performance' }}
     >
-      <PerformanceMonitor
-        flipflops={3}
-        onDecline={() => useScene.getState().setQuality(stepDown(useScene.getState().quality))}
-        onIncline={() => useScene.getState().setQuality(stepUp(useScene.getState().quality, ceiling.current))}
-        onFallback={() => useScene.getState().setQuality('static')}
-      />
       <SceneTheme bloom={bloom} />
       <ResetViewport />
       <HeroCamera />

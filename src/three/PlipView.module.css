@@ -6,16 +6,21 @@
   isolation: isolate;
 }
 
-.sm {
-  width: clamp(96px, 18vw, 128px);
-}
+/* Default widths sit in the components layer so a caller's Tailwind size-* (utilities layer) wins on BOTH axes.
+   Unlayered, the width here beat the utility while its height still applied, and the 3D view (100% of the width,
+   square) spilled out of a short box over the speech bubble below it. */
+@layer components {
+  .sm {
+    width: clamp(96px, 18vw, 128px);
+  }
 
-.md {
-  width: clamp(140px, 24vw, 220px);
-}
+  .md {
+    width: clamp(140px, 24vw, 220px);
+  }
 
-.lg {
-  width: clamp(200px, 30vw, 380px);
+  .lg {
+    width: clamp(200px, 30vw, 380px);
+  }
 }
 
 .view,

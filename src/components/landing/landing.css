@@ -433,7 +433,7 @@
   pointer-events: none;
 }
 .rw-hero .rw-hero-plip > div {
-  width: clamp(96px, min(22vw, 24svh), 210px);
+  width: clamp(150px, min(42vw, 30svh), 290px);
 }
 .rw-hero-foot {
   position: absolute;

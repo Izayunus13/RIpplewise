@@ -1,6 +1,6 @@
 import type { Quality } from './store';
 
-/** Initial tier before PerformanceMonitor measures anything (ARCHITECTURE §7, amended by cut C6). */
+/** The render tier for this session, picked once at load (ARCHITECTURE §7, amended by cut C6). */
 export function detectQuality(): Quality {
   if (typeof window === 'undefined') return 'static';
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return 'static';
@@ -21,14 +21,3 @@ function hasWebGL(): boolean {
   }
 }
 
-const ORDER: Quality[] = ['static', 'low', 'medium', 'high'];
-
-/** One tier down; below "low" the scene gives up and shows static renders. */
-export function stepDown(q: Quality): Quality {
-  return ORDER[Math.max(0, ORDER.indexOf(q) - 1)];
-}
-
-/** One tier up, never above the tier the device started with. */
-export function stepUp(q: Quality, ceiling: Quality): Quality {
-  return ORDER[Math.min(ORDER.indexOf(ceiling), ORDER.indexOf(q) + 1)];
-}
