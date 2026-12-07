@@ -18,6 +18,7 @@ export function Pricing() {
   const radios = useRef<(HTMLButtonElement | null)[]>([]);
   const currency = DEFAULT_PLAN_CURRENCY;
   const money = new Intl.NumberFormat(locale, { style: 'currency', currency, maximumFractionDigits: 0 });
+  const perMonth = new Intl.NumberFormat(locale, { style: 'currency', currency }); // yearly ÷ 12 keeps its cents ($15.83)
   const months = freeMonths(PLANS[1], currency);
 
   const onKey = (e: KeyboardEvent) => {
@@ -88,7 +89,7 @@ export function Pricing() {
                 <span>{t(interval === 'monthly' ? 'perMonth' : 'perYear')}</span>
               </p>
               <p className="rw-price-sub">
-                {interval === 'yearly' && price > 0 ? t('billedYearly', { price: money.format(Math.round(price / 12)) }) : ' '}
+                {interval === 'yearly' && price > 0 ? t('billedYearly', { price: perMonth.format(price / 12) }) : ' '}
               </p>
               <p className="rw-plan-lead">{k > 0 ? t('everythingIn', { plan: prevName }) : t('includes')}</p>
               <ul>
