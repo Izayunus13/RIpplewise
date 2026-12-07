@@ -3,1031 +3,1031 @@
   "locale": "vi",
   "needsReview": true,
   "labels": {
-    "goal": "your goal",
-    "recurring": "a recurring bill",
+    "goal": "mục tiêu của bạn",
+    "recurring": "một khoản định kỳ",
     "categories": {
-      "food": "Food & drinks",
-      "transport": "Transport",
-      "shopping": "Shopping",
-      "bills": "Bills & utilities",
-      "entertainment": "Entertainment",
-      "health": "Health",
-      "education": "Education",
-      "personal": "Personal care",
-      "social": "Gifts & social",
-      "other": "Other"
+      "food": "Ăn uống",
+      "transport": "Đi lại",
+      "shopping": "Mua sắm",
+      "bills": "Hóa đơn & tiện ích",
+      "entertainment": "Giải trí",
+      "health": "Sức khỏe",
+      "education": "Giáo dục",
+      "personal": "Chăm sóc cá nhân",
+      "social": "Quà tặng & giao lưu",
+      "other": "Khác"
     }
   },
   "titles": {
-    "category.50": "{category}: halfway",
-    "category.80": "{category} at 80%",
-    "category.100": "{category} is over budget",
-    "income.80": "80% of income used",
-    "income.over": "Spending is above income",
-    "pace.warning": "Money may run out early",
-    "pace.urgent": "Money runs out soon",
-    "goal.atRisk": "{goal} is at risk",
-    "goal.milestone25": "{goal}: 25% saved",
-    "goal.milestone50": "{goal}: halfway there",
-    "goal.milestone75": "{goal}: 75% saved",
-    "goal.milestone100": "{goal} complete! 🎉",
-    "recurring.dueTomorrow": "{name} due tomorrow",
-    "recurring.autoLogged": "{name} logged",
-    "reminder.daily": "Daily check-in"
+    "category.50": "{category}: đã nửa chặng",
+    "category.80": "{category} đạt 80%",
+    "category.100": "{category} vượt ngân sách",
+    "income.80": "Đã dùng 80% thu nhập",
+    "income.over": "Chi tiêu vượt thu nhập",
+    "pace.warning": "Tiền có thể hết sớm",
+    "pace.urgent": "Tiền sắp hết",
+    "goal.atRisk": "{goal} đang gặp rủi ro",
+    "goal.milestone25": "{goal}: đã tiết kiệm 25%",
+    "goal.milestone50": "{goal}: đã được nửa chặng",
+    "goal.milestone75": "{goal}: đã tiết kiệm 75%",
+    "goal.milestone100": "{goal} hoàn thành! 🎉",
+    "recurring.dueTomorrow": "{name} đến hạn ngày mai",
+    "recurring.autoLogged": "Đã ghi {name}",
+    "reminder.daily": "Điểm tin hằng ngày"
   },
   "intents": {
     "greeting.morning": {
       "calm": [
-        "Good morning! You can spend {amount} today and still glide to pay day.",
-        "Morning! {amount} is your safe-to-spend today. Easy waters ahead."
+        "Chào buổi sáng! Hôm nay bạn có thể tiêu {amount} mà vẫn nhẹ nhàng đến ngày lương.",
+        "Chào buổi sáng! {amount} là số tiền an toàn để tiêu hôm nay. Mặt nước phía trước êm ả."
       ],
       "caution": [
-        "Good morning! Today’s safe amount is {amount}. Let’s keep it gentle.",
-        "Morning! {amount} is the comfy limit today. Small sips, okay?"
+        "Chào buổi sáng! Mức an toàn hôm nay là {amount}. Mình đi chậm thôi nhé.",
+        "Chào buổi sáng! {amount} là mức thoải mái hôm nay. Tiêu từng chút, được không?"
       ],
       "alert": [
-        "Good morning. Today’s limit is {amount}. Let’s make every bit count.",
-        "Morning. Money’s tight, so {amount} is the most for today."
+        "Chào buổi sáng. Hạn mức hôm nay là {amount}. Hãy để từng đồng đều đáng giá.",
+        "Chào buổi sáng. Tiền đang eo hẹp, nên hôm nay tối đa {amount}."
       ]
     },
     "greeting.afternoon": {
       "calm": [
-        "Good afternoon! {amount} is still free to spend today.",
-        "Hey! Afternoon check: {amount} left in today’s safe zone."
+        "Chào buổi chiều! Hôm nay bạn vẫn còn {amount} để tiêu.",
+        "Này! Kiểm tra buổi chiều: còn {amount} trong vùng an toàn hôm nay."
       ],
       "caution": [
-        "Good afternoon. {amount} left for today. Let’s pace the rest.",
-        "Afternoon check: {amount} remains. A light evening keeps you on track."
+        "Chào buổi chiều. Còn {amount} cho hôm nay. Mình chia phần còn lại thật đều nhé.",
+        "Kiểm tra buổi chiều: còn {amount}. Một buổi tối nhẹ nhàng giúp bạn đúng hướng."
       ],
       "alert": [
-        "Good afternoon. Only {amount} left for today. Essentials only?",
-        "Afternoon. {amount} is the rest of today’s room. Let’s hold it."
+        "Chào buổi chiều. Hôm nay chỉ còn {amount}. Chỉ những thứ thiết yếu nhé?",
+        "Buổi chiều. {amount} là phần còn lại của hôm nay. Mình giữ lấy nhé."
       ]
     },
     "greeting.evening": {
       "calm": [
-        "Good evening! You still have {amount} for today. Nicely done.",
-        "Evening! Today went smoothly. {amount} left unspent."
+        "Chào buổi tối! Hôm nay bạn vẫn còn {amount}. Làm tốt lắm.",
+        "Chào buổi tối! Hôm nay trôi qua suôn sẻ. Còn {amount} chưa tiêu."
       ],
       "caution": [
-        "Good evening. {amount} left for today. A quiet night keeps you on track.",
-        "Evening! {amount} remains. Leftovers tonight?"
+        "Chào buổi tối. Còn {amount} cho hôm nay. Một buổi tối yên ả giúp bạn đúng hướng.",
+        "Chào buổi tối! Còn {amount}. Tối nay ăn đồ còn lại nhé?"
       ],
       "alert": [
-        "Good evening. Only {amount} left today. Let’s call it a no-spend night.",
-        "Evening. {amount} remains. Home snacks tonight would really help."
+        "Chào buổi tối. Hôm nay chỉ còn {amount}. Tối nay không tiêu gì nhé.",
+        "Buổi tối. Còn {amount}. Ăn vặt ở nhà tối nay sẽ giúp rất nhiều."
       ]
     },
     "greeting.night": {
       "calm": [
-        "Still up? {amount} was left today. Sleep well, you did great.",
-        "Late night hello! Today closed calm with {amount} to spare."
+        "Vẫn chưa ngủ à? Hôm nay còn dư {amount}. Ngủ ngon, bạn làm tốt lắm.",
+        "Chào cú đêm! Hôm nay khép lại êm ả với {amount} dư ra."
       ],
       "caution": [
-        "Still up? {amount} left today. Late-night shopping can wait.",
-        "Night owl check: {amount} remains. Let’s sleep on any purchase."
+        "Vẫn chưa ngủ à? Hôm nay còn {amount}. Mua sắm đêm khuya có thể đợi.",
+        "Kiểm tra đêm khuya: còn {amount}. Ngủ một giấc rồi hãy quyết định mua."
       ],
       "alert": [
-        "Still up? Only {amount} left. Please leave the cart for tomorrow.",
-        "Late night: money’s tight, {amount} left. Let’s rest the wallet."
+        "Vẫn chưa ngủ à? Chỉ còn {amount}. Để giỏ hàng đến mai nhé.",
+        "Khuya rồi: tiền eo hẹp, còn {amount}. Cho ví nghỉ ngơi nhé."
       ]
     },
     "greeting.return": {
       "calm": [
-        "Welcome back! It’s been {days, plural, one {# day} other {# days}}. Want to catch up on spending?",
-        "Hey, you’re back! {days, plural, one {# day} other {# days}} away. Let’s log what happened."
+        "Chào mừng trở lại! Đã {days, plural, other {# ngày}} rồi. Cập nhật chi tiêu nhé?",
+        "Ồ, bạn quay lại rồi! Vắng {days, plural, other {# ngày}}. Ghi lại những gì đã xảy ra nhé."
       ],
       "caution": [
-        "Welcome back! After {days, plural, one {# day} other {# days}}, let’s log spending so warnings stay honest.",
-        "Hi again. {days, plural, one {# day} other {# days}} away means guesses. A quick update helps a lot."
+        "Chào mừng trở lại! Sau {days, plural, other {# ngày}}, hãy ghi chi tiêu để cảnh báo luôn chính xác.",
+        "Chào lại nhé. Vắng {days, plural, other {# ngày}} nghĩa là phải đoán. Cập nhật nhanh sẽ giúp rất nhiều."
       ],
       "alert": [
-        "Welcome back. It’s been {days, plural, one {# day} other {# days}} and money was tight. Let’s update now.",
-        "Hi. {days, plural, one {# day} other {# days}} away. Please log what you spent so I can warn you in time."
+        "Chào mừng trở lại. Đã {days, plural, other {# ngày}} và tiền đang eo hẹp. Cập nhật ngay nhé.",
+        "Chào bạn. Vắng {days, plural, other {# ngày}}. Hãy ghi những gì đã chi để mình cảnh báo kịp thời."
       ]
     },
     "checkin.daily": {
       "calm": [
-        "Quick check-in: anything spent today? Logging takes ten seconds.",
-        "How did today go? Add any spends and I’ll update your forecast."
+        "Điểm tin nhanh: hôm nay có chi gì không? Ghi lại chỉ mất mười giây.",
+        "Hôm nay thế nào? Thêm các khoản chi và mình sẽ cập nhật dự báo."
       ],
       "caution": [
-        "Quick check-in: log today’s spends so warnings stay early.",
-        "How did today go? A fresh log helps me spot trouble in time."
+        "Điểm tin nhanh: ghi chi tiêu hôm nay để cảnh báo đến sớm.",
+        "Hôm nay thế nào? Ghi chép mới giúp mình phát hiện rắc rối kịp lúc."
       ],
       "alert": [
-        "Check-in time. Please log today’s spends. Every number counts now.",
-        "How did today go? With money tight, I need today’s spends to guide you."
+        "Đến giờ điểm tin. Hãy ghi chi tiêu hôm nay. Giờ đây mỗi con số đều quan trọng.",
+        "Hôm nay thế nào? Khi tiền eo hẹp, mình cần chi tiêu hôm nay để hướng dẫn bạn."
       ]
     },
     "checkin.nothingLogged": {
       "calm": [
-        "Nothing logged today. A no-spend day? That’s a win!",
-        "No spends today yet. If you bought something, tap + to add it."
+        "Hôm nay chưa ghi gì. Một ngày không tiêu? Thắng lợi đấy!",
+        "Hôm nay chưa có khoản chi nào. Nếu bạn đã mua gì, chạm + để thêm."
       ],
       "caution": [
-        "Nothing logged today. Truly no spends, or should we add some?",
-        "No entries yet today. A quick log keeps the forecast honest."
+        "Hôm nay chưa ghi gì. Thật sự không tiêu, hay mình thêm vài khoản?",
+        "Hôm nay chưa có mục nào. Ghi nhanh giúp dự báo trung thực."
       ],
       "alert": [
-        "Nothing logged today. If you spent, please add it. Accuracy matters now.",
-        "No entries today. With money tight, I need every spend."
+        "Hôm nay chưa ghi gì. Nếu đã chi, hãy thêm vào. Giờ độ chính xác rất quan trọng.",
+        "Hôm nay chưa có mục nào. Khi tiền eo hẹp, mình cần từng khoản chi."
       ]
     },
     "expense.logged": {
       "calm": [
-        "Got it: {amount} on {category}. You still have {left} for today.",
-        "Logged {amount} for {category}. {left} left today, all calm."
+        "Đã rõ: {amount} cho {category}. Hôm nay bạn vẫn còn {left}.",
+        "Đã ghi {amount} cho {category}. Hôm nay còn {left}, mọi thứ êm ả."
       ],
       "caution": [
-        "Logged {amount} on {category}. {left} left today, so let’s go easy.",
-        "Got it, {amount} for {category}. {left} remains for today."
+        "Đã ghi {amount} cho {category}. Hôm nay còn {left}, nên mình nhẹ tay nhé.",
+        "Đã rõ, {amount} cho {category}. Còn {left} cho hôm nay."
       ],
       "alert": [
-        "Logged {amount} on {category}. Just {left} left today. Let’s pause here.",
-        "{amount} for {category} added. {left} is all that’s left today."
+        "Đã ghi {amount} cho {category}. Hôm nay chỉ còn {left}. Dừng ở đây nhé.",
+        "Đã thêm {amount} cho {category}. {left} là tất cả những gì còn lại hôm nay."
       ]
     },
     "expense.loggedLarge": {
       "calm": [
-        "Big one: {amount} on {category}. Still fine, with {left} left today.",
-        "Logged {amount} for {category}. That’s a bigger ripple, but you’re on course."
+        "Khoản lớn: {amount} cho {category}. Vẫn ổn, hôm nay còn {left}.",
+        "Đã ghi {amount} cho {category}. Gợn sóng lớn hơn, nhưng bạn vẫn đúng hướng."
       ],
       "caution": [
-        "That’s a big one: {amount} on {category}. Let’s go light for a few days.",
-        "Logged {amount} for {category}. Bigger ripple, so {left} left today."
+        "Khoản này lớn đấy: {amount} cho {category}. Mình tiết chế vài ngày nhé.",
+        "Đã ghi {amount} cho {category}. Gợn sóng lớn hơn, nên hôm nay còn {left}."
       ],
       "alert": [
-        "Big spend: {amount} on {category}. This makes the month tight. {left} left today.",
-        "Logged {amount} for {category}. Let’s plan a few no-spend days right away."
+        "Khoản chi lớn: {amount} cho {category}. Tháng này sẽ eo hẹp. Hôm nay còn {left}.",
+        "Đã ghi {amount} cho {category}. Mình lên kế hoạch vài ngày không tiêu ngay nhé."
       ]
     },
     "expense.loggedOneTime": {
       "calm": [
-        "Logged {amount} on {category} as one-time. It won’t skew your daily rate.",
-        "One-off noted: {amount} for {category}. Your usual pace stays the same."
+        "Đã ghi {amount} cho {category} là khoản một lần. Nó không làm lệch tốc độ chi hằng ngày.",
+        "Đã ghi khoản một lần: {amount} cho {category}. Nhịp chi quen thuộc của bạn vẫn giữ nguyên."
       ],
       "caution": [
-        "One-time {amount} on {category} logged. It still comes out of your balance.",
-        "Noted as one-off: {amount}. Your rate is fine, but the balance feels it."
+        "Đã ghi khoản một lần {amount} cho {category}. Nó vẫn được trừ vào số dư.",
+        "Đã ghi là khoản một lần: {amount}. Tốc độ chi vẫn ổn, nhưng số dư bị ảnh hưởng."
       ],
       "alert": [
-        "One-time {amount} on {category} logged. It still hits a tight balance.",
-        "Noted: {amount}, one-off. Money is tight now, so let’s keep the rest small."
+        "Đã ghi khoản một lần {amount} cho {category}. Nó vẫn đè lên số dư đang eo hẹp.",
+        "Đã ghi: {amount}, một lần. Giờ tiền eo hẹp, nên hãy giữ phần còn lại thật nhỏ."
       ]
     },
     "expense.firstEver": {
       "calm": [
-        "Your first ripple: {amount}! Logging is how the magic starts.",
-        "First spend logged: {amount}. Three days of logs and I can predict your month."
+        "Gợn sóng đầu tiên của bạn: {amount}! Ghi chép là nơi phép màu bắt đầu.",
+        "Đã ghi khoản chi đầu tiên: {amount}. Ba ngày ghi chép là mình dự đoán được tháng của bạn."
       ],
       "caution": [
-        "First spend logged: {amount}. Keep logging so I can warn you early.",
-        "Your first entry: {amount}. A few more days and forecasts kick in."
+        "Đã ghi khoản chi đầu tiên: {amount}. Tiếp tục ghi để mình cảnh báo sớm nhé.",
+        "Mục đầu tiên của bạn: {amount}. Vài ngày nữa là có dự báo."
       ],
       "alert": [
-        "First spend logged: {amount}. Let’s log everything so I can help fast.",
-        "Your first entry: {amount}. Money looks tight, so daily logs matter."
+        "Đã ghi khoản chi đầu tiên: {amount}. Hãy ghi mọi thứ để mình giúp nhanh hơn.",
+        "Mục đầu tiên của bạn: {amount}. Tiền có vẻ eo hẹp, nên ghi chép mỗi ngày rất quan trọng."
       ]
     },
     "income.logged": {
       "calm": [
-        "Yay, {amount} came in! I’ve added it to this cycle.",
-        "Income logged: {amount}. Your forecast just got happier."
+        "Tuyệt, {amount} đã về! Mình đã thêm vào chu kỳ này.",
+        "Đã ghi thu nhập: {amount}. Dự báo của bạn vừa tươi sáng hơn."
       ],
       "caution": [
-        "{amount} in! That eases things. Maybe keep some as a buffer?",
-        "Income logged: {amount}. Good timing, this helps the tight spot."
+        "Có {amount} về! Nhẹ nhõm hơn rồi. Giữ lại một ít làm dự phòng nhé?",
+        "Đã ghi thu nhập: {amount}. Đúng lúc lắm, giúp gỡ chỗ eo hẹp."
       ],
       "alert": [
-        "{amount} came in. Let’s use it to cover essentials until pay day.",
-        "Income logged: {amount}. This really helps right now."
+        "{amount} đã về. Dùng nó cho những thứ thiết yếu đến ngày lương nhé.",
+        "Đã ghi thu nhập: {amount}. Lúc này thật sự rất có ích."
       ]
     },
     "safe.plenty": {
       "calm": [
-        "You can spend {amount} today and still last the {days, plural, one {# day} other {# days}} to pay day.",
-        "Safe to spend today: {amount}. Pay day is {days, plural, one {# day} other {# days}} away."
+        "Hôm nay bạn có thể tiêu {amount} mà vẫn đủ cho {days, plural, other {# ngày}} đến ngày lương.",
+        "An toàn để tiêu hôm nay: {amount}. Còn {days, plural, other {# ngày}} nữa là đến ngày lương."
       ],
       "caution": [
-        "Today’s safe amount is {amount}, with {days, plural, one {# day} other {# days}} to pay day.",
-        "{amount} is fine today. Stick to it and you’ll make pay day."
+        "Mức an toàn hôm nay là {amount}, còn {days, plural, other {# ngày}} đến ngày lương.",
+        "Hôm nay {amount} là ổn. Giữ đúng mức này và bạn sẽ đến được ngày lương."
       ],
       "alert": [
-        "Today you can spend {amount}. It has to stretch {days, plural, one {# day} other {# days}}.",
-        "{amount} is today’s cap. Pay day is {days, plural, one {# day} other {# days}} away."
+        "Hôm nay bạn có thể tiêu {amount}. Phải dàn đều cho {days, plural, other {# ngày}}.",
+        "{amount} là hạn mức hôm nay. Còn {days, plural, other {# ngày}} nữa là đến ngày lương."
       ]
     },
     "safe.low": {
       "calm": [
-        "Today’s safe amount is a bit low: {amount}. Still fine with care.",
-        "{amount} today. Not much, but you’re okay for {days, plural, one {# day} other {# days}}."
+        "Mức an toàn hôm nay hơi thấp: {amount}. Cẩn thận thì vẫn ổn.",
+        "Hôm nay {amount}. Không nhiều, nhưng bạn vẫn ổn trong {days, plural, other {# ngày}}."
       ],
       "caution": [
-        "Only {amount} is safe today, with {days, plural, one {# day} other {# days}} to pay day.",
-        "{amount} today. Let’s keep it simple: essentials first."
+        "Hôm nay chỉ {amount} là an toàn, còn {days, plural, other {# ngày}} đến ngày lương.",
+        "Hôm nay {amount}. Đơn giản thôi: thiết yếu trước."
       ],
       "alert": [
-        "Only {amount} today, and {days, plural, one {# day} other {# days}} left. Essentials only.",
-        "{amount} is all today can take. Let’s skip anything optional."
+        "Hôm nay chỉ {amount}, và còn {days, plural, other {# ngày}}. Chỉ thứ thiết yếu.",
+        "{amount} là tất cả những gì hôm nay chịu được. Bỏ qua mọi thứ không cần thiết nhé."
       ]
     },
     "safe.zero": {
       "calm": [
-        "Today’s spending room is used up. Tomorrow refills it.",
-        "Nothing left for today, and that’s okay. Let’s rest until tomorrow."
+        "Hạn mức chi tiêu hôm nay đã dùng hết. Mai sẽ được nạp lại.",
+        "Hôm nay không còn gì, và điều đó không sao. Nghỉ đến mai nhé."
       ],
       "caution": [
-        "No safe spending left today. Let’s pause until tomorrow.",
-        "Today’s room is used up, with {days, plural, one {# day} other {# days}} to pay day."
+        "Hôm nay không còn khoản chi an toàn nào. Tạm dừng đến mai nhé.",
+        "Hạn mức hôm nay đã hết, còn {days, plural, other {# ngày}} đến ngày lương."
       ],
       "alert": [
-        "No safe spending left, and {days, plural, one {# day} other {# days}} to go. Essentials only.",
-        "Today’s room is gone. Please hold all extras until pay day."
+        "Không còn khoản chi an toàn, và còn {days, plural, other {# ngày}}. Chỉ thứ thiết yếu.",
+        "Hạn mức hôm nay đã hết. Hãy hoãn mọi khoản phụ đến ngày lương."
       ]
     },
     "runout.lasts": {
       "calm": [
-        "You’re on track until pay day 🎉 ({date}).",
-        "Good news: your money lasts until pay day on {date}."
+        "Bạn đang đúng hướng đến ngày lương 🎉 ({date}).",
+        "Tin vui: tiền của bạn đủ dùng đến ngày lương {date}."
       ],
       "caution": [
-        "You’ll reach pay day on {date}, but just barely. Let’s keep it steady.",
-        "Forecast says you make it to {date}. Small slips could change that."
+        "Bạn sẽ đến ngày lương {date}, nhưng chỉ vừa sát. Mình giữ đều nhịp nhé.",
+        "Dự báo cho thấy bạn đến được {date}. Vài sơ suất nhỏ có thể thay đổi điều đó."
       ],
       "alert": [
-        "You can still reach {date}, but only if spending stays low.",
-        "Pay day {date} is within reach. Let’s not add any big spends."
+        "Bạn vẫn có thể đến {date}, nhưng chỉ khi chi tiêu giữ ở mức thấp.",
+        "Ngày lương {date} đã trong tầm tay. Đừng thêm khoản chi lớn nào nhé."
       ]
     },
     "runout.runsOut": {
       "calm": [
-        "Heads-up: at this pace, money runs out on {date} (likely {range}).",
-        "Forecast: your money lasts until about {date} ({range}). Let’s nudge that later."
+        "Chú ý: với tốc độ này, tiền hết vào {date} (có thể {range}).",
+        "Dự báo: tiền đủ dùng đến khoảng {date} ({range}). Mình đẩy ngày đó xa hơn nhé."
       ],
       "caution": [
-        "Your money runs out on {date} (likely {range}), before pay day.",
-        "Forecast: run-out on {date}, {days, plural, one {# day} other {# days}} from now. Let’s slow down a little."
+        "Tiền của bạn hết vào {date} (có thể {range}), trước ngày lương.",
+        "Dự báo: hết tiền vào {date}, {days, plural, other {# ngày}} nữa. Mình chậm lại chút nhé."
       ],
       "alert": [
-        "Money runs out on {date}, just {days, plural, one {# day} other {# days}} away. Let’s act now.",
-        "Run-out date: {date} (likely {range}). Essentials only from here."
+        "Tiền hết vào {date}, chỉ còn {days, plural, other {# ngày}}. Hành động ngay nhé.",
+        "Ngày hết tiền: {date} (có thể {range}). Từ giờ chỉ thứ thiết yếu."
       ]
     },
     "runout.insufficientData": {
       "calm": [
-        "I need a few more days of logs to predict your month. So far: {days, plural, one {# day} other {# days}}.",
-        "Not enough data yet. Keep logging and forecasts unlock soon."
+        "Mình cần thêm vài ngày ghi chép để dự đoán tháng của bạn. Đến giờ: {days, plural, other {# ngày}}.",
+        "Chưa đủ dữ liệu. Cứ ghi tiếp và dự báo sẽ sớm mở khóa."
       ],
       "caution": [
-        "Not enough data yet to forecast. Keep logging daily.",
-        "I can’t predict yet: {days, plural, one {# day} other {# days}} of data so far. Three unlock it."
+        "Chưa đủ dữ liệu để dự báo. Hãy ghi mỗi ngày.",
+        "Mình chưa dự đoán được: mới có {days, plural, other {# ngày}} dữ liệu. Ba ngày là mở khóa."
       ],
       "alert": [
-        "I can’t forecast yet, and things may be tight. Please log every spend.",
-        "Not enough data: {days, plural, one {# day} other {# days}} so far. Log daily so I can protect you."
+        "Mình chưa dự báo được, và có thể đang eo hẹp. Hãy ghi mọi khoản chi.",
+        "Chưa đủ dữ liệu: mới {days, plural, other {# ngày}}. Ghi mỗi ngày để mình bảo vệ bạn."
       ]
     },
     "category.50": {
       "calm": [
-        "Halfway through your {category} budget. {left} left for the cycle.",
-        "{category} is at 50%. Plenty left: {left}."
+        "Đã dùng nửa ngân sách {category}. Còn {left} cho chu kỳ.",
+        "{category} đạt 50%. Còn khá nhiều: {left}."
       ],
       "caution": [
-        "{category} is at 50% already. {left} left. Let’s pace it.",
-        "Half your {category} budget is gone. {left} left for the cycle."
+        "{category} đã đạt 50%. Còn {left}. Mình dàn đều nhé.",
+        "Nửa ngân sách {category} đã dùng. Còn {left} cho chu kỳ."
       ],
       "alert": [
-        "{category} is at 50%, and money is tight overall. {left} left.",
-        "Half of {category} used. Let’s keep {left} for essentials."
+        "{category} đạt 50%, và nhìn chung tiền đang eo hẹp. Còn {left}.",
+        "Đã dùng nửa {category}. Giữ {left} cho thứ thiết yếu nhé."
       ]
     },
     "category.80": {
       "calm": [
-        "{category} is at 80%. {left} left. Time to pace it.",
-        "Heads-up: 80% of {category} used. {left} remaining."
+        "{category} đạt 80%. Còn {left}. Đến lúc dàn đều rồi.",
+        "Chú ý: đã dùng 80% {category}. Còn {left}."
       ],
       "caution": [
-        "{category} is at 80%. Only {left} left this cycle.",
-        "Careful: {category} hit 80%. {left} remains."
+        "{category} đạt 80%. Chu kỳ này chỉ còn {left}.",
+        "Cẩn thận: {category} chạm 80%. Còn {left}."
       ],
       "alert": [
-        "{category} is at 80% with {left} left, and money is tight.",
-        "80% of {category} gone. Please hold back. {left} left."
+        "{category} đạt 80%, còn {left}, và tiền đang eo hẹp.",
+        "80% {category} đã hết. Hãy kiềm chế nhé. Còn {left}."
       ]
     },
     "category.100": {
       "calm": [
-        "{category} has reached its budget, over by {over}. Other areas can balance it.",
-        "Your {category} budget is used up (over by {over}). Let’s rest it for now."
+        "{category} đã chạm ngân sách, vượt {over}. Các mục khác có thể bù lại.",
+        "Ngân sách {category} đã hết (vượt {over}). Tạm nghỉ mục này nhé."
       ],
       "caution": [
-        "{category} is over budget by {over}. Let’s pause spends there for a bit.",
-        "You’ve gone {over} over on {category}. Let’s balance it elsewhere."
+        "{category} vượt ngân sách {over}. Tạm ngừng chi ở đó một thời gian nhé.",
+        "Bạn đã chi vượt {over} cho {category}. Mình bù ở chỗ khác nhé."
       ],
       "alert": [
-        "{category} is {over} over budget, and money is tight. Let’s stop spending there.",
-        "Over budget: {category} by {over}. Please pause it until pay day."
+        "{category} vượt ngân sách {over}, và tiền đang eo hẹp. Ngừng chi ở đó nhé.",
+        "Vượt ngân sách: {category} vượt {over}. Hãy tạm ngừng đến ngày lương."
       ]
     },
     "income.80": {
       "calm": [
-        "You’ve used 80% of this cycle’s income. {left} left for {days, plural, one {# day} other {# days}}.",
-        "80% of income spent, {left} remaining. Still okay with care."
+        "Bạn đã dùng 80% thu nhập chu kỳ này. Còn {left} cho {days, plural, other {# ngày}}.",
+        "Đã chi 80% thu nhập, còn {left}. Cẩn thận thì vẫn ổn."
       ],
       "caution": [
-        "80% of your income is gone. {left} has to last {days, plural, one {# day} other {# days}}.",
-        "Careful: 80% spent. {left} left until pay day."
+        "80% thu nhập đã hết. {left} phải đủ cho {days, plural, other {# ngày}}.",
+        "Cẩn thận: đã chi 80%. Còn {left} đến ngày lương."
       ],
       "alert": [
-        "80% of income is spent, and {days, plural, one {# day} other {# days}} remain. {left} left.",
-        "Only {left} left for {days, plural, one {# day} other {# days}}. Essentials only."
+        "Đã chi 80% thu nhập, và còn {days, plural, other {# ngày}}. Còn {left}.",
+        "Chỉ còn {left} cho {days, plural, other {# ngày}}. Chỉ thứ thiết yếu."
       ]
     },
     "income.over": {
       "calm": [
-        "You’ve spent {over} more than this cycle’s income. Let’s get back on track.",
-        "Spending is {over} above income. A few quiet days will help."
+        "Bạn đã chi nhiều hơn thu nhập chu kỳ này {over}. Mình quay lại đúng hướng nhé.",
+        "Chi tiêu vượt thu nhập {over}. Vài ngày yên ả sẽ giúp ích."
       ],
       "caution": [
-        "You’ve spent {over} more than you earned this cycle. Let’s pause extras.",
-        "Over income by {over}. Let’s cut back until pay day."
+        "Chu kỳ này bạn đã chi nhiều hơn số kiếm được {over}. Tạm dừng các khoản phụ nhé.",
+        "Vượt thu nhập {over}. Mình cắt giảm đến ngày lương nhé."
       ],
       "alert": [
-        "Urgent: you’ve spent {over} more than your income. Let’s stop all extras now.",
-        "You’re {over} over income. Please pause non-essential spending."
+        "Khẩn: bạn đã chi nhiều hơn thu nhập {over}. Dừng mọi khoản phụ ngay nhé.",
+        "Bạn đang vượt thu nhập {over}. Hãy tạm dừng chi tiêu không thiết yếu."
       ]
     },
     "pace.warning": {
       "calm": [
-        "At this pace, money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day.",
-        "Your pace is a bit quick: money lasts until {date}."
+        "Với tốc độ này, tiền hết vào {date}, {days, plural, other {# ngày}} trước ngày lương.",
+        "Tốc độ chi hơi nhanh: tiền đủ dùng đến {date}."
       ],
       "caution": [
-        "Your money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day. Let’s slow down.",
-        "Pace check: you’re set to run out on {date}."
+        "Tiền hết vào {date}, {days, plural, other {# ngày}} trước ngày lương. Mình chậm lại nhé.",
+        "Kiểm tra tốc độ: bạn có thể hết tiền vào {date}."
       ],
       "alert": [
-        "Money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day. Let’s act now.",
-        "Fast pace alert: {date} is your run-out day."
+        "Tiền hết vào {date}, {days, plural, other {# ngày}} trước ngày lương. Hành động ngay nhé.",
+        "Cảnh báo tốc độ nhanh: {date} là ngày hết tiền."
       ]
     },
     "pace.urgent": {
       "calm": [
-        "Money runs out in {days, plural, one {# day} other {# days}} ({date}). Let’s plan now.",
-        "Only {days, plural, one {# day} other {# days}} of money left. Let’s be gentle with spending."
+        "Tiền hết trong {days, plural, other {# ngày}} ({date}). Lên kế hoạch ngay nhé.",
+        "Chỉ còn tiền cho {days, plural, other {# ngày}}. Mình chi tiêu nhẹ nhàng thôi."
       ],
       "caution": [
-        "Only {days, plural, one {# day} other {# days}} until money runs out on {date}.",
-        "Money ends on {date}. Let’s pause anything optional."
+        "Chỉ còn {days, plural, other {# ngày}} trước khi hết tiền vào {date}.",
+        "Tiền hết vào {date}. Tạm dừng mọi thứ không bắt buộc nhé."
       ],
       "alert": [
-        "Urgent: money runs out in {days, plural, one {# day} other {# days}} ({date}).",
-        "Only {days, plural, one {# day} other {# days}} left. Please stop all extras now."
+        "Khẩn: tiền hết trong {days, plural, other {# ngày}} ({date}).",
+        "Chỉ còn {days, plural, other {# ngày}}. Hãy dừng mọi khoản phụ ngay."
       ]
     },
     "goal.created": {
       "calm": [
-        "New goal: {goal} for {target}! Let’s make it happen.",
-        "{goal} is set: {target}. Every small saving is a ripple toward it."
+        "Mục tiêu mới: {goal} với {target}! Cùng biến nó thành hiện thực.",
+        "Đã đặt {goal}: {target}. Mỗi khoản tiết kiệm nhỏ là một gợn sóng hướng về đó."
       ],
       "caution": [
-        "{goal} is set for {target}. Money’s a bit tight, so let’s start small.",
-        "New goal: {goal}. Saving {target} takes patience. I’ll help."
+        "Đã đặt {goal} với {target}. Tiền hơi eo hẹp, nên bắt đầu từ nhỏ nhé.",
+        "Mục tiêu mới: {goal}. Tiết kiệm {target} cần kiên nhẫn. Mình sẽ giúp."
       ],
       "alert": [
-        "{goal} is set for {target}. Let’s get through this cycle first, then save.",
-        "Goal created: {goal} ({target}). Saving can start once things ease up."
+        "Đã đặt {goal} với {target}. Vượt qua chu kỳ này trước, rồi hãy tiết kiệm.",
+        "Đã tạo mục tiêu: {goal} ({target}). Có thể bắt đầu tiết kiệm khi mọi thứ dễ thở hơn."
       ]
     },
     "goal.onTrack": {
       "calm": [
-        "{goal} is on track! Save {perDay} a day to reach it by {date}.",
-        "Right on course: {perDay} a day gets {goal} done by {date}."
+        "{goal} đang đúng hướng! Tiết kiệm {perDay} mỗi ngày để đạt trước {date}.",
+        "Hoàn toàn đúng hướng: {perDay} mỗi ngày giúp hoàn thành {goal} trước {date}."
       ],
       "caution": [
-        "{goal} is on track, but keep {perDay} a day going until {date}.",
-        "Still on course for {goal} by {date}: {perDay} daily."
+        "{goal} đang đúng hướng, nhưng hãy giữ {perDay} mỗi ngày đến {date}.",
+        "Vẫn đúng hướng cho {goal} trước {date}: {perDay} mỗi ngày."
       ],
       "alert": [
-        "{goal} is on track ({perDay} a day until {date}), but your budget is tight.",
-        "{perDay} a day keeps {goal} on track for {date}, if essentials are covered."
+        "{goal} đang đúng hướng ({perDay} mỗi ngày đến {date}), nhưng ngân sách của bạn đang eo hẹp.",
+        "{perDay} mỗi ngày giữ {goal} đúng hướng cho {date}, nếu thứ thiết yếu đã được lo."
       ]
     },
     "goal.tight": {
       "calm": [
-        "{goal} is doable but tight: {perDay} a day until {date}.",
-        "To reach {goal} by {date}, save {perDay} daily. A stretch, but possible."
+        "{goal} khả thi nhưng căng: {perDay} mỗi ngày đến {date}.",
+        "Để đạt {goal} trước {date}, hãy tiết kiệm {perDay} mỗi ngày. Hơi gắng sức, nhưng khả thi."
       ],
       "caution": [
-        "{goal} is tight: {perDay} a day until {date} eats into your daily room.",
-        "To hit {date}, {goal} needs {perDay} daily. Consider a later date?"
+        "{goal} đang căng: {perDay} mỗi ngày đến {date} ăn vào hạn mức hằng ngày của bạn.",
+        "Để kịp {date}, {goal} cần {perDay} mỗi ngày. Cân nhắc dời ngày muộn hơn?"
       ],
       "alert": [
-        "{goal} needs {perDay} a day until {date}, which your budget can’t comfortably carry right now.",
-        "{perDay} daily for {goal} is too tight this cycle. Let’s move {date} later."
+        "{goal} cần {perDay} mỗi ngày đến {date}, điều mà ngân sách hiện chưa gánh nổi thoải mái.",
+        "{perDay} mỗi ngày cho {goal} quá căng trong chu kỳ này. Dời {date} muộn hơn nhé."
       ]
     },
     "goal.notRealistic": {
       "calm": [
-        "{goal} isn’t realistic by the current deadline. How about {date}? That’s {perDay} a day.",
-        "Let’s adjust {goal}: {date} works with {perDay} daily."
+        "{goal} không thực tế với hạn hiện tại. {date} thì sao? Tức là {perDay} mỗi ngày.",
+        "Điều chỉnh {goal} nhé: {date} khả thi với {perDay} mỗi ngày."
       ],
       "caution": [
-        "{goal} won’t make its deadline. Moving to {date} means {perDay} a day.",
-        "The current plan for {goal} doesn’t fit. Try {date}: {perDay} daily."
+        "{goal} sẽ không kịp hạn. Dời sang {date} nghĩa là {perDay} mỗi ngày.",
+        "Kế hoạch hiện tại cho {goal} không phù hợp. Thử {date}: {perDay} mỗi ngày."
       ],
       "alert": [
-        "{goal} isn’t possible by its deadline right now. Let’s move it to {date} ({perDay} a day).",
-        "Money is tight, so {goal} needs a later date: {date} ({perDay} a day)."
+        "{goal} hiện không thể kịp hạn. Dời sang {date} nhé ({perDay} mỗi ngày).",
+        "Tiền đang eo hẹp, nên {goal} cần ngày muộn hơn: {date} ({perDay} mỗi ngày)."
       ]
     },
     "goal.done": {
       "calm": [
-        "{goal} is complete! You did it! 🎉",
-        "Goal reached: {goal}! Every ripple paid off."
+        "{goal} đã hoàn thành! Bạn làm được rồi! 🎉",
+        "Đã đạt mục tiêu: {goal}! Mỗi gợn sóng đều đáng giá."
       ],
       "caution": [
-        "{goal} is complete! Nice work, even in a tight month.",
-        "You reached {goal}! Take a breath, you earned it."
+        "{goal} đã hoàn thành! Làm tốt lắm, kể cả trong tháng eo hẹp.",
+        "Bạn đã đạt {goal}! Hít thở đi, bạn xứng đáng mà."
       ],
       "alert": [
-        "{goal} is complete! Even with money tight, you made it.",
-        "You finished {goal}! Let’s keep the rest safe for essentials."
+        "{goal} đã hoàn thành! Dù tiền eo hẹp, bạn vẫn làm được.",
+        "Bạn đã hoàn thành {goal}! Giữ phần còn lại an toàn cho thứ thiết yếu nhé."
       ]
     },
     "goal.noDeadline": {
       "calm": [
-        "No deadline for {goal}, but at this pace you’ll get there around {date}.",
-        "{goal} is open-ended. Current pace: done by {date}."
+        "{goal} không có hạn, nhưng với tốc độ này bạn sẽ đạt khoảng {date}.",
+        "{goal} không giới hạn thời gian. Tốc độ hiện tại: xong trước {date}."
       ],
       "caution": [
-        "{goal} has no deadline. At this pace: {date}. Want to set one?",
-        "Forecast for {goal}: {date}. A deadline could help you focus."
+        "{goal} chưa có hạn. Với tốc độ này: {date}. Muốn đặt hạn không?",
+        "Dự báo cho {goal}: {date}. Một hạn chót có thể giúp bạn tập trung."
       ],
       "alert": [
-        "{goal} can rest for now. At this pace it reaches about {date}.",
-        "No deadline for {goal}, which is good while money is tight. Estimate: {date}."
+        "{goal} có thể tạm nghỉ. Với tốc độ này sẽ đạt khoảng {date}.",
+        "{goal} không có hạn, điều đó tốt khi tiền đang eo hẹp. Ước tính: {date}."
       ]
     },
     "goal.milestone25": {
       "calm": [
-        "25% of {goal} saved! {left} to go.",
-        "A quarter of the way to {goal}! Keep the ripples coming. {left} left."
+        "Đã tiết kiệm 25% {goal}! Còn {left}.",
+        "Đã được một phần tư chặng đến {goal}! Cứ thế tiếp nhé. Còn {left}."
       ],
       "caution": [
-        "25% of {goal} saved, even in a tight month. {left} to go.",
-        "A quarter of {goal} done! Keep it steady. {left} left."
+        "Đã tiết kiệm 25% {goal}, kể cả trong tháng eo hẹp. Còn {left}.",
+        "Đã xong một phần tư {goal}! Giữ vững nhịp. Còn {left}."
       ],
       "alert": [
-        "25% of {goal} saved! Let’s protect essentials while we keep going. {left} left.",
-        "A quarter of {goal} done. Great, even now. {left} to go."
+        "Đã tiết kiệm 25% {goal}! Mình bảo vệ thứ thiết yếu trong khi tiếp tục. Còn {left}.",
+        "Đã xong một phần tư {goal}. Tuyệt, kể cả lúc này. Còn {left}."
       ]
     },
     "goal.milestone50": {
       "calm": [
-        "Halfway to {goal}! {left} to go.",
-        "50% of {goal} saved. You’re on a roll! {left} left."
+        "Đã được nửa chặng đến {goal}! Còn {left}.",
+        "Đã tiết kiệm 50% {goal}. Bạn đang rất phong độ! Còn {left}."
       ],
       "caution": [
-        "Halfway to {goal}, even with a tight budget! {left} to go.",
-        "50% of {goal}: {left} left. Steady pace."
+        "Đã được nửa chặng đến {goal}, dù ngân sách eo hẹp! Còn {left}.",
+        "50% {goal}: còn {left}. Nhịp độ đều đặn."
       ],
       "alert": [
-        "Halfway to {goal}! Let’s focus on essentials for now, though. {left} left.",
-        "50% of {goal} saved. Amazing in a tight month. {left} to go."
+        "Đã được nửa chặng đến {goal}! Nhưng giờ hãy tập trung vào thứ thiết yếu. Còn {left}.",
+        "Đã tiết kiệm 50% {goal}. Tuyệt vời trong tháng eo hẹp. Còn {left}."
       ]
     },
     "goal.milestone75": {
       "calm": [
-        "75% of {goal}! Only {left} left.",
-        "Three quarters to {goal}. The finish line is close! {left} to go."
+        "75% {goal}! Chỉ còn {left}.",
+        "Ba phần tư chặng đến {goal}. Vạch đích đã gần! Còn {left}."
       ],
       "caution": [
-        "75% of {goal}! {left} left, steady does it.",
-        "Three quarters of {goal} saved. Great focus. {left} to go."
+        "75% {goal}! Còn {left}, cứ đều đặn là được.",
+        "Đã tiết kiệm ba phần tư {goal}. Tập trung tuyệt vời. Còn {left}."
       ],
       "alert": [
-        "75% of {goal} saved! Let’s finish the last {left} once money eases.",
-        "Three quarters of {goal}. Essentials first, then the final {left}."
+        "Đã tiết kiệm 75% {goal}! Hoàn tất {left} cuối cùng khi tiền dễ thở hơn nhé.",
+        "Ba phần tư {goal}. Thiết yếu trước, rồi đến {left} cuối cùng."
       ]
     },
     "goal.milestone100": {
       "calm": [
-        "100%! {goal} is fully saved! 🎉",
-        "Milestone unlocked: {goal} complete!"
+        "100%! {goal} đã tiết kiệm đủ! 🎉",
+        "Mở khóa cột mốc: {goal} hoàn thành!"
       ],
       "caution": [
-        "{goal} reached 100%! Enjoy it wisely.",
-        "Finished: {goal}! Great job staying steady."
+        "{goal} đạt 100%! Hãy tận hưởng thật khôn ngoan.",
+        "Hoàn tất: {goal}! Giỏi lắm vì luôn giữ vững nhịp."
       ],
       "alert": [
-        "{goal} is 100% saved! Let’s keep the rest for essentials.",
-        "You finished {goal}! Amazing, even this month."
+        "{goal} đã tiết kiệm 100%! Giữ phần còn lại cho thứ thiết yếu nhé.",
+        "Bạn đã hoàn thành {goal}! Tuyệt vời, kể cả tháng này."
       ]
     },
     "goal.atRisk": {
       "calm": [
-        "{goal} is slipping: at this pace it lands on {date}. {perDay} a day fixes it.",
-        "Heads-up: {goal} may miss its deadline ({date} at this pace). Try {perDay} a day."
+        "{goal} đang trượt: với tốc độ này sẽ xong vào {date}. {perDay} mỗi ngày sẽ khắc phục.",
+        "Chú ý: {goal} có thể trễ hạn ({date} với tốc độ này). Thử {perDay} mỗi ngày."
       ],
       "caution": [
-        "{goal} is at risk: current pace finishes on {date}. {perDay} a day fixes it.",
-        "To save {goal} on time, aim for {perDay} a day. Right now it lands on {date}."
+        "{goal} đang gặp rủi ro: tốc độ hiện tại xong vào {date}. {perDay} mỗi ngày sẽ khắc phục.",
+        "Để kịp {goal}, hãy nhắm {perDay} mỗi ngày. Hiện tại sẽ xong vào {date}."
       ],
       "alert": [
-        "{goal} is at risk ({date} at this pace), and money is tight. Let’s move the deadline.",
-        "{goal} would finish on {date}. Let’s protect essentials and adjust the plan."
+        "{goal} đang gặp rủi ro ({date} với tốc độ này), và tiền đang eo hẹp. Dời hạn nhé.",
+        "{goal} sẽ xong vào {date}. Mình bảo vệ thứ thiết yếu và điều chỉnh kế hoạch nhé."
       ]
     },
     "goal.contribution": {
       "calm": [
-        "+{amount} to {goal}! Now at {percent}%.",
-        "Saved {amount} for {goal}. {percent}% done!"
+        "+{amount} vào {goal}! Giờ đạt {percent}%.",
+        "Đã tiết kiệm {amount} cho {goal}. Xong {percent}%!"
       ],
       "caution": [
-        "+{amount} to {goal} ({percent}%). Mind your daily room too.",
-        "Saved {amount} for {goal}. {percent}% done. Great discipline."
+        "+{amount} vào {goal} ({percent}%). Nhớ để ý hạn mức hằng ngày nữa nhé.",
+        "Đã tiết kiệm {amount} cho {goal}. Xong {percent}%. Kỷ luật tuyệt vời."
       ],
       "alert": [
-        "+{amount} to {goal} ({percent}%). Make sure essentials are covered.",
-        "Saved {amount} for {goal}, {percent}% done. Pause if pay day gets tight."
+        "+{amount} vào {goal} ({percent}%). Hãy chắc thứ thiết yếu đã được lo.",
+        "Đã tiết kiệm {amount} cho {goal}, xong {percent}%. Tạm dừng nếu gần ngày lương mà eo hẹp."
       ]
     },
     "recurring.dueTomorrow": {
       "calm": [
-        "Reminder: {name} ({amount}) is due tomorrow.",
-        "Heads-up: {name} for {amount} comes out tomorrow."
+        "Nhắc nhở: {name} ({amount}) đến hạn ngày mai.",
+        "Chú ý: ngày mai sẽ trừ {name} {amount}."
       ],
       "caution": [
-        "{name} ({amount}) is due tomorrow. Keep that money aside.",
-        "Tomorrow: {name} for {amount}. Let’s keep today light."
+        "{name} ({amount}) đến hạn ngày mai. Hãy để riêng khoản đó.",
+        "Ngày mai: {name} {amount}. Hôm nay mình chi nhẹ nhé."
       ],
       "alert": [
-        "{name} ({amount}) is due tomorrow, and money is tight. Protect it today.",
-        "Tomorrow: {amount} for {name}. Please don’t spend it today."
+        "{name} ({amount}) đến hạn ngày mai, và tiền đang eo hẹp. Hôm nay hãy giữ lấy nó.",
+        "Ngày mai: {amount} cho {name}. Đừng tiêu khoản đó hôm nay nhé."
       ]
     },
     "recurring.autoLogged": {
       "calm": [
-        "Logged {name} ({amount}) automatically.",
-        "{name}, {amount}: auto-logged. One less thing to do."
+        "Đã tự động ghi {name} ({amount}).",
+        "{name}, {amount}: đã tự động ghi. Bớt một việc phải làm."
       ],
       "caution": [
-        "{name} ({amount}) auto-logged. Today’s room adjusted.",
-        "{amount} for {name} logged. Let’s keep today light."
+        "Đã tự động ghi {name} ({amount}). Hạn mức hôm nay đã được điều chỉnh.",
+        "Đã ghi {amount} cho {name}. Hôm nay mình chi nhẹ nhé."
       ],
       "alert": [
-        "{name} ({amount}) auto-logged. Money is tight now. Essentials only.",
-        "Logged {name}: {amount}. Let’s protect what’s left."
+        "Đã tự động ghi {name} ({amount}). Giờ tiền đang eo hẹp. Chỉ thứ thiết yếu.",
+        "Đã ghi {name}: {amount}. Mình bảo vệ phần còn lại nhé."
       ]
     },
     "afford.yes": {
       "calm": [
-        "Yes! You can afford {amount}. You’ll still have {left} for today.",
-        "Go for it: {amount} fits. {left} left after."
+        "Được! Bạn mua nổi {amount}. Hôm nay bạn vẫn còn {left}.",
+        "Cứ mua đi: {amount} vừa vặn. Sau đó còn {left}."
       ],
       "caution": [
-        "Yes, {amount} fits, leaving {left} today. Maybe skip extras after.",
-        "You can afford {amount}. {left} left. Keep the rest of today light."
+        "Được, {amount} vừa vặn, hôm nay còn {left}. Có lẽ sau đó bỏ qua khoản phụ.",
+        "Bạn mua nổi {amount}. Còn {left}. Giữ phần còn lại của hôm nay thật nhẹ."
       ],
       "alert": [
-        "Technically yes: {amount} leaves {left} today. But money is tight overall.",
-        "{amount} fits today, but leaves only {left}. Is it essential?"
+        "Về lý thuyết thì được: {amount} để lại {left} hôm nay. Nhưng nhìn chung tiền đang eo hẹp.",
+        "{amount} vừa với hôm nay, nhưng chỉ còn {left}. Có thiết yếu không?"
       ]
     },
     "afford.tight": {
       "calm": [
-        "{amount} fits, but leaves just {left} today. Your call!",
-        "Possible: {amount}, then {left} left. A bit tight."
+        "{amount} vừa, nhưng hôm nay chỉ còn {left}. Tùy bạn!",
+        "Được: {amount}, rồi còn {left}. Hơi căng."
       ],
       "caution": [
-        "{amount} would leave only {left} today. Could it wait?",
-        "Tight: {amount} uses nearly all of today. {left} left."
+        "{amount} sẽ chỉ để lại {left} hôm nay. Có thể đợi không?",
+        "Căng: {amount} dùng gần hết hôm nay. Còn {left}."
       ],
       "alert": [
-        "{amount} would leave {left}, and money is tight. I’d wait.",
-        "Very tight: {left} left after {amount}. Can it wait until pay day?"
+        "{amount} sẽ để lại {left}, và tiền đang eo hẹp. Mình sẽ đợi.",
+        "Rất căng: còn {left} sau {amount}. Có thể đợi đến ngày lương không?"
       ]
     },
     "afford.no": {
       "calm": [
-        "Not today: {amount} is {short} more than your safe amount. Tomorrow maybe?",
-        "Hmm, {amount} goes {short} over today’s room. Want to wait a day?"
+        "Hôm nay thì chưa: {amount} nhiều hơn mức an toàn {short}. Có lẽ ngày mai?",
+        "Hmm, {amount} vượt hạn mức hôm nay {short}. Đợi một ngày nhé?"
       ],
       "caution": [
-        "{amount} is {short} over today’s safe amount. Let’s wait.",
-        "Not today: {amount} is {short} too much. Could it wait until pay day?"
+        "{amount} vượt mức an toàn hôm nay {short}. Mình đợi nhé.",
+        "Hôm nay thì chưa: {amount} nhiều hơn {short}. Có thể đợi đến ngày lương không?"
       ],
       "alert": [
-        "No, {amount} is {short} over what’s safe, and money is tight.",
-        "Please skip it: {amount} goes {short} over."
+        "Không, {amount} vượt mức an toàn {short}, và tiền đang eo hẹp.",
+        "Hãy bỏ qua nhé: {amount} vượt {short}."
       ]
     },
     "split.result": {
       "calm": [
-        "{total} split {people, plural, one {# way} other {# ways}}: {each} each.",
-        "Each person pays {each}. Total {total}, {people, plural, one {# person} other {# people}}."
+        "{total} chia cho {people, plural, other {# người}}: mỗi người {each}.",
+        "Mỗi người trả {each}. Tổng {total}, {people, plural, other {# người}}."
       ],
       "caution": [
-        "{total} split {people, plural, one {# way} other {# ways}}: {each} each. Log only your share!",
-        "Your share: {each} of {total}."
+        "{total} chia cho {people, plural, other {# người}}: mỗi người {each}. Chỉ ghi phần của bạn thôi!",
+        "Phần của bạn: {each} trên {total}."
       ],
       "alert": [
-        "Your share is {each} of {total}. Make sure it fits today.",
-        "{each} each for {people, plural, one {# person} other {# people}}. Money’s tight, so let’s log just your part."
+        "Phần của bạn là {each} trên {total}. Hãy chắc nó vừa với hôm nay.",
+        "Mỗi người {each} cho {people, plural, other {# người}}. Tiền đang eo hẹp, nên chỉ ghi phần của bạn."
       ]
     },
     "summary.weekly": {
       "calm": [
-        "This week: {spent} spent. Top category: {category} ({amount}).",
-        "Weekly ripple: {spent} total, mostly {category} ({amount})."
+        "Tuần này: đã chi {spent}. Danh mục lớn nhất: {category} ({amount}).",
+        "Gợn sóng tuần: tổng {spent}, chủ yếu là {category} ({amount})."
       ],
       "caution": [
-        "This week: {spent}. {category} took {amount}. Let’s watch it.",
-        "Weekly recap: {spent} spent, {amount} on {category}. A little high."
+        "Tuần này: {spent}. {category} chiếm {amount}. Mình để ý nhé.",
+        "Tổng kết tuần: đã chi {spent}, {amount} cho {category}. Hơi cao."
       ],
       "alert": [
-        "This week: {spent}, too high for your budget. {category} was {amount}.",
-        "Weekly recap: {spent}. Let’s cut {category} ({amount}) next week."
+        "Tuần này: {spent}, quá cao so với ngân sách. {category} là {amount}.",
+        "Tổng kết tuần: {spent}. Tuần sau mình cắt bớt {category} ({amount}) nhé."
       ]
     },
     "summary.weeklyBetter": {
       "calm": [
-        "{spent} this week, {percent}% less than last week. Lovely!",
-        "You spent {percent}% less than last week ({spent}). Calm waters!"
+        "Tuần này {spent}, ít hơn tuần trước {percent}%. Tuyệt quá!",
+        "Bạn chi ít hơn tuần trước {percent}% ({spent}). Mặt nước yên ả!"
       ],
       "caution": [
-        "{percent}% less than last week ({spent}). Good direction!",
-        "Down {percent}%: {spent}. Keep it up."
+        "Ít hơn tuần trước {percent}% ({spent}). Đúng hướng rồi!",
+        "Giảm {percent}%: {spent}. Cứ thế nhé."
       ],
       "alert": [
-        "{percent}% less than last week. That really helps right now.",
-        "Down {percent}%: {spent}. Keep going, we need it."
+        "Ít hơn tuần trước {percent}%. Lúc này điều đó thật sự giúp ích.",
+        "Giảm {percent}%: {spent}. Tiếp tục nhé, mình cần điều đó."
       ]
     },
     "summary.weeklyWorse": {
       "calm": [
-        "{spent} this week, {percent}% more than last week. No worries, let’s balance.",
-        "Up {percent}% from last week ({spent}). A lighter week ahead?"
+        "Tuần này {spent}, nhiều hơn tuần trước {percent}%. Đừng lo, mình cân bằng lại nhé.",
+        "Tăng {percent}% so với tuần trước ({spent}). Tuần tới nhẹ nhàng hơn nhé?"
       ],
       "caution": [
-        "{percent}% more than last week: {spent}. Let’s slow down.",
-        "Up {percent}% ({spent}). Let’s trim a little next week."
+        "Nhiều hơn tuần trước {percent}%: {spent}. Mình chậm lại nhé.",
+        "Tăng {percent}% ({spent}). Tuần sau cắt bớt chút nhé."
       ],
       "alert": [
-        "{percent}% more than last week, and money is tight. Let’s cut back.",
-        "Up {percent}%: {spent}. Next week needs to be lighter."
+        "Nhiều hơn tuần trước {percent}%, và tiền đang eo hẹp. Mình cắt giảm nhé.",
+        "Tăng {percent}%: {spent}. Tuần sau cần nhẹ nhàng hơn."
       ]
     },
     "summary.monthly": {
       "calm": [
-        "This cycle: {spent} spent, {saved} saved. Top category: {category}.",
-        "Monthly recap: {spent} out, {saved} into goals. {category} led."
+        "Chu kỳ này: đã chi {spent}, tiết kiệm {saved}. Danh mục lớn nhất: {category}.",
+        "Tổng kết tháng: chi ra {spent}, {saved} vào mục tiêu. {category} dẫn đầu."
       ],
       "caution": [
-        "This cycle: {spent} spent, {saved} saved. {category} was heavy.",
-        "Monthly recap: {spent}, {saved} saved. Let’s plan {category} better next cycle."
+        "Chu kỳ này: đã chi {spent}, tiết kiệm {saved}. {category} khá nặng.",
+        "Tổng kết tháng: {spent}, tiết kiệm {saved}. Chu kỳ sau mình lên kế hoạch {category} tốt hơn nhé."
       ],
       "alert": [
-        "This cycle: {spent} spent, {saved} saved. Let’s plan a calmer next cycle, starting with {category}.",
-        "Tough month: {spent}, {saved} saved. {category} needs a lower budget."
+        "Chu kỳ này: đã chi {spent}, tiết kiệm {saved}. Mình lên kế hoạch cho chu kỳ sau êm ả hơn, bắt đầu từ {category}.",
+        "Tháng khó khăn: {spent}, tiết kiệm {saved}. {category} cần ngân sách thấp hơn."
       ]
     },
     "tip.general": {
       "calm": [
-        "Tip: log spends right away. Ten seconds now, a clear picture later.",
-        "Tip: a 24-hour pause before buying extras saves surprisingly much."
+        "Mẹo: ghi chi tiêu ngay lập tức. Mười giây bây giờ, bức tranh rõ ràng về sau.",
+        "Mẹo: chờ 24 giờ trước khi mua đồ phụ giúp tiết kiệm bất ngờ."
       ],
       "caution": [
-        "Tip: pick one category to trim this week.",
-        "Tip: plan meals for three days. It cuts food costs fast."
+        "Mẹo: chọn một danh mục để cắt giảm tuần này.",
+        "Mẹo: lên thực đơn cho ba ngày. Giảm chi phí ăn uống rất nhanh."
       ],
       "alert": [
-        "Tip: list your essentials until pay day. Everything else can wait.",
-        "Tip: try a no-spend day tomorrow. It buys real breathing room."
+        "Mẹo: liệt kê những thứ thiết yếu đến ngày lương. Mọi thứ khác có thể đợi.",
+        "Mẹo: thử một ngày không tiêu vào ngày mai. Nó cho bạn khoảng thở thật sự."
       ]
     },
     "tip.food": {
       "calm": [
-        "Food tip: brewing coffee at home a few days a week adds up nicely.",
-        "Food tip: batch-cook once, eat well three times."
+        "Mẹo ăn uống: pha cà phê ở nhà vài ngày mỗi tuần sẽ tiết kiệm đáng kể.",
+        "Mẹo ăn uống: nấu một lần, ăn ngon ba bữa."
       ],
       "caution": [
-        "Food tip: delivery fees add up. Try picking up instead.",
-        "Food tip: set a weekly food amount and check it midweek."
+        "Mẹo ăn uống: phí giao hàng cộng dồn nhanh. Thử tự đến lấy.",
+        "Mẹo ăn uống: đặt một khoản ăn uống mỗi tuần và kiểm tra vào giữa tuần."
       ],
       "alert": [
-        "Food tip: plan meals from your pantry until pay day.",
-        "Food tip: skip delivery entirely this week."
+        "Mẹo ăn uống: lên thực đơn từ đồ có sẵn trong bếp đến ngày lương.",
+        "Mẹo ăn uống: bỏ hẳn đồ giao tận nơi tuần này."
       ]
     },
     "tip.transport": {
       "calm": [
-        "Transport tip: short trips on foot are free and good for you.",
-        "Transport tip: combine errands into one trip."
+        "Mẹo đi lại: quãng ngắn đi bộ vừa miễn phí vừa tốt cho sức khỏe.",
+        "Mẹo đi lại: gộp các việc vặt vào một chuyến."
       ],
       "caution": [
-        "Transport tip: try public transport for one commute this week.",
-        "Transport tip: plan routes to avoid surge pricing."
+        "Mẹo đi lại: thử đi phương tiện công cộng một lần đi làm tuần này.",
+        "Mẹo đi lại: lên lộ trình để tránh giá giờ cao điểm."
       ],
       "alert": [
-        "Transport tip: essential trips only until pay day.",
-        "Transport tip: public transport or walking this week."
+        "Mẹo đi lại: chỉ đi những chuyến cần thiết đến ngày lương.",
+        "Mẹo đi lại: tuần này đi phương tiện công cộng hoặc đi bộ."
       ]
     },
     "tip.subscriptions": {
       "calm": [
-        "Subscription tip: review them once a month and cancel what you don’t use.",
-        "Subscription tip: share family plans with friends or family."
+        "Mẹo gói đăng ký: rà soát mỗi tháng một lần và hủy những gói không dùng.",
+        "Mẹo gói đăng ký: chia sẻ gói gia đình với bạn bè hoặc người thân."
       ],
       "caution": [
-        "Subscription tip: pause one service this month.",
-        "Subscription tip: look for subscriptions you forgot about."
+        "Mẹo gói đăng ký: tạm dừng một dịch vụ trong tháng này.",
+        "Mẹo gói đăng ký: tìm những gói bạn đã quên."
       ],
       "alert": [
-        "Subscription tip: pause every non-essential subscription until pay day.",
-        "Subscription tip: cancel anything you haven’t used this month."
+        "Mẹo gói đăng ký: tạm dừng mọi gói không thiết yếu đến ngày lương.",
+        "Mẹo gói đăng ký: hủy bất cứ gói nào bạn không dùng trong tháng này."
       ]
     },
     "tip.impulse": {
       "calm": [
-        "Impulse tip: put it in the cart, wait 24 hours, then decide.",
-        "Impulse tip: ask how many hours of work this purchase costs."
+        "Mẹo chống bốc đồng: bỏ vào giỏ, chờ 24 giờ rồi hãy quyết định.",
+        "Mẹo chống bốc đồng: tự hỏi món này tốn bao nhiêu giờ làm việc."
       ],
       "caution": [
-        "Impulse tip: wait until tomorrow before any extra purchase.",
-        "Impulse tip: ask me “Can I afford this?” before buying."
+        "Mẹo chống bốc đồng: đợi đến mai trước bất kỳ khoản mua thêm nào.",
+        "Mẹo chống bốc đồng: hỏi mình “Mình có mua nổi không?” trước khi mua."
       ],
       "alert": [
-        "Impulse tip: no extra purchases until pay day. Wishlist it instead.",
-        "Impulse tip: delete shopping apps for a while."
+        "Mẹo chống bốc đồng: không mua thêm gì đến ngày lương. Cho vào danh sách mong muốn.",
+        "Mẹo chống bốc đồng: tạm xóa các ứng dụng mua sắm."
       ]
     },
     "encourage.streak": {
       "calm": [
-        "{days, plural, one {# day} other {# days}} logging streak! Love the consistency.",
-        "You’ve logged {days, plural, one {# day} other {# days}} in a row. Small habit, big clarity."
+        "Chuỗi ghi chép {days, plural, other {# ngày}}! Thích sự đều đặn này.",
+        "Bạn đã ghi {days, plural, other {# ngày}} liên tiếp. Thói quen nhỏ, sáng tỏ lớn."
       ],
       "caution": [
-        "{days, plural, one {# day} other {# days}} logging streak. That’s exactly what tight weeks need.",
-        "Streak: {days, plural, one {# day} other {# days}}. Your forecasts are sharp."
+        "Chuỗi ghi chép {days, plural, other {# ngày}}. Đúng là điều tuần eo hẹp cần.",
+        "Chuỗi: {days, plural, other {# ngày}}. Dự báo của bạn rất chính xác."
       ],
       "alert": [
-        "{days, plural, one {# day} other {# days}} streak, even when it’s hard. That matters.",
-        "Logging {days, plural, one {# day} other {# days}} in a row helps me protect you."
+        "Chuỗi {days, plural, other {# ngày}}, kể cả khi khó khăn. Điều đó quan trọng.",
+        "Ghi {days, plural, other {# ngày}} liên tiếp giúp mình bảo vệ bạn."
       ]
     },
     "encourage.general": {
       "calm": [
-        "You’re doing great. Calm money, calm mind.",
-        "Every small choice is a ripple in the right direction."
+        "Bạn đang làm rất tốt. Tiền bình yên, lòng bình yên.",
+        "Mỗi lựa chọn nhỏ là một gợn sóng đi đúng hướng."
       ],
       "caution": [
-        "Tight weeks happen. You’re handling it.",
-        "One careful day at a time. You’ve got this."
+        "Tuần eo hẹp vẫn xảy ra. Bạn đang xoay xở tốt.",
+        "Từng ngày cẩn thận một. Bạn làm được mà."
       ],
       "alert": [
-        "This is a tough stretch, but you’re not alone. Let’s go day by day.",
-        "Money’s tight, and you’re still showing up. That counts."
+        "Đây là giai đoạn khó, nhưng bạn không đơn độc. Mình đi từng ngày nhé.",
+        "Tiền eo hẹp, và bạn vẫn kiên trì. Điều đó có ý nghĩa."
       ]
     },
     "encourage.underBudget": {
       "calm": [
-        "{category} is under budget. Nicely done!",
-        "You kept {category} low this cycle. Great job!"
+        "{category} dưới ngân sách. Làm tốt lắm!",
+        "Bạn giữ {category} ở mức thấp trong chu kỳ này. Giỏi lắm!"
       ],
       "caution": [
-        "{category} is under budget. That helps balance the rest.",
-        "Nice: {category} stays low."
+        "{category} dưới ngân sách. Điều đó giúp cân bằng phần còn lại.",
+        "Tốt: {category} vẫn thấp."
       ],
       "alert": [
-        "{category} is under budget. Great, every bit helps right now.",
-        "Good news in a tight month: {category} is low."
+        "{category} dưới ngân sách. Tuyệt, lúc này từng chút đều có ích.",
+        "Tin vui trong tháng eo hẹp: {category} đang thấp."
       ]
     },
     "error.offline": {
       "calm": [
-        "You’re offline. I’ll save everything and sync later.",
-        "No internet right now. Your entries are safe on this device."
+        "Bạn đang ngoại tuyến. Mình sẽ lưu mọi thứ và đồng bộ sau.",
+        "Hiện không có internet. Các mục của bạn vẫn an toàn trên thiết bị này."
       ],
       "caution": [
-        "Offline right now. Your logs are saved on this device.",
-        "Can’t reach the internet. I’ll sync your spends later."
+        "Đang ngoại tuyến. Ghi chép của bạn được lưu trên thiết bị này.",
+        "Không kết nối được internet. Mình sẽ đồng bộ chi tiêu sau."
       ],
       "alert": [
-        "You’re offline. Keep logging; the numbers matter now.",
-        "No internet. I’ll sync as soon as you’re back."
+        "Bạn đang ngoại tuyến. Cứ ghi tiếp; giờ các con số rất quan trọng.",
+        "Không có internet. Mình sẽ đồng bộ ngay khi bạn có mạng."
       ]
     },
     "error.aiUnavailable": {
       "calm": [
-        "My chat brain is napping. Here’s what I know from your numbers.",
-        "I can’t reach my AI helper right now, but your numbers are ready."
+        "Bộ não trò chuyện của mình đang chợp mắt. Đây là những gì mình biết từ số liệu của bạn.",
+        "Mình chưa kết nối được trợ lý AI, nhưng số liệu của bạn đã sẵn sàng."
       ],
       "caution": [
-        "AI is unavailable. Quick answers still work.",
-        "Can’t chat freely right now. Choose a question below."
+        "AI không khả dụng. Câu trả lời nhanh vẫn hoạt động.",
+        "Giờ chưa trò chuyện tự do được. Hãy chọn một câu hỏi bên dưới."
       ],
       "alert": [
-        "AI is down, but your warnings still work. Check the quick answers.",
-        "Can’t chat right now. Your safe-to-spend is still accurate."
+        "AI đang gặp sự cố, nhưng cảnh báo vẫn hoạt động. Xem các câu trả lời nhanh nhé.",
+        "Giờ chưa trò chuyện được. Số tiền an toàn để tiêu của bạn vẫn chính xác."
       ]
     },
     "error.invalidAmount": {
       "calm": [
-        "Hmm, that amount doesn’t look right. Try just the number.",
-        "I couldn’t read that amount. Something like 25000 works."
+        "Hmm, số tiền đó có vẻ không đúng. Thử chỉ nhập con số.",
+        "Mình không đọc được số tiền đó. Kiểu như 25000 là được."
       ],
       "caution": [
-        "That amount didn’t work. Try digits only, like 15000.",
-        "I couldn’t understand the amount. One more try?"
+        "Số tiền đó không hợp lệ. Thử chỉ nhập chữ số, như 15000.",
+        "Mình không hiểu số tiền đó. Thử lại lần nữa nhé?"
       ],
       "alert": [
-        "That amount isn’t valid. Please enter it again so the numbers stay exact.",
-        "I couldn’t read the amount. Digits only, please."
+        "Số tiền đó không hợp lệ. Hãy nhập lại để các con số luôn chính xác.",
+        "Mình không đọc được số tiền. Chỉ nhập chữ số thôi nhé."
       ]
     },
     "error.notUnderstood": {
       "calm": [
-        "I didn’t catch that. Try “Can I afford 50000?” or tap a question below.",
-        "Hmm, I’m not sure what you mean. Pick a quick question?"
+        "Mình chưa hiểu. Thử “Mình có mua nổi 50000 không?” hoặc chạm câu hỏi bên dưới.",
+        "Hmm, mình chưa chắc ý bạn. Chọn một câu hỏi nhanh nhé?"
       ],
       "caution": [
-        "I didn’t understand. Try “How much can I spend today?”",
-        "Sorry, that one went over my head. Tap a quick question?"
+        "Mình chưa hiểu. Thử “Hôm nay mình tiêu được bao nhiêu?”",
+        "Xin lỗi, câu này mình chưa hiểu. Chạm một câu hỏi nhanh nhé?"
       ],
       "alert": [
-        "I didn’t catch that. Tap “Safe today” for your most important number.",
-        "Sorry, I missed that. Try “Can I afford 20000?”"
+        "Mình chưa hiểu. Chạm “An toàn hôm nay” để xem con số quan trọng nhất.",
+        "Xin lỗi, mình bỏ lỡ rồi. Thử “Mình có mua nổi 20000 không?”"
       ]
     },
     "onboarding.welcome": {
       "calm": [
-        "Hi, I’m Plip! I’ll help your money last until pay day.",
-        "Welcome to Ripplewise! Small spends, big ripples. Let’s set things up."
+        "Chào, mình là Plip! Mình sẽ giúp tiền của bạn đủ dùng đến ngày lương.",
+        "Chào mừng đến Ripplewise! Chi tiêu nhỏ, gợn sóng lớn. Cùng thiết lập nhé."
       ],
       "caution": [
-        "Hi, I’m Plip! Let’s set up your budget so I can warn you early.",
-        "Welcome! A quick setup and I’ll start guarding your pay day."
+        "Chào, mình là Plip! Cùng thiết lập ngân sách để mình cảnh báo sớm nhé.",
+        "Chào mừng! Thiết lập nhanh là mình bắt đầu canh giữ ngày lương cho bạn."
       ],
       "alert": [
-        "Hi, I’m Plip. Let’s set things up fast so I can help right away.",
-        "Welcome! A short setup, then we’ll get your month under control."
+        "Chào, mình là Plip. Cùng thiết lập thật nhanh để mình giúp ngay.",
+        "Chào mừng! Thiết lập ngắn thôi, rồi mình cùng kiểm soát tháng của bạn."
       ]
     },
     "onboarding.language": {
       "calm": [
-        "Pick your language. I’ll speak it everywhere, even in notifications.",
-        "Which language feels like home? Choose below."
+        "Chọn ngôn ngữ của bạn. Mình sẽ dùng nó ở mọi nơi, kể cả thông báo.",
+        "Ngôn ngữ nào khiến bạn thấy thân thuộc? Chọn bên dưới."
       ],
       "caution": [
-        "Choose your language so warnings are crystal clear.",
-        "Pick a language. I’ll use it for every tip and alert."
+        "Chọn ngôn ngữ để cảnh báo thật rõ ràng.",
+        "Chọn một ngôn ngữ. Mình sẽ dùng nó cho mọi mẹo và cảnh báo."
       ],
       "alert": [
-        "Choose your language so you never miss an important warning.",
-        "Pick a language. Alerts need to be instantly clear."
+        "Chọn ngôn ngữ để bạn không bỏ lỡ cảnh báo quan trọng.",
+        "Chọn một ngôn ngữ. Cảnh báo cần rõ ngay lập tức."
       ]
     },
     "onboarding.currency": {
       "calm": [
-        "Which currency do you use? I’ll format everything for it.",
-        "Pick your currency and timezone. I guessed them already."
+        "Bạn dùng loại tiền nào? Mình sẽ định dạng mọi thứ theo nó.",
+        "Chọn tiền tệ và múi giờ. Mình đã đoán sẵn rồi."
       ],
       "caution": [
-        "Choose your currency so every number is exact.",
-        "Confirm your currency and timezone. Dates and amounts depend on them."
+        "Chọn tiền tệ để mọi con số đều chính xác.",
+        "Xác nhận tiền tệ và múi giờ. Ngày tháng và số tiền phụ thuộc vào chúng."
       ],
       "alert": [
-        "Choose your currency and timezone. Exact numbers matter.",
-        "Confirm your currency so warnings use the right amounts."
+        "Chọn tiền tệ và múi giờ. Con số chính xác rất quan trọng.",
+        "Xác nhận tiền tệ để cảnh báo dùng đúng số tiền."
       ]
     },
     "onboarding.income": {
       "calm": [
-        "How much comes in each month, and on which day? That’s your cycle.",
-        "Tell me your monthly income and pay day. I’ll plan from there."
+        "Mỗi tháng có bao nhiêu tiền về, vào ngày nào? Đó là chu kỳ của bạn.",
+        "Cho mình biết thu nhập hằng tháng và ngày lương. Mình sẽ lập kế hoạch từ đó."
       ],
       "caution": [
-        "Enter your income and pay day so I can spot tight spots early.",
-        "Your income and pay day drive every forecast. Let’s add them."
+        "Nhập thu nhập và ngày lương để mình sớm phát hiện lúc eo hẹp.",
+        "Thu nhập và ngày lương quyết định mọi dự báo. Thêm vào nhé."
       ],
       "alert": [
-        "Add your income and pay day so I can warn you in time.",
-        "How much comes in, and when? I need it to protect your month."
+        "Thêm thu nhập và ngày lương để mình cảnh báo kịp thời.",
+        "Có bao nhiêu tiền về, và khi nào? Mình cần biết để bảo vệ tháng của bạn."
       ]
     },
     "onboarding.budgets": {
       "calm": [
-        "Set budgets for your main categories. You can change them anytime.",
-        "How much for food, transport and fun? Rough guesses are fine."
+        "Đặt ngân sách cho các danh mục chính. Bạn có thể đổi bất cứ lúc nào.",
+        "Bao nhiêu cho ăn uống, đi lại và vui chơi? Ước lượng sơ bộ là được."
       ],
       "caution": [
-        "Set category budgets so I can warn you before you overspend.",
-        "Food and transport budgets first. They’re the usual ripples."
+        "Đặt ngân sách theo danh mục để mình cảnh báo trước khi bạn chi quá tay.",
+        "Ngân sách ăn uống và đi lại trước. Đó là những gợn sóng quen thuộc."
       ],
       "alert": [
-        "Let’s set budgets now. They’re your early warning system.",
-        "Budget food and transport first. That’s where money leaks."
+        "Đặt ngân sách ngay nhé. Đó là hệ thống cảnh báo sớm của bạn.",
+        "Đặt ngân sách ăn uống và đi lại trước. Tiền hay rò rỉ ở đó."
       ]
     },
     "onboarding.goal": {
       "calm": [
-        "Saving for something? Add a goal and I’ll plan it with you.",
-        "Dreaming of something? Make it a goal!"
+        "Đang tiết kiệm cho điều gì à? Thêm mục tiêu và mình cùng lập kế hoạch.",
+        "Đang mơ về điều gì đó? Biến nó thành mục tiêu nhé!"
       ],
       "caution": [
-        "Want a savings goal? I’ll make sure it fits your budget.",
-        "Add a goal if you like. I’ll keep it realistic."
+        "Muốn có mục tiêu tiết kiệm? Mình sẽ đảm bảo nó vừa với ngân sách.",
+        "Thêm mục tiêu nếu bạn muốn. Mình sẽ giữ nó thực tế."
       ],
       "alert": [
-        "Goals can wait if money is tight. You can add one later.",
-        "Want to add a small goal? Totally optional."
+        "Mục tiêu có thể đợi nếu tiền eo hẹp. Bạn có thể thêm sau.",
+        "Muốn thêm một mục tiêu nhỏ không? Hoàn toàn tùy chọn."
       ]
     },
     "onboarding.done": {
       "calm": [
-        "All set! Log your first spend and watch the ripples.",
-        "You’re ready! Your dashboard is waiting."
+        "Xong rồi! Ghi khoản chi đầu tiên và ngắm những gợn sóng.",
+        "Bạn đã sẵn sàng! Bảng điều khiển đang chờ."
       ],
       "caution": [
-        "All set! Log daily and I’ll warn you early.",
-        "Setup done. Check your safe-to-spend each morning."
+        "Xong rồi! Ghi mỗi ngày và mình sẽ cảnh báo sớm.",
+        "Thiết lập xong. Mỗi sáng hãy xem số tiền có thể tiêu."
       ],
       "alert": [
-        "All set. Let’s look at today’s safe amount right away.",
-        "Setup done. I’ll watch your budget closely from now on."
+        "Xong rồi. Cùng xem ngay mức an toàn hôm nay nhé.",
+        "Thiết lập xong. Từ giờ mình sẽ theo sát ngân sách của bạn."
       ]
     },
     "notifications.ask": {
       "calm": [
-        "Can I send you gentle warnings before you overspend?",
-        "Want a heads-up when a budget gets close? Turn on notifications."
+        "Mình gửi cảnh báo nhẹ nhàng trước khi bạn chi quá tay được không?",
+        "Muốn được báo khi ngân sách gần cạn? Bật thông báo nhé."
       ],
       "caution": [
-        "Notifications help me warn you before budgets run out. Allow them?",
-        "Let me alert you early. Turn on notifications?"
+        "Thông báo giúp mình cảnh báo trước khi ngân sách cạn. Cho phép nhé?",
+        "Để mình báo sớm cho bạn. Bật thông báo nhé?"
       ],
       "alert": [
-        "Please allow notifications. Money is tight and warnings matter.",
-        "Turn on notifications so I can warn you in time."
+        "Hãy cho phép thông báo. Tiền đang eo hẹp và cảnh báo rất quan trọng.",
+        "Bật thông báo để mình cảnh báo kịp thời."
       ]
     },
     "notifications.enabled": {
       "calm": [
-        "Notifications on! I’ll only ping you when it matters.",
-        "Done! You’ll get gentle heads-ups."
+        "Đã bật thông báo! Mình chỉ báo khi thật sự cần.",
+        "Xong! Bạn sẽ nhận những lời nhắc nhẹ nhàng."
       ],
       "caution": [
-        "Notifications on. I’ll warn you at 80% budgets and pace changes.",
-        "Enabled! You’ll hear from me before things get tight."
+        "Đã bật thông báo. Mình sẽ cảnh báo khi ngân sách đạt 80% và khi tốc độ chi thay đổi.",
+        "Đã bật! Bạn sẽ nghe từ mình trước khi mọi thứ eo hẹp."
       ],
       "alert": [
-        "Notifications on. I’ll alert you right away if things get worse.",
-        "Enabled. You won’t miss an urgent warning."
+        "Đã bật thông báo. Mình sẽ cảnh báo ngay nếu tình hình xấu đi.",
+        "Đã bật. Bạn sẽ không bỏ lỡ cảnh báo khẩn nào."
       ]
     },
     "notifications.denied": {
       "calm": [
-        "No notifications, no problem. I’ll show warnings here instead.",
-        "Okay! You’ll find all warnings in the app."
+        "Không thông báo cũng không sao. Mình sẽ hiện cảnh báo ở đây.",
+        "Được! Bạn sẽ thấy mọi cảnh báo trong ứng dụng."
       ],
       "caution": [
-        "Okay, no notifications. Please check in daily so warnings don’t slip by.",
-        "Got it. Warnings will show in the app only."
+        "Được, không thông báo. Hãy ghé mỗi ngày để không bỏ lỡ cảnh báo.",
+        "Đã rõ. Cảnh báo sẽ chỉ hiện trong ứng dụng."
       ],
       "alert": [
-        "Okay. Money is tight, so please open the app daily for warnings.",
-        "No notifications. Check your dashboard every day, please."
+        "Được. Tiền đang eo hẹp, nên hãy mở ứng dụng mỗi ngày để xem cảnh báo.",
+        "Không thông báo. Hãy xem bảng điều khiển mỗi ngày nhé."
       ]
     },
     "quietHours.set": {
       "calm": [
-        "Quiet hours set: no pings from {start} to {end}.",
-        "Shh! I’ll stay quiet between {start} and {end}."
+        "Đã đặt giờ yên lặng: không thông báo từ {start} đến {end}.",
+        "Suỵt! Mình sẽ im lặng từ {start} đến {end}."
       ],
       "caution": [
-        "Quiet hours set: {start} to {end}. Warnings wait until morning.",
-        "No pings from {start} to {end}. I’ll save warnings for later."
+        "Đã đặt giờ yên lặng: {start} đến {end}. Cảnh báo sẽ đợi đến sáng.",
+        "Không thông báo từ {start} đến {end}. Mình sẽ để dành cảnh báo cho sau."
       ],
       "alert": [
-        "Quiet hours set: {start} to {end}. Urgent warnings will wait until {end}.",
-        "No pings from {start} to {end}. Check the app if you’re worried."
+        "Đã đặt giờ yên lặng: {start} đến {end}. Cảnh báo khẩn sẽ đợi đến {end}.",
+        "Không thông báo từ {start} đến {end}. Hãy mở ứng dụng nếu bạn lo lắng."
       ]
     },
     "reminder.daily": {
       "calm": [
-        "How was today? Logging takes ten seconds.",
-        "Daily ripple check: anything to add today?"
+        "Hôm nay thế nào? Ghi lại chỉ mất mười giây.",
+        "Điểm tin gợn sóng hằng ngày: hôm nay có gì cần thêm không?"
       ],
       "caution": [
-        "Quick check-in: log today’s spends so warnings stay early.",
-        "Ten seconds now keeps tomorrow’s numbers right."
+        "Điểm tin nhanh: ghi chi tiêu hôm nay để cảnh báo đến sớm.",
+        "Mười giây bây giờ giữ cho số liệu ngày mai chính xác."
       ],
       "alert": [
-        "Please log today’s spends. Money is tight and every number counts.",
-        "Daily check-in: let’s keep the forecast exact."
+        "Hãy ghi chi tiêu hôm nay. Tiền đang eo hẹp và mỗi con số đều quan trọng.",
+        "Điểm tin hằng ngày: cùng giữ dự báo thật chính xác."
       ]
     }
   }
