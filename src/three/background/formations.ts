@@ -1,11 +1,11 @@
 /**
  * Ornament layouts per route. x/y are fractions (-1..1) of the visible half-width/height at that depth, so a
  * formation fits any viewport; z is world depth (camera at z = 10). Droplets: [x, y, z, size]; the low tier uses
- * the first four. Keep ornaments out of each page's main text column. Rings: [x, y, z, radius]. Rods (light blades): [x, y, z, angle°, length]; length 0 hides one.
+ * the first four. Keep ornaments out of each page's main text column.
  */
 export type Slot = [number, number, number, number];
 export type Rod = [number, number, number, number, number];
-export type Formation = { droplets: Slot[]; rings: Slot[]; rods: Rod[] };
+export type Formation = { droplets: Slot[] };
 export type FormationName =
   | 'landing'
   | 'features'
@@ -47,123 +47,33 @@ export const FORMATIONS: Record<FormationName, Formation> = {
       [0.93, 0.86, -3.8, 0.18],
       [-0.55, 0.88, -4.2, 0.14],
       [0.6, -0.78, -3.2, 0.17],
-    ],
-    rings: [
-      [0, -0.28, -2.5, 1.5],
-      [0, -0.28, -3.2, 2.7],
-      [0, -0.28, -4, 4.1],
-    ],
-    rods: [
-      [-0.94, 0.7, -3.4, 18, 2.2],
-      [0.95, -0.5, -3, 18, 2.6],
-      [0, 0, 0, 0, 0],
-    ],
+    ],
   },
   features: {
     // coverflow in the middle: ornaments lift above and sink below the cards
-    droplets: line(-0.9, 0.86, 0.9, 0.86, -2.6, 0.2, 0.2),
-    rings: [
-      [-0.9, 0.7, -3, 0.9],
-      [0.9, -0.85, -3, 1.1],
-      [0.9, -0.85, -3.6, 1.8],
-    ],
-    rods: [
-      [-0.96, 0, -3, 90, 3.6],
-      [0.96, 0, -3, 90, 3.6],
-      [0, 0, 0, 0, 0],
-    ],
+    droplets: line(-0.9, 0.86, 0.9, 0.86, -2.6, 0.2, 0.2),
   },
   story: {
-    // philosophy paragraph: one drop falls, its rings spread to the side of the text
-    droplets: arc(-0.62, -0.1, 0.22, 0.5, 60, 300, -2, 0.22),
-    rings: [
-      [-0.62, -0.1, -2.5, 0.5],
-      [-0.62, -0.1, -3, 0.95],
-      [-0.62, -0.1, -3.5, 1.45],
-    ],
-    rods: [
-      [0.9, 0.72, -3.4, -24, 2.2],
-      [0, 0, 0, 0, 0],
-      [0, 0, 0, 0, 0],
-    ],
+    // philosophy paragraph: the droplets arc beside the text
+    droplets: arc(-0.62, -0.1, 0.22, 0.5, 60, 300, -2, 0.22),
   },
   bento: {
-    droplets: line(-0.9, -0.84, 0.9, -0.84, -2.4, 0.16, 0.26),
-    rings: [
-      [0.86, 0.78, -3, 1.2],
-      [-0.86, 0.78, -3, 1.2],
-      [0, 0, 0, 0],
-    ],
-    rods: [
-      [-0.97, -0.2, -3.4, 0, 2.6],
-      [0.97, 0.2, -3.4, 0, 2.6],
-      [0, 0, 0, 0, 0],
-    ],
+    droplets: line(-0.9, -0.84, 0.9, -0.84, -2.4, 0.16, 0.26),
   },
   closing: {
-    droplets: arc(0, 0.1, 0.92, 0.75, 20, 160, -2.4, 0.22),
-    rings: [
-      [0, -0.95, -2.5, 1.2],
-      [0, -0.95, -3.2, 2.1],
-      [0, -0.95, -4, 3.2],
-    ],
-    rods: [
-      [-0.9, 0.6, -3, -32, 2.4],
-      [0.9, 0.6, -3, 32, 2.4],
-      [0, 0, 0, 0, 0],
-    ],
+    droplets: arc(0, 0.1, 0.92, 0.75, 20, 160, -2.4, 0.22),
   },
   pricing: {
-    droplets: line(-0.85, 0.82, 0.85, 0.82, -2, 0.22, 0.22),
-    rings: [
-      [0, -0.1, -4, 2.6],
-      [-0.62, -0.1, -3.5, 1.4],
-      [0.62, -0.1, -3.5, 1.4],
-    ],
-    rods: [
-      [-0.62, 0, -3, 90, 4.2],
-      [0, 0, -3.6, 90, 5],
-      [0.62, 0, -3, 90, 4.2],
-    ],
+    droplets: line(-0.85, 0.82, 0.85, 0.82, -2, 0.22, 0.22),
   },
   auth: {
-    droplets: arc(0, 0.02, 0.58, 0.72, 0, 315, -2, 0.26),
-    rings: [
-      [0, 0, -3, 2.1],
-      [0, 0, -3.5, 2.8],
-      [0, 0, -4, 3.6],
-    ],
-    rods: [
-      [-0.82, 0.6, -2.5, -28, 2.4],
-      [0.82, -0.6, -2.5, -28, 2.4],
-      [0, 0, 0, 0, 0],
-    ],
+    droplets: arc(0, 0.02, 0.58, 0.72, 0, 315, -2, 0.26),
   },
   onboarding: {
-    droplets: line(-0.88, -0.78, 0.88, 0.78, -1.5, 0.18, 0.4),
-    rings: [
-      [-0.8, -0.75, -2, 1],
-      [0, 0, -3, 1.6],
-      [0.8, 0.75, -3.5, 2.2],
-    ],
-    rods: [
-      [-0.7, 0.62, -2.5, 42, 2.4],
-      [0.7, -0.62, -2.5, 42, 2.4],
-      [0, 0, 0, 0, 0],
-    ],
+    droplets: line(-0.88, -0.78, 0.88, 0.78, -1.5, 0.18, 0.4),
   },
   dashboard: {
-    droplets: line(-0.9, 0.82, 0.9, 0.62, -2.2, 0.2, 0.3),
-    rings: [
-      [0.78, 0.66, -3, 1.4],
-      [0.78, 0.66, -3.5, 2.1],
-      [-0.85, -0.8, -2.5, 1.2],
-    ],
-    rods: [
-      [0.94, 0.1, -2.5, 90, 3.2],
-      [0.86, -0.2, -3.4, 90, 2.4],
-      [-0.94, -0.3, -3, 90, 2.2],
-    ],
+    droplets: line(-0.9, 0.82, 0.9, 0.62, -2.2, 0.2, 0.3),
   },
   goals: {
     droplets: Array.from({ length: 8 }, (_, i): Slot => [
@@ -171,43 +81,13 @@ export const FORMATIONS: Record<FormationName, Formation> = {
       -0.85 + i * 0.24,
       -1.8 - (i % 3),
       0.16 + i * 0.035,
-    ]),
-    rings: [
-      [0.78, -0.6, -2, 0.9],
-      [0.78, 0, -2.6, 1.2],
-      [0.78, 0.6, -3.2, 1.5],
-    ],
-    rods: [
-      [0.62, -0.2, -3, 64, 3.4],
-      [0.94, 0.3, -3.6, 64, 2.6],
-      [-0.9, 0.7, -3, 64, 1.6],
-    ],
+    ]),
   },
   chat: {
-    droplets: arc(-0.8, -0.45, 0.25, 0.42, -80, 120, -1.6, 0.26),
-    rings: [
-      [-0.78, -0.35, -3, 1],
-      [-0.78, -0.35, -3.4, 1.8],
-      [-0.78, -0.35, -3.8, 2.6],
-    ],
-    rods: [
-      [0, -0.92, -3, 0, 5],
-      [0.35, -0.82, -3.8, 0, 3],
-      [0, 0, 0, 0, 0],
-    ],
+    droplets: arc(-0.8, -0.45, 0.25, 0.42, -80, 120, -1.6, 0.26),
   },
   settings: {
-    droplets: line(0.55, 0.85, 0.95, 0.55, -4, 0.16, 0.2),
-    rings: [
-      [0.85, 0.75, -4, 1.1],
-      [0, 0, 0, 0],
-      [0, 0, 0, 0],
-    ],
-    rods: [
-      [0, 0, 0, 0, 0],
-      [0, 0, 0, 0, 0],
-      [0, 0, 0, 0, 0],
-    ],
+    droplets: line(0.55, 0.85, 0.95, 0.55, -4, 0.16, 0.2),
   },
 };
 
