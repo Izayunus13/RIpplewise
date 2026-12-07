@@ -2,6 +2,7 @@
 
 Run: blender -b --factory-startup --python-exit-code 1 -P assets-src/blender/logo.py [-- --samples 128 --skip-render]
 Outputs: docs/concept/logo-hero.png, docs/concept/logo-transparent.png, assets-src/out/logo.glb
+Header loop: ... logo.py -- --loop 96 --samples 64  ->  assets-src/out/logo-loop/f_000.png … (then brand-logo-loop.mjs)
 """
 import math
 import os
@@ -15,6 +16,7 @@ import rw_common as rw  # noqa: E402
 A = rw.args()
 SAMPLES = int(A[A.index("--samples") + 1]) if "--samples" in A else 128
 SKIP_RENDER = "--skip-render" in A
+LOOP = int(A[A.index("--loop") + 1]) if "--loop" in A else 0  # frames at 24 fps; 0 = the stills + GLB
 
 SX = 0.95          # droplet width factor, matched to brand/logo/ripplewise-mark.svg
 LIFT = 1.25        # droplet centre height above the water plane
@@ -154,9 +156,44 @@ def export():
                   [root, bpy.data.objects["Logo_Drop"], bpy.data.objects["Logo_R"]])
 
 
+def render_loop(frames):
+    """Seamless idle loop for the header logo: a slow sway that turns the R through the water's refraction, a soft
+    bob with squash and stretch, and a key light drifting so the glints travel. Every motion completes a whole number
+    of cycles over the loop, so the last frame flows into the first (the page plays it forever, unchanged)."""
+    sc = bpy.context.scene
+    rw.setup_render(288, 288, SAMPLES, transparent=True)
+    sc.render.use_compositing = False
+    sc.cycles.film_transparent_glass = True  # the page shows through the water, like a real drop
+    sc.cycles.film_transparent_roughness = 0.1
+    # full studio sky (no night horizon): grazing reflections at the rim would otherwise see near-black navy
+    rw.setup_world("studio.exr", hdri_strength=0.7, night_horizon=False)
+    rw.refraction_dome("#2DD4BF", 0.9, reflect=0.3)
+    cam = rw.camera((0, -6.6, 0.0), (0, 0, -0.02))
+    cam.data.type = "ORTHO"
+    cam.data.ortho_scale = 2.6  # a little room for the bob and squash; the PNGs are cropped to the union later
+    key = rw.area_light("Key", (-2.0, -2.8, 5.4), (0, 0, 0), 520, 2.2, "#F1F5FF")
+    rw.area_light("Rim", (1.4, 3.2, 1.2), (0, 0, 0), 380, 2.2, rw.PALETTE["violet"])
+    root = bpy.data.objects["Logo"]
+    key_base = key.location.copy()
+    out = os.path.join(rw.ROOT, "assets-src", "out", "logo-loop")
+    for f in range(frames):
+        ph = 2 * math.pi * f / frames
+        root.rotation_euler = (math.radians(3.5) * math.sin(2 * ph + 0.6), 0, math.radians(20) * math.sin(ph))
+        root.location.z = 0.045 * math.sin(2 * ph)
+        s = 0.018 * math.cos(2 * ph)  # stretch while rising fastest, squash at the turn
+        root.scale = (1 - s / 2, 1 - s / 2, 1 + s)
+        a = math.radians(28) * math.sin(ph + 1.1)
+        key.location = (key_base.x * math.cos(a) - key_base.y * math.sin(a), key_base.x * math.sin(a) + key_base.y * math.cos(a), key_base.z)
+        rw.look_at(key, (0, 0, 0))
+        rw.render(os.path.join(out, f"f_{f:03d}.png"))
+
+
 build()
-if not SKIP_RENDER:
-    render_hero()
-    render_transparent()
-export()
+if LOOP:
+    render_loop(LOOP)
+else:
+    if not SKIP_RENDER:
+        render_hero()
+        render_transparent()
+    export()
 print("[rw] RESULT logo ok")
