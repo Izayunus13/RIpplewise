@@ -50,9 +50,11 @@ NEXT_PUBLIC_RECAPTCHA_ENTERPRISE_SITE_KEY=
 For local development the app registers a **debug token**: copy it from the browser console into *App Check → Manage debug tokens*. Turn on **enforcement** for Firestore and Functions only after the app works with App Check in monitoring mode.
 
 ## 7. Ripplewise AI (optional: without it, Plip answers from the template bank)
-1. Create an Anthropic API key. Read the provider's commercial terms / data-use policy before production.
-2. Local: `.env.local` → `ANTHROPIC_API_KEY=…` (optional `AI_MODEL`, default `claude-opus-5-5`).
-3. Production: `firebase apphosting:secrets:set anthropic-api-key` (it is referenced from `apphosting.yaml`).
+1. Create a Gemini API key at https://aistudio.google.com/apikey.
+   **Before production:** on the free tier, Google may use prompts and responses to improve its products, and human reviewers may read them. Enable billing (the paid tier) or confirm that this is acceptable. Ripplewise sends only numbers, dates, category names and the user's redacted question, but the question is still user text.
+2. Local: `.env.local` → `GEMINI_API_KEY=…` (optional `AI_MODEL`, default `gemini-3.5-flash-lite`).
+   Anthropic still works as an alternative: leave `GEMINI_API_KEY` empty and set `ANTHROPIC_API_KEY` (default model `claude-opus-5-5`).
+3. Production: `firebase apphosting:secrets:set gemini-api-key` (it is referenced from `apphosting.yaml`).
 
 ## 8. Deploy (only when you say so)
 Nothing is deployed automatically. When you decide to deploy:

@@ -28,7 +28,14 @@ env:
   - variable: NEXT_PUBLIC_RECAPTCHA_ENTERPRISE_SITE_KEY
     value: REPLACE_ME
 
-  # Server-only. Create with: firebase apphosting:secrets:set anthropic-api-key
+  # Server-only. Create with: firebase apphosting:secrets:set gemini-api-key
+  - variable: GEMINI_API_KEY
+    secret: gemini-api-key
+    availability:
+      - RUNTIME
+
+  # Optional alternative provider (used only when GEMINI_API_KEY is unset).
+  # Create with: firebase apphosting:secrets:set anthropic-api-key
   - variable: ANTHROPIC_API_KEY
     secret: anthropic-api-key
     availability:

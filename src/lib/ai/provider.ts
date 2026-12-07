@@ -44,9 +44,89 @@ export class LlmUnavailable extends Error {}
 
 const MAX_STEPS = 4; // tool rounds per question; Plip's questions need 1–2
 
+// Gemini wins when both keys are set; AI_MODEL overrides the chosen provider's default model.
 export function getProvider(): LlmProvider | null {
-  if (!process.env.ANTHROPIC_API_KEY) return null;
-  return anthropicProvider(new Anthropic({ timeout: 20_000, maxRetries: 1 }), process.env.AI_MODEL || 'claude-opus-5-5');
+  const model = process.env.AI_MODEL;
+  if (process.env.GEMINI_API_KEY) return geminiProvider(process.env.GEMINI_API_KEY, model || 'gemini-3.5-flash-lite');
+  if (process.env.ANTHROPIC_API_KEY) return anthropicProvider(new Anthropic({ timeout: 20_000, maxRetries: 1 }), model || 'claude-opus-5-5');
+  return null;
+}
+
+// Gemini Developer API over plain fetch (REST generateContent), so no extra SDK.
+type GeminiPart = { text?: string; thought?: boolean; functionCall?: { id?: string; name: string; args?: unknown }; functionResponse?: unknown };
+type GeminiContent = { role: 'user' | 'model'; parts: GeminiPart[] };
+interface GeminiResponse {
+  candidates?: { content?: GeminiContent; finishReason?: string }[];
+  promptFeedback?: { blockReason?: string };
+  usageMetadata?: { promptTokenCount?: number; candidatesTokenCount?: number; thoughtsTokenCount?: number; cachedContentTokenCount?: number };
+  modelVersion?: string;
+}
+
+export function geminiProvider(key: string, model: string): LlmProvider {
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
+  return {
+    async reply({ system, context, history, message, tools, runTool, signal }) {
+      const contents: GeminiContent[] = [
+        ...history.map((h): GeminiContent => ({ role: h.role === 'assistant' ? 'model' : 'user', parts: [{ text: h.text }] })),
+        { role: 'user', parts: [{ text: context }, { text: message }] },
+      ];
+      const base = {
+        systemInstruction: { parts: [{ text: system }] },
+        tools: [{ functionDeclarations: tools.map((t) => ({ name: t.name, description: t.description, parametersJsonSchema: t.input_schema })) }],
+      };
+      const usage: LlmUsage = { input: 0, output: 0, cacheRead: 0, cacheWrite: 0 };
+
+      for (let step = 0; step < MAX_STEPS; step++) {
+        let res: Response;
+        try {
+          res = await fetch(url, {
+            method: 'POST',
+            headers: { 'content-type': 'application/json', 'x-goog-api-key': key },
+            body: JSON.stringify({ ...base, contents }),
+            signal: AbortSignal.any([AbortSignal.timeout(20_000), ...(signal ? [signal] : [])]),
+          });
+        } catch {
+          throw new LlmUnavailable('connection');
+        }
+        if (res.status === 429) throw new LlmUnavailable('rate-limited');
+        if (res.status === 401 || res.status === 403) throw new LlmUnavailable('auth');
+        if (!res.ok) throw new LlmUnavailable(`api-${res.status}`);
+
+        const j = (await res.json()) as GeminiResponse;
+        const m = j.usageMetadata ?? {};
+        usage.input += m.promptTokenCount ?? 0;
+        usage.output += (m.candidatesTokenCount ?? 0) + (m.thoughtsTokenCount ?? 0);
+        usage.cacheRead += m.cachedContentTokenCount ?? 0;
+        const cand = j.candidates?.[0];
+        if (j.promptFeedback?.blockReason || !cand?.content) throw new LlmUnavailable(cand?.finishReason ? `finish-${cand.finishReason}` : 'refusal');
+
+        const parts = cand.content.parts ?? [];
+        const calls = parts.flatMap((p) => (p.functionCall ? [p.functionCall] : []));
+        if (!calls.length) {
+          const text = parts
+            .filter((p) => p.text && !p.thought)
+            .map((p) => p.text)
+            .join('\n')
+            .trim();
+          if (!text) throw new LlmUnavailable('empty');
+          return { text, model: j.modelVersion ?? model, usage };
+        }
+
+        contents.push(cand.content); // verbatim, so thought signatures go back with the calls
+        const results = await Promise.all(
+          calls.map(async (c): Promise<GeminiPart> => {
+            try {
+              return { functionResponse: { id: c.id, name: c.name, response: { result: await runTool(c.name, c.args ?? {}) } } };
+            } catch (e) {
+              return { functionResponse: { id: c.id, name: c.name, response: { error: e instanceof Error ? e.message : 'tool failed' } } };
+            }
+          }),
+        );
+        contents.push({ role: 'user', parts: results });
+      }
+      throw new LlmUnavailable('tool-loop-limit');
+    },
+  };
 }
 
 function anthropicProvider(client: Anthropic, model: string): LlmProvider {

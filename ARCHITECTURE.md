@@ -52,7 +52,7 @@ flowchart LR
     end
   end
 
-  LLM["LLM provider<br/>(Claude via official Anthropic SDK, swappable)"]
+  LLM["LLM provider<br/>(Gemini Flash-Lite by default, Claude as alternative; swappable)"]
 
   UI <-->|"onSnapshot / writes<br/>(security rules)"| FS
   UI -->|"ID token"| AUTH
@@ -307,8 +307,12 @@ Prevents double notifications from multiple devices/tabs and makes "once per cyc
 ### ADR-005 — One 15-minute scheduler + per-user `nextTickAt`
 Instead of one cron per timezone (≈ 40 zones, DST drift), every user carries the UTC instant of their next interesting local moment. One indexed query per tick; naturally DST-safe; cost scales with due users, not total users.
 
-### ADR-006 — LLM through the official Anthropic SDK, behind `lib/ai/provider.ts`
-`lib/ai/provider.ts` is the only file that knows the vendor: it exposes `LlmProvider.reply({system, context, history, message, tools, runTool}) → {text, model, usage}`. A second provider is one more factory there. The Anthropic implementation uses the official `@anthropic-ai/sdk` with a manual tool loop (≤ 4 rounds; all tool results of a round go back in one message), strict tool schemas, `output_config.effort: 'low'` for short chat answers, and prompt caching. Default model `claude-opus-5-5` (env `AI_MODEL`). **Server-side fallbacks are on** (`fallbacks: 'default'`, beta `server-side-fallback-2026-07-01`): if the model declines a request on policy grounds, the API retries it on a fallback model instead of failing. Any remaining refusal, timeout, rate limit or outage becomes `LlmUnavailable` and the reply comes from the template bank. Orchestration lives in `lib/ai/chat.server.ts` (`answer()`), shared by the route and the eval suite. The model sees only the system prompt, a context block (app language, currency, time zone, today's date, mood), the user's question with emails and card-like numbers redacted, the last 6 chat turns and tool results (numbers, dates, category names, `[[goal:id]]` tokens). Sampling parameters are not sent (Opus 5.5 rejects them).
+### ADR-006 — LLM behind `lib/ai/provider.ts` (Gemini default, Anthropic alternative)
+`lib/ai/provider.ts` is the only file that knows the vendor: it exposes `LlmProvider.reply({system, context, history, message, tools, runTool}) → {text, model, usage}`. `getProvider()` picks Gemini when `GEMINI_API_KEY` is set, otherwise Anthropic when `ANTHROPIC_API_KEY` is set, otherwise none (template bank). `AI_MODEL` overrides the active provider's default model.
+
+**Gemini (default, `gemini-3.5-flash-lite`)** calls the Developer API REST `generateContent` over plain `fetch`, so there is no extra SDK. Tools are sent as `functionDeclarations` with `parametersJsonSchema` (the same JSON Schemas). The model's content goes back verbatim, which keeps thought signatures. All `functionResponse` parts of a round go back in one user turn, with ≤ 4 rounds and a 20 s timeout per call. 429 / 401 / 403 / other non-2xx responses, blocks, empty answers and network errors become `LlmUnavailable`.
+
+**Anthropic (alternative).** The Anthropic implementation uses the official `@anthropic-ai/sdk` with a manual tool loop (≤ 4 rounds; all tool results of a round go back in one message), strict tool schemas, `output_config.effort: 'low'` for short chat answers, and prompt caching. Default model `claude-opus-5-5` (env `AI_MODEL`). **Server-side fallbacks are on** (`fallbacks: 'default'`, beta `server-side-fallback-2026-07-01`): if the model declines a request on policy grounds, the API retries it on a fallback model instead of failing. Any remaining refusal, timeout, rate limit or outage becomes `LlmUnavailable` and the reply comes from the template bank. Orchestration lives in `lib/ai/chat.server.ts` (`answer()`), shared by the route and the eval suite. The model sees only the system prompt, a context block (app language, currency, time zone, today's date, mood), the user's question with emails and card-like numbers redacted, the last 6 chat turns and tool results (numbers, dates, category names, `[[goal:id]]` tokens). Sampling parameters are not sent (Opus 5.5 rejects them).
 
 ### ADR-007 — Persistent canvas + drei `<View>`, GLB from Blender, motion in code
 One WebGL context for the whole app (no reloads, no per-page context cost); `<View>` scissoring lets Plip appear inside DOM layouts. Assets are modelled in Blender 5.0 (available locally) and exported as GLB with named nodes; all animation/mood behaviour is in TypeScript so assets can be swapped without touching logic.
