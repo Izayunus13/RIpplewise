@@ -52,3 +52,4 @@ docs/concept/*.png
 
 # Plip fallback stills (rebuilt by assets-src/blender/plip.py --fallback)
 /assets-src/out/fallback/
+/assets-src/out/logo/

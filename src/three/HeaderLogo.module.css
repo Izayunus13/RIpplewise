@@ -3,15 +3,14 @@
   display: inline-block;
   flex-shrink: 0;
   height: clamp(28px, 1.2vw + 22px, 40px);
-  aspect-ratio: 1;
+  aspect-ratio: 258 / 144;
   line-height: 0;
-  /* the tile's corner radius (17 of 64) and its 2/64 inset, so the sweep stays inside it */
-  border-radius: 28%;
-  overflow: hidden;
-  clip-path: inset(3.1% round 26.5%);
+  /* the sweep only lights the letters (and their shadow, too faint to notice) */
+  -webkit-mask: url('/brand/rw-logo.webp') center / contain no-repeat;
+  mask: url('/brand/rw-logo.webp') center / contain no-repeat;
 }
 
-.logo svg {
+.logo img {
   display: block;
   width: 100%;
   height: 100%;
@@ -22,7 +21,7 @@
   content: '';
   position: absolute;
   inset: -20%;
-  background: linear-gradient(115deg, transparent 40%, rgba(255, 255, 255, 0.55) 50%, transparent 60%);
+  background: linear-gradient(115deg, transparent 40%, rgba(255, 255, 255, 0.5) 50%, transparent 60%);
   transform: translateX(-90%);
   animation: rw-logo-sweep 7s cubic-bezier(0.4, 0, 0.2, 1) infinite;
   pointer-events: none;

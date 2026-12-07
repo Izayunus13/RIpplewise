@@ -1,4 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ripplewise">
-  <!-- one-colour RW monogram (currentColor), e.g. the Android notification badge -->
-  <path d="M14 46V18h8.5a7 7 0 0 1 0 14H14M22 32l7.5 14L36 26l6.5 20L50 18" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="17 59 284 132" role="img" aria-label="Ripplewise">
+  <!-- One-colour RW monogram (currentColor), traced from the owner's reference (2026-12-08). Shapes overlap; fill only.
+       Same coordinates as assets-src/blender/logo.py, which renders the 3D mark. -->
+  <g fill="currentColor">
+    <path d="M51 59H76L110 113H85Z"/>
+    <path d="M76 59H120A43 43 0 0 1 120 145V123A21 21 0 0 0 120 81H76Z"/>
+    <path d="M60 123H120V145H72L43 191H17Z"/>
+    <path d="M105 145H130L159 191H134Z"/>
+    <path d="M217 59H242L158 191H133Z"/>
+    <path d="M197 157L219 191H192L184 178Z"/>
+    <path d="M276 59H301L219 191H192Z"/>
+  </g>
 </svg>
