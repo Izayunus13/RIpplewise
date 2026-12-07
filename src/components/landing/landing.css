@@ -138,7 +138,7 @@
 }
 .rw-nav[data-compact] {
   top: 14px;
-  max-width: min(1020px, calc(100% - 24px));
+  max-width: min(1180px, calc(100% - 24px));
   padding: 9px 10px 9px 24px;
   padding-inline: 24px 10px;
   border-radius: 999px;
@@ -254,6 +254,9 @@
   font-weight: 600;
   white-space: nowrap;
   transition: transform 0.45s var(--rw-l-ease);
+}
+.rw-nav[data-compact] .rw-link {
+  padding: 9px 14px;
 }
 .rw-menu {
   display: none;
@@ -1955,6 +1958,19 @@
   .rw-drop > a:hover {
     text-decoration: none;
   }
+}
+
+/* the nav's labels don't fit (long languages, narrow screens): same layout as the phone menu */
+.rw-nav[data-tight] .rw-links,
+.rw-nav[data-tight] .rw-login,
+.rw-nav[data-tight] .rw-nav-end .rw-wide {
+  display: none;
+}
+.rw-nav[data-tight] .rw-menu {
+  display: block;
+}
+.rw-nav[data-tight] .rw-drop {
+  display: grid;
 }
 
 /* ---------------- responsive ---------------- */

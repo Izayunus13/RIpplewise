@@ -1,6 +1,6 @@
 'use client';
 import { useTranslations } from 'next-intl';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Link } from '@/i18n/navigation';
 import { LocaleSelect } from '@/features/common';
 import { ThemeToggle } from '@/features/theme';
@@ -24,6 +24,7 @@ export function Nav({ active, compact, reduced, onGo }: { active: string; compac
   const row = useRef<HTMLDivElement>(null);
   const ink = useRef<HTMLDivElement>(null);
   const menu = useRef<HTMLButtonElement>(null);
+  const bar = useRef<HTMLElement>(null);
   const [hover, setHover] = useState('');
   const [open, setOpen] = useState(false);
   const s = useRef({ l: 0, r: 0, vl: 0, vr: 0, tl: 0, tr: 0, raf: 0, init: false });
@@ -72,6 +73,22 @@ export function Nav({ active, compact, reduced, onGo }: { active: string; compac
     return () => cancelAnimationFrame(st.raf);
   }, [target, reduced, compact]);
 
+  // Label lengths differ a lot between the 23 languages: when the full row does not fit, use the menu layout.
+  // The attribute is set on the DOM directly; removing and re-adding it inside one task never paints.
+  useLayoutEffect(() => {
+    const nav = bar.current;
+    if (!nav) return;
+    const fit = () => {
+      nav.removeAttribute('data-tight');
+      if (nav.scrollWidth > nav.clientWidth + 1) nav.setAttribute('data-tight', '');
+    };
+    fit();
+    const ro = new ResizeObserver(fit);
+    ro.observe(nav);
+    void document.fonts?.ready.then(fit);
+    return () => ro.disconnect();
+  }, [compact, t]);
+
   useEffect(() => {
     if (!open) return;
     const key = (e: KeyboardEvent) => {
@@ -107,7 +124,7 @@ export function Nav({ active, compact, reduced, onGo }: { active: string; compac
 
   return (
     <div className="rw-navwrap">
-      <nav className="rw-nav" data-compact={compact ? '' : undefined} aria-label={t('label')}>
+      <nav ref={bar} className="rw-nav" data-compact={compact ? '' : undefined} aria-label={t('label')}>
         <a
           className="rw-brand"
           href="#home"
