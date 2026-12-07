@@ -3,1031 +3,1031 @@
   "locale": "it",
   "needsReview": true,
   "labels": {
-    "goal": "your goal",
-    "recurring": "a recurring bill",
+    "goal": "il tuo obiettivo",
+    "recurring": "una spesa ricorrente",
     "categories": {
-      "food": "Food & drinks",
-      "transport": "Transport",
+      "food": "Cibo e bevande",
+      "transport": "Trasporti",
       "shopping": "Shopping",
-      "bills": "Bills & utilities",
-      "entertainment": "Entertainment",
-      "health": "Health",
-      "education": "Education",
-      "personal": "Personal care",
-      "social": "Gifts & social",
-      "other": "Other"
+      "bills": "Bollette e utenze",
+      "entertainment": "Svago",
+      "health": "Salute",
+      "education": "Istruzione",
+      "personal": "Cura personale",
+      "social": "Regali e vita sociale",
+      "other": "Altro"
     }
   },
   "titles": {
-    "category.50": "{category}: halfway",
-    "category.80": "{category} at 80%",
-    "category.100": "{category} is over budget",
-    "income.80": "80% of income used",
-    "income.over": "Spending is above income",
-    "pace.warning": "Money may run out early",
-    "pace.urgent": "Money runs out soon",
-    "goal.atRisk": "{goal} is at risk",
-    "goal.milestone25": "{goal}: 25% saved",
-    "goal.milestone50": "{goal}: halfway there",
-    "goal.milestone75": "{goal}: 75% saved",
-    "goal.milestone100": "{goal} complete! 🎉",
-    "recurring.dueTomorrow": "{name} due tomorrow",
-    "recurring.autoLogged": "{name} logged",
-    "reminder.daily": "Daily check-in"
+    "category.50": "{category}: a metà",
+    "category.80": "{category} all’80%",
+    "category.100": "{category} oltre il budget",
+    "income.80": "80% delle entrate usato",
+    "income.over": "Spese sopra le entrate",
+    "pace.warning": "I soldi potrebbero finire presto",
+    "pace.urgent": "I soldi finiscono a breve",
+    "goal.atRisk": "{goal} è a rischio",
+    "goal.milestone25": "{goal}: 25% risparmiato",
+    "goal.milestone50": "{goal}: a metà strada",
+    "goal.milestone75": "{goal}: 75% risparmiato",
+    "goal.milestone100": "{goal} completato! 🎉",
+    "recurring.dueTomorrow": "{name} scade domani",
+    "recurring.autoLogged": "{name} registrato",
+    "reminder.daily": "Check-in quotidiano"
   },
   "intents": {
     "greeting.morning": {
       "calm": [
-        "Good morning! You can spend {amount} today and still glide to pay day.",
-        "Morning! {amount} is your safe-to-spend today. Easy waters ahead."
+        "Buongiorno! Oggi puoi spendere {amount} e arrivare sereno al giorno di paga.",
+        "Buongiorno! {amount} è la tua spesa sicura oggi. Acque tranquille."
       ],
       "caution": [
-        "Good morning! Today’s safe amount is {amount}. Let’s keep it gentle.",
-        "Morning! {amount} is the comfy limit today. Small sips, okay?"
+        "Buongiorno! L’importo sicuro di oggi è {amount}. Andiamo piano.",
+        "Buongiorno! {amount} è il limite comodo di oggi. A piccoli sorsi, ok?"
       ],
       "alert": [
-        "Good morning. Today’s limit is {amount}. Let’s make every bit count.",
-        "Morning. Money’s tight, so {amount} is the most for today."
+        "Buongiorno. Il limite di oggi è {amount}. Facciamo contare ogni centesimo.",
+        "Buongiorno. I soldi sono pochi: oggi al massimo {amount}."
       ]
     },
     "greeting.afternoon": {
       "calm": [
-        "Good afternoon! {amount} is still free to spend today.",
-        "Hey! Afternoon check: {amount} left in today’s safe zone."
+        "Buon pomeriggio! Hai ancora {amount} liberi per oggi.",
+        "Ehi! Controllo pomeridiano: {amount} ancora nella zona sicura di oggi."
       ],
       "caution": [
-        "Good afternoon. {amount} left for today. Let’s pace the rest.",
-        "Afternoon check: {amount} remains. A light evening keeps you on track."
+        "Buon pomeriggio. Restano {amount} per oggi. Dosiamo il resto.",
+        "Controllo pomeridiano: restano {amount}. Una serata leggera ti tiene in rotta."
       ],
       "alert": [
-        "Good afternoon. Only {amount} left for today. Essentials only?",
-        "Afternoon. {amount} is the rest of today’s room. Let’s hold it."
+        "Buon pomeriggio. Restano solo {amount} per oggi. Solo l’essenziale?",
+        "Pomeriggio. {amount} è lo spazio rimasto oggi. Teniamolo."
       ]
     },
     "greeting.evening": {
       "calm": [
-        "Good evening! You still have {amount} for today. Nicely done.",
-        "Evening! Today went smoothly. {amount} left unspent."
+        "Buonasera! Hai ancora {amount} per oggi. Ottimo lavoro.",
+        "Buonasera! Oggi è filato tutto liscio. {amount} non spesi."
       ],
       "caution": [
-        "Good evening. {amount} left for today. A quiet night keeps you on track.",
-        "Evening! {amount} remains. Leftovers tonight?"
+        "Buonasera. Restano {amount} per oggi. Una serata tranquilla ti tiene in rotta.",
+        "Buonasera! Restano {amount}. Avanzi per cena?"
       ],
       "alert": [
-        "Good evening. Only {amount} left today. Let’s call it a no-spend night.",
-        "Evening. {amount} remains. Home snacks tonight would really help."
+        "Buonasera. Restano solo {amount} oggi. Facciamo una serata senza spese.",
+        "Sera. Restano {amount}. Uno spuntino a casa stasera aiuterebbe molto."
       ]
     },
     "greeting.night": {
       "calm": [
-        "Still up? {amount} was left today. Sleep well, you did great.",
-        "Late night hello! Today closed calm with {amount} to spare."
+        "Ancora sveglio? Oggi sono avanzati {amount}. Dormi bene, sei stato bravo.",
+        "Ciao, nottambulo! Oggi chiude tranquillo con {amount} di margine."
       ],
       "caution": [
-        "Still up? {amount} left today. Late-night shopping can wait.",
-        "Night owl check: {amount} remains. Let’s sleep on any purchase."
+        "Ancora sveglio? Restano {amount} oggi. Lo shopping notturno può aspettare.",
+        "Controllo notturno: restano {amount}. Dormiamoci su prima di comprare."
       ],
       "alert": [
-        "Still up? Only {amount} left. Please leave the cart for tomorrow.",
-        "Late night: money’s tight, {amount} left. Let’s rest the wallet."
+        "Ancora sveglio? Restano solo {amount}. Lascia il carrello a domani.",
+        "Notte fonda: i soldi sono pochi, restano {amount}. Facciamo riposare il portafoglio."
       ]
     },
     "greeting.return": {
       "calm": [
-        "Welcome back! It’s been {days, plural, one {# day} other {# days}}. Want to catch up on spending?",
-        "Hey, you’re back! {days, plural, one {# day} other {# days}} away. Let’s log what happened."
+        "Bentornato! Sono passati {days, plural, one {# giorno} other {# giorni}}. Vuoi aggiornare le spese?",
+        "Ehi, sei tornato! {days, plural, one {# giorno} other {# giorni}} di assenza. Registriamo cos’è successo."
       ],
       "caution": [
-        "Welcome back! After {days, plural, one {# day} other {# days}}, let’s log spending so warnings stay honest.",
-        "Hi again. {days, plural, one {# day} other {# days}} away means guesses. A quick update helps a lot."
+        "Bentornato! Dopo {days, plural, one {# giorno} other {# giorni}}, registriamo le spese così gli avvisi restano affidabili.",
+        "Ciao di nuovo. {days, plural, one {# giorno} other {# giorni}} di assenza significano stime. Un aggiornamento veloce aiuta molto."
       ],
       "alert": [
-        "Welcome back. It’s been {days, plural, one {# day} other {# days}} and money was tight. Let’s update now.",
-        "Hi. {days, plural, one {# day} other {# days}} away. Please log what you spent so I can warn you in time."
+        "Bentornato. Sono passati {days, plural, one {# giorno} other {# giorni}} e i soldi erano pochi. Aggiorniamo ora.",
+        "Ciao. {days, plural, one {# giorno} other {# giorni}} di assenza. Registra cosa hai speso così posso avvisarti in tempo."
       ]
     },
     "checkin.daily": {
       "calm": [
-        "Quick check-in: anything spent today? Logging takes ten seconds.",
-        "How did today go? Add any spends and I’ll update your forecast."
+        "Check-in veloce: hai speso qualcosa oggi? Registrare richiede dieci secondi.",
+        "Com’è andata oggi? Aggiungi le spese e aggiorno la previsione."
       ],
       "caution": [
-        "Quick check-in: log today’s spends so warnings stay early.",
-        "How did today go? A fresh log helps me spot trouble in time."
+        "Check-in veloce: registra le spese di oggi così gli avvisi arrivano presto.",
+        "Com’è andata oggi? Un registro aggiornato mi aiuta a vedere i problemi in tempo."
       ],
       "alert": [
-        "Check-in time. Please log today’s spends. Every number counts now.",
-        "How did today go? With money tight, I need today’s spends to guide you."
+        "È ora del check-in. Registra le spese di oggi: ora ogni numero conta.",
+        "Com’è andata oggi? Con i soldi contati, mi servono le spese di oggi per guidarti."
       ]
     },
     "checkin.nothingLogged": {
       "calm": [
-        "Nothing logged today. A no-spend day? That’s a win!",
-        "No spends today yet. If you bought something, tap + to add it."
+        "Niente registrato oggi. Una giornata senza spese? È una vittoria!",
+        "Ancora nessuna spesa oggi. Se hai comprato qualcosa, tocca + per aggiungerla."
       ],
       "caution": [
-        "Nothing logged today. Truly no spends, or should we add some?",
-        "No entries yet today. A quick log keeps the forecast honest."
+        "Niente registrato oggi. Davvero nessuna spesa, o ne aggiungiamo qualcuna?",
+        "Ancora nessuna voce oggi. Un registro veloce mantiene onesta la previsione."
       ],
       "alert": [
-        "Nothing logged today. If you spent, please add it. Accuracy matters now.",
-        "No entries today. With money tight, I need every spend."
+        "Niente registrato oggi. Se hai speso, aggiungilo: ora la precisione conta.",
+        "Nessuna voce oggi. Con i soldi contati, mi serve ogni spesa."
       ]
     },
     "expense.logged": {
       "calm": [
-        "Got it: {amount} on {category}. You still have {left} for today.",
-        "Logged {amount} for {category}. {left} left today, all calm."
+        "Fatto: {amount} in {category}. Hai ancora {left} per oggi.",
+        "Registrati {amount} per {category}. Restano {left} oggi, tutto tranquillo."
       ],
       "caution": [
-        "Logged {amount} on {category}. {left} left today, so let’s go easy.",
-        "Got it, {amount} for {category}. {left} remains for today."
+        "Registrati {amount} in {category}. Restano {left} oggi, quindi andiamo piano.",
+        "Fatto, {amount} per {category}. Restano {left} per oggi."
       ],
       "alert": [
-        "Logged {amount} on {category}. Just {left} left today. Let’s pause here.",
-        "{amount} for {category} added. {left} is all that’s left today."
+        "Registrati {amount} in {category}. Restano solo {left} oggi. Fermiamoci qui.",
+        "Aggiunti {amount} per {category}. {left} è tutto ciò che resta oggi."
       ]
     },
     "expense.loggedLarge": {
       "calm": [
-        "Big one: {amount} on {category}. Still fine, with {left} left today.",
-        "Logged {amount} for {category}. That’s a bigger ripple, but you’re on course."
+        "Spesa grossa: {amount} in {category}. Va ancora bene, restano {left} oggi.",
+        "Registrati {amount} per {category}. È un’onda più grande, ma sei in rotta."
       ],
       "caution": [
-        "That’s a big one: {amount} on {category}. Let’s go light for a few days.",
-        "Logged {amount} for {category}. Bigger ripple, so {left} left today."
+        "Questa è grossa: {amount} in {category}. Andiamo leggeri per qualche giorno.",
+        "Registrati {amount} per {category}. Onda più grande, quindi restano {left} oggi."
       ],
       "alert": [
-        "Big spend: {amount} on {category}. This makes the month tight. {left} left today.",
-        "Logged {amount} for {category}. Let’s plan a few no-spend days right away."
+        "Spesa grossa: {amount} in {category}. Il mese diventa stretto. Restano {left} oggi.",
+        "Registrati {amount} per {category}. Pianifichiamo subito qualche giorno senza spese."
       ]
     },
     "expense.loggedOneTime": {
       "calm": [
-        "Logged {amount} on {category} as one-time. It won’t skew your daily rate.",
-        "One-off noted: {amount} for {category}. Your usual pace stays the same."
+        "Registrati {amount} in {category} come spesa una tantum. Non altererà il tuo ritmo giornaliero.",
+        "Una tantum annotata: {amount} per {category}. Il tuo ritmo abituale resta uguale."
       ],
       "caution": [
-        "One-time {amount} on {category} logged. It still comes out of your balance.",
-        "Noted as one-off: {amount}. Your rate is fine, but the balance feels it."
+        "Una tantum di {amount} in {category} registrata. Esce comunque dal tuo saldo.",
+        "Annotata come una tantum: {amount}. Il ritmo va bene, ma il saldo se ne accorge."
       ],
       "alert": [
-        "One-time {amount} on {category} logged. It still hits a tight balance.",
-        "Noted: {amount}, one-off. Money is tight now, so let’s keep the rest small."
+        "Una tantum di {amount} in {category} registrata. Pesa comunque su un saldo stretto.",
+        "Annotato: {amount}, una tantum. Ora i soldi sono pochi, teniamo piccolo il resto."
       ]
     },
     "expense.firstEver": {
       "calm": [
-        "Your first ripple: {amount}! Logging is how the magic starts.",
-        "First spend logged: {amount}. Three days of logs and I can predict your month."
+        "La tua prima onda: {amount}! Registrare è da dove parte la magia.",
+        "Prima spesa registrata: {amount}. Con tre giorni di dati posso prevedere il tuo mese."
       ],
       "caution": [
-        "First spend logged: {amount}. Keep logging so I can warn you early.",
-        "Your first entry: {amount}. A few more days and forecasts kick in."
+        "Prima spesa registrata: {amount}. Continua a registrare così posso avvisarti presto.",
+        "La tua prima voce: {amount}. Ancora qualche giorno e partono le previsioni."
       ],
       "alert": [
-        "First spend logged: {amount}. Let’s log everything so I can help fast.",
-        "Your first entry: {amount}. Money looks tight, so daily logs matter."
+        "Prima spesa registrata: {amount}. Registriamo tutto così posso aiutarti subito.",
+        "La tua prima voce: {amount}. I soldi sembrano pochi, quindi i registri quotidiani contano."
       ]
     },
     "income.logged": {
       "calm": [
-        "Yay, {amount} came in! I’ve added it to this cycle.",
-        "Income logged: {amount}. Your forecast just got happier."
+        "Evviva, sono entrati {amount}! Li ho aggiunti a questo ciclo.",
+        "Entrata registrata: {amount}. La tua previsione è appena migliorata."
       ],
       "caution": [
-        "{amount} in! That eases things. Maybe keep some as a buffer?",
-        "Income logged: {amount}. Good timing, this helps the tight spot."
+        "Entrati {amount}! Le cose si alleggeriscono. Ne tieni un po’ da parte?",
+        "Entrata registrata: {amount}. Ottimo tempismo, aiuta nel momento stretto."
       ],
       "alert": [
-        "{amount} came in. Let’s use it to cover essentials until pay day.",
-        "Income logged: {amount}. This really helps right now."
+        "Sono entrati {amount}. Usiamoli per l’essenziale fino al giorno di paga.",
+        "Entrata registrata: {amount}. Aiuta davvero, adesso."
       ]
     },
     "safe.plenty": {
       "calm": [
-        "You can spend {amount} today and still last the {days, plural, one {# day} other {# days}} to pay day.",
-        "Safe to spend today: {amount}. Pay day is {days, plural, one {# day} other {# days}} away."
+        "Oggi puoi spendere {amount} e arrivare comunque ai {days, plural, one {# giorno} other {# giorni}} che mancano alla paga.",
+        "Spesa sicura oggi: {amount}. La paga arriva tra {days, plural, one {# giorno} other {# giorni}}."
       ],
       "caution": [
-        "Today’s safe amount is {amount}, with {days, plural, one {# day} other {# days}} to pay day.",
-        "{amount} is fine today. Stick to it and you’ll make pay day."
+        "L’importo sicuro di oggi è {amount}, con {days, plural, one {# giorno} other {# giorni}} alla paga.",
+        "{amount} va bene oggi. Rispettalo e arrivi alla paga."
       ],
       "alert": [
-        "Today you can spend {amount}. It has to stretch {days, plural, one {# day} other {# days}}.",
-        "{amount} is today’s cap. Pay day is {days, plural, one {# day} other {# days}} away."
+        "Oggi puoi spendere {amount}. Deve bastare per {days, plural, one {# giorno} other {# giorni}}.",
+        "{amount} è il tetto di oggi. La paga arriva tra {days, plural, one {# giorno} other {# giorni}}."
       ]
     },
     "safe.low": {
       "calm": [
-        "Today’s safe amount is a bit low: {amount}. Still fine with care.",
-        "{amount} today. Not much, but you’re okay for {days, plural, one {# day} other {# days}}."
+        "L’importo sicuro di oggi è un po’ basso: {amount}. Va bene, con attenzione.",
+        "{amount} oggi. Non è molto, ma sei a posto per {days, plural, one {# giorno} other {# giorni}}."
       ],
       "caution": [
-        "Only {amount} is safe today, with {days, plural, one {# day} other {# days}} to pay day.",
-        "{amount} today. Let’s keep it simple: essentials first."
+        "Oggi sono sicuri solo {amount}, con {days, plural, one {# giorno} other {# giorni}} alla paga.",
+        "{amount} oggi. Teniamola semplice: prima l’essenziale."
       ],
       "alert": [
-        "Only {amount} today, and {days, plural, one {# day} other {# days}} left. Essentials only.",
-        "{amount} is all today can take. Let’s skip anything optional."
+        "Solo {amount} oggi, e mancano {days, plural, one {# giorno} other {# giorni}}. Solo l’essenziale.",
+        "{amount} è tutto ciò che oggi può reggere. Saltiamo ogni extra."
       ]
     },
     "safe.zero": {
       "calm": [
-        "Today’s spending room is used up. Tomorrow refills it.",
-        "Nothing left for today, and that’s okay. Let’s rest until tomorrow."
+        "Lo spazio di spesa di oggi è esaurito. Domani si ricarica.",
+        "Non resta nulla per oggi, e va bene così. Riposiamo fino a domani."
       ],
       "caution": [
-        "No safe spending left today. Let’s pause until tomorrow.",
-        "Today’s room is used up, with {days, plural, one {# day} other {# days}} to pay day."
+        "Nessuna spesa sicura rimasta oggi. Fermiamoci fino a domani.",
+        "Lo spazio di oggi è esaurito, con {days, plural, one {# giorno} other {# giorni}} alla paga."
       ],
       "alert": [
-        "No safe spending left, and {days, plural, one {# day} other {# days}} to go. Essentials only.",
-        "Today’s room is gone. Please hold all extras until pay day."
+        "Nessuna spesa sicura rimasta, e mancano {days, plural, one {# giorno} other {# giorni}}. Solo l’essenziale.",
+        "Lo spazio di oggi è finito. Rimanda ogni extra al giorno di paga."
       ]
     },
     "runout.lasts": {
       "calm": [
-        "You’re on track until pay day 🎉 ({date}).",
-        "Good news: your money lasts until pay day on {date}."
+        "Sei in rotta fino al giorno di paga 🎉 ({date}).",
+        "Buone notizie: i tuoi soldi durano fino alla paga del {date}."
       ],
       "caution": [
-        "You’ll reach pay day on {date}, but just barely. Let’s keep it steady.",
-        "Forecast says you make it to {date}. Small slips could change that."
+        "Arrivi alla paga del {date}, ma per poco. Manteniamo il passo.",
+        "La previsione dice che arrivi al {date}. Piccoli scivoloni potrebbero cambiarla."
       ],
       "alert": [
-        "You can still reach {date}, but only if spending stays low.",
-        "Pay day {date} is within reach. Let’s not add any big spends."
+        "Puoi ancora arrivare al {date}, ma solo se le spese restano basse.",
+        "La paga del {date} è a portata. Niente spese grosse."
       ]
     },
     "runout.runsOut": {
       "calm": [
-        "Heads-up: at this pace, money runs out on {date} (likely {range}).",
-        "Forecast: your money lasts until about {date} ({range}). Let’s nudge that later."
+        "Attenzione: a questo ritmo i soldi finiscono il {date} (probabilmente {range}).",
+        "Previsione: i soldi durano fino al {date} circa ({range}). Spostiamo quella data più in là."
       ],
       "caution": [
-        "Your money runs out on {date} (likely {range}), before pay day.",
-        "Forecast: run-out on {date}, {days, plural, one {# day} other {# days}} from now. Let’s slow down a little."
+        "I tuoi soldi finiscono il {date} (probabilmente {range}), prima della paga.",
+        "Previsione: fine dei soldi il {date}, tra {days, plural, one {# giorno} other {# giorni}}. Rallentiamo un po’."
       ],
       "alert": [
-        "Money runs out on {date}, just {days, plural, one {# day} other {# days}} away. Let’s act now.",
-        "Run-out date: {date} (likely {range}). Essentials only from here."
+        "I soldi finiscono il {date}, tra appena {days, plural, one {# giorno} other {# giorni}}. Agiamo ora.",
+        "Data di fine soldi: {date} (probabilmente {range}). Da qui solo l’essenziale."
       ]
     },
     "runout.insufficientData": {
       "calm": [
-        "I need a few more days of logs to predict your month. So far: {days, plural, one {# day} other {# days}}.",
-        "Not enough data yet. Keep logging and forecasts unlock soon."
+        "Mi servono ancora alcuni giorni di registri per prevedere il tuo mese. Finora: {days, plural, one {# giorno} other {# giorni}}.",
+        "Non ci sono ancora abbastanza dati. Continua a registrare e le previsioni si sbloccano presto."
       ],
       "caution": [
-        "Not enough data yet to forecast. Keep logging daily.",
-        "I can’t predict yet: {days, plural, one {# day} other {# days}} of data so far. Three unlock it."
+        "Non ci sono ancora abbastanza dati per una previsione. Registra ogni giorno.",
+        "Non posso ancora prevedere: {days, plural, one {# giorno} other {# giorni}} di dati finora. Con tre si sblocca."
       ],
       "alert": [
-        "I can’t forecast yet, and things may be tight. Please log every spend.",
-        "Not enough data: {days, plural, one {# day} other {# days}} so far. Log daily so I can protect you."
+        "Non posso ancora prevedere, e le cose potrebbero essere strette. Registra ogni spesa.",
+        "Dati insufficienti: {days, plural, one {# giorno} other {# giorni}} finora. Registra ogni giorno così posso proteggerti."
       ]
     },
     "category.50": {
       "calm": [
-        "Halfway through your {category} budget. {left} left for the cycle.",
-        "{category} is at 50%. Plenty left: {left}."
+        "Sei a metà del budget {category}. Restano {left} per il ciclo.",
+        "{category} è al 50%. Resta parecchio: {left}."
       ],
       "caution": [
-        "{category} is at 50% already. {left} left. Let’s pace it.",
-        "Half your {category} budget is gone. {left} left for the cycle."
+        "{category} è già al 50%. Restano {left}. Dosiamolo.",
+        "Metà del budget {category} è andata. Restano {left} per il ciclo."
       ],
       "alert": [
-        "{category} is at 50%, and money is tight overall. {left} left.",
-        "Half of {category} used. Let’s keep {left} for essentials."
+        "{category} è al 50%, e i soldi sono pochi in generale. Restano {left}.",
+        "Metà di {category} usata. Teniamo {left} per l’essenziale."
       ]
     },
     "category.80": {
       "calm": [
-        "{category} is at 80%. {left} left. Time to pace it.",
-        "Heads-up: 80% of {category} used. {left} remaining."
+        "{category} è all’80%. Restano {left}. È ora di dosarlo.",
+        "Attenzione: usato l’80% di {category}. Restano {left}."
       ],
       "caution": [
-        "{category} is at 80%. Only {left} left this cycle.",
-        "Careful: {category} hit 80%. {left} remains."
+        "{category} è all’80%. Restano solo {left} in questo ciclo.",
+        "Occhio: {category} ha raggiunto l’80%. Restano {left}."
       ],
       "alert": [
-        "{category} is at 80% with {left} left, and money is tight.",
-        "80% of {category} gone. Please hold back. {left} left."
+        "{category} è all’80% con {left} rimasti, e i soldi sono pochi.",
+        "80% di {category} andato. Trattieniti, per favore. Restano {left}."
       ]
     },
     "category.100": {
       "calm": [
-        "{category} has reached its budget, over by {over}. Other areas can balance it.",
-        "Your {category} budget is used up (over by {over}). Let’s rest it for now."
+        "{category} ha raggiunto il budget, sforato di {over}. Le altre voci possono compensare.",
+        "Il budget {category} è esaurito (sforato di {over}). Mettiamolo in pausa per ora."
       ],
       "caution": [
-        "{category} is over budget by {over}. Let’s pause spends there for a bit.",
-        "You’ve gone {over} over on {category}. Let’s balance it elsewhere."
+        "{category} è oltre il budget di {over}. Fermiamo le spese lì per un po’.",
+        "Hai sforato di {over} in {category}. Compensiamo altrove."
       ],
       "alert": [
-        "{category} is {over} over budget, and money is tight. Let’s stop spending there.",
-        "Over budget: {category} by {over}. Please pause it until pay day."
+        "{category} è oltre il budget di {over}, e i soldi sono pochi. Smettiamo di spendere lì.",
+        "Fuori budget: {category} di {over}. Mettilo in pausa fino alla paga."
       ]
     },
     "income.80": {
       "calm": [
-        "You’ve used 80% of this cycle’s income. {left} left for {days, plural, one {# day} other {# days}}.",
-        "80% of income spent, {left} remaining. Still okay with care."
+        "Hai usato l’80% delle entrate di questo ciclo. Restano {left} per {days, plural, one {# giorno} other {# giorni}}.",
+        "80% delle entrate speso, restano {left}. Va ancora bene, con attenzione."
       ],
       "caution": [
-        "80% of your income is gone. {left} has to last {days, plural, one {# day} other {# days}}.",
-        "Careful: 80% spent. {left} left until pay day."
+        "L’80% delle tue entrate è andato. {left} deve bastare {days, plural, one {# giorno} other {# giorni}}.",
+        "Occhio: 80% speso. Restano {left} fino alla paga."
       ],
       "alert": [
-        "80% of income is spent, and {days, plural, one {# day} other {# days}} remain. {left} left.",
-        "Only {left} left for {days, plural, one {# day} other {# days}}. Essentials only."
+        "L’80% delle entrate è speso, e mancano {days, plural, one {# giorno} other {# giorni}}. Restano {left}.",
+        "Solo {left} per {days, plural, one {# giorno} other {# giorni}}. Solo l’essenziale."
       ]
     },
     "income.over": {
       "calm": [
-        "You’ve spent {over} more than this cycle’s income. Let’s get back on track.",
-        "Spending is {over} above income. A few quiet days will help."
+        "Hai speso {over} più delle entrate di questo ciclo. Torniamo in rotta.",
+        "Le spese superano le entrate di {over}. Qualche giorno tranquillo aiuterà."
       ],
       "caution": [
-        "You’ve spent {over} more than you earned this cycle. Let’s pause extras.",
-        "Over income by {over}. Let’s cut back until pay day."
+        "Hai speso {over} più di quanto hai guadagnato in questo ciclo. Mettiamo in pausa gli extra.",
+        "Sopra le entrate di {over}. Tagliamo fino alla paga."
       ],
       "alert": [
-        "Urgent: you’ve spent {over} more than your income. Let’s stop all extras now.",
-        "You’re {over} over income. Please pause non-essential spending."
+        "Urgente: hai speso {over} più delle tue entrate. Fermiamo subito ogni extra.",
+        "Sei {over} sopra le entrate. Metti in pausa le spese non essenziali."
       ]
     },
     "pace.warning": {
       "calm": [
-        "At this pace, money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day.",
-        "Your pace is a bit quick: money lasts until {date}."
+        "A questo ritmo i soldi finiscono il {date}, {days, plural, one {# giorno} other {# giorni}} prima della paga.",
+        "Il tuo ritmo è un po’ veloce: i soldi durano fino al {date}."
       ],
       "caution": [
-        "Your money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day. Let’s slow down.",
-        "Pace check: you’re set to run out on {date}."
+        "I tuoi soldi finiscono il {date}, {days, plural, one {# giorno} other {# giorni}} prima della paga. Rallentiamo.",
+        "Controllo del ritmo: rischi di restare senza soldi il {date}."
       ],
       "alert": [
-        "Money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day. Let’s act now.",
-        "Fast pace alert: {date} is your run-out day."
+        "I soldi finiscono il {date}, {days, plural, one {# giorno} other {# giorni}} prima della paga. Agiamo ora.",
+        "Ritmo veloce: il {date} è il giorno in cui finiscono i soldi."
       ]
     },
     "pace.urgent": {
       "calm": [
-        "Money runs out in {days, plural, one {# day} other {# days}} ({date}). Let’s plan now.",
-        "Only {days, plural, one {# day} other {# days}} of money left. Let’s be gentle with spending."
+        "I soldi finiscono tra {days, plural, one {# giorno} other {# giorni}} ({date}). Pianifichiamo ora.",
+        "Restano soldi solo per {days, plural, one {# giorno} other {# giorni}}. Andiamo piano con le spese."
       ],
       "caution": [
-        "Only {days, plural, one {# day} other {# days}} until money runs out on {date}.",
-        "Money ends on {date}. Let’s pause anything optional."
+        "Solo {days, plural, one {# giorno} other {# giorni}} prima che i soldi finiscano il {date}.",
+        "I soldi finiscono il {date}. Mettiamo in pausa tutto ciò che è facoltativo."
       ],
       "alert": [
-        "Urgent: money runs out in {days, plural, one {# day} other {# days}} ({date}).",
-        "Only {days, plural, one {# day} other {# days}} left. Please stop all extras now."
+        "Urgente: i soldi finiscono tra {days, plural, one {# giorno} other {# giorni}} ({date}).",
+        "Restano solo {days, plural, one {# giorno} other {# giorni}}. Ferma subito ogni extra."
       ]
     },
     "goal.created": {
       "calm": [
-        "New goal: {goal} for {target}! Let’s make it happen.",
-        "{goal} is set: {target}. Every small saving is a ripple toward it."
+        "Nuovo obiettivo: {goal} per {target}! Facciamolo succedere.",
+        "{goal} è impostato: {target}. Ogni piccolo risparmio è un’onda verso il traguardo."
       ],
       "caution": [
-        "{goal} is set for {target}. Money’s a bit tight, so let’s start small.",
-        "New goal: {goal}. Saving {target} takes patience. I’ll help."
+        "{goal} è impostato per {target}. I soldi sono un po’ pochi, quindi iniziamo in piccolo.",
+        "Nuovo obiettivo: {goal}. Risparmiare {target} richiede pazienza. Ti aiuto io."
       ],
       "alert": [
-        "{goal} is set for {target}. Let’s get through this cycle first, then save.",
-        "Goal created: {goal} ({target}). Saving can start once things ease up."
+        "{goal} è impostato per {target}. Superiamo prima questo ciclo, poi risparmiamo.",
+        "Obiettivo creato: {goal} ({target}). Il risparmio può iniziare quando le cose si alleggeriscono."
       ]
     },
     "goal.onTrack": {
       "calm": [
-        "{goal} is on track! Save {perDay} a day to reach it by {date}.",
-        "Right on course: {perDay} a day gets {goal} done by {date}."
+        "{goal} è in rotta! Risparmia {perDay} al giorno per raggiungerlo entro il {date}.",
+        "Perfettamente in rotta: {perDay} al giorno completano {goal} entro il {date}."
       ],
       "caution": [
-        "{goal} is on track, but keep {perDay} a day going until {date}.",
-        "Still on course for {goal} by {date}: {perDay} daily."
+        "{goal} è in rotta, ma continua con {perDay} al giorno fino al {date}.",
+        "Ancora in rotta per {goal} entro il {date}: {perDay} al giorno."
       ],
       "alert": [
-        "{goal} is on track ({perDay} a day until {date}), but your budget is tight.",
-        "{perDay} a day keeps {goal} on track for {date}, if essentials are covered."
+        "{goal} è in rotta ({perDay} al giorno fino al {date}), ma il tuo budget è stretto.",
+        "{perDay} al giorno tengono {goal} in rotta per il {date}, se l’essenziale è coperto."
       ]
     },
     "goal.tight": {
       "calm": [
-        "{goal} is doable but tight: {perDay} a day until {date}.",
-        "To reach {goal} by {date}, save {perDay} daily. A stretch, but possible."
+        "{goal} è fattibile ma stretto: {perDay} al giorno fino al {date}.",
+        "Per raggiungere {goal} entro il {date}, risparmia {perDay} al giorno. Impegnativo, ma possibile."
       ],
       "caution": [
-        "{goal} is tight: {perDay} a day until {date} eats into your daily room.",
-        "To hit {date}, {goal} needs {perDay} daily. Consider a later date?"
+        "{goal} è stretto: {perDay} al giorno fino al {date} riducono il tuo spazio quotidiano.",
+        "Per arrivare al {date}, {goal} richiede {perDay} al giorno. Valuti una data più lontana?"
       ],
       "alert": [
-        "{goal} needs {perDay} a day until {date}, which your budget can’t comfortably carry right now.",
-        "{perDay} daily for {goal} is too tight this cycle. Let’s move {date} later."
+        "{goal} richiede {perDay} al giorno fino al {date}, che il tuo budget ora non regge comodamente.",
+        "{perDay} al giorno per {goal} è troppo in questo ciclo. Spostiamo il {date} più avanti."
       ]
     },
     "goal.notRealistic": {
       "calm": [
-        "{goal} isn’t realistic by the current deadline. How about {date}? That’s {perDay} a day.",
-        "Let’s adjust {goal}: {date} works with {perDay} daily."
+        "{goal} non è realistico con la scadenza attuale. Che ne dici del {date}? Sono {perDay} al giorno.",
+        "Aggiustiamo {goal}: il {date} funziona con {perDay} al giorno."
       ],
       "caution": [
-        "{goal} won’t make its deadline. Moving to {date} means {perDay} a day.",
-        "The current plan for {goal} doesn’t fit. Try {date}: {perDay} daily."
+        "{goal} non rispetterà la scadenza. Spostarlo al {date} significa {perDay} al giorno.",
+        "Il piano attuale per {goal} non funziona. Prova il {date}: {perDay} al giorno."
       ],
       "alert": [
-        "{goal} isn’t possible by its deadline right now. Let’s move it to {date} ({perDay} a day).",
-        "Money is tight, so {goal} needs a later date: {date} ({perDay} a day)."
+        "{goal} ora non è possibile entro la scadenza. Spostiamolo al {date} ({perDay} al giorno).",
+        "I soldi sono pochi, quindi {goal} ha bisogno di una data più lontana: {date} ({perDay} al giorno)."
       ]
     },
     "goal.done": {
       "calm": [
-        "{goal} is complete! You did it! 🎉",
-        "Goal reached: {goal}! Every ripple paid off."
+        "{goal} è completato! Ce l’hai fatta! 🎉",
+        "Obiettivo raggiunto: {goal}! Ogni onda ha dato i suoi frutti."
       ],
       "caution": [
-        "{goal} is complete! Nice work, even in a tight month.",
-        "You reached {goal}! Take a breath, you earned it."
+        "{goal} è completato! Ottimo lavoro, anche in un mese stretto.",
+        "Hai raggiunto {goal}! Respira, te lo sei meritato."
       ],
       "alert": [
-        "{goal} is complete! Even with money tight, you made it.",
-        "You finished {goal}! Let’s keep the rest safe for essentials."
+        "{goal} è completato! Anche con i soldi contati, ce l’hai fatta.",
+        "Hai completato {goal}! Teniamo il resto al sicuro per l’essenziale."
       ]
     },
     "goal.noDeadline": {
       "calm": [
-        "No deadline for {goal}, but at this pace you’ll get there around {date}.",
-        "{goal} is open-ended. Current pace: done by {date}."
+        "Nessuna scadenza per {goal}, ma a questo ritmo ci arrivi intorno al {date}.",
+        "{goal} è senza scadenza. Ritmo attuale: completato entro il {date}."
       ],
       "caution": [
-        "{goal} has no deadline. At this pace: {date}. Want to set one?",
-        "Forecast for {goal}: {date}. A deadline could help you focus."
+        "{goal} non ha scadenza. A questo ritmo: {date}. Vuoi impostarne una?",
+        "Previsione per {goal}: {date}. Una scadenza potrebbe aiutarti a concentrarti."
       ],
       "alert": [
-        "{goal} can rest for now. At this pace it reaches about {date}.",
-        "No deadline for {goal}, which is good while money is tight. Estimate: {date}."
+        "{goal} può riposare per ora. A questo ritmo arriva verso il {date}.",
+        "Nessuna scadenza per {goal}, il che va bene finché i soldi sono pochi. Stima: {date}."
       ]
     },
     "goal.milestone25": {
       "calm": [
-        "25% of {goal} saved! {left} to go.",
-        "A quarter of the way to {goal}! Keep the ripples coming. {left} left."
+        "25% di {goal} risparmiato! Mancano {left}.",
+        "Un quarto della strada verso {goal}! Continua così. Restano {left}."
       ],
       "caution": [
-        "25% of {goal} saved, even in a tight month. {left} to go.",
-        "A quarter of {goal} done! Keep it steady. {left} left."
+        "25% di {goal} risparmiato, anche in un mese stretto. Mancano {left}.",
+        "Un quarto di {goal} fatto! Mantieni il passo. Restano {left}."
       ],
       "alert": [
-        "25% of {goal} saved! Let’s protect essentials while we keep going. {left} left.",
-        "A quarter of {goal} done. Great, even now. {left} to go."
+        "25% di {goal} risparmiato! Proteggiamo l’essenziale mentre andiamo avanti. Restano {left}.",
+        "Un quarto di {goal} fatto. Ottimo, anche adesso. Mancano {left}."
       ]
     },
     "goal.milestone50": {
       "calm": [
-        "Halfway to {goal}! {left} to go.",
-        "50% of {goal} saved. You’re on a roll! {left} left."
+        "A metà strada verso {goal}! Mancano {left}.",
+        "50% di {goal} risparmiato. Sei in gran forma! Restano {left}."
       ],
       "caution": [
-        "Halfway to {goal}, even with a tight budget! {left} to go.",
-        "50% of {goal}: {left} left. Steady pace."
+        "A metà strada verso {goal}, anche con un budget stretto! Mancano {left}.",
+        "50% di {goal}: restano {left}. Passo costante."
       ],
       "alert": [
-        "Halfway to {goal}! Let’s focus on essentials for now, though. {left} left.",
-        "50% of {goal} saved. Amazing in a tight month. {left} to go."
+        "A metà strada verso {goal}! Per ora però concentriamoci sull’essenziale. Restano {left}.",
+        "50% di {goal} risparmiato. Fantastico in un mese stretto. Mancano {left}."
       ]
     },
     "goal.milestone75": {
       "calm": [
-        "75% of {goal}! Only {left} left.",
-        "Three quarters to {goal}. The finish line is close! {left} to go."
+        "75% di {goal}! Restano solo {left}.",
+        "Tre quarti verso {goal}. Il traguardo è vicino! Mancano {left}."
       ],
       "caution": [
-        "75% of {goal}! {left} left, steady does it.",
-        "Three quarters of {goal} saved. Great focus. {left} to go."
+        "75% di {goal}! Restano {left}, con calma e costanza.",
+        "Tre quarti di {goal} risparmiati. Ottima concentrazione. Mancano {left}."
       ],
       "alert": [
-        "75% of {goal} saved! Let’s finish the last {left} once money eases.",
-        "Three quarters of {goal}. Essentials first, then the final {left}."
+        "75% di {goal} risparmiato! Completiamo gli ultimi {left} quando i soldi si alleggeriscono.",
+        "Tre quarti di {goal}. Prima l’essenziale, poi gli ultimi {left}."
       ]
     },
     "goal.milestone100": {
       "calm": [
-        "100%! {goal} is fully saved! 🎉",
-        "Milestone unlocked: {goal} complete!"
+        "100%! {goal} è completamente risparmiato! 🎉",
+        "Traguardo sbloccato: {goal} completato!"
       ],
       "caution": [
-        "{goal} reached 100%! Enjoy it wisely.",
-        "Finished: {goal}! Great job staying steady."
+        "{goal} ha raggiunto il 100%! Goditelo con saggezza.",
+        "Completato: {goal}! Bravissimo a mantenere il passo."
       ],
       "alert": [
-        "{goal} is 100% saved! Let’s keep the rest for essentials.",
-        "You finished {goal}! Amazing, even this month."
+        "{goal} è risparmiato al 100%! Teniamo il resto per l’essenziale.",
+        "Hai completato {goal}! Fantastico, anche questo mese."
       ]
     },
     "goal.atRisk": {
       "calm": [
-        "{goal} is slipping: at this pace it lands on {date}. {perDay} a day fixes it.",
-        "Heads-up: {goal} may miss its deadline ({date} at this pace). Try {perDay} a day."
+        "{goal} sta scivolando: a questo ritmo arriva il {date}. {perDay} al giorno lo rimettono in rotta.",
+        "Attenzione: {goal} potrebbe mancare la scadenza ({date} a questo ritmo). Prova con {perDay} al giorno."
       ],
       "caution": [
-        "{goal} is at risk: current pace finishes on {date}. {perDay} a day fixes it.",
-        "To save {goal} on time, aim for {perDay} a day. Right now it lands on {date}."
+        "{goal} è a rischio: al ritmo attuale finisce il {date}. {perDay} al giorno lo sistemano.",
+        "Per completare {goal} in tempo, punta a {perDay} al giorno. Ora arriva il {date}."
       ],
       "alert": [
-        "{goal} is at risk ({date} at this pace), and money is tight. Let’s move the deadline.",
-        "{goal} would finish on {date}. Let’s protect essentials and adjust the plan."
+        "{goal} è a rischio ({date} a questo ritmo), e i soldi sono pochi. Spostiamo la scadenza.",
+        "{goal} finirebbe il {date}. Proteggiamo l’essenziale e aggiustiamo il piano."
       ]
     },
     "goal.contribution": {
       "calm": [
-        "+{amount} to {goal}! Now at {percent}%.",
-        "Saved {amount} for {goal}. {percent}% done!"
+        "+{amount} per {goal}! Ora al {percent}%.",
+        "Risparmiati {amount} per {goal}. {percent}% fatto!"
       ],
       "caution": [
-        "+{amount} to {goal} ({percent}%). Mind your daily room too.",
-        "Saved {amount} for {goal}. {percent}% done. Great discipline."
+        "+{amount} per {goal} ({percent}%). Occhio anche al tuo spazio quotidiano.",
+        "Risparmiati {amount} per {goal}. {percent}% fatto. Grande disciplina."
       ],
       "alert": [
-        "+{amount} to {goal} ({percent}%). Make sure essentials are covered.",
-        "Saved {amount} for {goal}, {percent}% done. Pause if pay day gets tight."
+        "+{amount} per {goal} ({percent}%). Assicurati che l’essenziale sia coperto.",
+        "Risparmiati {amount} per {goal}, {percent}% fatto. Fermati se la paga si fa stretta."
       ]
     },
     "recurring.dueTomorrow": {
       "calm": [
-        "Reminder: {name} ({amount}) is due tomorrow.",
-        "Heads-up: {name} for {amount} comes out tomorrow."
+        "Promemoria: {name} ({amount}) scade domani.",
+        "Attenzione: domani esce {name} per {amount}."
       ],
       "caution": [
-        "{name} ({amount}) is due tomorrow. Keep that money aside.",
-        "Tomorrow: {name} for {amount}. Let’s keep today light."
+        "{name} ({amount}) scade domani. Tieni da parte quei soldi.",
+        "Domani: {name} per {amount}. Teniamo leggero l’oggi."
       ],
       "alert": [
-        "{name} ({amount}) is due tomorrow, and money is tight. Protect it today.",
-        "Tomorrow: {amount} for {name}. Please don’t spend it today."
+        "{name} ({amount}) scade domani, e i soldi sono pochi. Proteggili oggi.",
+        "Domani: {amount} per {name}. Non spenderli oggi, per favore."
       ]
     },
     "recurring.autoLogged": {
       "calm": [
-        "Logged {name} ({amount}) automatically.",
-        "{name}, {amount}: auto-logged. One less thing to do."
+        "Registrato automaticamente {name} ({amount}).",
+        "{name}, {amount}: registrato in automatico. Una cosa in meno da fare."
       ],
       "caution": [
-        "{name} ({amount}) auto-logged. Today’s room adjusted.",
-        "{amount} for {name} logged. Let’s keep today light."
+        "{name} ({amount}) registrato in automatico. Lo spazio di oggi è stato aggiornato.",
+        "Registrati {amount} per {name}. Teniamo leggero l’oggi."
       ],
       "alert": [
-        "{name} ({amount}) auto-logged. Money is tight now. Essentials only.",
-        "Logged {name}: {amount}. Let’s protect what’s left."
+        "{name} ({amount}) registrato in automatico. Ora i soldi sono pochi. Solo l’essenziale.",
+        "Registrato {name}: {amount}. Proteggiamo ciò che resta."
       ]
     },
     "afford.yes": {
       "calm": [
-        "Yes! You can afford {amount}. You’ll still have {left} for today.",
-        "Go for it: {amount} fits. {left} left after."
+        "Sì! Puoi permetterti {amount}. Ti resteranno {left} per oggi.",
+        "Vai pure: {amount} ci sta. Dopo restano {left}."
       ],
       "caution": [
-        "Yes, {amount} fits, leaving {left} today. Maybe skip extras after.",
-        "You can afford {amount}. {left} left. Keep the rest of today light."
+        "Sì, {amount} ci sta, lasciando {left} oggi. Magari poi niente extra.",
+        "Puoi permetterti {amount}. Restano {left}. Tieni leggero il resto della giornata."
       ],
       "alert": [
-        "Technically yes: {amount} leaves {left} today. But money is tight overall.",
-        "{amount} fits today, but leaves only {left}. Is it essential?"
+        "Tecnicamente sì: {amount} lascia {left} oggi. Ma in generale i soldi sono pochi.",
+        "{amount} ci sta oggi, ma lascia solo {left}. È essenziale?"
       ]
     },
     "afford.tight": {
       "calm": [
-        "{amount} fits, but leaves just {left} today. Your call!",
-        "Possible: {amount}, then {left} left. A bit tight."
+        "{amount} ci sta, ma lascia solo {left} oggi. Decidi tu!",
+        "Possibile: {amount}, poi restano {left}. Un po’ stretto."
       ],
       "caution": [
-        "{amount} would leave only {left} today. Could it wait?",
-        "Tight: {amount} uses nearly all of today. {left} left."
+        "{amount} lascerebbe solo {left} oggi. Può aspettare?",
+        "Stretto: {amount} usa quasi tutto l’oggi. Restano {left}."
       ],
       "alert": [
-        "{amount} would leave {left}, and money is tight. I’d wait.",
-        "Very tight: {left} left after {amount}. Can it wait until pay day?"
+        "{amount} lascerebbe {left}, e i soldi sono pochi. Io aspetterei.",
+        "Molto stretto: restano {left} dopo {amount}. Può aspettare la paga?"
       ]
     },
     "afford.no": {
       "calm": [
-        "Not today: {amount} is {short} more than your safe amount. Tomorrow maybe?",
-        "Hmm, {amount} goes {short} over today’s room. Want to wait a day?"
+        "Non oggi: {amount} supera di {short} il tuo importo sicuro. Magari domani?",
+        "Mmm, {amount} supera di {short} lo spazio di oggi. Aspetti un giorno?"
       ],
       "caution": [
-        "{amount} is {short} over today’s safe amount. Let’s wait.",
-        "Not today: {amount} is {short} too much. Could it wait until pay day?"
+        "{amount} supera di {short} l’importo sicuro di oggi. Aspettiamo.",
+        "Non oggi: {amount} è {short} di troppo. Può aspettare la paga?"
       ],
       "alert": [
-        "No, {amount} is {short} over what’s safe, and money is tight.",
-        "Please skip it: {amount} goes {short} over."
+        "No, {amount} supera di {short} ciò che è sicuro, e i soldi sono pochi.",
+        "Meglio saltarlo: {amount} sfora di {short}."
       ]
     },
     "split.result": {
       "calm": [
-        "{total} split {people, plural, one {# way} other {# ways}}: {each} each.",
-        "Each person pays {each}. Total {total}, {people, plural, one {# person} other {# people}}."
+        "{total} diviso per {people, plural, one {# persona} other {# persone}}: {each} a testa.",
+        "Ognuno paga {each}. Totale {total}, {people, plural, one {# persona} other {# persone}}."
       ],
       "caution": [
-        "{total} split {people, plural, one {# way} other {# ways}}: {each} each. Log only your share!",
-        "Your share: {each} of {total}."
+        "{total} diviso per {people, plural, one {# persona} other {# persone}}: {each} a testa. Registra solo la tua quota!",
+        "La tua quota: {each} su {total}."
       ],
       "alert": [
-        "Your share is {each} of {total}. Make sure it fits today.",
-        "{each} each for {people, plural, one {# person} other {# people}}. Money’s tight, so let’s log just your part."
+        "La tua quota è {each} su {total}. Assicurati che ci stia oggi.",
+        "{each} a testa per {people, plural, one {# persona} other {# persone}}. I soldi sono pochi, registriamo solo la tua parte."
       ]
     },
     "summary.weekly": {
       "calm": [
-        "This week: {spent} spent. Top category: {category} ({amount}).",
-        "Weekly ripple: {spent} total, mostly {category} ({amount})."
+        "Questa settimana: spesi {spent}. Categoria principale: {category} ({amount}).",
+        "Onda settimanale: {spent} in totale, soprattutto {category} ({amount})."
       ],
       "caution": [
-        "This week: {spent}. {category} took {amount}. Let’s watch it.",
-        "Weekly recap: {spent} spent, {amount} on {category}. A little high."
+        "Questa settimana: {spent}. {category} ha preso {amount}. Teniamola d’occhio.",
+        "Riepilogo settimanale: spesi {spent}, {amount} in {category}. Un po’ alto."
       ],
       "alert": [
-        "This week: {spent}, too high for your budget. {category} was {amount}.",
-        "Weekly recap: {spent}. Let’s cut {category} ({amount}) next week."
+        "Questa settimana: {spent}, troppo per il tuo budget. {category} è stata {amount}.",
+        "Riepilogo settimanale: {spent}. Tagliamo {category} ({amount}) la prossima settimana."
       ]
     },
     "summary.weeklyBetter": {
       "calm": [
-        "{spent} this week, {percent}% less than last week. Lovely!",
-        "You spent {percent}% less than last week ({spent}). Calm waters!"
+        "{spent} questa settimana, il {percent}% in meno della scorsa. Splendido!",
+        "Hai speso il {percent}% in meno della settimana scorsa ({spent}). Acque calme!"
       ],
       "caution": [
-        "{percent}% less than last week ({spent}). Good direction!",
-        "Down {percent}%: {spent}. Keep it up."
+        "Il {percent}% in meno della settimana scorsa ({spent}). Buona direzione!",
+        "Giù del {percent}%: {spent}. Continua così."
       ],
       "alert": [
-        "{percent}% less than last week. That really helps right now.",
-        "Down {percent}%: {spent}. Keep going, we need it."
+        "Il {percent}% in meno della settimana scorsa. Aiuta davvero, adesso.",
+        "Giù del {percent}%: {spent}. Avanti così, ne abbiamo bisogno."
       ]
     },
     "summary.weeklyWorse": {
       "calm": [
-        "{spent} this week, {percent}% more than last week. No worries, let’s balance.",
-        "Up {percent}% from last week ({spent}). A lighter week ahead?"
+        "{spent} questa settimana, il {percent}% in più della scorsa. Niente paura, riequilibriamo.",
+        "Su del {percent}% rispetto alla settimana scorsa ({spent}). Una settimana più leggera in vista?"
       ],
       "caution": [
-        "{percent}% more than last week: {spent}. Let’s slow down.",
-        "Up {percent}% ({spent}). Let’s trim a little next week."
+        "Il {percent}% in più della settimana scorsa: {spent}. Rallentiamo.",
+        "Su del {percent}% ({spent}). Limiamo un po’ la prossima settimana."
       ],
       "alert": [
-        "{percent}% more than last week, and money is tight. Let’s cut back.",
-        "Up {percent}%: {spent}. Next week needs to be lighter."
+        "Il {percent}% in più della settimana scorsa, e i soldi sono pochi. Tagliamo.",
+        "Su del {percent}%: {spent}. La prossima settimana deve essere più leggera."
       ]
     },
     "summary.monthly": {
       "calm": [
-        "This cycle: {spent} spent, {saved} saved. Top category: {category}.",
-        "Monthly recap: {spent} out, {saved} into goals. {category} led."
+        "Questo ciclo: spesi {spent}, risparmiati {saved}. Categoria principale: {category}.",
+        "Riepilogo mensile: {spent} usciti, {saved} negli obiettivi. In testa {category}."
       ],
       "caution": [
-        "This cycle: {spent} spent, {saved} saved. {category} was heavy.",
-        "Monthly recap: {spent}, {saved} saved. Let’s plan {category} better next cycle."
+        "Questo ciclo: spesi {spent}, risparmiati {saved}. {category} è stata pesante.",
+        "Riepilogo mensile: {spent}, risparmiati {saved}. Pianifichiamo meglio {category} nel prossimo ciclo."
       ],
       "alert": [
-        "This cycle: {spent} spent, {saved} saved. Let’s plan a calmer next cycle, starting with {category}.",
-        "Tough month: {spent}, {saved} saved. {category} needs a lower budget."
+        "Questo ciclo: spesi {spent}, risparmiati {saved}. Pianifichiamo un prossimo ciclo più sereno, a partire da {category}.",
+        "Mese difficile: {spent}, risparmiati {saved}. {category} ha bisogno di un budget più basso."
       ]
     },
     "tip.general": {
       "calm": [
-        "Tip: log spends right away. Ten seconds now, a clear picture later.",
-        "Tip: a 24-hour pause before buying extras saves surprisingly much."
+        "Consiglio: registra le spese subito. Dieci secondi ora, un quadro chiaro dopo.",
+        "Consiglio: una pausa di 24 ore prima degli extra fa risparmiare sorprendentemente tanto."
       ],
       "caution": [
-        "Tip: pick one category to trim this week.",
-        "Tip: plan meals for three days. It cuts food costs fast."
+        "Consiglio: scegli una categoria da ridurre questa settimana.",
+        "Consiglio: pianifica i pasti per tre giorni. Taglia in fretta le spese per il cibo."
       ],
       "alert": [
-        "Tip: list your essentials until pay day. Everything else can wait.",
-        "Tip: try a no-spend day tomorrow. It buys real breathing room."
+        "Consiglio: elenca l’essenziale fino alla paga. Il resto può aspettare.",
+        "Consiglio: prova una giornata senza spese domani. Dà un vero respiro."
       ]
     },
     "tip.food": {
       "calm": [
-        "Food tip: brewing coffee at home a few days a week adds up nicely.",
-        "Food tip: batch-cook once, eat well three times."
+        "Consiglio cibo: fare il caffè a casa qualche giorno a settimana fa la differenza.",
+        "Consiglio cibo: cucina una volta, mangia bene tre volte."
       ],
       "caution": [
-        "Food tip: delivery fees add up. Try picking up instead.",
-        "Food tip: set a weekly food amount and check it midweek."
+        "Consiglio cibo: i costi di consegna si sommano. Prova a ritirare tu.",
+        "Consiglio cibo: fissa un importo settimanale per il cibo e controllalo a metà settimana."
       ],
       "alert": [
-        "Food tip: plan meals from your pantry until pay day.",
-        "Food tip: skip delivery entirely this week."
+        "Consiglio cibo: pianifica i pasti con quello che hai in dispensa fino alla paga.",
+        "Consiglio cibo: niente consegne a domicilio questa settimana."
       ]
     },
     "tip.transport": {
       "calm": [
-        "Transport tip: short trips on foot are free and good for you.",
-        "Transport tip: combine errands into one trip."
+        "Consiglio trasporti: i tragitti brevi a piedi sono gratis e ti fanno bene.",
+        "Consiglio trasporti: raggruppa le commissioni in un solo giro."
       ],
       "caution": [
-        "Transport tip: try public transport for one commute this week.",
-        "Transport tip: plan routes to avoid surge pricing."
+        "Consiglio trasporti: prova i mezzi pubblici per un tragitto questa settimana.",
+        "Consiglio trasporti: pianifica i percorsi per evitare le tariffe di punta."
       ],
       "alert": [
-        "Transport tip: essential trips only until pay day.",
-        "Transport tip: public transport or walking this week."
+        "Consiglio trasporti: solo spostamenti essenziali fino alla paga.",
+        "Consiglio trasporti: mezzi pubblici o a piedi questa settimana."
       ]
     },
     "tip.subscriptions": {
       "calm": [
-        "Subscription tip: review them once a month and cancel what you don’t use.",
-        "Subscription tip: share family plans with friends or family."
+        "Consiglio abbonamenti: rivedili una volta al mese e disdici quelli che non usi.",
+        "Consiglio abbonamenti: condividi i piani famiglia con amici o parenti."
       ],
       "caution": [
-        "Subscription tip: pause one service this month.",
-        "Subscription tip: look for subscriptions you forgot about."
+        "Consiglio abbonamenti: metti in pausa un servizio questo mese.",
+        "Consiglio abbonamenti: cerca gli abbonamenti che hai dimenticato."
       ],
       "alert": [
-        "Subscription tip: pause every non-essential subscription until pay day.",
-        "Subscription tip: cancel anything you haven’t used this month."
+        "Consiglio abbonamenti: metti in pausa ogni abbonamento non essenziale fino alla paga.",
+        "Consiglio abbonamenti: disdici ciò che non hai usato questo mese."
       ]
     },
     "tip.impulse": {
       "calm": [
-        "Impulse tip: put it in the cart, wait 24 hours, then decide.",
-        "Impulse tip: ask how many hours of work this purchase costs."
+        "Consiglio impulsi: mettilo nel carrello, aspetta 24 ore, poi decidi.",
+        "Consiglio impulsi: chiediti quante ore di lavoro costa questo acquisto."
       ],
       "caution": [
-        "Impulse tip: wait until tomorrow before any extra purchase.",
-        "Impulse tip: ask me “Can I afford this?” before buying."
+        "Consiglio impulsi: aspetta domani prima di qualsiasi acquisto extra.",
+        "Consiglio impulsi: chiedimi “Posso permettermelo?” prima di comprare."
       ],
       "alert": [
-        "Impulse tip: no extra purchases until pay day. Wishlist it instead.",
-        "Impulse tip: delete shopping apps for a while."
+        "Consiglio impulsi: niente acquisti extra fino alla paga. Mettilo nella lista dei desideri.",
+        "Consiglio impulsi: elimina per un po’ le app di shopping."
       ]
     },
     "encourage.streak": {
       "calm": [
-        "{days, plural, one {# day} other {# days}} logging streak! Love the consistency.",
-        "You’ve logged {days, plural, one {# day} other {# days}} in a row. Small habit, big clarity."
+        "Serie di {days, plural, one {# giorno} other {# giorni}} di registrazioni! Adoro la costanza.",
+        "Hai registrato per {days, plural, one {# giorno} other {# giorni}} di fila. Piccola abitudine, grande chiarezza."
       ],
       "caution": [
-        "{days, plural, one {# day} other {# days}} logging streak. That’s exactly what tight weeks need.",
-        "Streak: {days, plural, one {# day} other {# days}}. Your forecasts are sharp."
+        "Serie di {days, plural, one {# giorno} other {# giorni}}. È proprio ciò che serve nelle settimane strette.",
+        "Serie: {days, plural, one {# giorno} other {# giorni}}. Le tue previsioni sono precise."
       ],
       "alert": [
-        "{days, plural, one {# day} other {# days}} streak, even when it’s hard. That matters.",
-        "Logging {days, plural, one {# day} other {# days}} in a row helps me protect you."
+        "Serie di {days, plural, one {# giorno} other {# giorni}}, anche quando è dura. Conta.",
+        "Registrare {days, plural, one {# giorno} other {# giorni}} di fila mi aiuta a proteggerti."
       ]
     },
     "encourage.general": {
       "calm": [
-        "You’re doing great. Calm money, calm mind.",
-        "Every small choice is a ripple in the right direction."
+        "Stai andando alla grande. Soldi sereni, mente serena.",
+        "Ogni piccola scelta è un’onda nella direzione giusta."
       ],
       "caution": [
-        "Tight weeks happen. You’re handling it.",
-        "One careful day at a time. You’ve got this."
+        "Le settimane strette capitano. Le stai gestendo.",
+        "Un giorno attento alla volta. Ce la fai."
       ],
       "alert": [
-        "This is a tough stretch, but you’re not alone. Let’s go day by day.",
-        "Money’s tight, and you’re still showing up. That counts."
+        "È un periodo difficile, ma non sei solo. Andiamo giorno per giorno.",
+        "I soldi sono pochi, e tu ci sei ancora. Questo conta."
       ]
     },
     "encourage.underBudget": {
       "calm": [
-        "{category} is under budget. Nicely done!",
-        "You kept {category} low this cycle. Great job!"
+        "{category} è sotto budget. Ben fatto!",
+        "Hai tenuto basso {category} in questo ciclo. Ottimo lavoro!"
       ],
       "caution": [
-        "{category} is under budget. That helps balance the rest.",
-        "Nice: {category} stays low."
+        "{category} è sotto budget. Aiuta a bilanciare il resto.",
+        "Bene: {category} resta basso."
       ],
       "alert": [
-        "{category} is under budget. Great, every bit helps right now.",
-        "Good news in a tight month: {category} is low."
+        "{category} è sotto budget. Ottimo, ora ogni cosa aiuta.",
+        "Una buona notizia in un mese stretto: {category} è basso."
       ]
     },
     "error.offline": {
       "calm": [
-        "You’re offline. I’ll save everything and sync later.",
-        "No internet right now. Your entries are safe on this device."
+        "Sei offline. Salvo tutto e sincronizzo più tardi.",
+        "Niente internet al momento. Le tue voci sono al sicuro su questo dispositivo."
       ],
       "caution": [
-        "Offline right now. Your logs are saved on this device.",
-        "Can’t reach the internet. I’ll sync your spends later."
+        "Offline al momento. I tuoi registri sono salvati su questo dispositivo.",
+        "Internet non raggiungibile. Sincronizzo le spese più tardi."
       ],
       "alert": [
-        "You’re offline. Keep logging; the numbers matter now.",
-        "No internet. I’ll sync as soon as you’re back."
+        "Sei offline. Continua a registrare: ora i numeri contano.",
+        "Niente internet. Sincronizzo appena torni online."
       ]
     },
     "error.aiUnavailable": {
       "calm": [
-        "My chat brain is napping. Here’s what I know from your numbers.",
-        "I can’t reach my AI helper right now, but your numbers are ready."
+        "Il mio cervello da chat sta facendo un pisolino. Ecco cosa so dai tuoi numeri.",
+        "Ora non riesco a raggiungere il mio aiutante AI, ma i tuoi numeri sono pronti."
       ],
       "caution": [
-        "AI is unavailable. Quick answers still work.",
-        "Can’t chat freely right now. Choose a question below."
+        "L’AI non è disponibile. Le risposte rapide funzionano ancora.",
+        "Ora non posso chattare liberamente. Scegli una domanda qui sotto."
       ],
       "alert": [
-        "AI is down, but your warnings still work. Check the quick answers.",
-        "Can’t chat right now. Your safe-to-spend is still accurate."
+        "L’AI non funziona, ma i tuoi avvisi sì. Guarda le risposte rapide.",
+        "Ora non posso chattare. La tua spesa sicura è comunque precisa."
       ]
     },
     "error.invalidAmount": {
       "calm": [
-        "Hmm, that amount doesn’t look right. Try just the number.",
-        "I couldn’t read that amount. Something like 25000 works."
+        "Mmm, quell’importo non sembra giusto. Prova con il solo numero.",
+        "Non sono riuscito a leggere l’importo. Qualcosa come 25000 funziona."
       ],
       "caution": [
-        "That amount didn’t work. Try digits only, like 15000.",
-        "I couldn’t understand the amount. One more try?"
+        "Quell’importo non va. Prova solo con le cifre, tipo 15000.",
+        "Non ho capito l’importo. Riproviamo?"
       ],
       "alert": [
-        "That amount isn’t valid. Please enter it again so the numbers stay exact.",
-        "I couldn’t read the amount. Digits only, please."
+        "Quell’importo non è valido. Inseriscilo di nuovo così i numeri restano esatti.",
+        "Non sono riuscito a leggere l’importo. Solo cifre, per favore."
       ]
     },
     "error.notUnderstood": {
       "calm": [
-        "I didn’t catch that. Try “Can I afford 50000?” or tap a question below.",
-        "Hmm, I’m not sure what you mean. Pick a quick question?"
+        "Non ho capito. Prova “Posso permettermi 50000?” o tocca una domanda qui sotto.",
+        "Mmm, non sono sicuro di cosa intendi. Scegli una domanda rapida?"
       ],
       "caution": [
-        "I didn’t understand. Try “How much can I spend today?”",
-        "Sorry, that one went over my head. Tap a quick question?"
+        "Non ho capito. Prova “Quanto posso spendere oggi?”",
+        "Scusa, questa mi è sfuggita. Tocchi una domanda rapida?"
       ],
       "alert": [
-        "I didn’t catch that. Tap “Safe today” for your most important number.",
-        "Sorry, I missed that. Try “Can I afford 20000?”"
+        "Non ho capito. Tocca “Sicuro oggi” per il tuo numero più importante.",
+        "Scusa, mi è sfuggito. Prova “Posso permettermi 20000?”"
       ]
     },
     "onboarding.welcome": {
       "calm": [
-        "Hi, I’m Plip! I’ll help your money last until pay day.",
-        "Welcome to Ripplewise! Small spends, big ripples. Let’s set things up."
+        "Ciao, sono Plip! Ti aiuto a far durare i soldi fino alla paga.",
+        "Benvenuto in Ripplewise! Piccole spese, grandi onde. Configuriamo tutto."
       ],
       "caution": [
-        "Hi, I’m Plip! Let’s set up your budget so I can warn you early.",
-        "Welcome! A quick setup and I’ll start guarding your pay day."
+        "Ciao, sono Plip! Configuriamo il tuo budget così posso avvisarti presto.",
+        "Benvenuto! Una configurazione veloce e inizio a proteggere il tuo giorno di paga."
       ],
       "alert": [
-        "Hi, I’m Plip. Let’s set things up fast so I can help right away.",
-        "Welcome! A short setup, then we’ll get your month under control."
+        "Ciao, sono Plip. Configuriamo tutto in fretta così posso aiutarti subito.",
+        "Benvenuto! Una breve configurazione, poi mettiamo sotto controllo il tuo mese."
       ]
     },
     "onboarding.language": {
       "calm": [
-        "Pick your language. I’ll speak it everywhere, even in notifications.",
-        "Which language feels like home? Choose below."
+        "Scegli la tua lingua. La userò ovunque, anche nelle notifiche.",
+        "Quale lingua ti fa sentire a casa? Scegli qui sotto."
       ],
       "caution": [
-        "Choose your language so warnings are crystal clear.",
-        "Pick a language. I’ll use it for every tip and alert."
+        "Scegli la tua lingua così gli avvisi sono chiarissimi.",
+        "Scegli una lingua. La userò per ogni consiglio e avviso."
       ],
       "alert": [
-        "Choose your language so you never miss an important warning.",
-        "Pick a language. Alerts need to be instantly clear."
+        "Scegli la tua lingua così non perdi mai un avviso importante.",
+        "Scegli una lingua. Gli avvisi devono essere chiari all’istante."
       ]
     },
     "onboarding.currency": {
       "calm": [
-        "Which currency do you use? I’ll format everything for it.",
-        "Pick your currency and timezone. I guessed them already."
+        "Quale valuta usi? Formatterò tutto di conseguenza.",
+        "Scegli valuta e fuso orario. Li ho già indovinati."
       ],
       "caution": [
-        "Choose your currency so every number is exact.",
-        "Confirm your currency and timezone. Dates and amounts depend on them."
+        "Scegli la tua valuta così ogni numero è esatto.",
+        "Conferma valuta e fuso orario. Date e importi dipendono da questi."
       ],
       "alert": [
-        "Choose your currency and timezone. Exact numbers matter.",
-        "Confirm your currency so warnings use the right amounts."
+        "Scegli valuta e fuso orario. I numeri esatti contano.",
+        "Conferma la tua valuta così gli avvisi usano gli importi giusti."
       ]
     },
     "onboarding.income": {
       "calm": [
-        "How much comes in each month, and on which day? That’s your cycle.",
-        "Tell me your monthly income and pay day. I’ll plan from there."
+        "Quanto entra ogni mese, e in che giorno? Questo è il tuo ciclo.",
+        "Dimmi le tue entrate mensili e il giorno di paga. Pianifico da lì."
       ],
       "caution": [
-        "Enter your income and pay day so I can spot tight spots early.",
-        "Your income and pay day drive every forecast. Let’s add them."
+        "Inserisci entrate e giorno di paga così posso individuare presto i momenti stretti.",
+        "Entrate e giorno di paga guidano ogni previsione. Aggiungiamoli."
       ],
       "alert": [
-        "Add your income and pay day so I can warn you in time.",
-        "How much comes in, and when? I need it to protect your month."
+        "Aggiungi entrate e giorno di paga così posso avvisarti in tempo.",
+        "Quanto entra, e quando? Mi serve per proteggere il tuo mese."
       ]
     },
     "onboarding.budgets": {
       "calm": [
-        "Set budgets for your main categories. You can change them anytime.",
-        "How much for food, transport and fun? Rough guesses are fine."
+        "Imposta i budget per le categorie principali. Puoi cambiarli quando vuoi.",
+        "Quanto per cibo, trasporti e svago? Vanno bene stime approssimative."
       ],
       "caution": [
-        "Set category budgets so I can warn you before you overspend.",
-        "Food and transport budgets first. They’re the usual ripples."
+        "Imposta i budget per categoria così posso avvisarti prima che sfori.",
+        "Prima i budget per cibo e trasporti. Sono le onde più comuni."
       ],
       "alert": [
-        "Let’s set budgets now. They’re your early warning system.",
-        "Budget food and transport first. That’s where money leaks."
+        "Impostiamo i budget ora. Sono il tuo sistema di allerta precoce.",
+        "Prima il budget per cibo e trasporti. È lì che i soldi scappano."
       ]
     },
     "onboarding.goal": {
       "calm": [
-        "Saving for something? Add a goal and I’ll plan it with you.",
-        "Dreaming of something? Make it a goal!"
+        "Risparmi per qualcosa? Aggiungi un obiettivo e lo pianifichiamo insieme.",
+        "Sogni qualcosa? Trasformalo in un obiettivo!"
       ],
       "caution": [
-        "Want a savings goal? I’ll make sure it fits your budget.",
-        "Add a goal if you like. I’ll keep it realistic."
+        "Vuoi un obiettivo di risparmio? Mi assicuro che stia nel tuo budget.",
+        "Aggiungi un obiettivo se vuoi. Lo terrò realistico."
       ],
       "alert": [
-        "Goals can wait if money is tight. You can add one later.",
-        "Want to add a small goal? Totally optional."
+        "Gli obiettivi possono aspettare se i soldi sono pochi. Puoi aggiungerne uno più tardi.",
+        "Vuoi aggiungere un piccolo obiettivo? Del tutto facoltativo."
       ]
     },
     "onboarding.done": {
       "calm": [
-        "All set! Log your first spend and watch the ripples.",
-        "You’re ready! Your dashboard is waiting."
+        "Tutto pronto! Registra la tua prima spesa e guarda le onde.",
+        "Sei pronto! La tua dashboard ti aspetta."
       ],
       "caution": [
-        "All set! Log daily and I’ll warn you early.",
-        "Setup done. Check your safe-to-spend each morning."
+        "Tutto pronto! Registra ogni giorno e ti avviserò presto.",
+        "Configurazione fatta. Controlla la tua spesa sicura ogni mattina."
       ],
       "alert": [
-        "All set. Let’s look at today’s safe amount right away.",
-        "Setup done. I’ll watch your budget closely from now on."
+        "Tutto pronto. Guardiamo subito l’importo sicuro di oggi.",
+        "Configurazione fatta. Da ora seguo da vicino il tuo budget."
       ]
     },
     "notifications.ask": {
       "calm": [
-        "Can I send you gentle warnings before you overspend?",
-        "Want a heads-up when a budget gets close? Turn on notifications."
+        "Posso mandarti avvisi gentili prima che tu spenda troppo?",
+        "Vuoi un avviso quando un budget si avvicina al limite? Attiva le notifiche."
       ],
       "caution": [
-        "Notifications help me warn you before budgets run out. Allow them?",
-        "Let me alert you early. Turn on notifications?"
+        "Le notifiche mi aiutano ad avvisarti prima che i budget finiscano. Le consenti?",
+        "Lascia che ti avvisi presto. Attivi le notifiche?"
       ],
       "alert": [
-        "Please allow notifications. Money is tight and warnings matter.",
-        "Turn on notifications so I can warn you in time."
+        "Consenti le notifiche, per favore. I soldi sono pochi e gli avvisi contano.",
+        "Attiva le notifiche così posso avvisarti in tempo."
       ]
     },
     "notifications.enabled": {
       "calm": [
-        "Notifications on! I’ll only ping you when it matters.",
-        "Done! You’ll get gentle heads-ups."
+        "Notifiche attive! Ti scriverò solo quando conta.",
+        "Fatto! Riceverai avvisi gentili."
       ],
       "caution": [
-        "Notifications on. I’ll warn you at 80% budgets and pace changes.",
-        "Enabled! You’ll hear from me before things get tight."
+        "Notifiche attive. Ti avviso all’80% dei budget e quando cambia il ritmo.",
+        "Attivate! Mi sentirai prima che le cose si facciano strette."
       ],
       "alert": [
-        "Notifications on. I’ll alert you right away if things get worse.",
-        "Enabled. You won’t miss an urgent warning."
+        "Notifiche attive. Ti avviso subito se le cose peggiorano.",
+        "Attivate. Non perderai nessun avviso urgente."
       ]
     },
     "notifications.denied": {
       "calm": [
-        "No notifications, no problem. I’ll show warnings here instead.",
-        "Okay! You’ll find all warnings in the app."
+        "Niente notifiche, nessun problema. Mostrerò gli avvisi qui.",
+        "Ok! Troverai tutti gli avvisi nell’app."
       ],
       "caution": [
-        "Okay, no notifications. Please check in daily so warnings don’t slip by.",
-        "Got it. Warnings will show in the app only."
+        "Ok, niente notifiche. Passa ogni giorno così gli avvisi non ti sfuggono.",
+        "Capito. Gli avvisi compariranno solo nell’app."
       ],
       "alert": [
-        "Okay. Money is tight, so please open the app daily for warnings.",
-        "No notifications. Check your dashboard every day, please."
+        "Ok. I soldi sono pochi, quindi apri l’app ogni giorno per gli avvisi.",
+        "Niente notifiche. Controlla la dashboard ogni giorno, per favore."
       ]
     },
     "quietHours.set": {
       "calm": [
-        "Quiet hours set: no pings from {start} to {end}.",
-        "Shh! I’ll stay quiet between {start} and {end}."
+        "Ore di silenzio impostate: nessun avviso dalle {start} alle {end}.",
+        "Shh! Resterò in silenzio tra le {start} e le {end}."
       ],
       "caution": [
-        "Quiet hours set: {start} to {end}. Warnings wait until morning.",
-        "No pings from {start} to {end}. I’ll save warnings for later."
+        "Ore di silenzio impostate: dalle {start} alle {end}. Gli avvisi aspettano il mattino.",
+        "Nessun avviso dalle {start} alle {end}. Tengo gli avvisi per dopo."
       ],
       "alert": [
-        "Quiet hours set: {start} to {end}. Urgent warnings will wait until {end}.",
-        "No pings from {start} to {end}. Check the app if you’re worried."
+        "Ore di silenzio impostate: dalle {start} alle {end}. Gli avvisi urgenti aspetteranno fino alle {end}.",
+        "Nessun avviso dalle {start} alle {end}. Controlla l’app se sei preoccupato."
       ]
     },
     "reminder.daily": {
       "calm": [
-        "How was today? Logging takes ten seconds.",
-        "Daily ripple check: anything to add today?"
+        "Com’è andata oggi? Registrare richiede dieci secondi.",
+        "Controllo quotidiano delle onde: qualcosa da aggiungere oggi?"
       ],
       "caution": [
-        "Quick check-in: log today’s spends so warnings stay early.",
-        "Ten seconds now keeps tomorrow’s numbers right."
+        "Check-in veloce: registra le spese di oggi così gli avvisi arrivano presto.",
+        "Dieci secondi ora mantengono giusti i numeri di domani."
       ],
       "alert": [
-        "Please log today’s spends. Money is tight and every number counts.",
-        "Daily check-in: let’s keep the forecast exact."
+        "Registra le spese di oggi, per favore. I soldi sono pochi e ogni numero conta.",
+        "Check-in quotidiano: manteniamo esatta la previsione."
       ]
     }
   }
