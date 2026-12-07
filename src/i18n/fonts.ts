@@ -15,15 +15,15 @@ import type { FontKey } from './locales';
 // (hence only downloaded) for their own locale.
 export const manrope = Manrope({ subsets: ['latin', 'latin-ext', 'cyrillic', 'vietnamese'], variable: '--font-manrope', display: 'swap' });
 
-const opts = { variable: '--font-script', display: 'swap', preload: false } as const;
-const arabic = Noto_Sans_Arabic(opts);
-const devanagari = Noto_Sans_Devanagari(opts);
-const bengali = Noto_Sans_Bengali(opts);
-const thai = Noto_Sans_Thai(opts);
-const sc = Noto_Sans_SC(opts);
-const tc = Noto_Sans_TC(opts);
-const jp = Noto_Sans_JP(opts);
-const kr = Noto_Sans_KR(opts);
+// next/font needs literal options in every call (no shared object).
+const arabic = Noto_Sans_Arabic({ variable: '--font-script', display: 'swap', preload: false });
+const devanagari = Noto_Sans_Devanagari({ variable: '--font-script', display: 'swap', preload: false });
+const bengali = Noto_Sans_Bengali({ variable: '--font-script', display: 'swap', preload: false });
+const thai = Noto_Sans_Thai({ variable: '--font-script', display: 'swap', preload: false });
+const sc = Noto_Sans_SC({ variable: '--font-script', display: 'swap', preload: false });
+const tc = Noto_Sans_TC({ variable: '--font-script', display: 'swap', preload: false });
+const jp = Noto_Sans_JP({ variable: '--font-script', display: 'swap', preload: false });
+const kr = Noto_Sans_KR({ variable: '--font-script', display: 'swap', preload: false });
 
 export const scriptFont: Record<FontKey, string> = {
   latin: '',

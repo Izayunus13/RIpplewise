@@ -122,10 +122,10 @@ Every default chosen instead of asking, with the reason. Newest phase at the bot
 |---|---|---|---|
 | X1 | `pnpm eval` | `npm run eval -- …` | the repo uses npm |
 | X2 | Low temperature for evals | No sampling params; variance via `--samples` | Opus 5.5 rejects `temperature` (400) |
-| X3 | `/admin/evals` page in the app | Local tool `npm run eval:review` (localhost), same features | zero production attack surface for an internal tool |
+| X3 | `/admin/evals` page in the app | As asked: `/[locale]/admin/evals`, dev-only (404 in production) and behind auth; labels written to `evals/labels/` by a dev-only route | owner switched ponytail to *full* (build as specified) |
 | X4 | A completed A/B experiment + calibrated judge | Built and runnable; the real runs need `ANTHROPIC_API_KEY` + owner approval of the cost, and the 50 human labels come from the owner | never invent results; API runs spend real money |
 | X5 | §16 plan matrix rows for features that don't exist yet (family budget, multi-currency wallets, NL input / receipt scan, what-if simulator, PDF / scheduled export, custom reports, animated VIP themes) | Shown only when built; until then marked "coming soon" honestly | no fake content |
 | X6 | Pick a payment provider | Researched recommendation in this file; sandbox checkout needs the owner's sandbox keys | the right provider depends on the owner's business entity |
-| X7 | `npx shadcn init` (§17.1) | shadcn folder conventions (`src/components/ui`, `cn` at `@/lib/utils`) without running init | init rewrites `globals.css` with its own theme variables, which conflicts with the single-source token system |
+| X7 | `npx shadcn init` (§17.1) | As asked: run init, then map shadcn's CSS variables (`--background`, `--card`, `--primary`, …) onto the `--rw-*` tokens so tokens.json stays the single source | owner switched ponytail to *full* (build as specified) |
 | X8 | — | `motion` allowed for the pricing page only (amends C4); code-split to that route | owner asked for it explicitly in §17.3 |
 | X9 | Prices: §17.4 USD 1200 / 4800 / 11200 vs §16.2 Rp19k / 49k / 99k (≈ $1.2 / $3 / $6) | Both kept as per-currency placeholders in `plans.ts`; owner to confirm | the two sections disagree by ~10× |
