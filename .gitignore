@@ -51,4 +51,3 @@ docs/concept/*.png
 /reference/
 
 # header logo loop frames (rebuilt by assets-src/blender/logo.py -- --loop 96)
-/assets-src/out/logo-loop/

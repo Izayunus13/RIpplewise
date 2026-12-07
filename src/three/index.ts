@@ -6,7 +6,7 @@
  * - <PlipView size="sm|md|lg" />: where Plip appears (dashboard hero card, landing hero, chat header).
  * - useScene(): mood / setMood, bubble / setBubble, celebrate(), quality, setFormation(name | null) to override the
  *   route formation (landing: setFormation("pricing") while the pricing section is in view, null when it leaves).
- * - <HeaderLogo />: pre-rendered looping logo mark (animated WebP), no WebGL.
+ * - <HeaderLogo />: the RW monogram as inline SVG with a looping light sweep, no WebGL.
  */
 export { SceneRoot } from './SceneRoot';
 export { PlipView, type PlipSize } from './PlipView';

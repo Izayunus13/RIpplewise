@@ -4,7 +4,6 @@
  * the first four. Keep ornaments out of each page's main text column.
  */
 export type Slot = [number, number, number, number];
-export type Rod = [number, number, number, number, number];
 export type Formation = { droplets: Slot[] };
 export type FormationName =
   | 'landing'
@@ -47,33 +46,33 @@ export const FORMATIONS: Record<FormationName, Formation> = {
       [0.93, 0.86, -3.8, 0.18],
       [-0.55, 0.88, -4.2, 0.14],
       [0.6, -0.78, -3.2, 0.17],
-    ],
+    ],
   },
   features: {
     // coverflow in the middle: ornaments lift above and sink below the cards
-    droplets: line(-0.9, 0.86, 0.9, 0.86, -2.6, 0.2, 0.2),
+    droplets: line(-0.9, 0.86, 0.9, 0.86, -2.6, 0.2, 0.2),
   },
   story: {
     // philosophy paragraph: the droplets arc beside the text
-    droplets: arc(-0.62, -0.1, 0.22, 0.5, 60, 300, -2, 0.22),
+    droplets: arc(-0.62, -0.1, 0.22, 0.5, 60, 300, -2, 0.22),
   },
   bento: {
-    droplets: line(-0.9, -0.84, 0.9, -0.84, -2.4, 0.16, 0.26),
+    droplets: line(-0.9, -0.84, 0.9, -0.84, -2.4, 0.16, 0.26),
   },
   closing: {
-    droplets: arc(0, 0.1, 0.92, 0.75, 20, 160, -2.4, 0.22),
+    droplets: arc(0, 0.1, 0.92, 0.75, 20, 160, -2.4, 0.22),
   },
   pricing: {
-    droplets: line(-0.85, 0.82, 0.85, 0.82, -2, 0.22, 0.22),
+    droplets: line(-0.85, 0.82, 0.85, 0.82, -2, 0.22, 0.22),
   },
   auth: {
-    droplets: arc(0, 0.02, 0.58, 0.72, 0, 315, -2, 0.26),
+    droplets: arc(0, 0.02, 0.58, 0.72, 0, 315, -2, 0.26),
   },
   onboarding: {
-    droplets: line(-0.88, -0.78, 0.88, 0.78, -1.5, 0.18, 0.4),
+    droplets: line(-0.88, -0.78, 0.88, 0.78, -1.5, 0.18, 0.4),
   },
   dashboard: {
-    droplets: line(-0.9, 0.82, 0.9, 0.62, -2.2, 0.2, 0.3),
+    droplets: line(-0.9, 0.82, 0.9, 0.62, -2.2, 0.2, 0.3),
   },
   goals: {
     droplets: Array.from({ length: 8 }, (_, i): Slot => [
@@ -81,13 +80,13 @@ export const FORMATIONS: Record<FormationName, Formation> = {
       -0.85 + i * 0.24,
       -1.8 - (i % 3),
       0.16 + i * 0.035,
-    ]),
+    ]),
   },
   chat: {
-    droplets: arc(-0.8, -0.45, 0.25, 0.42, -80, 120, -1.6, 0.26),
+    droplets: arc(-0.8, -0.45, 0.25, 0.42, -80, 120, -1.6, 0.26),
   },
   settings: {
-    droplets: line(0.55, 0.85, 0.95, 0.55, -4, 0.16, 0.2),
+    droplets: line(0.55, 0.85, 0.95, 0.55, -4, 0.16, 0.2),
   },
 };
 
