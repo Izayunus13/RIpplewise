@@ -4,10 +4,13 @@ import { PerformanceMonitor, View } from '@react-three/drei';
 import { Canvas, useFrame } from '@react-three/fiber';
 import { Bloom, EffectComposer } from '@react-three/postprocessing';
 import { usePathname } from 'next/navigation';
-import { Suspense, useMemo, useRef } from 'react';
+import type { BloomEffect } from 'postprocessing';
+import { Suspense, useMemo, useRef, type RefObject } from 'react';
 import { Ornaments } from './background/Ornaments';
 import { useRouteFormation } from './background/useRouteFormation';
 import { stepDown, stepUp } from './capability';
+import { HeroCamera } from './HeroCamera';
+import { stepLook } from './shared';
 import { useScene } from './store';
 
 /**
@@ -23,6 +26,7 @@ export default function Scene() {
   const quality = useScene((s) => s.quality);
   const ceiling = useRef(quality); // never climb above the tier the device started with
   const formation = useRouteFormation();
+  const bloom = useRef<BloomEffect>(null);
   const pathname = usePathname();
   const rtl = useMemo(() => pathname !== null && document.documentElement.dir === 'rtl', [pathname]);
 
@@ -44,13 +48,15 @@ export default function Scene() {
         onIncline={() => useScene.getState().setQuality(stepUp(useScene.getState().quality, ceiling.current))}
         onFallback={() => useScene.getState().setQuality('static')}
       />
+      <SceneTheme bloom={bloom} />
       <ResetViewport />
+      <HeroCamera />
       <Suspense fallback={null}>
         <Ornaments formation={formation} quality={quality} rtl={rtl} />
       </Suspense>
       {quality === 'high' ? (
         <EffectComposer renderPriority={1} multisampling={0}>
-          <Bloom mipmapBlur intensity={0.9} luminanceThreshold={0.85} luminanceSmoothing={0.2} />
+          <Bloom ref={bloom} mipmapBlur intensity={0.9} luminanceThreshold={0.85} luminanceSmoothing={0.2} />
         </EffectComposer>
       ) : (
         <BackgroundPass />
@@ -68,6 +74,13 @@ function BackgroundPass() {
 
 function ResetViewport() {
   useFrame(({ gl, size }) => gl.setViewport(0, 0, size.width, size.height), 0.5);
+  return null;
+}
+
+/** Damps the shared night↔dawn blend toward the site theme (~600 ms) and softens bloom at dawn. */
+function SceneTheme({ bloom }: { bloom: RefObject<BloomEffect | null> }) {
+  const theme = useScene((s) => s.theme);
+  useFrame((_, delta) => stepLook(theme === 'light' ? 1 : 0, delta, bloom.current));
   return null;
 }
 

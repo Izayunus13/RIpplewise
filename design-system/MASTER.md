@@ -1,7 +1,7 @@
 # Ripplewise Design System — MASTER
 
 > Global source of truth for every screen. Page files in `design-system/pages/*.md` may override sections; otherwise this file wins.
-> Tokens: [`tokens.json`](tokens.json) → `node scripts/build-tokens.mjs` → `tokens.css`. Contrast gate: `node scripts/check-contrast.mjs` (47 checks, all WCAG AA).
+> Tokens: [`tokens.json`](tokens.json) → `node scripts/build-tokens.mjs` → `tokens.css`. Contrast gate: `node scripts/check-contrast.mjs` (51 checks per theme, light + dark, all WCAG AA). Light theme = the `light` block in tokens.json (§18.10).
 
 **Generated with** ui-ux-pro-max (`--design-system`, density 5, motion 6). Kept from the tool: **Glassmorphism** style (its top match for financial dashboards), backdrop blur 10–20 px with 1 px light borders, the stagger-list motion pattern, the pre-delivery checklist, and the role structure of the palette (on-colors, card, muted, border, ring). **Overridden from the brief:** palette (the tool's palette was trust-blue/green; the brief asks for night water: navy, aqua, violet) and type (the tool's first pick, Caveat + Quicksand, is handwritten and casual; its typography search ranked DM Sans first, but DM Sans has no Cyrillic or Vietnamese, so **Manrope** covers 14 of our 23 launch locales in one family).
 

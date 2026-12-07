@@ -46,3 +46,6 @@ Thumbs.db
 
 # concept renders: regenerate with assets-src/blender/*.py (WebP copies live in docs/checkpoint/img)
 docs/concept/*.png
+
+# §18 blueprint (third-party, read-only; contains the original author's contact details)
+/reference/

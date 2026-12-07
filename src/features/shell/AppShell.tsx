@@ -6,7 +6,9 @@ import { Link, usePathname } from '@/i18n/navigation';
 import { HeaderLogo } from '@/three';
 import { useAlerts } from '@/lib/data';
 import { cn, IconButton, Sheet, ToastProvider } from '@/ui';
+import { ThemeToggle } from '@/features/theme';
 import { AuthGuard } from './AuthGuard';
+import { ThemeSync } from './ThemeSync';
 import { isActive, moreNav, primaryNav, type NavItem } from './nav';
 
 function Brand() {
@@ -57,14 +59,16 @@ export function AppShell({ children, modal }: { children: ReactNode; modal?: Rea
   return (
     <ToastProvider>
       <AuthGuard>
+        <ThemeSync />
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:start-2 focus:z-[70] focus:rounded-md focus:bg-deep focus:px-4 focus:py-3">
           {t('skip')}
         </a>
         <div className="mx-auto flex min-h-dvh max-w-[1680px]">
           {/* Side nav: tablets in landscape and up */}
           <aside className="sticky top-0 hidden h-dvh w-[248px] shrink-0 flex-col gap-1 border-e border-line px-4 py-5 lg:flex">
-            <div className="mb-5 px-1">
+            <div className="mb-5 flex items-center justify-between gap-2 ps-1">
               <Brand />
+              <ThemeToggle />
             </div>
             <Link
               href="/add"
@@ -127,6 +131,7 @@ export function AppShell({ children, modal }: { children: ReactNode; modal?: Rea
               <NavLink key={item.key} item={item} label={t(item.key)} badge={item.key === 'notifications' ? unread : undefined} />
             ))}
           </nav>
+          <ThemeToggle variant="segmented" className="mt-4" />
         </Sheet>
         {modal}
       </AuthGuard>

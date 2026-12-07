@@ -78,91 +78,275 @@
   },
   "Landing": {
     "nav": {
-      "how": "Cara kerja",
+      "label": "Utama",
+      "home": "Beranda",
       "features": "Fitur",
-      "goals": "Target tabungan"
+      "how": "Cara kerja",
+      "pricing": "Harga",
+      "ai": "Ripplewise AI",
+      "new": "Baru",
+      "menu": "Menu",
+      "logIn": "Masuk",
+      "startFree": "Mulai gratis"
     },
-    "signIn": "Masuk",
-    "getStarted": "Mulai gratis",
-    "howCta": "Lihat cara kerjanya",
-    "eyebrow": "Teman belanja harian",
-    "title": "Belanja kecil, riak besar.",
-    "lede": "Kopi di sini, ojek di sana. Ripplewise menunjukkan bagaimana belanja kecil hari ini beriak ke sisa bulanmu, memperingatkan sebelum uang menipis, dan membantumu mencapai yang sedang kamu tabung.",
-    "facts": {
-      "fast": "Catat belanja dalam hitungan detik",
-      "early": "Peringatan sebelum terlambat",
-      "languages": "Tersedia dalam 23 bahasa"
-    },
-    "videoLabel": "Ripplewise beraksi",
-    "how": {
-      "title": "Cara kerja",
-      "lede": "Empat kebiasaan kecil, satu bulan yang tenang.",
-      "log": {
-        "title": "Catat",
-        "body": "Ketuk nominal, pilih kategori, beres. Bisa juga saat offline."
-      },
-      "see": {
-        "title": "Lihat riaknya",
-        "body": "Tahu berapa yang aman dibelanjakan hari ini dan kapan uangmu habis dengan laju ini."
-      },
-      "warn": {
-        "title": "Dapat peringatan lebih awal",
-        "body": "Pengingat lembut di 50, 80, dan 100% budget, plus kabar saat lajunya berisiko."
-      },
-      "reach": {
-        "title": "Capai targetmu",
-        "body": "Tentukan nominal dan tanggal. Ripplewise menghitung berapa yang perlu disisihkan per hari, minggu, atau bulan."
-      }
+    "hero": {
+      "lead": "Belanja kecil,",
+      "p1": "Riak besar.",
+      "p2": "Bulan lebih tenang.",
+      "p3": "Tabungan lebih cerdas.",
+      "p4": "Tanpa kejutan.",
+      "line2": "Lihat riaknya sebelum jadi gelombang.",
+      "sub": "Catat belanja harian, dapat peringatan lebih awal, dan tahu persis kapan uangmu habis — ditemani Ripplewise AI.",
+      "cta": "Mulai gratis",
+      "ctaHover": "Buat akunku"
     },
     "features": {
-      "title": "Semua yang kamu perlukan, tanpa yang tidak perlu",
-      "safe": {
-        "title": "Aman dibelanjakan hari ini",
-        "body": "Satu angka yang sudah memperhitungkan tagihan mendatang dan rencana tabunganmu."
+      "pill": "Cara Ripplewise membantu",
+      "title": "Riakmu, <em>tetap terkendali</em>",
+      "carousel": "Fitur Ripplewise",
+      "carouselRole": "korsel",
+      "slideRole": "slide",
+      "slideLabel": "{n} dari {total}: {title}",
+      "live": "{title}, {badge}",
+      "prev": "Fitur sebelumnya",
+      "next": "Fitur berikutnya",
+      "seeAll": "Lihat semua fitur",
+      "explore": "Jelajahi",
+      "exploreLabel": "Jelajahi {title}",
+      "badge": {
+        "free": "Gratis",
+        "freePlus": "Gratis · Plus+"
       },
-      "runout": {
-        "title": "Prediksi uang habis",
-        "body": "Tanggal uangmu habis dengan laju hari ini, lengkap dengan rentang kemungkinannya, atau kabar tenang “kamu aman”."
+      "sheet": {
+        "pill": "Fitur {n} / {total}",
+        "close": "Tutup",
+        "how": "Cara kerjanya",
+        "cta": "Coba gratis",
+        "example": "Contoh",
+        "you": "Kamu",
+        "plip": "Plip",
+        "available": "Tersedia di",
+        "works": "Berlaku untuk",
+        "updates": "Pembaruan",
+        "privacy": "Privasi"
       },
-      "warnings": {
-        "title": "Peringatan budget",
-        "body": "Budget per kategori dengan peringatan yang jelas, di aplikasi dan lewat notifikasi kalau kamu mau."
-      },
-      "recurring": {
-        "title": "Tagihan rutin",
-        "body": "Sewa, langganan, dan paket ponsel tercatat otomatis saat jatuh tempo."
-      },
-      "ai": {
-        "title": "Tanya Plip",
-        "body": "Asisten ramah yang menjawab “bisa beli ini nggak?” pakai angkamu yang sebenarnya."
-      },
-      "privacy": {
-        "title": "Datamu tetap milikmu",
-        "body": "Ekspor semuanya sebagai file, atau hapus akun dan semua data kapan saja."
+      "items": {
+        "ai": {
+          "title": "Ripplewise AI <em>& Plip</em>",
+          "desc": "Tanya “aku sanggup beli ini nggak?” dan Plip jawab pakai angka aslimu, dalam bahasamu.",
+          "chip1": "Paham anggaranmu",
+          "chip2": "{count} gratis per hari",
+          "body": "Plip adalah wajah ramah Ripplewise AI. Plip membaca anggaranmu yang sedang berjalan, batas aman belanja hari ini, dan tanggal uangmu habis, lalu menjawab dengan bahasa sederhana. Plip nggak pernah mengarang angka: semua angka berasal dari perhitungan yang sama dengan yang kamu lihat di dasbor.",
+          "meta": {
+            "available": "Semua paket",
+            "works": "Bahasamu",
+            "updates": "Langsung",
+            "privacy": "Hanya angka"
+          },
+          "steps": {
+            "s1": "Tanya dengan kata-katamu sendiri, atau ketuk saran yang ada.",
+            "s2": "Plip mengecek anggaranmu dan batas aman belanja hari ini.",
+            "s3": "Kamu dapat jawaban singkat dan jujur, lengkap dengan angkanya."
+          },
+          "demo": {
+            "q": "Aku sanggup beli tiket konser minggu ini nggak?",
+            "a": "Bisa, asal kamu skip satu kali makan siang pesan-antar. Kamu masih punya sedikit ruang aman untuk belanja tiap hari sampai gajian."
+          }
+        },
+        "runout": {
+          "title": "Prediksi <em>uang habis</em>",
+          "desc": "Lihat tanggal uangmu habis dengan pola belanja sekarang — atau kabar tenang “kamu aman”.",
+          "chip1": "Tanggal & jam langsung",
+          "chip2": "Semua paket",
+          "body": "Ripplewise menjalankan sisa siklus gajianmu hari demi hari: pemasukan, tagihan yang akan datang, dan laju belanja harianmu. Kalau saldo bakal habis sebelum gajian, kamu lihat tanggalnya lebih awal, selagi masih sempat mengubah arah.",
+          "meta": {
+            "available": "Semua paket",
+            "works": "Mata uang apa pun",
+            "updates": "Tiap kali belanja",
+            "privacy": "Hanya di akunmu"
+          },
+          "steps": {
+            "s1": "Catat belanja begitu terjadi.",
+            "s2": "Ripplewise memproyeksikan saldomu hari demi hari sampai gajian.",
+            "s3": "Kamu lihat tanggal uang habis, atau bahwa kamu masih aman."
+          }
+        },
+        "warnings": {
+          "title": "Peringatan <em>cerdas</em>",
+          "desc": "Pengingat lembut sebelum anggaran jebol, supaya slip kecil nggak berubah jadi gelombang.",
+          "chip1": "Sebelum terlambat",
+          "chip2": "Di aplikasi & notifikasi",
+          "body": "Anggaran memperingatkanmu di 50, 80, dan 100 %, juga saat laju belanjamu atau target tabungan berisiko. Paket Gratis sudah termasuk peringatan anggaran 100 %, melebihi pemasukan, dan uang habis; Plus menambahkan level awalnya.",
+          "meta": {
+            "available": "Gratis · lebih lengkap di Plus",
+            "works": "Aplikasi & notifikasi",
+            "updates": "Saat kamu belanja",
+            "privacy": "Jam tenang dihormati"
+          },
+          "steps": {
+            "s1": "Atur anggaran per kategori.",
+            "s2": "Ripplewise memantau lajunya, bukan cuma totalnya.",
+            "s3": "Kamu dapat kabar tenang selagi masih ada waktu."
+          }
+        },
+        "safe": {
+          "title": "Aman dibelanjakan <em>hari ini</em>",
+          "desc": "Satu angka yang sudah memperhitungkan tagihan mendatang dan rencana tabunganmu.",
+          "chip1": "Baru tiap hari",
+          "chip2": "Semua paket",
+          "body": "Batas aman belanja adalah jumlah yang bisa kamu pakai hari ini tanpa membahayakan sisa siklusmu. Tagihan rutin dan setoran tabungan disisihkan lebih dulu, jadi angkanya tetap jujur.",
+          "meta": {
+            "available": "Semua paket",
+            "works": "Siklus gajian apa pun",
+            "updates": "Setiap hari",
+            "privacy": "Hanya di akunmu"
+          },
+          "steps": {
+            "s1": "Kasih tahu Ripplewise pemasukan dan tanggal gajianmu.",
+            "s2": "Tagihan dan tabungan disisihkan otomatis.",
+            "s3": "Cek satu angka sebelum kamu beli."
+          }
+        },
+        "goals": {
+          "title": "Target <em>tabungan</em>",
+          "desc": "Pilih apa yang kamu tabung dan kapan. Ripplewise mengecek apakah rencananya realistis.",
+          "chip1": "Harian, mingguan, bulanan",
+          "chip2": "{count, plural, other {# target di paket Gratis}}",
+          "body": "Tentukan target dan tanggalnya. Ripplewise menghitung berapa yang perlu disisihkan tiap hari, minggu, atau bulan, jujur bilang apakah kamu sesuai jalur, mepet, atau nggak realistis, dan ikut merayakan setiap pencapaianmu.",
+          "meta": {
+            "available": "Gratis · lebih lengkap di Plus",
+            "works": "Mata uang apa pun",
+            "updates": "Tiap kali menabung",
+            "privacy": "Nama target tetap privat"
+          },
+          "steps": {
+            "s1": "Beri nama target dan pilih tanggalnya.",
+            "s2": "Lihat jumlah per hari, minggu, dan bulan.",
+            "s3": "Dapat pengingat kalau rencananya melenceng."
+          }
+        },
+        "languages": {
+          "title": "{count} <em>bahasa</em>",
+          "desc": "Setiap layar, peringatan, dan jawaban Plip dalam bahasamu — termasuk kanan-ke-kiri.",
+          "chip1": "Siap kanan-ke-kiri",
+          "chip2": "Semua paket",
+          "body": "Ripplewise bisa {count} bahasa, lengkap dengan format angka, tanggal, dan mata uang lokal. Plip menjawab dalam bahasa pilihanmu, dan gantinya cukup sekali ketuk.",
+          "meta": {
+            "available": "Semua paket",
+            "works": "Web & ponsel",
+            "updates": "Ganti kapan saja",
+            "privacy": "Tersimpan di profilmu"
+          },
+          "steps": {
+            "s1": "Pilih bahasamu saat daftar.",
+            "s2": "Angka, tanggal, dan mata uang mengikuti wilayahmu.",
+            "s3": "Ganti kapan saja di Pengaturan."
+          }
+        }
       }
     },
-    "goals": {
-      "title": "Target tabungan yang terasa bisa dicapai",
-      "body": "Pilih yang ingin kamu tabung dan kapan. Ripplewise mengecek apakah rencananya realistis dan menyarankan tanggal atau nominal yang lebih pas kalau belum.",
-      "points": {
-        "plan": "Nominal jelas per hari, minggu, dan bulan",
-        "feasible": "Cek jujur: sesuai jalur, ketat, atau belum realistis",
-        "milestones": "Perayaan kecil di 25, 50, 75, dan 100%"
-      },
-      "example": {
-        "label": "Contoh target",
-        "name": "Laptop baru",
-        "plan": "Sisihkan sedikit tiap hari",
-        "status": "Sesuai jalur",
-        "ring": "Contoh target, 62% terkumpul"
+    "philosophy": {
+      "pill": "Filosofi kami",
+      "text": "Secangkir kopi kelihatannya sepele. Tapi belanja kecil setiap hari menyebar seperti riak dan tumbuh jadi dampak besar di akhir bulan. Ripplewise membantumu melihat riaknya sebelum jadi gelombang — supaya uangmu cukup, dengan tenang."
+    },
+    "bento": {
+      "label": "Sekilas tentang Ripplewise",
+      "with": "dengan Ripplewise",
+      "without": "tanpa",
+      "switch": "Dengan Ripplewise",
+      "withCopy": "Setiap belanja kelihatan riaknya: berapa yang aman hari ini dan kapan uang habis dengan laju ini — <b>tenang, jelas, dan lebih awal.</b>",
+      "withoutCopy": "Kopi di sini, ojek di sana. Bulan ini kelihatan baik-baik saja sampai tiba-tiba nggak — <b>kejutan di akhir bulan.</b>",
+      "withCta": "Mulai mencatat",
+      "withoutCta": "Lihat cara kerjanya",
+      "plip": "Kenalan dengan Plip",
+      "speaks": "Bicara",
+      "speaksV": "{count} bahasa",
+      "knows": "Tahu",
+      "knowsV": "anggaranmu saat ini",
+      "never": "Tak pernah",
+      "neverV": "mengarang angka",
+      "privacy": "Privasi",
+      "privacyV": "hanya angka",
+      "example": "Data contoh",
+      "used": "anggaran terpakai · Contoh bulan",
+      "explain": "Makan mengambil porsi terbesar di contoh bulan ini. Setiap titik adalah sebagian kecil dari anggaran.",
+      "food": "Makan",
+      "transport": "Transportasi",
+      "fun": "Hiburan"
+    },
+    "pricing": {
+      "pill": "Harga",
+      "title": "Pilih paket yang pas dengan <em>riakmu.</em>",
+      "sub": "Mulai gratis, upgrade kapan saja. Tanpa iklan di paket mana pun.",
+      "period": "Periode tagihan",
+      "monthly": "Bulanan",
+      "yearly": "Tahunan",
+      "monthsFree": "{count, plural, other {Gratis # bulan}}",
+      "perMonth": "/bln",
+      "perYear": "/thn",
+      "billedYearly": "{price}/bln, ditagih tahunan",
+      "popular": "Paling populer",
+      "vip": "VIP",
+      "note": "Harga dalam {currency}. Paket berbayar segera dibuka; semua akun mulai dari paket Gratis.",
+      "everythingIn": "Semua di {plan}, plus:",
+      "includes": "Termasuk:",
+      "ctaLabel": "{cta} — paket {plan}",
+      "plans": {
+        "free": {
+          "name": "Gratis",
+          "desc": "Semua yang kamu butuhkan supaya nggak minus.",
+          "cta": "Mulai gratis",
+          "p1": "Catat pengeluaran tanpa batas",
+          "p2": "{budgetCategories} kategori anggaran, {savingsGoals} target tabungan",
+          "p3": "Tanggal uang habis & peringatan melebihi pemasukan",
+          "p4": "{aiPerDay} pesan AI per hari"
+        },
+        "plus": {
+          "name": "Plus",
+          "desc": "Lebih leluasa merencanakan, peringatan lebih awal.",
+          "cta": "Ambil Plus",
+          "p1": "Anggaran & tagihan rutin tanpa batas",
+          "p2": "{savingsGoals} target tabungan & semua level peringatan",
+          "p3": "{aiPerDay} pesan AI per hari + insight mingguan",
+          "p4": "Riwayat lengkap & ekspor CSV"
+        },
+        "premium": {
+          "name": "Premium",
+          "desc": "Lihat ke depan dengan rentang dan simulasi “bagaimana jika”.",
+          "cta": "Ambil Premium",
+          "p1": "Target dan dompet tanpa batas",
+          "p2": "Simulator “bagaimana jika” & ambang kustom",
+          "p3": "{aiPerDay} pesan AI per hari + laporan bulanan",
+          "p4": "Laporan CSV + PDF"
+        },
+        "vip": {
+          "name": "VIP",
+          "desc": "Untuk keluarga dan perencana serius.",
+          "cta": "Jadi VIP",
+          "p1": "AI tanpa batas (wajar) dengan model prioritas",
+          "p2": "Anggaran bersama hingga {familyMembers} anggota",
+          "p3": "Ekspor terjadwal & laporan kustom",
+          "p4": "Dukungan prioritas & akses awal"
+        }
       }
     },
-    "cta": {
-      "title": "Mulai dari kecil. Lihat riaknya.",
-      "body": "Persiapannya sekitar dua menit. Tidak perlu menghubungkan rekening bank."
+    "facts": {
+      "label": "Ripplewise dalam angka",
+      "languages": "{count, plural, other {bahasa}}",
+      "plans": "{count, plural, other {paket}}",
+      "levels": "{count, plural, other {level peringatan}}",
+      "companion": "{count, plural, other {teman AI}}"
     },
     "footer": {
-      "tagline": "Ripplewise: belanja kecil, riak besar.",
+      "title": "Belanja kecil, <em>riak besar.</em>",
+      "cta": "Mulai gratis",
+      "links": "Footer",
+      "features": "Fitur",
+      "pricing": "Harga",
+      "privacy": "Privasi",
+      "terms": "Ketentuan",
+      "refund": "Kebijakan Pengembalian Dana",
+      "soon": "segera",
       "copyright": "© Ripplewise"
     }
   },
@@ -618,5 +802,12 @@
     "deleteCta": "Hapus selamanya",
     "deleteWrongPassword": "Kata sandi itu salah.",
     "deleteFailed": "Akunmu gagal dihapus. Tidak ada yang terhapus; silakan coba lagi."
+  },
+  "Theme": {
+    "title": "Tema",
+    "light": "Terang",
+    "dark": "Gelap",
+    "system": "Sistem",
+    "toggle": "Mode gelap"
   }
 }

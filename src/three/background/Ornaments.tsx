@@ -5,7 +5,7 @@ import { useFrame } from '@react-three/fiber';
 import { easing } from 'maath';
 import { useMemo, useRef } from 'react';
 import * as THREE from 'three';
-import { AQUA, AQUA_SOFT, dropletGeometry, MOOD_ACCENT, pointer, VIOLET } from '../shared';
+import { AQUA, AQUA_SOFT, dropletGeometry, KEY_DAWN, KEY_NIGHT, look, mixLook, MOOD_ACCENT, MOOD_ACCENT_LIGHT, pointer, VIOLET } from '../shared';
 import { useScene, type Quality } from '../store';
 import { FORMATIONS, type FormationName } from './formations';
 
@@ -18,10 +18,14 @@ const RING_TILT = 1.18; // rad: rings read as ripples seen from slightly above
 const obj = new THREE.Object3D();
 const target = new THREE.Vector3();
 const accent = new THREE.Color();
+const dawnAccent = new THREE.Color();
 
 /** Background ornaments in the root scene: glass droplets, ripple rings, light-blade rods and drifting particles. */
 export function Ornaments({ formation, quality, rtl }: { formation: FormationName; quality: Quality; rtl: boolean }) {
   const mood = useScene((s) => s.mood);
+  const theme = useScene((s) => s.theme);
+  const key = useRef<THREE.DirectionalLight>(null);
+  const rim = useRef<THREE.DirectionalLight>(null);
   const f = FORMATIONS[formation];
   const drops = useRef<THREE.InstancedMesh>(null);
   const rings = useRef<THREE.Group>(null);
@@ -61,7 +65,16 @@ export function Ornaments({ formation, quality, rtl }: { formation: FormationNam
     });
     d.instanceMatrix.needsUpdate = true;
 
-    accent.set(MOOD_ACCENT[mood]);
+    // theme (§18.10): night = cool rim + additive glowing blades; dawn = warm key, deeper accents, normal blending
+    // (additive light disappears on a pale page). look.light is damped in Scene, so this crosses over in ~600 ms.
+    accent.set(MOOD_ACCENT[mood]).lerp(dawnAccent.set(MOOD_ACCENT_LIGHT[mood]), look.light);
+    const blending = look.light > 0.5 ? THREE.NormalBlending : THREE.AdditiveBlending;
+    key.current!.color.copy(KEY_NIGHT).lerp(KEY_DAWN, look.light);
+    key.current!.intensity = mixLook(0.4, 1.4);
+    rim.current!.intensity = mixLook(1.6, 0.3);
+    const glass = d.material as THREE.MeshPhysicalMaterial;
+    glass.emissiveIntensity = mixLook(0.12, 0.02);
+    glass.opacity = mixLook(0.36, 0.5);
     rings.current!.children.forEach((ring, i) => {
       const [fx, fy, z, r] = f.rings[i];
       place(fx, fy, z);
@@ -70,6 +83,7 @@ export function Ornaments({ formation, quality, rtl }: { formation: FormationNam
       easing.damp3(ring.scale, [breathe, breathe, breathe], MOVE_TIME, dt);
       ring.rotation.set(RING_TILT, 0, t * 0.05);
       const m = (ring as THREE.Mesh).material as THREE.MeshBasicMaterial;
+      m.blending = blending;
       easing.dampC(m.color, accent, 0.3, dt);
     });
 
@@ -80,14 +94,11 @@ export function Ornaments({ formation, quality, rtl }: { formation: FormationNam
       easing.dampE(rod.rotation, [0, 0, ((deg * Math.PI) / 180) * mirror], MOVE_TIME, dt);
       easing.damp(rod.scale, 'y', len * (1 + 0.03 * Math.sin(t * 1.3 + i)), MOVE_TIME, dt);
       rod.visible = rod.scale.y > 0.05;
-      rod.children.forEach((part, k) =>
-        easing.dampC(
-          ((part as THREE.Mesh).material as THREE.MeshBasicMaterial).color,
-          k ? accent : accentCore(accent),
-          0.3,
-          dt,
-        ),
-      );
+      rod.children.forEach((part, k) => {
+        const m = (part as THREE.Mesh).material as THREE.MeshBasicMaterial;
+        if (k) m.blending = blending;
+        easing.dampC(m.color, k ? accent : accentCore(accent), 0.3, dt);
+      });
     });
   });
 
@@ -98,6 +109,9 @@ export function Ornaments({ formation, quality, rtl }: { formation: FormationNam
         <Lightformer form="ring" intensity={3} position={[-5, 1, -3]} scale={4} color={VIOLET} />
         <Lightformer form="rect" intensity={1.4} position={[5, -2, 2]} scale={[4, 6, 1]} color={AQUA} />
       </Environment>
+      <directionalLight ref={key} position={[-3, 6, 5]} intensity={0.4} />
+      {/* cool rim from behind: strong at night, nearly off at dawn */}
+      <directionalLight ref={rim} position={[4, 2, -6]} intensity={1.6} color={AQUA} />
       <instancedMesh ref={drops} args={[geo, undefined, 8]} frustumCulled={false}>
         <meshPhysicalMaterial
           color={AQUA_SOFT}
@@ -156,7 +170,7 @@ export function Ornaments({ formation, quality, rtl }: { formation: FormationNam
           size={2.2}
           speed={0.25}
           opacity={0.5}
-          color={MOOD_ACCENT[mood]}
+          color={(theme === 'light' ? MOOD_ACCENT_LIGHT : MOOD_ACCENT)[mood]}
         />
       )}
     </>
@@ -164,8 +178,9 @@ export function Ornaments({ formation, quality, rtl }: { formation: FormationNam
 }
 
 const core = new THREE.Color();
-/** Core of a light blade: the accent pushed past 1.0 and toward white, so it reads as a hot filament. */
+/** Core of a light blade: at night the accent pushed past 1.0 and toward white (a hot filament that blooms); at dawn
+ *  the plain deeper accent, since a white core is invisible on a pale page and bloom is softer. */
 function accentCore(c: THREE.Color) {
-  return core.copy(c).lerp(WHITE, 0.35).multiplyScalar(1.5);
+  return core.copy(c).lerp(WHITE, mixLook(0.35, 0)).multiplyScalar(mixLook(1.5, 1));
 }
 const WHITE = new THREE.Color('#ffffff');

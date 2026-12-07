@@ -1,6 +1,9 @@
 @import 'tailwindcss';
 @import '../styles/tokens.css';
 
+/* next-themes puts .dark on <html> (§18.10); tokens.css swaps every color under it. */
+@custom-variant dark (&:where(.dark, .dark *));
+
 /* Tailwind names → design tokens (design-system/MASTER.md). Use these utilities, never raw hex in components. */
 @theme inline {
   --color-abyss: var(--rw-color-bg-abyss);
@@ -59,7 +62,7 @@
 @layer base {
   html {
     background: var(--rw-color-bg-abyss);
-    color-scheme: dark;
+    color-scheme: light;
     -webkit-text-size-adjust: 100%;
   }
   body {
@@ -69,6 +72,9 @@
     font-family: var(--font-sans);
     line-height: 1.55;
     overflow-x: clip;
+  }
+  html.dark {
+    color-scheme: dark;
   }
   :focus-visible {
     outline: 2px solid var(--rw-color-focus);
@@ -129,6 +135,28 @@
 }
 @keyframes vt-rise-in {
   from { opacity: 0; transform: translateY(12px); }
+}
+
+/* Theme switch (features/theme/switchTheme.ts): the new theme grows as a circle from the toggle. The circle is
+   animated from JS; these only stop the default root cross-fade from fighting it. */
+:root[data-theme-switch='reveal']::view-transition-old(root),
+:root[data-theme-switch='reveal']::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+:root[data-theme-switch='reveal']::view-transition-old(root) {
+  z-index: 0;
+}
+:root[data-theme-switch='reveal']::view-transition-new(root) {
+  z-index: 1;
+}
+/* No View Transitions: a 300 ms color cross-fade instead. */
+:root[data-theme-switch='fade'],
+:root[data-theme-switch='fade'] *,
+:root[data-theme-switch='fade'] *::before,
+:root[data-theme-switch='fade'] *::after {
+  transition: color 300ms ease, background-color 300ms ease, border-color 300ms ease, fill 300ms ease,
+    stroke 300ms ease, box-shadow 300ms ease !important;
 }
 
 dialog::backdrop {

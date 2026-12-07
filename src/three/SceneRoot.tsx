@@ -1,6 +1,7 @@
 'use client';
 
 import dynamic from 'next/dynamic';
+import { useTheme } from 'next-themes';
 import { useEffect } from 'react';
 import { detectQuality } from './capability';
 import { useScene } from './store';
@@ -14,6 +15,9 @@ const Scene = dynamic(() => import('./Scene'), { ssr: false });
  */
 export function SceneRoot() {
   const quality = useScene((s) => s.quality);
+  const { resolvedTheme } = useTheme();
+
+  useEffect(() => useScene.getState().setTheme(resolvedTheme === 'light' ? 'light' : 'dark'), [resolvedTheme]);
 
   useEffect(() => {
     const { setQuality } = useScene.getState();

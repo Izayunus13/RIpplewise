@@ -89,6 +89,9 @@ describe.skipIf(!process.env.FIRESTORE_EMULATOR_HOST)('firestore.rules', () => {
       await assertFails(alice().doc('users/alice').set({ isAdmin: true }, { merge: true }));
       await assertFails(alice().doc('users/alice').set({ notify: { enabled: true, dailyTime: '25:00', quietStart: '22:00', quietEnd: '07:00' } }, { merge: true }));
       await assertFails(alice().doc('users/alice').set({ onboarding: { step: 'hacked', done: true } }, { merge: true }));
+      await assertSucceeds(alice().doc('users/alice').set({ theme: 'dark' }, { merge: true }));
+      await assertFails(alice().doc('users/alice').set({ theme: 'blue' }, { merge: true }));
+      await assertFails(alice().doc('users/alice').set({ theme: 1 }, { merge: true }));
     });
 
     it('nextTickAt is server-only and the profile cannot be deleted by the client', async () => {

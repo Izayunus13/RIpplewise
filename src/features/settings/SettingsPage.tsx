@@ -1,7 +1,7 @@
 'use client';
 import { useState, type FormEvent, type ReactNode } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
-import { Download, Globe, LogOut, Trash2, UserRound, Wallet } from 'lucide-react';
+import { Download, Globe, LogOut, SunMoon, Trash2, UserRound, Wallet } from 'lucide-react';
 import { FirebaseError } from 'firebase/app';
 import {
   deleteAccount,
@@ -17,6 +17,7 @@ import { usePathname, useRouter } from '@/i18n/navigation';
 import type { Locale } from '@/i18n/locales';
 import { Button, Card, CardTitle, ErrorState, LoadingBlock, PageHeader, SelectField, Sheet, TextField, Toggle, useToast } from '@/ui';
 import { AmountField, browserTimeZone, CurrencySelect, downloadJson, LanguagePicker, TimezoneSelect, useAmount } from '@/features/common';
+import { ThemeToggle } from '@/features/theme';
 
 function Section({ id, icon, title, children }: { id: string; icon: ReactNode; title: string; children: ReactNode }) {
   return (
@@ -50,6 +51,7 @@ export function SettingsPage() {
 function SettingsForms({ profile }: { profile: PartialProfile }) {
   const t = useTranslations('Settings');
   const tc = useTranslations('Common');
+  const tt = useTranslations('Theme');
   const toast = useToast();
   const locale = useLocale();
   const router = useRouter();
@@ -95,9 +97,15 @@ function SettingsForms({ profile }: { profile: PartialProfile }) {
 
   return (
     <div className="grid gap-4 lg:grid-cols-2 lg:items-start">
-      <Section id="lang-h" icon={<Globe strokeWidth={1.75} />} title={t('language')}>
-        <LanguagePicker value={locale} onChange={switchLanguage} />
-      </Section>
+      <div className="grid gap-4">
+        <Section id="theme-h" icon={<SunMoon strokeWidth={1.75} />} title={tt('title')}>
+          {/* saved to the profile by the shell's ThemeSync */}
+          <ThemeToggle variant="segmented" />
+        </Section>
+        <Section id="lang-h" icon={<Globe strokeWidth={1.75} />} title={t('language')}>
+          <LanguagePicker value={locale} onChange={switchLanguage} />
+        </Section>
+      </div>
 
       <div className="grid gap-4">
         <Section id="money-h" icon={<Wallet strokeWidth={1.75} />} title={t('money')}>
@@ -138,7 +146,7 @@ function SettingsForms({ profile }: { profile: PartialProfile }) {
               <Download className="size-5" strokeWidth={1.75} aria-hidden />
               {t('export')}
             </Button>
-            <Button variant="ghost" className="text-alert" onClick={() => setDeleting(true)}>
+            <Button variant="ghost" className="text-alert!" onClick={() => setDeleting(true)}>
               <Trash2 className="size-5" strokeWidth={1.75} aria-hidden />
               {t('delete')}
             </Button>

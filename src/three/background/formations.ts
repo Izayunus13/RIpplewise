@@ -6,7 +6,19 @@
 export type Slot = [number, number, number, number];
 export type Rod = [number, number, number, number, number];
 export type Formation = { droplets: Slot[]; rings: Slot[]; rods: Rod[] };
-export type FormationName = 'landing' | 'pricing' | 'auth' | 'onboarding' | 'dashboard' | 'goals' | 'chat' | 'settings';
+export type FormationName =
+  | 'landing'
+  | 'features'
+  | 'story'
+  | 'bento'
+  | 'closing'
+  | 'pricing'
+  | 'auth'
+  | 'onboarding'
+  | 'dashboard'
+  | 'goals'
+  | 'chat'
+  | 'settings';
 
 function arc(cx: number, cy: number, rx: number, ry: number, a0: number, a1: number, z: number, s: number): Slot[] {
   return Array.from({ length: 8 }, (_, i) => {
@@ -24,17 +36,81 @@ function line(x0: number, y0: number, x1: number, y1: number, z: number, s0: num
 
 export const FORMATIONS: Record<FormationName, Formation> = {
   landing: {
-    // hero copy sits on the left: ornaments frame Plip on the right and stay out of the text column
-    droplets: arc(0.5, 0.05, 0.42, 0.62, 100, 330, -1.5, 0.26),
+    // landing hero: centred copy over a night water surface. Concentric ripples spread under the floating Plip,
+    // droplets hang at the edges, clear of the headline and the CTA.
+    droplets: [
+      [-0.86, 0.5, -1.6, 0.26],
+      [0.84, 0.42, -2.2, 0.3],
+      [-0.7, -0.2, -2.8, 0.2],
+      [0.74, -0.32, -1.8, 0.22],
+      [-0.92, -0.62, -3.6, 0.16],
+      [0.93, 0.86, -3.8, 0.18],
+      [-0.55, 0.88, -4.2, 0.14],
+      [0.6, -0.78, -3.2, 0.17],
+    ],
     rings: [
-      [0.5, -0.25, -3, 2.3],
-      [0.5, -0.25, -3.6, 3.1],
-      [-0.85, -0.85, -2, 1.1],
+      [0, -0.28, -2.5, 1.5],
+      [0, -0.28, -3.2, 2.7],
+      [0, -0.28, -4, 4.1],
     ],
     rods: [
-      [0.94, 0.72, -3.2, 32, 2.2],
-      [0.8, -0.86, -2.6, 32, 2.6],
-      [-0.95, -0.9, -3.4, 32, 1.4],
+      [-0.94, 0.7, -3.4, 18, 2.2],
+      [0.95, -0.5, -3, 18, 2.6],
+      [0, 0, 0, 0, 0],
+    ],
+  },
+  features: {
+    // coverflow in the middle: ornaments lift above and sink below the cards
+    droplets: line(-0.9, 0.86, 0.9, 0.86, -2.6, 0.2, 0.2),
+    rings: [
+      [-0.9, 0.7, -3, 0.9],
+      [0.9, -0.85, -3, 1.1],
+      [0.9, -0.85, -3.6, 1.8],
+    ],
+    rods: [
+      [-0.96, 0, -3, 90, 3.6],
+      [0.96, 0, -3, 90, 3.6],
+      [0, 0, 0, 0, 0],
+    ],
+  },
+  story: {
+    // philosophy paragraph: one drop falls, its rings spread to the side of the text
+    droplets: arc(-0.62, -0.1, 0.22, 0.5, 60, 300, -2, 0.22),
+    rings: [
+      [-0.62, -0.1, -2.5, 0.5],
+      [-0.62, -0.1, -3, 0.95],
+      [-0.62, -0.1, -3.5, 1.45],
+    ],
+    rods: [
+      [0.9, 0.72, -3.4, -24, 2.2],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+    ],
+  },
+  bento: {
+    droplets: line(-0.9, -0.84, 0.9, -0.84, -2.4, 0.16, 0.26),
+    rings: [
+      [0.86, 0.78, -3, 1.2],
+      [-0.86, 0.78, -3, 1.2],
+      [0, 0, 0, 0],
+    ],
+    rods: [
+      [-0.97, -0.2, -3.4, 0, 2.6],
+      [0.97, 0.2, -3.4, 0, 2.6],
+      [0, 0, 0, 0, 0],
+    ],
+  },
+  closing: {
+    droplets: arc(0, 0.1, 0.92, 0.75, 20, 160, -2.4, 0.22),
+    rings: [
+      [0, -0.95, -2.5, 1.2],
+      [0, -0.95, -3.2, 2.1],
+      [0, -0.95, -4, 3.2],
+    ],
+    rods: [
+      [-0.9, 0.6, -3, -32, 2.4],
+      [0.9, 0.6, -3, 32, 2.4],
+      [0, 0, 0, 0, 0],
     ],
   },
   pricing: {

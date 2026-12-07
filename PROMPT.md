@@ -583,3 +583,129 @@ Never hard-code plans inside the component. Prices in **USD minor units** (place
 
 ### 17.7 i18n
 All texts (title, description, toggle labels, "2 months free", plan names, descriptions, features, CTAs, "/mo", "/yr", "billed yearly") come from the locale messages.
+
+---
+
+## 18. Landing Page (pre-login) based on "Himal Journeys" template + Dark/Light Mode (add-on)
+
+> Reference file: `reference/himal-journeys-template.tsx` (React, Vite-based). Use it as the **blueprint for layout, section order, interactions and motion timing** of the public landing page. Re-implement it for Next.js in the Ripplewise theme — do not ship it as-is.
+
+---
+
+## 18.0 Ground rules for the reference
+- `reference/` is read-only blueprint code. **Never import from it.** Add `reference` to `tsconfig.json` `exclude` and to the ESLint ignore list.
+- **Remove every trace of the original content:** the name "Kedhareswer", "Kedhar Trails", the author's email address, all Nepal/tour copy, and the `SITE` asset base. **Never hotlink images from `kedhar-components.pages.dev`.** Every asset must be ours and live in `/public`.
+- Replace the embedded base64 fonts (`FONT_SANS`, `FONT_SERIF`) with `next/font` (Inter Tight + Playfair Display italic for accents), plus Noto Sans/Serif per script for non-Latin locales. Playfair italic has no glyphs for Arabic/CJK/Thai etc. — in those locales, render the accent words with the locale's Noto font (no fake italic).
+- Check the template's license on its source page; if attribution is required, add it to `CREDITS.md` and the footer.
+- Rename the CSS prefix `hj-` → `rw-`. Move the big `CSS` string into `/components/landing/landing.css` (or CSS Modules) built on Ripplewise design tokens — no hard-coded colors.
+
+---
+
+## 18.1 File structure
+```
+/components/landing/
+  Landing.tsx            # page composition (client component)
+  Nav.tsx                # ink-pill nav (from Nav)
+  Hero.tsx               # 3D hero + morph headline (from hero section + MorphPhrase)
+  FeatureCoverflow.tsx   # curved 3D coverflow (from Coverflow)
+  FeatureSheet.tsx       # card → detail sheet morph (from TourSheet)
+  Philosophy.tsx         # scroll-inked paragraph (from about)
+  Bento.tsx              # 3 tiles (from bento)
+  FactsStrip.tsx         # rolling counters (from stats)
+  Footer.tsx             # CTA footer (from hj-foot)
+  motion.ts              # springStep, loopOffset, cardPose, useInView, useReducedMotion (copied logic, typed, unit-tested)
+  landing.css
+/app/[locale]/page.tsx   # renders <Landing /> for signed-out users; signed-in users are redirected to /[locale]/dashboard
+```
+All text comes from the locale messages (Section 5). All feature data comes from config files, not inline constants.
+
+---
+
+## 18.2 Section order (keep exactly this order)
+1. **Nav** (sticky)
+2. **Hero**
+3. **Feature coverflow** ("Your ripple, under control")
+4. **Philosophy** (scroll-inked paragraph)
+5. **Bento** (3 tiles)
+6. **Pricing** — the Section 17 pricing component, styled to match this page
+7. **Facts strip** (rolling counters)
+8. **Footer CTA**
+
+---
+
+## 18.3 Nav — keep the template behavior exactly
+- Over the hero: full-width transparent bar, padding `34px 42px`, white text.
+- When the hero's end marker (1 px element 70 px above the hero bottom) leaves the viewport upward → `data-compact`: floating pill, `top:14px`, `max-width:min(1020px, calc(100% - 24px))`, `padding:9px 10px 9px 24px`, radius 999px, glass background with `blur(16px) saturate(1.4)`. All of it transitions over `.7s cubic-bezier(.2,.8,.2,1)`.
+- **Ink pill:** an inverted copy of the links clipped by `clip-path: inset(0 Rpx 0 Lpx round 999px)`. Left and right edges are **two separate springs** using `springStep` — the leading edge fast (`k=150, c=17`), the trailing edge slow (`k=420, c=34`), swapped by direction — so the pill stretches toward its target and settles with a little give. Over the hero it follows only hover/focus; in compact mode it also marks the active section (scroll-spy with `rootMargin: "-45% 0px -50% 0px"`).
+- **Left:** 3D Ripplewise logo (Section 9.1 header asset) + "Ripplewise" wordmark.
+- **Links:** Home · Features · How it works · Pricing · Ripplewise AI (badge "New").
+- **Right:** language switcher (globe icon + current language), **theme toggle** (Section 18.10), "Log in" (rotating arrow icon on hover, from `.hj-login`) and a "Start free" pill button.
+- **≤ 860 px:** links and login hide; a 2-line menu button morphs into an X; dropdown scales in from `scale(.9) translateY(-10px)` over `.5s`, containing links, language, theme toggle and both auth buttons.
+
+## 18.4 Hero
+- Height `100svh` (min 560 px). **Background: the persistent 3D scene** (Section 9.3) framed as a calm water surface at night with soft ripples and Plip floating — not a photo. Apply the template's parallax to the **3D camera**: translate Y by `scroll × 0.32` and scale `1 + progress/12`. On load, a 2.4 s camera "settle" replaces the image zoom (`hj-zoom`). Light mode uses the dawn variant of the scene (18.10).
+- Gradient tint over the scene, same stops as `.hj-hero-tint`, recolored with theme tokens.
+- **Headline** (centered, `clamp(38px,4.75vw,70px)`, letter-spacing −.045em):
+  - Line 1: "Small spends," + **MorphPhrase** cycling: "Big ripples." → "Calmer months." → "Smarter savings." → "No surprises." (localized lists). Keep timing: change every **3400 ms**, only when visible and tab active; old letters out with `k×14 ms` delay, new letters in with `120 + k×32 ms`; container width glides over `.75s`; pre-measure widths after fonts load.
+  - Line 2: "See the ripple before it becomes a wave." — words rise in with delays `520 + k×90 ms` (`hj-rise`: from `translateY(.55em)` + `blur(10px)`).
+- **Subtitle** (delay 900 ms): "Track daily spending, get early warnings and know exactly when your money runs out — with Ripplewise AI by your side."
+- **CTA** (delay 1050 ms): white pill 66 px high, text rolls on hover from "Start free" to "Create my account", and a dark dot with an arrow scales in on the right (from `.hj-cta`). Links to sign-up.
+
+## 18.5 Feature coverflow (replaces the tour carousel)
+- Pill "How Ripplewise helps" + H2: "Your ripple, *under control*" (accent words in serif italic).
+- **Cards** (configured in `src/config/landing-features.ts`): Ripplewise AI & Plip · Run-out prediction · Smart warnings · Safe-to-spend today · Savings goals · 23 languages.
+  Each card: 3D render or animated illustration of the feature (our assets), title, plan badge instead of price (e.g., "Free", "Plus+"), 2-line description, two chips (e.g., "Live date & time", "All plans"), and an "Explore" button with the arrow that slides in on hover.
+- **Keep the mechanics exactly:** `loopOffset` + `cardPose` (x offset, scale `1 − .14…`, rotateY up to ±20°, opacity fade beyond 2.05), spring `k=120, c=21`, infinite loop both ways, drag with flick velocity (`go(round(pos − vx×0.35))`), arrow keys, Enter to open, autoplay every **4800 ms** paused on hover/drag/hidden tab/open sheet, responsive card size (`W < 760 ? min(330, W×0.66) : clamp(250, W×0.258, 372)`), `aria-roledescription="carousel"` + polite live region.
+- **RTL locales:** mirror drag direction, arrow buttons and autoplay direction.
+- Controls row: previous/next round buttons + "See all features" link.
+
+## 18.6 Feature sheet (replaces TourSheet)
+- Same morph: the sheet starts at the exact rect of the clicked card and grows to a centered sheet (max 1010×640, mobile: full width with media on top 34%), `.7s` with the shared easing; background veil with blur; Escape/veil click closes and the sheet shrinks back to the card; focus moves to the close button; page scroll is locked while open.
+- Content: pill "Feature 01 / 06", title with serif accent, explanation, a 4-cell meta grid (e.g., "Available on", "Works in", "Updates", "Privacy"), a short "How it works" step list, and a CTA "Try it free".
+- **Plip demo inside the sheet** for AI-related features: a static example conversation clearly labeled **"Example"**.
+
+## 18.7 Philosophy (replaces "About Nepal")
+- Pill "Our philosophy" + paragraph: "One coffee seems harmless. But small daily spends spread like ripples and grow into big monthly effects. Ripplewise helps you see the ripple before it becomes a wave — so your money lasts, calmly."
+- Keep the scroll ink-in: each word's opacity goes from `0.18` to `1` based on progress `(vh×0.92 − top) / (vh×0.5)`.
+- **Word splitting must be locale-aware:** use `Intl.Segmenter(locale, { granularity: "word" })` so Chinese, Japanese and Thai (no spaces) work.
+
+## 18.8 Bento (3 tiles, 372 px high, radius 30 px)
+1. **Dark tile with switch** (from `.hj-darkc`): toggle "Without Ripplewise ↔ With Ripplewise". Copy cross-fades with blur (`.55s`), the knob stretches while moving, the bottom button text rolls ("Start tracking" / "See how it works").
+2. **Plip tile** (from `.hj-photo`): a large 3D Plip render (theme-aware) with the glass "Meet Plip" pill that expands from 68 px to 246 px (`.6s`) showing: "Speaks" 23 languages · "Knows" your live budget · "Never" invents numbers · "Privacy" numbers only.
+3. **Example budget tile** (from `.hj-statc`): rolling counter + "Example month" label, a one-line explanation, and three dot-bar rows (e.g., Food, Transport, Fun) with dots popping in (`cubic-bezier(.3,1.6,.5,1)`, `450 + row×160 + dot×45 ms`). **Must be labeled "Example data".**
+
+## 18.9 Facts strip + Footer
+- **Facts strip** — only true product facts, never invented user stats: "23 languages", "4 plans", "3 warning levels", "1 AI companion" (rolling digits, `1.8s`, `110 ms` per digit, staggered `k×140 ms`).
+- **Footer CTA** (dark tile in both themes): "Small spends, *big ripples.*" + "Start free" button, links (Features, Pricing, Privacy, Terms, Refund Policy), language switcher, theme toggle, © Ripplewise.
+
+### Shared motion rules (keep from the template)
+- Global easing `cubic-bezier(.2,.8,.2,1)`.
+- Scroll reveals via `data-rv`: from `opacity:0; translateY(34px); blur(6px)` to visible over `.9–1.1s`, stagger via `--rd`.
+- Hover effects only under `@media (hover:hover) and (pointer:fine)`.
+- `prefers-reduced-motion`: all animations ~instant, no autoplay, no parallax, no morph cycling.
+- On every section change and page transition, the 3D background ornaments move to a new formation (Section 9.3).
+
+---
+
+## 18.10 Dark & Light mode (whole website, not only the landing page)
+- **Library:** `next-themes` with `attribute="class"`, `defaultTheme="system"`, `enableSystem`, and `disableTransitionOnChange` only for the initial load. Add `suppressHydrationWarning` on `<html>` to avoid a theme flash.
+- **Tailwind v4 dark variant:** in `globals.css` add
+  `@custom-variant dark (&:where(.dark, .dark *));`
+- **Tokens:** define every color as a CSS variable for both themes (`:root` = light, `.dark` = dark). No component may use raw hex colors.
+  - **Dark** (default brand feel): midnight-navy background, aqua/teal primary, soft-violet accent, glass cards.
+  - **Light:** pearl/off-white background with a very soft aqua tint, deep-navy text, the same teal/violet hues slightly deeper for contrast, frosted white glass cards with soft shadows.
+  - State colors (teal / amber / coral) adjusted per theme so all text and icons pass **WCAG AA** in both.
+- **Toggle UI:** a sun ↔ moon icon that morphs (rays retract into a crescent) in the nav, the mobile menu, the footer and **Settings** (Light / Dark / System). Switching uses the **View Transitions API** for a circular reveal from the toggle button; fallback to a 300 ms cross-fade; instant with reduced motion.
+- **Persistence:** stored locally by next-themes; for signed-in users also saved in the Firestore profile (`users/{uid}.theme`) and applied on sign-in from any device.
+- **3D adapts to the theme:** dark = night water, stronger bloom on light-blade ornaments, cool rim light; light = dawn water, softer bloom, warmer key light, lighter contact shadows. Plip's material and glow are tuned for both. Transition lighting smoothly over ~600 ms when the theme changes.
+- **Assets:** provide theme variants where needed (logo glow, Plip renders, hero poster image, OG images). Charts, toasts, emails-in-app previews and the pricing cards must all use tokens.
+- **QA:** screenshot every page in both themes at 375 / 768 / 1280 px and check contrast.
+
+---
+
+## 18.11 Done when
+- Landing page matches the reference's section order, nav behavior, hero morph, coverflow + sheet morph, scroll ink, bento interactions, counters and reveal timing, re-skinned in Ripplewise style,
+- no original names, emails, Nepal content or hotlinked images remain,
+- works in English, Indonesian and Arabic (RTL) and in both themes,
+- 60 fps on laptop, smooth on mid-range phones, reduced-motion respected,
+- unit tests cover `springStep`, `loopOffset`, `cardPose`.

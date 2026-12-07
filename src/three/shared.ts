@@ -1,3 +1,4 @@
+import { easing } from 'maath';
 import * as THREE from 'three';
 import tokens from '../../design-system/tokens.json';
 import type { Mood } from './store';
@@ -9,6 +10,27 @@ export const MOOD_BODY: Record<Mood, string> = { ...tokens.color.mood, celebrati
 export const AQUA = tokens.color.primary.base;
 export const AQUA_SOFT = tokens.color.primary.soft;
 export const VIOLET = tokens.color.accent.base;
+
+/** Light-theme accents (deeper, so rings/blades/sparkles read on dawn water) from the light tokens. */
+export const MOOD_ACCENT_LIGHT: Record<Mood, string> = tokens.light.color.mood;
+
+/**
+ * Theme blend shared by every 3D part: 0 = night (dark theme), 1 = dawn (light theme). SceneTheme damps it toward
+ * the store's theme each frame, so lights, bloom and materials cross over in about 600 ms instead of snapping.
+ */
+export const look = { light: 0 };
+export const mixLook = (dark: number, light: number) => dark + (light - dark) * look.light;
+let lookStarted = false;
+/** One frame of the night↔dawn blend (smooth time 0.15 s ≈ 600 ms to settle); jumps on the very first frame. */
+export function stepLook(target: 0 | 1, delta: number, bloom?: { intensity: number } | null) {
+  if (!lookStarted) look.light = target;
+  lookStarted = true;
+  easing.damp(look, 'light', target, 0.15, Math.min(delta, 0.05));
+  if (bloom) bloom.intensity = mixLook(0.9, 0.35); // stronger bloom on the light blades at night
+}
+/** Key light: cool moonlight at night, warm sunrise at dawn. */
+export const KEY_NIGHT = new THREE.Color('#DCE8FF');
+export const KEY_DAWN = new THREE.Color('#FFE3C2');
 
 /**
  * Window-level pointer in client pixels and NDC (-1..1, y up). drei's View rebinds the canvas event source to its

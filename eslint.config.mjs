@@ -29,5 +29,5 @@ export default defineConfig([
     files: ['src/features/**'],
     rules: { 'no-restricted-imports': restrict(['@/features/*/*'], 'import other features through their index only') },
   },
-  globalIgnores(['.next/**', 'out/**', 'build/**', 'next-env.d.ts', 'functions/lib/**', 'assets-src/**', 'docs/**', 'coverage/**']),
+  globalIgnores(['.next/**', 'out/**', 'build/**', 'next-env.d.ts', 'functions/lib/**', 'assets-src/**', 'docs/**', 'coverage/**', 'reference/**']),
 ]);

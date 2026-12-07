@@ -5,6 +5,7 @@ import { getTranslations } from 'next-intl/server';
 import { manrope, scriptFont } from '@/i18n/fonts';
 import { localeMeta } from '@/i18n/locales';
 import { routing } from '@/i18n/routing';
+import { ThemeProvider } from '@/features/theme';
 import { SceneRoot } from '@/three';
 import '../globals.css';
 
@@ -19,8 +20,12 @@ export async function generateMetadata({ params }: LayoutProps<'/[locale]'>): Pr
 }
 
 export const viewport: Viewport = {
-  themeColor: '#07112A',
-  colorScheme: 'dark',
+  // follows the OS scheme (meta theme-color can't see the in-app choice); values = bg.deep per theme
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: '#EAF2F5' },
+    { media: '(prefers-color-scheme: dark)', color: '#07112A' },
+  ],
+  colorScheme: 'light dark',
   viewportFit: 'cover',
 };
 
@@ -30,13 +35,16 @@ export default async function LocaleLayout({ children, params }: LayoutProps<'/[
   const meta = localeMeta[locale];
 
   return (
-    <html lang={locale} dir={meta.dir} className={`${manrope.variable} ${scriptFont[meta.font]}`}>
+    // suppressHydrationWarning: next-themes sets the theme class on <html> before hydration (§18.10)
+    <html lang={locale} dir={meta.dir} className={`${manrope.variable} ${scriptFont[meta.font]}`} suppressHydrationWarning>
       <body className="antialiased">
         <NextIntlClientProvider>
-          {/* One persistent WebGL canvas behind every page (ARCHITECTURE §7). */}
-          <SceneRoot />
-          {/* No z-index: a stacking context here stops the cards' backdrop blur from reaching the canvas (Chromium). DOM order keeps content above it. */}
-          <div className="relative">{children}</div>
+          <ThemeProvider>
+            {/* One persistent WebGL canvas behind every page (ARCHITECTURE §7). */}
+            <SceneRoot />
+            {/* No z-index: a stacking context here stops the cards' backdrop blur from reaching the canvas (Chromium). DOM order keeps content above it. */}
+            <div className="relative">{children}</div>
+          </ThemeProvider>
         </NextIntlClientProvider>
       </body>
     </html>

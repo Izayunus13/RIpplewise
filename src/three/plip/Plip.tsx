@@ -5,7 +5,7 @@ import { useFrame } from '@react-three/fiber';
 import { easing } from 'maath';
 import { useEffect, useMemo, useRef } from 'react';
 import * as THREE from 'three';
-import { AQUA, MOOD_ACCENT, MOOD_BODY, pointer, VIOLET } from '../shared';
+import { AQUA, look, mixLook, MOOD_ACCENT, MOOD_ACCENT_LIGHT, MOOD_BODY, pointer, VIOLET } from '../shared';
 import { useScene, type Mood } from '../store';
 
 export const PLIP_URL = '/models/plip.glb';
@@ -56,6 +56,7 @@ const v = new THREE.Vector3();
 const q = new THREE.Quaternion();
 const q2 = new THREE.Quaternion();
 const col = new THREE.Color();
+const dawnCol = new THREE.Color();
 const D2R = Math.PI / 180;
 
 function aim(out: THREE.Quaternion, d: V3, mirror: number) {
@@ -180,8 +181,13 @@ export function Plip() {
     easing.dampC(parts.shell.color, col, MOOD_TIME, dt);
     easing.dampC(parts.shell.emissive, col, MOOD_TIME, dt);
     easing.dampC(parts.limb.color, col, MOOD_TIME, dt);
-    easing.dampC(parts.core.color, col.multiplyScalar(0.78), MOOD_TIME, dt);
-    col.set(MOOD_ACCENT[shown]);
+    easing.dampC(parts.core.color, col.multiplyScalar(mixLook(0.78, 1)), MOOD_TIME, dt);
+    // theme (§18.10): at dawn the body is a little denser and glows less; accents take the deeper light-theme hues and blend
+    // normally, since additive light vanishes on a pale page
+    dawnShell(parts.shell);
+    col.set(MOOD_ACCENT[shown]).lerp(dawnCol.set(MOOD_ACCENT_LIGHT[shown]), look.light);
+    const blending = look.light > 0.5 ? THREE.NormalBlending : THREE.AdditiveBlending;
+    SPARK_AQUA.blending = SPARK_VIOLET.blending = blending;
 
     // water floor: ripple rings drift outward under Plip; the contact shadow tightens as Plip dips
     const f = floor.current!;
@@ -189,12 +195,13 @@ export function Plip() {
       if (i === 0) {
         const s = 1 - g.position.y * 1.2;
         child.scale.set(s, s, s);
-        ((child as THREE.Mesh).material as THREE.MeshBasicMaterial).opacity = 0.42 - g.position.y * 0.6;
+        ((child as THREE.Mesh).material as THREE.MeshBasicMaterial).opacity = (0.42 - g.position.y * 0.6) * mixLook(1, 0.55);
         return;
       }
       const p = (t / 3.2 + i / 3) % 1;
       child.scale.setScalar(0.5 + p * 1.1); // stays inside the PlipView rect
       const mat = (child as THREE.Mesh).material as THREE.MeshBasicMaterial;
+      mat.blending = blending;
       easing.dampC(mat.color, col, MOOD_TIME, dt);
       mat.opacity = 0.55 * Math.sin(Math.PI * p);
     });
@@ -261,6 +268,11 @@ const sparkMat = (c: string) =>
   });
 const SPARK_AQUA = sparkMat(AQUA);
 const SPARK_VIOLET = sparkMat(VIOLET);
+
+function dawnShell(shell: THREE.MeshPhysicalMaterial) {
+  shell.opacity = mixLook(0.62, 0.7);
+  shell.emissiveIntensity = mixLook(0.1, 0.07);
+}
 
 let shadowTex: THREE.CanvasTexture | null = null;
 function shadowTexture() {

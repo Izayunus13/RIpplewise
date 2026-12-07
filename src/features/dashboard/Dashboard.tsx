@@ -101,7 +101,7 @@ export function Dashboard() {
       {header}
       <div className="stagger grid gap-4 lg:grid-cols-12">
         {/* Plip hero */}
-        <Card as="section" aria-label={t('plip')} className="lg:col-span-5 lg:row-span-2">
+        <Card as="section" aria-label={t('plip')} className="[backdrop-filter:none]! lg:col-span-5 lg:row-span-2">
           <PlipCard snapshot={s} className="max-sm:flex-col max-sm:text-center lg:flex-col lg:text-center" />
         </Card>
 

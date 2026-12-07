@@ -18,6 +18,7 @@ import {
   UtensilsCrossed,
   type LucideIcon,
 } from 'lucide-react';
+import type { CSSProperties } from 'react';
 import { useTranslations } from 'next-intl';
 import type { Category } from '@/lib/firebase/schema';
 import { cn } from '@/ui';
@@ -53,8 +54,12 @@ export function CategoryIcon({ category, className }: { category?: Pick<Category
   return (
     <span
       aria-hidden
-      className={cn('grid size-10 shrink-0 place-items-center rounded-md', className)}
-      style={{ background: `color-mix(in srgb, ${category?.color ?? 'var(--rw-color-primary-base)'} 18%, transparent)`, color: category?.color ?? 'var(--rw-color-primary-base)' }}
+      // stored category colors are pastels tuned for the dark theme; in light, mix them with ink so icons keep ≥ 3:1
+      className={cn(
+        'grid size-10 shrink-0 place-items-center rounded-md bg-[color-mix(in_srgb,var(--cat)_18%,transparent)] text-(--cat) not-dark:text-[color-mix(in_srgb,var(--cat)_50%,var(--rw-color-text-primary))]',
+        className,
+      )}
+      style={{ '--cat': category?.color ?? 'var(--rw-color-primary-base)' } as CSSProperties}
     >
       <Icon className="size-5" strokeWidth={1.75} />
     </span>

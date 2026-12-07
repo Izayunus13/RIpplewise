@@ -78,91 +78,275 @@
   },
   "Landing": {
     "nav": {
-      "how": "How it works",
+      "label": "Main",
+      "home": "Home",
       "features": "Features",
-      "goals": "Savings goals"
+      "how": "How it works",
+      "pricing": "Pricing",
+      "ai": "Ripplewise AI",
+      "new": "New",
+      "menu": "Menu",
+      "logIn": "Log in",
+      "startFree": "Start free"
     },
-    "signIn": "Sign in",
-    "getStarted": "Get started free",
-    "howCta": "See how it works",
-    "eyebrow": "Spending companion",
-    "title": "Small spends, big ripples.",
-    "lede": "A coffee here, a ride there. Ripplewise shows how today’s small spends ripple into the rest of your month, warns you before money runs low, and helps you reach the things you’re saving for.",
-    "facts": {
-      "fast": "Log a spend in seconds",
-      "early": "Warnings before it’s too late",
-      "languages": "Available in 23 languages"
-    },
-    "videoLabel": "Ripplewise in motion",
-    "how": {
-      "title": "How it works",
-      "lede": "Four small habits, one calm month.",
-      "log": {
-        "title": "Log it",
-        "body": "Tap the amount, pick a category, done. It works offline too."
-      },
-      "see": {
-        "title": "See the ripple",
-        "body": "Know what you can safely spend today and when your money would run out at this pace."
-      },
-      "warn": {
-        "title": "Get warned early",
-        "body": "Gentle nudges at 50, 80 and 100 % of a budget, and a heads-up when the pace looks risky."
-      },
-      "reach": {
-        "title": "Reach your goals",
-        "body": "Set a target and a date. Ripplewise works out what to put aside each day, week or month."
-      }
+    "hero": {
+      "lead": "Small spends,",
+      "p1": "Big ripples.",
+      "p2": "Calmer months.",
+      "p3": "Smarter savings.",
+      "p4": "No surprises.",
+      "line2": "See the ripple before it becomes a wave.",
+      "sub": "Track daily spending, get early warnings and know exactly when your money runs out — with Ripplewise AI by your side.",
+      "cta": "Start free",
+      "ctaHover": "Create my account"
     },
     "features": {
-      "title": "Everything you need, nothing you don’t",
-      "safe": {
-        "title": "Safe to spend today",
-        "body": "One number that already accounts for upcoming bills and your savings plan."
+      "pill": "How Ripplewise helps",
+      "title": "Your ripple, <em>under control</em>",
+      "carousel": "Ripplewise features",
+      "carouselRole": "carousel",
+      "slideRole": "slide",
+      "slideLabel": "{n} of {total}: {title}",
+      "live": "{title}, {badge}",
+      "prev": "Previous feature",
+      "next": "Next feature",
+      "seeAll": "See all features",
+      "explore": "Explore",
+      "exploreLabel": "Explore {title}",
+      "badge": {
+        "free": "Free",
+        "freePlus": "Free · Plus+"
       },
-      "runout": {
-        "title": "Run-out forecast",
-        "body": "The date your money runs out at today’s pace, with a likely range, or a calm “you’re on track”."
+      "sheet": {
+        "pill": "Feature {n} / {total}",
+        "close": "Close",
+        "how": "How it works",
+        "cta": "Try it free",
+        "example": "Example",
+        "you": "You",
+        "plip": "Plip",
+        "available": "Available on",
+        "works": "Works in",
+        "updates": "Updates",
+        "privacy": "Privacy"
       },
-      "warnings": {
-        "title": "Budget warnings",
-        "body": "Per-category budgets with clear alerts, in the app and as notifications if you want them."
-      },
-      "recurring": {
-        "title": "Recurring bills",
-        "body": "Rent, subscriptions and phone plans are logged for you when they’re due."
-      },
-      "ai": {
-        "title": "Ask Plip",
-        "body": "A friendly assistant that answers “can I afford this?” using your real numbers."
-      },
-      "privacy": {
-        "title": "Your data stays yours",
-        "body": "Export everything as a file, or delete your account and all data at any time."
+      "items": {
+        "ai": {
+          "title": "Ripplewise AI <em>& Plip</em>",
+          "desc": "Ask “can I afford this?” and Plip answers from your real numbers, in your language.",
+          "chip1": "Knows your budget",
+          "chip2": "{count} free a day",
+          "body": "Plip is the friendly face of Ripplewise AI. It reads your live budget, today’s safe-to-spend and your run-out date, then answers in plain words. It never invents numbers: every figure comes from the same calculations you see on your dashboard.",
+          "meta": {
+            "available": "All plans",
+            "works": "Your language",
+            "updates": "Live",
+            "privacy": "Numbers only"
+          },
+          "steps": {
+            "s1": "Ask in your own words, or tap a suggestion.",
+            "s2": "Plip checks your live budget and today’s safe-to-spend.",
+            "s3": "You get a short, honest answer with the numbers behind it."
+          },
+          "demo": {
+            "q": "Can I afford a concert ticket this week?",
+            "a": "Yes, if you skip one takeaway lunch. You’d still have a little safe to spend every day until payday."
+          }
+        },
+        "runout": {
+          "title": "Run-out <em>prediction</em>",
+          "desc": "See the date your money runs out at today’s pace — or a calm “you’re on track”.",
+          "chip1": "Live date & time",
+          "chip2": "All plans",
+          "body": "Ripplewise plays the rest of your pay cycle forward day by day: income, upcoming bills and your daily pace. If the balance would hit zero before payday, you see the date early, while there is still time to change course.",
+          "meta": {
+            "available": "All plans",
+            "works": "Any currency",
+            "updates": "With every spend",
+            "privacy": "Your account only"
+          },
+          "steps": {
+            "s1": "Log spends as they happen.",
+            "s2": "Ripplewise projects your balance day by day until payday.",
+            "s3": "You see the run-out date, or that you’re on track."
+          }
+        },
+        "warnings": {
+          "title": "Smart <em>warnings</em>",
+          "desc": "Gentle nudges before a budget overflows, so a small slip never turns into a wave.",
+          "chip1": "Before it’s too late",
+          "chip2": "In-app & push",
+          "body": "Budgets warn you at 50, 80 and 100 %, and when your pace or a savings goal is at risk. Free includes the 100 % budget, over-income and run-out warnings; Plus adds the early levels.",
+          "meta": {
+            "available": "Free · more on Plus",
+            "works": "App & notifications",
+            "updates": "As you spend",
+            "privacy": "Quiet hours respected"
+          },
+          "steps": {
+            "s1": "Set a budget per category.",
+            "s2": "Ripplewise watches your pace, not just the total.",
+            "s3": "You get a calm heads-up while there’s still time."
+          }
+        },
+        "safe": {
+          "title": "Safe to spend <em>today</em>",
+          "desc": "One number that already counts your upcoming bills and your savings plan.",
+          "chip1": "Fresh every day",
+          "chip2": "All plans",
+          "body": "Safe-to-spend is what you can spend today without putting the rest of your cycle at risk. Recurring bills and goal contributions are set aside first, so the number stays honest.",
+          "meta": {
+            "available": "All plans",
+            "works": "Any pay cycle",
+            "updates": "Every day",
+            "privacy": "Your account only"
+          },
+          "steps": {
+            "s1": "Tell Ripplewise your income and pay day.",
+            "s2": "Bills and savings are set aside for you.",
+            "s3": "Check one number before you buy."
+          }
+        },
+        "goals": {
+          "title": "Savings <em>goals</em>",
+          "desc": "Pick what you’re saving for and when. Ripplewise checks if the plan is realistic.",
+          "chip1": "Day, week, month",
+          "chip2": "{count, plural, one {# goal on Free} other {# goals on Free}}",
+          "body": "Set a target and a date. Ripplewise works out what to put aside each day, week or month, tells you honestly whether you’re on track, tight or not realistic, and celebrates the milestones with you.",
+          "meta": {
+            "available": "Free · more on Plus",
+            "works": "Any currency",
+            "updates": "With every top-up",
+            "privacy": "Names stay private"
+          },
+          "steps": {
+            "s1": "Name the goal and pick a date.",
+            "s2": "See the amount per day, week and month.",
+            "s3": "Get a nudge if the plan drifts."
+          }
+        },
+        "languages": {
+          "title": "{count} <em>languages</em>",
+          "desc": "Every screen, warning and Plip answer in your language — right-to-left included.",
+          "chip1": "Right-to-left ready",
+          "chip2": "All plans",
+          "body": "Ripplewise speaks {count} languages, with local number, date and currency formats. Plip answers in the language you pick, and switching takes one tap.",
+          "meta": {
+            "available": "All plans",
+            "works": "Web & mobile",
+            "updates": "Switch anytime",
+            "privacy": "Saved to your profile"
+          },
+          "steps": {
+            "s1": "Pick your language when you sign up.",
+            "s2": "Numbers, dates and currency follow your region.",
+            "s3": "Change it any time in Settings."
+          }
+        }
       }
     },
-    "goals": {
-      "title": "Savings goals that feel doable",
-      "body": "Pick what you’re saving for and when. Ripplewise checks whether the plan is realistic and suggests a better date or amount if it isn’t.",
-      "points": {
-        "plan": "A clear amount per day, week and month",
-        "feasible": "An honest check: on track, tight, or not realistic",
-        "milestones": "Little celebrations at 25, 50, 75 and 100 %"
-      },
-      "example": {
-        "label": "Example goal",
-        "name": "New laptop",
-        "plan": "Put aside a little each day",
-        "status": "On track",
-        "ring": "Example goal, 62 % saved"
+    "philosophy": {
+      "pill": "Our philosophy",
+      "text": "One coffee seems harmless. But small daily spends spread like ripples and grow into big monthly effects. Ripplewise helps you see the ripple before it becomes a wave — so your money lasts, calmly."
+    },
+    "bento": {
+      "label": "Ripplewise at a glance",
+      "with": "with Ripplewise",
+      "without": "without",
+      "switch": "With Ripplewise",
+      "withCopy": "Every spend shows its ripple: what’s safe today and when money runs out at this pace — <b>calm, clear and early.</b>",
+      "withoutCopy": "A coffee here, a ride there. The month looks fine until it suddenly doesn’t — <b>surprises at the end of the month.</b>",
+      "withCta": "Start tracking",
+      "withoutCta": "See how it works",
+      "plip": "Meet Plip",
+      "speaks": "Speaks",
+      "speaksV": "{count} languages",
+      "knows": "Knows",
+      "knowsV": "your live budget",
+      "never": "Never",
+      "neverV": "invents numbers",
+      "privacy": "Privacy",
+      "privacyV": "numbers only",
+      "example": "Example data",
+      "used": "of the budget used · Example month",
+      "explain": "Food takes the biggest slice of this example month. Each dot is a small share of the budget.",
+      "food": "Food",
+      "transport": "Transport",
+      "fun": "Fun"
+    },
+    "pricing": {
+      "pill": "Pricing",
+      "title": "Choose the plan that fits <em>your ripple.</em>",
+      "sub": "Start free, upgrade anytime. No ads on any plan.",
+      "period": "Billing period",
+      "monthly": "Monthly",
+      "yearly": "Yearly",
+      "monthsFree": "{count, plural, one {# month free} other {# months free}}",
+      "perMonth": "/mo",
+      "perYear": "/yr",
+      "billedYearly": "{price}/mo billed yearly",
+      "popular": "Most popular",
+      "vip": "VIP",
+      "note": "Prices in {currency}. Paid plans open soon; every account starts on Free.",
+      "everythingIn": "Everything in {plan}, plus:",
+      "includes": "Includes:",
+      "ctaLabel": "{cta} — {plan} plan",
+      "plans": {
+        "free": {
+          "name": "Free",
+          "desc": "Everything you need to stay out of the red.",
+          "cta": "Start free",
+          "p1": "Unlimited expense logging",
+          "p2": "{budgetCategories} budget categories, {savingsGoals, plural, one {# savings goal} other {# savings goals}}",
+          "p3": "Run-out date & over-income warning",
+          "p4": "{aiPerDay} AI messages a day"
+        },
+        "plus": {
+          "name": "Plus",
+          "desc": "More room to plan, and earlier warnings.",
+          "cta": "Get Plus",
+          "p1": "Unlimited budgets & recurring bills",
+          "p2": "{savingsGoals} savings goals & every warning level",
+          "p3": "{aiPerDay} AI messages a day + weekly insights",
+          "p4": "Full history & CSV export"
+        },
+        "premium": {
+          "name": "Premium",
+          "desc": "See ahead with ranges and what-ifs.",
+          "cta": "Get Premium",
+          "p1": "Unlimited goals and wallets",
+          "p2": "What-if simulator & custom thresholds",
+          "p3": "{aiPerDay} AI messages a day + monthly report",
+          "p4": "CSV + PDF reports"
+        },
+        "vip": {
+          "name": "VIP",
+          "desc": "For households and power planners.",
+          "cta": "Go VIP",
+          "p1": "Fair-use unlimited AI on the priority model",
+          "p2": "Shared budget for up to {familyMembers} members",
+          "p3": "Scheduled exports & custom reports",
+          "p4": "Priority support & early access"
+        }
       }
     },
-    "cta": {
-      "title": "Start small. See the ripple.",
-      "body": "Set up takes about two minutes. No bank connection needed."
+    "facts": {
+      "label": "Ripplewise in numbers",
+      "languages": "{count, plural, one {language} other {languages}}",
+      "plans": "{count, plural, one {plan} other {plans}}",
+      "levels": "{count, plural, one {warning level} other {warning levels}}",
+      "companion": "{count, plural, one {AI companion} other {AI companions}}"
     },
     "footer": {
-      "tagline": "Ripplewise: small spends, big ripples.",
+      "title": "Small spends, <em>big ripples.</em>",
+      "cta": "Start free",
+      "links": "Footer",
+      "features": "Features",
+      "pricing": "Pricing",
+      "privacy": "Privacy",
+      "terms": "Terms",
+      "refund": "Refund Policy",
+      "soon": "soon",
       "copyright": "© Ripplewise"
     }
   },
@@ -618,5 +802,12 @@
     "deleteCta": "Delete forever",
     "deleteWrongPassword": "That password isn’t right.",
     "deleteFailed": "Couldn’t delete your account. Nothing was removed; please try again."
+  },
+  "Theme": {
+    "title": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "toggle": "Dark mode"
   }
 }

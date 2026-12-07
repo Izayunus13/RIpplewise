@@ -4,6 +4,7 @@ import type { FormationName } from './background/formations';
 export type Mood = 'calm' | 'worried' | 'alarmed' | 'celebrating';
 /** high: bloom + DPR ≤ 2 · medium: no post · low: DPR 1, fewer instances · static: no WebGL, images only */
 export type Quality = 'high' | 'medium' | 'low' | 'static';
+export type SceneTheme = 'light' | 'dark';
 
 type SceneState = {
   mood: Mood;
@@ -19,6 +20,9 @@ type SceneState = {
   /** Overrides the route's ornament formation, e.g. "pricing" while the landing pricing section is in view. */
   formation: FormationName | null;
   setFormation: (formation: FormationName | null) => void;
+  /** Resolved site theme (§18.10): dark = night water, light = dawn water. SceneRoot mirrors next-themes into it. */
+  theme: SceneTheme;
+  setTheme: (theme: SceneTheme) => void;
   /** True once the canvas has rendered Plip, so static fallbacks can step aside. */
   ready: boolean;
   setReady: (ready: boolean) => void;
@@ -35,6 +39,8 @@ export const useScene = create<SceneState>()((set) => ({
   setQuality: (quality) => set({ quality }),
   formation: null,
   setFormation: (formation) => set({ formation }),
+  theme: 'dark',
+  setTheme: (theme) => set({ theme }),
   ready: false,
   setReady: (ready) => set({ ready }),
 }));
