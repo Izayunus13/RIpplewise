@@ -1,6 +1,7 @@
 """Plip, the Ripplewise AI mascot: a glossy water-droplet character.
 
 Run:   blender -b --factory-startup --python-exit-code 1 -P assets-src/blender/plip.py -- --mood calm [--samples 128] [--no-export]
+Fallback still (transparent, no floor): ... -- --mood calm --fallback  -> assets-src/out/fallback/plip-<mood>.png
 Sheet: blender -b --factory-startup --python-exit-code 1 -P assets-src/blender/plip.py -- --sheet
 Outputs: docs/concept/plip-<mood>.png, docs/concept/plip-moods.png (--sheet), assets-src/out/plip.glb (calm run)
 
@@ -26,12 +27,14 @@ SAMPLES = int(A[A.index("--samples") + 1]) if "--samples" in A else 128
 SX = 1.28   # plump, cute body
 LIFT = 1.5  # body centre above the water floor
 
+LID = "#22407A"  # neutral navy lid line for every mood (lead review: coloured droopy lids read as sleepy)
 MOODS = {
-    # tint, lid, ring glow, brow (raise, inner tilt deg), blink, pupil scale, body tilt (x, y, z deg)
-    "calm": dict(tint="#2DD4BF", lid="#0F766E", brow=(0.0, -4), blink=0.0, pupil=1.0, tilt=(0, 3, -6)),
-    "worried": dict(tint="#FBBF24", lid="#B45309", brow=(0.035, 22), blink=0.22, pupil=0.95, tilt=(0, -5, 4)),
-    "alarmed": dict(tint="#FB7185", lid="#BE123C", brow=(0.075, 12), blink=0.0, pupil=0.78, tilt=(-5, 0, 0)),
-    "celebrating": dict(tint="#5EEAD4", lid="#0D9488", brow=(0.045, -8), blink=0.0, pupil=1.0, tilt=(0, 7, -4)),
+    # body tint + ring glow from design-system/tokens.json color.mood; brow (raise, inner tilt deg), blink,
+    # pupil scale, body tilt (x, y, z deg). Celebrating = aqua body with violet accents (rings, sparkles).
+    "calm": dict(tint="#5EEAD4", ring="#5EEAD4", brow=(0.0, -4), blink=0.0, pupil=1.0, tilt=(0, 3, -6)),
+    "worried": dict(tint="#FBBF24", ring="#FBBF24", brow=(0.05, 28), blink=0.0, pupil=0.95, tilt=(0, -5, 4)),
+    "alarmed": dict(tint="#FF7A6B", ring="#FF7A6B", brow=(0.075, 12), blink=0.0, pupil=0.78, tilt=(-5, 0, 0)),
+    "celebrating": dict(tint="#5EEAD4", ring="#A78BFA", brow=(0.045, -8), blink=0.0, pupil=1.0, tilt=(0, 7, -4)),
 }
 SHOULDER = Vector((0.86, -0.3, -0.32))
 HIP = Vector((0.3, -0.05, -0.84))
@@ -158,7 +161,7 @@ def build(mood):
     bpy.context.collection.objects.link(root)
     body = rw.make_droplet("Body", sx=SX, subdiv=2, bend=-0.35)
     body.parent = root
-    body.data.materials.append(rw.water_material("RW_PlipWater", tint=cfg["tint"], density=0.35, film=340, scatter=0.8, glow=3.0))
+    body.data.materials.append(rw.water_material("RW_PlipWater", tint=cfg["tint"], density=0.8, film=340, scatter=0.8, glow=0.8))
 
     # limbs are solid "jelly" (subsurface) so they read as chunky hands/feet, not refracting glass shapes
     limb_mat = rw.solid_material("RW_PlipLimb", cfg["tint"], rough=0.12, coat=1.0, sss=1.0,
@@ -166,7 +169,7 @@ def build(mood):
     sclera = rw.solid_material("RW_Sclera", "#FFFFFF", rough=0.35, coat=0.8, emission=0.45)  # stays white beside the glowing body
     pupil_m = rw.solid_material("RW_Pupil", "#0B1530", rough=0.12, coat=1.0)
     ink = rw.solid_material("RW_Ink", "#0B1530", rough=0.3, coat=0.5)
-    lid_m = rw.solid_material("RW_Lid", cfg["lid"], rough=0.2, coat=1.0)
+    lid_m = rw.solid_material("RW_Lid", LID, rough=0.2, coat=1.0)
     catch_m = rw.emission_material("RW_Catchlight", "#FFFFFF", 6.0)
 
     # eyes
@@ -219,7 +222,7 @@ def build(mood):
         for i, (pos, size) in enumerate((((1.3, -0.4, 0.75), 0.15), ((-1.25, -0.3, 0.95), 0.12),
                                          ((0.95, -0.5, 1.45), 0.09), ((-0.75, -0.6, 1.55), 0.1),
                                          ((-1.45, -0.2, 0.1), 0.08), ((1.5, -0.2, 0.05), 0.07))):
-            m = rw.emission_material(f"RW_Spark{i}", "#A78BFA" if i % 2 else "#5EEAD4", 9.0)
+            m = rw.emission_material(f"RW_Spark{i}", "#A78BFA" if i % 2 else "#5EEAD4", 2.5)  # low: AgX bleaches strong emission to white
             s = star(f"Sparkle_{i}", size, m)
             s.location = pos
             s.rotation_euler.y = math.radians(12 * i)
@@ -244,20 +247,20 @@ def aim(direction):
     return Vector(direction).normalized().to_track_quat("-Z", "Y").to_matrix().to_4x4()
 
 
-def build_mouth(mood, body, ink):
+def build_mouth(mood, body, ink, name="Mouth"):
     mp, mn = surf(0.0, -0.44)
     base = Matrix.Translation(mp + mn * 0.004) @ facing(mn)
     if mood == "calm":
-        m = tube("Mouth", [(u, 0.05 * (u / 0.12) ** 2) for u in [i / 12 * 0.24 - 0.12 for i in range(13)]], 0.022, ink)
+        m = tube(name, [(u, 0.05 * (u / 0.12) ** 2) for u in [i / 12 * 0.24 - 0.12 for i in range(13)]], 0.022, ink)
     elif mood == "worried":
-        m = tube("Mouth", [(u, 0.016 * math.sin(u / 0.09 * 2 * math.pi) - 0.01) for u in
+        m = tube(name, [(u, 0.016 * math.sin(u / 0.09 * 2 * math.pi) - 0.01) for u in
                            [i / 16 * 0.18 - 0.09 for i in range(17)]], 0.017, ink)
     elif mood == "alarmed":
-        m = ellipsoid("Mouth", (0.055, 0.03, 0.072), (0, -0.005, -0.01))
+        m = ellipsoid(name, (0.055, 0.03, 0.072), (0, -0.005, -0.01))
         m.data.materials.append(ink)
     else:  # celebrating: big open D-shaped smile with a tongue
         w, h = 0.13, 0.11
-        me = bpy.data.meshes.new("Mouth")
+        me = bpy.data.meshes.new(name)
         bm = bmesh.new()
         # half-ellipse from (w,0) down through (0,-h) to (-w,0); the closing edge is the straight top lip
         vs = [bm.verts.new((w * math.cos(a), 0, -h * math.sin(a))) for a in [i / 16 * math.pi for i in range(17)]]
@@ -265,10 +268,10 @@ def build_mouth(mood, body, ink):
         bmesh.ops.solidify(bm, geom=bm.faces[:], thickness=0.03)
         bm.to_mesh(me)
         bm.free()
-        m = bpy.data.objects.new("Mouth", me)
+        m = bpy.data.objects.new(name, me)
         bpy.context.collection.objects.link(m)
         me.materials.append(ink)
-        tongue = ellipsoid("Mouth_Tongue", (0.06, 0.02, 0.035), (0, -0.03, -0.075))
+        tongue = ellipsoid(name + "_cap_tongue", (0.06, 0.02, 0.035), (0, -0.03, -0.075))
         tongue.data.materials.append(rw.solid_material("RW_Tongue", "#FB7185", rough=0.3, coat=0.6))
         tongue.parent = m
         base = Matrix.Translation(mp + mn * 0.012 + Vector((0, 0, 0.04))) @ facing(mn)
@@ -280,7 +283,8 @@ def build_mouth(mood, body, ink):
 def stage(cfg):
     rw.setup_render(1200, 1200, SAMPLES)
     rw.setup_world("studio.exr", hdri_strength=0.5)
-    rw.water_floor(glow=cfg["tint"], rings=((1.3, 1.0), (2.0, 0.55), (2.8, 0.28)))
+    rw.water_floor(glow=cfg["ring"], rings=((1.3, 1.0), (2.0, 0.55), (2.8, 0.28)))
+    rw.refraction_dome(cfg["tint"], 0.4, center=(0, 0, LIFT))
     rw.camera((0, -6.4, 2.25), (0, 0, 1.32), lens=55, fstop=2.8, focus=(0, -0.95, LIFT - 0.12))
     rw.area_light("Key", (-1.6, -2.4, 7.2), (0, 0, LIFT), 700, 2.6, "#F1F5FF", transmission=False)
     # fill lights the eyes without a big flat reflection on the glossy body
@@ -288,6 +292,21 @@ def stage(cfg):
     rw.area_light("Rim", (1.6, 3.4, 3.2), (0, 0, LIFT), 420, 1.2, rw.PALETTE["violet"], transmission=False)
     rw.area_light("RimL", (-2.2, 3.0, 3.0), (0, 0, LIFT), 260, 1.0, cfg["tint"], transmission=False)
     rw.bloom(strength=0.3, threshold=0.9)
+
+
+def stage_fallback(cfg):
+    """Transparent still for the no-WebGL / reduced-motion fallback: no floor, and the refraction sees a full,
+    even environment plus a tinted backlight, so the whole body reads as tinted water (no hard water line)."""
+    rw.setup_render(768, 768, SAMPLES, transparent=True)
+    rw.setup_world("studio.exr", hdri_strength=0.5, night_horizon=False)
+    rw.refraction_dome(cfg["tint"], 0.45, center=(0, 0, LIFT), reflect=0.55)
+    bpy.context.scene.render.use_compositing = False
+    cam = rw.camera((0, -5.6, LIFT + 0.2), (0, 0, LIFT - 0.12), lens=55)
+    cam.data.dof.use_dof = False
+    rw.area_light("Key", (-1.6, -2.4, 7.2), (0, 0, LIFT), 700, 2.6, "#F1F5FF", transmission=False)
+    rw.area_light("Fill", (1.2, -5.0, 1.6), (0, 0, LIFT), 220, 4.0, "#F1F5FF", shape="RECTANGLE", glossy=False)
+    rw.area_light("Rim", (1.6, 3.4, 3.2), (0, 0, LIFT), 420, 1.2, rw.PALETTE["violet"], transmission=False)
+    rw.area_light("RimL", (-2.2, 3.0, 3.0), (0, 0, LIFT), 260, 1.0, cfg["tint"], transmission=False)
 
 
 def export():
@@ -298,6 +317,10 @@ def export():
         arm = bpy.data.objects[f"Arm_{side}"]
         arm.matrix_basis = Matrix.Translation(Vector((SHOULDER.x * sx, SHOULDER.y, SHOULDER.z))) @ aim(
             Vector((ARMS["rest"][0][0] * sx, ARMS["rest"][0][1], ARMS["rest"][0][2])))
+    body = bpy.data.objects["Body"]
+    ink = bpy.data.materials["RW_Ink"]
+    for mood in ("worried", "alarmed", "celebrating"):
+        build_mouth(mood, body, ink, name=f"Mouth_{mood.capitalize()}")
     curves = [o for o in bpy.data.objects if o.type == "CURVE"]
     if curves:
         bpy.ops.object.select_all(action="DESELECT")
@@ -305,8 +328,9 @@ def export():
             o.select_set(True)
         bpy.context.view_layer.objects.active = curves[0]
         bpy.ops.object.convert(target="MESH")
-        for o in curves:  # fold the rounded end caps into their tube so each feature is one node
-            caps = [c for c in o.children if "_cap" in c.name]
+    for o in [o for o in bpy.data.objects if o.name.startswith(("Brow_", "Mouth")) and "_cap" not in o.name]:
+        caps = [c for c in o.children if "_cap" in c.name]  # fold caps/tongue into their feature: one node each
+        if caps:
             bpy.ops.object.select_all(action="DESELECT")
             for c in caps + [o]:
                 c.select_set(True)
@@ -342,8 +366,12 @@ if "--sheet" in A:
 else:
     assert MOOD in MOODS, f"unknown mood {MOOD}"
     _, cfg = build(MOOD)
-    stage(cfg)
-    rw.render(os.path.join(rw.ROOT, "docs", "concept", f"plip-{MOOD}.png"))
-    if MOOD == "calm" and "--no-export" not in A:
+    if "--fallback" in A:
+        stage_fallback(cfg)
+        rw.render(os.path.join(rw.ROOT, "assets-src", "out", "fallback", f"plip-{MOOD}.png"))
+    else:
+        stage(cfg)
+        rw.render(os.path.join(rw.ROOT, "docs", "concept", f"plip-{MOOD}.png"))
+    if MOOD == "calm" and "--no-export" not in A and "--fallback" not in A:
         export()
 print("[rw] RESULT plip ok")

@@ -80,7 +80,8 @@ def setup_render(res_x, res_y, samples=128, transparent=False):
     return device
 
 
-def setup_world(hdri="studio.exr", hdri_strength=0.7, bg_top="#0E1F3D", bg_bottom="#060B1A", hdri_rot=0.0):
+def setup_world(hdri="studio.exr", hdri_strength=0.7, bg_top="#0E1F3D", bg_bottom="#060B1A", hdri_rot=0.0,
+                night_horizon=True, env_color=None):
     """Camera sees a navy gradient; every other ray (reflections, refraction, light) sees the HDRI."""
     w = bpy.data.worlds.new("RW_World")
     bpy.context.scene.world = w
@@ -104,8 +105,8 @@ def setup_world(hdri="studio.exr", hdri_strength=0.7, bg_top="#0E1F3D", bg_botto
     nt.links.new(tc.outputs["Generated"], dirz.inputs["Vector"])
     horizon = n("ShaderNodeMapRange")
     horizon.interpolation_type = "SMOOTHSTEP"
-    horizon.inputs["From Min"].default_value = 0.02
-    horizon.inputs["From Max"].default_value = 0.45
+    horizon.inputs["From Min"].default_value = 0.02 if night_horizon else -2.0
+    horizon.inputs["From Max"].default_value = 0.45 if night_horizon else -1.0
     nt.links.new(dirz.outputs["Z"], horizon.inputs["Value"])
     night = n("ShaderNodeMix")
     night.data_type = "RGBA"
@@ -113,6 +114,10 @@ def setup_world(hdri="studio.exr", hdri_strength=0.7, bg_top="#0E1F3D", bg_botto
     nt.links.new(horizon.outputs["Result"], night.inputs["Factor"])
     nt.links.new(env.outputs["Color"], night.inputs["B"])
     nt.links.new(night.outputs["Result"], bg_hdri.inputs["Color"])
+    if env_color:  # even environment for refraction (lights cannot reach volumes inside glass without caustics)
+        bg_hdri.inputs["Color"].default_value = lin(env_color)
+        for link in list(bg_hdri.inputs["Color"].links):
+            nt.links.remove(link)
     # camera gradient branch (screen-space vertical gradient)
     sep = n("ShaderNodeSeparateXYZ")
     nt.links.new(tc.outputs["Window"], sep.inputs["Vector"])
@@ -304,6 +309,39 @@ def water_floor(rings=((1.15, 1.0), (1.75, 0.55), (2.45, 0.28)), ring_width=0.02
     L(mix.outputs["Shader"], nt.nodes["Material Output"].inputs["Surface"])
     ob.data.materials.append(mat)
     return ob
+
+
+def refraction_dome(color, strength, center=(0.0, 0.0, 0.0), radius=30.0, reflect=0.0):
+    """Big sphere seen only by refraction rays. Blender 5.0 Cycles drops a glass object's volume contribution
+    when the refracted ray escapes to the world (camera-invisible here), which left the upper half of the droplet black with a hard
+    "water level" where refraction reached the floor. With this dome every refracted ray hits geometry.
+    `reflect` (0..1) also tints plain outer reflections; keep 0 when a floor should keep reflecting the world."""
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=radius, segments=32, ring_count=16, location=center)
+    dome = bpy.context.active_object
+    dome.name = "RefractionDome"
+    mat = emission_material("RW_RefractionDome", color, strength)
+    nt = mat.node_tree
+    # only rays that already went through glass see the dome; plain reflections pass through to the world
+    lp = nt.nodes.new("ShaderNodeLightPath")
+    gate = nt.nodes.new("ShaderNodeMath")
+    gate.operation = "GREATER_THAN"
+    gate.inputs[1].default_value = 0.5
+    nt.links.new(lp.outputs["Transmission Depth"], gate.inputs[0])
+    blend = nt.nodes.new("ShaderNodeMath")  # fac = gate * (1 - reflect) + reflect
+    blend.operation = "MULTIPLY_ADD"
+    blend.inputs[1].default_value = 1.0 - reflect
+    blend.inputs[2].default_value = reflect
+    nt.links.new(gate.outputs["Value"], blend.inputs[0])
+    mix = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(blend.outputs["Value"], mix.inputs["Fac"])
+    nt.links.new(nt.nodes.new("ShaderNodeBsdfTransparent").outputs["BSDF"], mix.inputs[1])
+    nt.links.new(nt.nodes["Emission"].outputs["Emission"], mix.inputs[2])
+    nt.links.new(mix.outputs["Shader"], nt.nodes["Material Output"].inputs["Surface"])
+    dome.data.materials.append(mat)
+    # glossy stays visible: rays that bounce inside the drop (total internal reflection) are glossy rays too
+    for ray in ("camera", "diffuse", "volume_scatter", "shadow"):
+        setattr(dome, "visible_" + ray, False)
+    return dome
 
 
 def area_light(name, loc, target, power, size, color="#FFFFFF", shape="DISK", glossy=True, transmission=True):

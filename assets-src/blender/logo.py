@@ -68,11 +68,10 @@ def ripple_tube(name, pts, radius, emission, mat):
 def build():
     rw.reset()
     drop = rw.make_droplet("Logo_Drop", sx=SX, subdiv=2)
-    drop.data.materials.append(rw.water_material("RW_LogoWater", tint="#2DD4BF", density=1.1, film=300, scatter=0.7))
-    # modest emission: AgX desaturates strong emission to white, and the brand R must stay aqua
-    glow = rw.solid_material("RW_RippleGlow", "#14B8A6", rough=0.1, coat=1.0, emission=1.9, emission_color="#2DD4BF")
-    glow_soft = rw.solid_material("RW_RippleGlowSoft", "#14B8A6", rough=0.1, coat=1.0, emission=1.3,
-                                  emission_color="#5EEAD4")
+    drop.data.materials.append(rw.water_material("RW_LogoWater", tint="#2DD4BF", density=0.6, film=300, scatter=0.7, glow=0.9))
+    # navy R on aqua water, matching brand/logo/ripplewise-mark.svg (a glowing aqua R vanished into the aqua body)
+    glow = rw.solid_material("RW_RInk", "#0B1530", rough=0.12, coat=1.0)
+    glow_soft = rw.solid_material("RW_RInkEcho", "#1E3A6E", rough=0.12, coat=1.0)
     parts = []
     for i, (pts, hw, _em) in enumerate(STROKES):
         parts.append(ripple_tube(f"Logo_R_{i}", pts, hw / 29.0, _em, glow if i < 2 else glow_soft))
@@ -100,6 +99,7 @@ def render_hero():
     root.location.z = LIFT
     root.rotation_euler.z = math.radians(-8)
     rw.water_floor()
+    rw.refraction_dome("#2DD4BF", 0.9, center=(0, 0, LIFT))  # every refracted ray hits geometry: no black top
     rw.camera((0, -7.2, 1.85), (0, 0, 1.08), lens=50, fstop=2.8, focus=(0, -0.6, LIFT))
     # high key keeps its highlight above the R; no fill light: on pure glass it only adds a stray reflection dot
     rw.area_light("Key", (-2.0, -2.8, 6.6), (0, 0, LIFT), 520, 2.2, "#F1F5FF")
@@ -118,6 +118,7 @@ def render_transparent():
     root = bpy.data.objects["Logo"]
     root.location.z = 0
     root.rotation_euler.z = 0
+    bpy.data.objects["RefractionDome"].location = (0, 0, 0)
     cam = sc.camera
     cam.location = (0, -6.6, 0.0)
     rw.look_at(cam, (0, 0, -0.02))
