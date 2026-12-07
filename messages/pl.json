@@ -808,6 +808,8 @@
     "light": "Jasny",
     "dark": "Ciemny",
     "system": "Systemowy",
-    "toggle": "Tryb ciemny"
+    "toggle": "Tryb ciemny",
+    "background": "Animacja tła",
+    "backgroundHint": "Za każdą stroną płyną niebieskie prądy. Zatrzymują się, gdy urządzenie prosi o ograniczenie ruchu."
   }
 }

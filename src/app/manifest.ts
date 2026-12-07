@@ -6,8 +6,8 @@ export default function manifest(): MetadataRoute.Manifest {
     short_name: "Ripplewise",
     start_url: "/",
     display: "standalone",
-    theme_color: "#07112A",
-    background_color: "#040814",
+    theme_color: "#000000",
+    background_color: "#000000",
     icons: [
       { src: "/brand/icon-192.png", sizes: "192x192", type: "image/png", purpose: "any" },
       { src: "/brand/icon-512.png", sizes: "512x512", type: "image/png", purpose: "any" },

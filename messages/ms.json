@@ -808,6 +808,8 @@
     "light": "Cerah",
     "dark": "Gelap",
     "system": "Sistem",
-    "toggle": "Mod gelap"
+    "toggle": "Mod gelap",
+    "background": "Animasi latar",
+    "backgroundHint": "Arus biru mengalir di belakang setiap halaman. Ia kekal pegun jika peranti anda meminta gerakan dikurangkan."
   }
 }

@@ -7,14 +7,14 @@
 :root {
   --rw-l-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
   /* light (dawn) */
-  --rw-l-hero-tint: linear-gradient(180deg, rgba(255, 246, 232, 0.34) 0%, rgba(255, 250, 244, 0.08) 32%, rgba(255, 255, 255, 0) 52%, rgba(225, 236, 241, 0.4) 76%, rgba(225, 236, 241, 0.82) 100%);
+  --rw-l-hero-tint: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0) 58%, rgba(255, 255, 255, 0.55) 100%);
   --rw-l-hero-glow: 0 2px 28px rgba(255, 255, 255, 0.6);
-  --rw-l-tile: #0b1838;
-  --rw-l-tile-2: #1a2b57;
+  --rw-l-tile: #0a1224;
+  --rw-l-tile-2: #172a55;
   --rw-l-tile-ink: #eaf2ff;
   --rw-l-tile-ink-2: rgba(234, 242, 255, 0.74);
   --rw-l-tile-line: rgba(255, 255, 255, 0.16);
-  --rw-l-tile-accent: #5eead4;
+  --rw-l-tile-accent: #60a5fa;
   --rw-l-tile-accent-2: #a78bfa;
   --rw-l-shadow: 0 30px 60px -28px rgba(15, 40, 80, 0.38);
   --rw-l-veil: rgba(11, 24, 56, 0.3);
@@ -22,17 +22,17 @@
 
 .dark {
   /* dark (night water) */
-  --rw-l-hero-tint: linear-gradient(180deg, rgba(16, 34, 74, 0.3) 0%, rgba(16, 34, 74, 0.08) 32%, rgba(4, 8, 20, 0) 52%, rgba(4, 8, 20, 0.34) 74%, rgba(4, 8, 20, 0.7) 100%);
+  --rw-l-hero-tint: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0) 58%, rgba(0, 0, 0, 0.5) 100%);
   --rw-l-hero-glow: 0 2px 30px rgba(4, 8, 20, 0.5);
-  --rw-l-tile: #0b1838;
-  --rw-l-tile-2: #182a58;
+  --rw-l-tile: #0a1224;
+  --rw-l-tile-2: #14244a;
   --rw-l-tile-ink: #eaf2ff;
   --rw-l-tile-ink-2: rgba(234, 242, 255, 0.72);
   --rw-l-tile-line: rgba(255, 255, 255, 0.12);
-  --rw-l-tile-accent: #5eead4;
+  --rw-l-tile-accent: #60a5fa;
   --rw-l-tile-accent-2: #a78bfa;
   --rw-l-shadow: 0 30px 60px -28px rgba(0, 0, 0, 0.8);
-  --rw-l-veil: rgba(2, 5, 14, 0.55);
+  --rw-l-veil: rgba(0, 0, 0, 0.55);
 }
 
 .rw-root {

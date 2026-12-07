@@ -167,3 +167,15 @@ Every default chosen instead of asking, with the reason. Newest phase at the bot
 | L15 | Sheet a11y | Page wrapper gets `inert` while the sheet is open (focus can't leave the dialog), focus to the close button, Escape / veil closes, focus returns to the carousel | spec + aria-modal semantics |
 | L16 | Copy | en, id, ar written by hand; the other 20 locales got English placeholders via `translate-sync` (their old `Landing` keys were dropped first so stale translations of changed keys don't survive) | C2 |
 | L17 | Card rotation | `cardPose` keeps the template maths: 15° at one card out, +5° per card up to 22.5° (the spec says "up to ±20°"); cards past 2.05 fade out, so the visible maximum is ≈ 22° | "keep the mechanics exactly" |
+
+## §19 Flow-field background + blue palette (2026-12-07)
+
+| # | Decision | Reason |
+|---|---|---|
+| F1 | `components/ui/flow-field-background.tsx` is the owner's §19.3 code verbatim; mounted once in the locale layout (`features/theme/FlowBackground`), landing sections tagged `data-flow`, the app shell `data-flow="app"` | as specified |
+| F2 | Brand primary is blue in both themes: night = black + `#60A5FA`/`#3B82F6`, day = white + `#1D4ED8`. Changed in `tokens.json` only (3D, Plip and every component read tokens). Amber/coral stay state colours. 102/102 WCAG AA contrast checks pass | §19.2 |
+| F3 | Page colour on `<html>` (`--flow-bg`); `<body>` is transparent, not `--flow-bg` as §19.2's snippet says | a body background would paint above the fixed `-z-10` field (negative z-index layers sit under in-flow block backgrounds), hiding it |
+| F4 | `@/lib/utils` `cn` = join of truthy class names (no tailwind-merge) | the component only appends one optional class; no dependency for two lines |
+| F5 | "Background animation" On/Off in Settings → Theme: localStorage `rw-bg-motion`, mirrored to `users/{uid}.backgroundMotion` by ThemeSync (rules + tests updated) | §19.4.5 |
+| F6 | The flow field uses `Math.random` particles and per-section moods, unlike the fixed-loop rule for the other animations | the owner supplied this code explicitly; it still loops forever and never changes tier mid-session |
+| F7 | Ripple-ring and light-blade background ornaments removed (droplets + sparkles stay) | owner request, 2026-12-07 |

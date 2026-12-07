@@ -64,9 +64,10 @@ service cloud.firestore {
 
     // ---------- domain validators (used by create AND update) ----------
     function validProfile(d) {
-      return d.keys().hasOnly(['locale', 'currency', 'timezone', 'timezoneSource', 'payDay', 'income', 'notify', 'onboarding', 'theme', 'nextTickAt', 'updatedAt'])
+      return d.keys().hasOnly(['locale', 'currency', 'timezone', 'timezoneSource', 'payDay', 'income', 'notify', 'onboarding', 'theme', 'backgroundMotion', 'nextTickAt', 'updatedAt'])
         && optStr(d, 'locale', 2, 10)
         && (!('theme' in d) || d.theme in ['light', 'dark', 'system'])
+        && (!('backgroundMotion' in d) || d.backgroundMotion is bool)
         && (!('currency' in d) || (d.currency is string && d.currency.matches('^[A-Z]{3}$')))
         && optStr(d, 'timezone', 1, 64)
         && (!('timezoneSource' in d) || d.timezoneSource in ['auto', 'manual'])

@@ -808,6 +808,8 @@
     "light": "Maliwanag",
     "dark": "Madilim",
     "system": "Sistema",
-    "toggle": "Dark mode"
+    "toggle": "Dark mode",
+    "background": "Animasyon sa background",
+    "backgroundHint": "Dumadaloy ang mga asul na agos sa likod ng bawat page. Hindi sila gumagalaw kapag humihingi ang device mo ng mas kaunting galaw."
   }
 }

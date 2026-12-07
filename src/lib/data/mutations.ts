@@ -102,7 +102,7 @@ const DEFAULT_ICONS: Record<(typeof CATEGORY_KEYS)[number], string> = {
   social: 'gift',
   other: 'circle-ellipsis',
 };
-const CATEGORY_COLORS = ['#5EEAD4', '#A78BFA', '#7DD3FC', '#F9A8D4', '#FCD34D', '#86EFAC', '#FDBA74', '#C4B5FD'];
+const CATEGORY_COLORS = ['#60A5FA', '#A78BFA', '#5EEAD4', '#F9A8D4', '#FCD34D', '#86EFAC', '#FDBA74', '#C4B5FD'];
 
 /** Built-in categories (ids = keys, labels localized by the UI). No-op when the user already has categories. */
 export async function seedDefaultCategories(): Promise<void> {

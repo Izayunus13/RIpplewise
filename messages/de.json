@@ -808,6 +808,8 @@
     "light": "Hell",
     "dark": "Dunkel",
     "system": "System",
-    "toggle": "Dunkler Modus"
+    "toggle": "Dunkler Modus",
+    "background": "Hintergrundanimation",
+    "backgroundHint": "Blaue Strömungen ziehen hinter jeder Seite. Sie bleiben still, wenn dein Gerät reduzierte Bewegung verlangt."
   }
 }

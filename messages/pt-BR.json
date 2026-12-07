@@ -808,6 +808,8 @@
     "light": "Claro",
     "dark": "Escuro",
     "system": "Sistema",
-    "toggle": "Modo escuro"
+    "toggle": "Modo escuro",
+    "background": "Animação de fundo",
+    "backgroundHint": "Correntes azuis fluem atrás de cada página. Ficam paradas quando seu dispositivo pede menos movimento."
   }
 }

@@ -808,6 +808,8 @@
     "light": "Chiaro",
     "dark": "Scuro",
     "system": "Sistema",
-    "toggle": "Modalità scura"
+    "toggle": "Modalità scura",
+    "background": "Animazione di sfondo",
+    "backgroundHint": "Correnti blu scorrono dietro ogni pagina. Restano ferme se il dispositivo chiede di ridurre il movimento."
   }
 }

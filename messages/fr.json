@@ -808,6 +808,8 @@
     "light": "Clair",
     "dark": "Sombre",
     "system": "Système",
-    "toggle": "Mode sombre"
+    "toggle": "Mode sombre",
+    "background": "Animation d’arrière-plan",
+    "backgroundHint": "Des courants bleus dérivent derrière chaque page. Ils restent immobiles si votre appareil demande moins d’animations."
   }
 }

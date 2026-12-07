@@ -22,6 +22,7 @@ export const ProfileSchema = z.object({
   notify: z.object({ enabled: z.boolean(), dailyTime: hhmm, quietStart: hhmm, quietEnd: hhmm }),
   onboarding: z.object({ step: z.enum(ONBOARDING_STEPS), done: z.boolean() }),
   theme: z.enum(['light', 'dark', 'system']).optional(), // §18.10, mirrors next-themes' stored choice
+  backgroundMotion: z.boolean().optional(), // §19.4, mirrors the local background-animation setting
   nextTickAt: instant.optional(), // server-only
   updatedAt: instant.optional(),
 });

@@ -4,6 +4,22 @@
 /* next-themes puts .dark on <html> (§18.10); tokens.css swaps every color under it. */
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* Flow-field background (PROMPT §19.2): white + blue by day, black + blue at night. */
+:root {
+  --flow-bg: #ffffff;
+  --flow-particle-1: #1d4ed8; /* deep blue */
+  --flow-particle-2: #3b82f6; /* blue */
+  --flow-particle-3: #60a5fa; /* light blue */
+  --flow-intensity: 0.55; /* softer on white so content stays readable */
+}
+.dark {
+  --flow-bg: #000000;
+  --flow-particle-1: #1d4ed8;
+  --flow-particle-2: #3b82f6;
+  --flow-particle-3: #93c5fd; /* sky blue */
+  --flow-intensity: 0.9;
+}
+
 /* Tailwind names → design tokens (design-system/MASTER.md). Use these utilities, never raw hex in components. */
 @theme inline {
   --color-abyss: var(--rw-color-bg-abyss);
@@ -60,14 +76,17 @@
 }
 
 @layer base {
+  /* §19.2: the page colour lives on <html>. <body> stays transparent: its own background would paint above the
+     fixed -z-10 flow field (negative z-index layers sit under in-flow block backgrounds). */
   html {
-    background: var(--rw-color-bg-abyss);
+    background: var(--flow-bg);
+    transition: background-color 0.5s ease;
     color-scheme: light;
     -webkit-text-size-adjust: 100%;
   }
   body {
     min-height: 100dvh;
-    background: var(--rw-gradient-page) no-repeat fixed, var(--rw-color-bg-abyss);
+    background: transparent;
     color: var(--rw-color-text-primary);
     font-family: var(--font-sans);
     line-height: 1.55;

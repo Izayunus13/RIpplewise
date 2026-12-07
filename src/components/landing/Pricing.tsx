@@ -32,7 +32,7 @@ export function Pricing() {
   };
 
   return (
-    <section className="rw-pricing" id="pricing" data-spy="pricing" data-formation="pricing">
+    <section className="rw-pricing" id="pricing" data-spy="pricing" data-formation="pricing" data-flow="pricing">
       <span className="rw-pill" data-rv="">
         {t('pill')}
       </span>

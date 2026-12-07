@@ -808,6 +808,8 @@
     "light": "Açık",
     "dark": "Koyu",
     "system": "Sistem",
-    "toggle": "Koyu mod"
+    "toggle": "Koyu mod",
+    "background": "Arka plan animasyonu",
+    "backgroundHint": "Her sayfanın arkasında mavi akıntılar süzülür. Cihazınız hareketi azaltmayı istediğinde sabit kalır."
   }
 }

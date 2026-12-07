@@ -254,7 +254,7 @@ export function FeatureCoverflow({
   };
 
   return (
-    <section className="rw-features" id="features" data-spy="features" data-formation="features">
+    <section className="rw-features" id="features" data-spy="features" data-formation="features" data-flow="features">
       <span className="rw-pill" data-rv="">
         {t('pill')}
       </span>

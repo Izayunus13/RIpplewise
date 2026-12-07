@@ -808,6 +808,8 @@
     "light": "Sáng",
     "dark": "Tối",
     "system": "Theo hệ thống",
-    "toggle": "Chế độ tối"
+    "toggle": "Chế độ tối",
+    "background": "Hiệu ứng nền",
+    "backgroundHint": "Dòng chảy xanh lam trôi phía sau mọi trang. Chúng đứng yên khi thiết bị yêu cầu giảm chuyển động."
   }
 }

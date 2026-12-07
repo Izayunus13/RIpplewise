@@ -17,7 +17,7 @@ import { usePathname, useRouter } from '@/i18n/navigation';
 import type { Locale } from '@/i18n/locales';
 import { Button, Card, CardTitle, ErrorState, LoadingBlock, PageHeader, SelectField, Sheet, TextField, Toggle, useToast } from '@/ui';
 import { AmountField, browserTimeZone, CurrencySelect, downloadJson, LanguagePicker, TimezoneSelect, useAmount } from '@/features/common';
-import { ThemeToggle } from '@/features/theme';
+import { setBackgroundMotion, ThemeToggle, useBackgroundMotion } from '@/features/theme';
 
 function Section({ id, icon, title, children }: { id: string; icon: ReactNode; title: string; children: ReactNode }) {
   return (
@@ -52,6 +52,7 @@ function SettingsForms({ profile }: { profile: PartialProfile }) {
   const t = useTranslations('Settings');
   const tc = useTranslations('Common');
   const tt = useTranslations('Theme');
+  const motion = useBackgroundMotion();
   const toast = useToast();
   const locale = useLocale();
   const router = useRouter();
@@ -100,7 +101,10 @@ function SettingsForms({ profile }: { profile: PartialProfile }) {
       <div className="grid gap-4">
         <Section id="theme-h" icon={<SunMoon strokeWidth={1.75} />} title={tt('title')}>
           {/* saved to the profile by the shell's ThemeSync */}
-          <ThemeToggle variant="segmented" />
+          <div className="grid gap-4">
+            <ThemeToggle variant="segmented" />
+            <Toggle label={tt('background')} hint={tt('backgroundHint')} checked={motion} onChange={setBackgroundMotion} />
+          </div>
         </Section>
         <Section id="lang-h" icon={<Globe strokeWidth={1.75} />} title={t('language')}>
           <LanguagePicker value={locale} onChange={switchLanguage} />

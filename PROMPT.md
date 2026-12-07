@@ -709,3 +709,32 @@ All text comes from the locale messages (Section 5). All feature data comes from
 - works in English, Indonesian and Arabic (RTL) and in both themes,
 - 60 fps on laptop, smooth on mid-range phones, reduced-motion respected,
 - unit tests cover `springStep`, `loopOffset`, `cardPose`.
+
+---
+
+## 19. Flow-Field "Current" Background (theme-aware, looping, section transitions) (add-on)
+
+> Base: 21st.dev "flow-field-background", rewritten for Ripplewise. Added by the owner on 2026-12-07.
+
+### 19.1 Purpose & concept
+A full-screen, always-moving field of tiny blue particles drifting like **water currents** behind every page — the "ripples" of Ripplewise. It loops forever, reacts to the pointer, sends a **ripple wave** across the screen whenever the user scrolls into a new section, and smoothly changes its mood (speed, swirl, trail length, opacity) per section.
+
+### 19.2 Color direction (overrides Sections 8.2 and 18.10 for base colors)
+- **Light mode = white + blue.** Background pure white; particles deep → light blue.
+- **Dark mode = black + blue.** Background black; particles blue → sky blue.
+- Primary brand color across the site becomes **blue** in both themes (buttons, links, focus rings, Plip's "safe" glow). Amber (caution) and coral (alert) remain state colors. All text must still pass WCAG AA on both backgrounds.
+- Tokens in `globals.css`: `--flow-bg` (#ffffff / #000000), `--flow-particle-1..3` (#1d4ed8, #3b82f6, #60a5fa / #93c5fd), `--flow-intensity` (0.55 light, 0.9 dark); `html` background `var(--flow-bg)` with a 0.5 s colour transition.
+
+### 19.3 Component
+`src/components/ui/flow-field-background.tsx` holds the owner's code verbatim (`FlowMood`, `FLOW_MOODS` for hero / features / philosophy / bento / pricing / facts / footer / app, `FlowFieldBackground` with `moods`, `initialMood`, `density`, `maxParticles`, `interactive`, `enabled`). Do not rewrite it.
+
+### 19.4 Integration
+1. Render **once** in the root locale layout, inside the theme provider, so it persists across pages, with `enabled` = the user's background-animation setting.
+2. Tag every landing section with `data-flow`: `hero`, `features`, `philosophy`, `bento`, `pricing`, `facts`, `footer`. Wrap signed-in app pages in a container with `data-flow="app"` (calm, faint version of the field).
+3. **Layering (bottom → top):** flow field (`-z-10`, fixed) → persistent 3D canvas (Section 9.3) with a **transparent** clear color → page content. On the hero, the flow field acts as the water currents beneath Plip.
+4. Page sections must have **transparent backgrounds** (or translucent glass cards) so the field shows through. Text always sits on a surface or has enough contrast — never directly on busy particle areas without a backdrop.
+5. **Settings → Appearance:** "Background animation: On / Off", stored with the theme preference (local + Firestore profile). Default On; Off automatically when `prefers-reduced-motion` is set (the component then paints a calm static frame).
+
+### 19.5 Smooth section transitions (how it should feel)
+- Scrolling into a new section: the mood glides to the new values over ~1 s (no jumps) and one **ripple** wave crosses the screen.
+- *(The text the owner pasted ended here, mid-sentence; the rest of §19.5 and any later subsections were not received.)*

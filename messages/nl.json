@@ -808,6 +808,8 @@
     "light": "Licht",
     "dark": "Donker",
     "system": "Systeem",
-    "toggle": "Donkere modus"
+    "toggle": "Donkere modus",
+    "background": "Achtergrondanimatie",
+    "backgroundHint": "Blauwe stromingen drijven achter elke pagina. Ze staan stil als je apparaat om minder beweging vraagt."
   }
 }
