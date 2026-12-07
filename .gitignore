@@ -50,4 +50,5 @@ docs/concept/*.png
 # §18 blueprint (third-party, read-only; contains the original author's contact details)
 /reference/
 
-# header logo loop frames (rebuilt by assets-src/blender/logo.py -- --loop 96)
+# Plip fallback stills (rebuilt by assets-src/blender/plip.py --fallback)
+/assets-src/out/fallback/
