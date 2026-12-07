@@ -715,6 +715,7 @@ All text comes from the locale messages (Section 5). All feature data comes from
 ## 19. Flow-Field "Current" Background (theme-aware, looping, section transitions) (add-on)
 
 > Base: 21st.dev "flow-field-background", rewritten for Ripplewise. Added by the owner on 2026-12-07.
+> **Superseded 2026-12-08:** the owner replaced the flow field with an adaptive gradient (DECISIONS F8).
 
 ### 19.1 Purpose & concept
 A full-screen, always-moving field of tiny blue particles drifting like **water currents** behind every page — the "ripples" of Ripplewise. It loops forever, reacts to the pointer, sends a **ripple wave** across the screen whenever the user scrolls into a new section, and smoothly changes its mood (speed, swirl, trail length, opacity) per section.

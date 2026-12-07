@@ -2,7 +2,7 @@
 import { useSyncExternalStore } from 'react';
 
 // "Background animation" (PROMPT §19.4): stored next to the theme choice — localStorage here, mirrored to the
-// profile by the shell's ThemeSync. Default on; the flow field itself goes static under prefers-reduced-motion.
+// profile by the shell's ThemeSync. Default on; the gradient drift stops under prefers-reduced-motion.
 const KEY = 'rw-bg-motion';
 const EVENT = 'rw-bg-motion';
 

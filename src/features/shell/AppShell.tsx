@@ -63,7 +63,7 @@ export function AppShell({ children, modal }: { children: ReactNode; modal?: Rea
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:start-2 focus:z-[70] focus:rounded-md focus:bg-deep focus:px-4 focus:py-3">
           {t('skip')}
         </a>
-        {/* §19.4: a calm, faint flow field behind signed-in pages */}
+        {/* data-flow="app": the quieter background mix for signed-in pages */}
         <div className="mx-auto flex min-h-dvh max-w-[1680px]" data-flow="app">
           {/* Side nav: tablets in landscape and up */}
           <aside className="sticky top-0 hidden h-dvh w-[248px] shrink-0 flex-col gap-1 border-e border-line px-4 py-5 lg:flex">

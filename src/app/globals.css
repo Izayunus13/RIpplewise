@@ -4,20 +4,91 @@
 /* next-themes puts .dark on <html> (§18.10); tokens.css swaps every color under it. */
 @custom-variant dark (&:where(.dark, .dark *));
 
-/* Flow-field background (PROMPT §19.2): white + blue by day, black + blue at night. */
+/* Page background: plain base colour on <html> plus the gradient layer (src/features/theme/GradientBackground.tsx). */
 :root {
-  --flow-bg: #ffffff;
-  --flow-particle-1: #1d4ed8; /* deep blue */
-  --flow-particle-2: #3b82f6; /* blue */
-  --flow-particle-3: #60a5fa; /* light blue */
-  --flow-intensity: 0.55; /* softer on white so content stays readable */
+  --page-bg: #ffffff;
 }
 .dark {
-  --flow-bg: #000000;
-  --flow-particle-1: #1d4ed8;
-  --flow-particle-2: #3b82f6;
-  --flow-particle-3: #93c5fd; /* sky blue */
-  --flow-intensity: 0.9;
+  --page-bg: #000000;
+}
+
+/* Registered so the section-to-section colour change eases instead of jumping. */
+@property --bg-a { syntax: '<color>'; inherits: true; initial-value: transparent; }
+@property --bg-b { syntax: '<color>'; inherits: true; initial-value: transparent; }
+@property --bg-c { syntax: '<color>'; inherits: true; initial-value: transparent; }
+
+.rw-gradient-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -10;
+  pointer-events: none;
+  overflow: hidden;
+  /* Saturated brand hues per theme (the dark-theme text tokens are too pale to tint black). */
+  --g-blue: var(--rw-color-primary-soft);
+  --g-deep: var(--rw-color-primary-base);
+  --g-violet: var(--rw-color-accent-soft);
+  /* Section mix (data-section = the data-flow under the middle of the screen); tokens make it follow the theme. */
+  --bg-a: color-mix(in oklab, var(--g-blue) 30%, transparent);
+  --bg-b: color-mix(in oklab, var(--g-violet) 22%, transparent);
+  --bg-c: color-mix(in oklab, var(--g-deep) 18%, transparent);
+  transition: --bg-a 1.2s ease, --bg-b 1.2s ease, --bg-c 1.2s ease;
+}
+.dark .rw-gradient-bg {
+  --g-blue: var(--rw-color-primary-strong);
+  --g-deep: var(--rw-color-primary-deep);
+  --g-violet: var(--rw-color-accent-strong);
+}
+.rw-gradient-bg[data-section='features'] {
+  --bg-a: color-mix(in oklab, var(--g-violet) 26%, transparent);
+  --bg-b: color-mix(in oklab, var(--g-blue) 30%, transparent);
+  --bg-c: color-mix(in oklab, var(--g-deep) 16%, transparent);
+}
+.rw-gradient-bg[data-section='philosophy'] {
+  --bg-a: color-mix(in oklab, var(--g-deep) 16%, transparent);
+  --bg-b: color-mix(in oklab, var(--g-blue) 14%, transparent);
+  --bg-c: color-mix(in oklab, var(--g-violet) 14%, transparent);
+}
+.rw-gradient-bg[data-section='bento'] {
+  --bg-a: color-mix(in oklab, var(--g-blue) 24%, transparent);
+  --bg-b: color-mix(in oklab, var(--g-deep) 20%, transparent);
+  --bg-c: color-mix(in oklab, var(--g-violet) 18%, transparent);
+}
+.rw-gradient-bg[data-section='pricing'] {
+  --bg-a: color-mix(in oklab, var(--g-violet) 20%, transparent);
+  --bg-b: color-mix(in oklab, var(--g-blue) 26%, transparent);
+  --bg-c: color-mix(in oklab, var(--g-violet) 20%, transparent);
+}
+.rw-gradient-bg[data-section='facts'],
+.rw-gradient-bg[data-section='footer'] {
+  --bg-a: color-mix(in oklab, var(--g-deep) 18%, transparent);
+  --bg-b: color-mix(in oklab, var(--g-violet) 16%, transparent);
+  --bg-c: color-mix(in oklab, var(--g-blue) 26%, transparent);
+}
+/* Signed-in screens: quieter so cards and numbers stay the focus. */
+.rw-gradient-bg[data-section='app'] {
+  --bg-a: color-mix(in oklab, var(--g-blue) 16%, transparent);
+  --bg-b: color-mix(in oklab, var(--g-violet) 10%, transparent);
+  --bg-c: color-mix(in oklab, var(--g-deep) 10%, transparent);
+}
+/* Oversized layer so the drift never shows an edge; only transform animates (no repaint per frame). */
+.rw-gradient-bg::before {
+  content: '';
+  position: absolute;
+  inset: -25%;
+  background:
+    radial-gradient(40% 35% at 25% 25%, var(--bg-a), transparent 70%),
+    radial-gradient(38% 34% at 78% 38%, var(--bg-b), transparent 70%),
+    radial-gradient(48% 40% at 45% 82%, var(--bg-c), transparent 72%);
+}
+.rw-gradient-bg[data-motion='on']::before {
+  animation: rw-bg-drift 48s ease-in-out infinite alternate;
+}
+@keyframes rw-bg-drift {
+  from { transform: translate3d(-4%, -3%, 0) rotate(0deg); }
+  to { transform: translate3d(4%, 3%, 0) rotate(8deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rw-gradient-bg[data-motion='on']::before { animation: none; }
 }
 
 /* Tailwind names → design tokens (design-system/MASTER.md). Use these utilities, never raw hex in components. */
@@ -76,10 +147,10 @@
 }
 
 @layer base {
-  /* §19.2: the page colour lives on <html>. <body> stays transparent: its own background would paint above the
-     fixed -z-10 flow field (negative z-index layers sit under in-flow block backgrounds). */
+  /* The page colour lives on <html>. <body> stays transparent: its own background would paint above the
+     fixed -z-10 gradient layer (negative z-index layers sit under in-flow block backgrounds). */
   html {
-    background: var(--flow-bg);
+    background: var(--page-bg);
     transition: background-color 0.5s ease;
     color-scheme: light;
     -webkit-text-size-adjust: 100%;

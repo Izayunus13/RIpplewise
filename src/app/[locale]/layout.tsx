@@ -5,7 +5,7 @@ import { getTranslations } from 'next-intl/server';
 import { manrope, scriptFont } from '@/i18n/fonts';
 import { localeMeta } from '@/i18n/locales';
 import { routing } from '@/i18n/routing';
-import { FlowBackground, ThemeProvider } from '@/features/theme';
+import { GradientBackground, ThemeProvider } from '@/features/theme';
 import { SceneRoot } from '@/three';
 import '../globals.css';
 
@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: LayoutProps<'/[locale]'>): Pr
 }
 
 export const viewport: Viewport = {
-  // follows the OS scheme (meta theme-color can't see the in-app choice); values = --flow-bg per theme (§19.2)
+  // follows the OS scheme (meta theme-color can't see the in-app choice); values = --page-bg per theme
   themeColor: [
     { media: '(prefers-color-scheme: light)', color: '#FFFFFF' },
     { media: '(prefers-color-scheme: dark)', color: '#000000' },
@@ -40,8 +40,8 @@ export default async function LocaleLayout({ children, params }: LayoutProps<'/[
       <body className="antialiased">
         <NextIntlClientProvider>
           <ThemeProvider>
-            {/* §19: the flow field sits at the bottom (fixed, -z-10), under the 3D canvas and the page. */}
-            <FlowBackground />
+            {/* Gradient background at the bottom (fixed, -z-10), under the 3D canvas and the page. */}
+            <GradientBackground />
             {/* One persistent WebGL canvas behind every page (ARCHITECTURE §7). */}
             <SceneRoot />
             {/* No z-index: a stacking context here stops the cards' backdrop blur from reaching the canvas (Chromium). DOM order keeps content above it. */}
