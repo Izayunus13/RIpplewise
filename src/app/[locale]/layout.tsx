@@ -35,7 +35,8 @@ export default async function LocaleLayout({ children, params }: LayoutProps<'/[
         <NextIntlClientProvider>
           {/* One persistent WebGL canvas behind every page (ARCHITECTURE §7). */}
           <SceneRoot />
-          <div className="relative z-10">{children}</div>
+          {/* No z-index: a stacking context here stops the cards' backdrop blur from reaching the canvas (Chromium). DOM order keeps content above it. */}
+          <div className="relative">{children}</div>
         </NextIntlClientProvider>
       </body>
     </html>
