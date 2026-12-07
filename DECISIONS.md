@@ -117,6 +117,29 @@ Every default chosen instead of asking, with the reason. Newest phase at the bot
 | A6 | Default LLM switched to the Gemini Developer API, `gemini-3.5-flash-lite` (owner request, 2026-12-07). It goes through REST `generateContent` with plain `fetch`. Gemini is used when `GEMINI_API_KEY` is set, otherwise Anthropic | Free tier and Flash-Lite, as the owner asked. `fetch` avoids adding an SDK for one endpoint. The model was chosen as the stable Flash-Lite id that this key could call with a full tool round trip. **Free-tier data may be used by Google to improve products:** use the paid tier or get an explicit OK before production (SETUP.md §7) |
 | A5 | Rate limit: fixed 1-hour window, 30 messages, Admin-only doc `users/{uid}/rateLimits/ai` (transaction) | cost/abuse guard; plan quotas from `src/config/plans.ts` replace the constant in §16 |
 
+## Owner approvals (2026-12-07, "lakukan semua, dan keputusan saya izinkan")
+
+| # | Open item | Owner decision |
+|---|---|---|
+| O1 | Firestore / Functions region | `asia-southeast2` (Jakarta) confirmed. Already pinned in `functions/src/index.ts` and SETUP.md §1b |
+| O2 | Gemini free tier (A6: Google may use free-tier prompts to improve products) | Allowed by the owner. The data rule is unchanged: only computed numbers, dates, category names and the redacted question are sent |
+| O3 | Paid LLM eval runs (X4) | Approved. Evals run against the configured provider; every reported number comes from a real run |
+| O4 | Payment provider (X6) | Left to the build; see P1–P6 below |
+| O5 | Rotate the Gemini key that was pasted into the chat | Only the owner can do this, in Google AI Studio (SETUP.md §7 step 4). The key stays in git-ignored `.env.local` |
+
+## §16.4 Payment provider (researched 2026-12-07)
+
+| # | Decision | Why |
+|---|---|---|
+| P1 | **Paddle Billing** is the first provider: hosted overlay checkout (Paddle.js), monthly + yearly prices, subscriptions with proration, customer portal, webhooks signed with HMAC-SHA256 (`Paddle-Signature: ts=…;h1=…`, signed text `ts + ":" + raw body`) | Prices are in USD for a global audience in 23 languages; as merchant of record Paddle collects and remits sales tax / VAT worldwide. Paddle's own comparison page lists Indonesia among the seller countries it supports |
+| P2 | Xendit is the planned second provider, for IDR and local methods | Recurring payments with cards, e-wallets and direct debit via tokenization. Xendit's QRIS channel page lists recurring/tokenization as not available, so QRIS cannot carry a subscription |
+| P3 | Midtrans not chosen | Its Subscription API covers cards and GoPay only, and the recurring flow needs activation by Midtrans sales first |
+| P4 | Stripe not chosen | Indonesia is a "preview" market (contact sales), not self-serve sign-up |
+| P5 | Lemon Squeezy not chosen | New stores closed on 2026-11-16; transactions stop on 2027-03-31 (moving to Stripe Managed Payments) |
+| P6 | `src/lib/billing/provider.ts` is the provider-agnostic interface (checkout config, verified webhook → normalized event, cancel, change plan, portal link). Only `paddle.server.ts` knows Paddle | §16.4 swap requirement |
+
+Sources: developer.paddle.com (signature verification, Paddle.js `Checkout.open`, subscription and adjustment webhooks, customer portal sessions, cancel/update subscription), xendit.co (Subscriptions, QRIS channel), docs.midtrans.com (Create Subscription, Snap advanced features), Stripe availability write-ups (Nov 2026), Lemon Squeezy shutdown notices (Nov 2026). **Before going live:** confirm Indonesian seller eligibility and the payout currency directly with Paddle.
+
 ## Add-ons §15–§17 — scope notes (2026-12-07; owner may override)
 
 | # | Brief asked | Doing instead | Why |

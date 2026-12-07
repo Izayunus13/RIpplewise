@@ -51,10 +51,13 @@ For local development the app registers a **debug token**: copy it from the brow
 
 ## 7. Ripplewise AI (optional: without it, Plip answers from the template bank)
 1. Create a Gemini API key at https://aistudio.google.com/apikey.
-   **Before production:** on the free tier, Google may use prompts and responses to improve its products, and human reviewers may read them. Enable billing (the paid tier) or confirm that this is acceptable. Ripplewise sends only numbers, dates, category names and the user's redacted question, but the question is still user text.
+   On the free tier, Google may use prompts and responses to improve its products, and human reviewers may read them (the owner accepted this on 2026-12-07; switch to the paid tier to opt out). Ripplewise sends only numbers, dates, category names and the user's redacted question, but the question is still user text.
 2. Local: `.env.local` → `GEMINI_API_KEY=…` (optional `AI_MODEL`, default `gemini-3.5-flash-lite`).
    Anthropic still works as an alternative: leave `GEMINI_API_KEY` empty and set `ANTHROPIC_API_KEY` (default model `claude-opus-5-5`).
 3. Production: `firebase apphosting:secrets:set gemini-api-key` (it is referenced from `apphosting.yaml`).
+4. **Rotate the key that was pasted into the chat (only you can do this).** In https://aistudio.google.com/apikey, create a new key, put it in `.env.local` (and the App Hosting secret), then delete the old key.
+
+Owner decision 2026-12-07: the free tier is acceptable (DECISIONS O2).
 
 ## 8. Deploy (only when you say so)
 Nothing is deployed automatically. When you decide to deploy:
