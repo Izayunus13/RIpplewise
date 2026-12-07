@@ -3,1031 +3,1031 @@
   "locale": "tr",
   "needsReview": true,
   "labels": {
-    "goal": "your goal",
-    "recurring": "a recurring bill",
+    "goal": "Birikim",
+    "recurring": "düzenli ödeme",
     "categories": {
-      "food": "Food & drinks",
-      "transport": "Transport",
-      "shopping": "Shopping",
-      "bills": "Bills & utilities",
-      "entertainment": "Entertainment",
-      "health": "Health",
-      "education": "Education",
-      "personal": "Personal care",
-      "social": "Gifts & social",
-      "other": "Other"
+      "food": "Yeme içme",
+      "transport": "Ulaşım",
+      "shopping": "Alışveriş",
+      "bills": "Faturalar",
+      "entertainment": "Eğlence",
+      "health": "Sağlık",
+      "education": "Eğitim",
+      "personal": "Kişisel bakım",
+      "social": "Hediye ve sosyal",
+      "other": "Diğer"
     }
   },
   "titles": {
-    "category.50": "{category}: halfway",
-    "category.80": "{category} at 80%",
-    "category.100": "{category} is over budget",
-    "income.80": "80% of income used",
-    "income.over": "Spending is above income",
-    "pace.warning": "Money may run out early",
-    "pace.urgent": "Money runs out soon",
-    "goal.atRisk": "{goal} is at risk",
-    "goal.milestone25": "{goal}: 25% saved",
-    "goal.milestone50": "{goal}: halfway there",
-    "goal.milestone75": "{goal}: 75% saved",
-    "goal.milestone100": "{goal} complete! 🎉",
-    "recurring.dueTomorrow": "{name} due tomorrow",
-    "recurring.autoLogged": "{name} logged",
-    "reminder.daily": "Daily check-in"
+    "category.50": "{category}: bütçenin yarısı",
+    "category.80": "{category}: %80 kullanıldı",
+    "category.100": "{category}: bütçe aşıldı",
+    "income.80": "Gelirin %80’i harcandı",
+    "income.over": "Harcamalar geliri aştı",
+    "pace.warning": "Paran erken bitebilir",
+    "pace.urgent": "Paran yakında bitiyor",
+    "goal.atRisk": "{goal} hedefi risk altında",
+    "goal.milestone25": "{goal}: %25 biriktirildi",
+    "goal.milestone50": "{goal}: yolun yarısı",
+    "goal.milestone75": "{goal}: %75 biriktirildi",
+    "goal.milestone100": "{goal} hedefi tamam!",
+    "recurring.dueTomorrow": "Yarın ödeme: {name}",
+    "recurring.autoLogged": "Kaydedildi: {name}",
+    "reminder.daily": "Günlük kontrol"
   },
   "intents": {
     "greeting.morning": {
       "calm": [
-        "Good morning! You can spend {amount} today and still glide to pay day.",
-        "Morning! {amount} is your safe-to-spend today. Easy waters ahead."
+        "Günaydın! Bugün {amount} harcayabilir ve maaş gününe rahatça ulaşabilirsin.",
+        "Günaydın! Bugün {amount} serbest, hiç stres yok."
       ],
       "caution": [
-        "Good morning! Today’s safe amount is {amount}. Let’s keep it gentle.",
-        "Morning! {amount} is the comfy limit today. Small sips, okay?"
+        "Günaydın! Bugünkü güvenli tutar: {amount}. Sakin bir gün olsun.",
+        "Selam! İşler biraz sıkışık. Bugün {amount} altında kalmaya çalış."
       ],
       "alert": [
-        "Good morning. Today’s limit is {amount}. Let’s make every bit count.",
-        "Morning. Money’s tight, so {amount} is the most for today."
+        "Günaydın. Bugünkü limit: {amount}. Her harcamayı iyi düşünelim.",
+        "Günaydın. Bugün güvenli olan sadece {amount}. Önce temel ihtiyaçlar, tamam mı?"
       ]
     },
     "greeting.afternoon": {
       "calm": [
-        "Good afternoon! {amount} is still free to spend today.",
-        "Hey! Afternoon check: {amount} left in today’s safe zone."
+        "İyi günler! Bugün hâlâ {amount} harcayabilirsin.",
+        "Selam! Öğlen kontrolü: bugün için {amount} kaldı, her şey sakin."
       ],
       "caution": [
-        "Good afternoon. {amount} left for today. Let’s pace the rest.",
-        "Afternoon check: {amount} remains. A light evening keeps you on track."
+        "İyi günler. Bugün için {amount} kaldı. Kalanı dengeli harcayalım.",
+        "Selam! Bugün {amount} kaldı. Ekstraları atlasak mı?"
       ],
       "alert": [
-        "Good afternoon. Only {amount} left for today. Essentials only?",
-        "Afternoon. {amount} is the rest of today’s room. Let’s hold it."
+        "İyi günler. Bugün için sadece {amount} kaldı. Yalnızca gerekenler mi?",
+        "Selam. Sadece {amount} kaldı. Zorunlu olmayanları erteleyelim."
       ]
     },
     "greeting.evening": {
       "calm": [
-        "Good evening! You still have {amount} for today. Nicely done.",
-        "Evening! Today went smoothly. {amount} left unspent."
+        "İyi akşamlar! Bugün için hâlâ {amount} var. Harika gidiyorsun.",
+        "Akşam oldu! Gün sakin geçti, {amount} harcanmadan kaldı."
       ],
       "caution": [
-        "Good evening. {amount} left for today. A quiet night keeps you on track.",
-        "Evening! {amount} remains. Leftovers tonight?"
+        "İyi akşamlar. Bugün {amount} kaldı. Sakin bir akşam seni yolunda tutar.",
+        "Selam. {amount} kaldı. Günü yumuşak kapatalım."
       ],
       "alert": [
-        "Good evening. Only {amount} left today. Let’s call it a no-spend night.",
-        "Evening. {amount} remains. Home snacks tonight would really help."
+        "İyi akşamlar. Bugün sadece {amount} kaldı. Bu akşamı harcamasız geçirelim.",
+        "Selam. Sadece {amount} kaldı. Bu akşam cüzdan dinlensin."
       ]
     },
     "greeting.night": {
       "calm": [
-        "Still up? {amount} was left today. Sleep well, you did great.",
-        "Late night hello! Today closed calm with {amount} to spare."
+        "Hâlâ uyanık mısın? Bugün {amount} kaldı. İyi uykular, harikaydın.",
+        "Uyumadan önce: bugün {amount} harcanmadı. Tatlı rüyalar!"
       ],
       "caution": [
-        "Still up? {amount} left today. Late-night shopping can wait.",
-        "Night owl check: {amount} remains. Let’s sleep on any purchase."
+        "Hâlâ uyanık mısın? {amount} kaldı. Gece alışverişi bekleyebilir.",
+        "Gece kontrolü: {amount} kaldı. Alışverişleri sabaha bırakalım."
       ],
       "alert": [
-        "Still up? Only {amount} left. Please leave the cart for tomorrow.",
-        "Late night: money’s tight, {amount} left. Let’s rest the wallet."
+        "Hâlâ uyanık mısın? Sadece {amount} kaldı. Sepeti yarına bırak, lütfen.",
+        "Geç oldu. {amount} kaldı. Önce uyku, kararlar yarın."
       ]
     },
     "greeting.return": {
       "calm": [
-        "Welcome back! It’s been {days, plural, one {# day} other {# days}}. Want to catch up on spending?",
-        "Hey, you’re back! {days, plural, one {# day} other {# days}} away. Let’s log what happened."
+        "Tekrar hoş geldin! {days, plural, one {# gün} other {# gün}} oldu. Harcamaları güncelleyelim mi?",
+        "Seni görmek güzel! {days, plural, one {# gün} other {# gün}} aradan sonra kısa bir güncelleme tahminleri keskinleştirir."
       ],
       "caution": [
-        "Welcome back! After {days, plural, one {# day} other {# days}}, let’s log spending so warnings stay honest.",
-        "Hi again. {days, plural, one {# day} other {# days}} away means guesses. A quick update helps a lot."
+        "Tekrar hoş geldin! {days, plural, one {# gün} other {# gün}} aradan sonra uyarılar doğru kalsın diye harcamaları girelim.",
+        "Selam! {days, plural, one {# gün} other {# gün}} boyunca neler harcadın? Gir, tahmini yeniden hesaplayayım."
       ],
       "alert": [
-        "Welcome back. It’s been {days, plural, one {# day} other {# days}} and money was tight. Let’s update now.",
-        "Hi. {days, plural, one {# day} other {# days}} away. Please log what you spent so I can warn you in time."
+        "Tekrar hoş geldin. {days, plural, one {# gün} other {# gün}} oldu ve para sıkışıktı. Hemen güncelleyelim.",
+        "Selam. Zor bir dönemde {days, plural, one {# gün} other {# gün}} ara verdin. Birlikte kontrol edelim."
       ]
     },
     "checkin.daily": {
       "calm": [
-        "Quick check-in: anything spent today? Logging takes ten seconds.",
-        "How did today go? Add any spends and I’ll update your forecast."
+        "Kısa kontrol: bugün bir şey harcadın mı? Kaydetmek on saniye sürer.",
+        "Bugün nasıl geçti? Harcamalarını ekle, tahmini güncelleyeyim."
       ],
       "caution": [
-        "Quick check-in: log today’s spends so warnings stay early.",
-        "How did today go? A fresh log helps me spot trouble in time."
+        "Kısa kontrol: bugünkü harcamalarını kaydet ki uyarılar erken gelsin.",
+        "Selam! İşler biraz sıkışık, bugünkü harcamalar önemli. Ekleyelim mi?"
       ],
       "alert": [
-        "Check-in time. Please log today’s spends. Every number counts now.",
-        "How did today go? With money tight, I need today’s spends to guide you."
+        "Kontrol zamanı. Lütfen bugünkü harcamalarını kaydet. Şu an her rakam önemli.",
+        "Bugünü birlikte kaydedelim, küçük harcamalar dahil."
       ]
     },
     "checkin.nothingLogged": {
       "calm": [
-        "Nothing logged today. A no-spend day? That’s a win!",
-        "No spends today yet. If you bought something, tap + to add it."
+        "Bugün hiçbir şey kaydedilmedi. Harcamasız bir gün mü? Bu bir zafer!",
+        "Bugün henüz harcama yok. Bir şey aldıysan + ile ekle."
       ],
       "caution": [
-        "Nothing logged today. Truly no spends, or should we add some?",
-        "No entries yet today. A quick log keeps the forecast honest."
+        "Bugün kayıt yok. Gerçekten harcama olmadı mı, yoksa ekleyelim mi?",
+        "Bugün henüz giriş yok. Kısa bir kayıt tahmini doğru tutar."
       ],
       "alert": [
-        "Nothing logged today. If you spent, please add it. Accuracy matters now.",
-        "No entries today. With money tight, I need every spend."
+        "Bugün hiçbir şey kaydedilmedi. Harcadıysan lütfen ekle. Şu an doğruluk önemli.",
+        "Şimdilik boş. Gerçekten sıfır mı? Değilse kaydedelim."
       ]
     },
     "expense.logged": {
       "calm": [
-        "Got it: {amount} on {category}. You still have {left} for today.",
-        "Logged {amount} for {category}. {left} left today, all calm."
+        "{category} kategorisinde {amount} kaydedildi. Bugün için hâlâ {left} var.",
+        "Tamam! {amount}, {category}. Bugün {left} kaldı, her şey sakin."
       ],
       "caution": [
-        "Logged {amount} on {category}. {left} left today, so let’s go easy.",
-        "Got it, {amount} for {category}. {left} remains for today."
+        "{category} kategorisinde {amount} kaydedildi. Bugün {left} kaldı, yavaş gidelim.",
+        "Eklendi: {amount}, {category}. Günün kalanını {left} ile sınırla."
       ],
       "alert": [
-        "Logged {amount} on {category}. Just {left} left today. Let’s pause here.",
-        "{amount} for {category} added. {left} is all that’s left today."
+        "{category} kategorisinde {amount} kaydedildi. Bugün sadece {left} kaldı. Burada duralım.",
+        "Eklendi: {amount}, {category}. Para sıkışık: bugün {left} kaldı."
       ]
     },
     "expense.loggedLarge": {
       "calm": [
-        "Big one: {amount} on {category}. Still fine, with {left} left today.",
-        "Logged {amount} for {category}. That’s a bigger ripple, but you’re on course."
+        "Büyük bir harcama: {category} kategorisinde {amount}. Yine de sorun yok, bugün {left} kaldı.",
+        "{category} kategorisinde {amount} kaydedildi. Bu bir dalga değil, küçük bir sıçrama. {left} kaldı."
       ],
       "caution": [
-        "That’s a big one: {amount} on {category}. Let’s go light for a few days.",
-        "Logged {amount} for {category}. Bigger ripple, so {left} left today."
+        "Bu büyük bir harcama: {category} kategorisinde {amount}. Birkaç gün hafif gidelim.",
+        "Büyük harcama: {amount}. Günlük güvenli tutarın küçüldü. Bugün {left} kaldı."
       ],
       "alert": [
-        "Big spend: {amount} on {category}. This makes the month tight. {left} left today.",
-        "Logged {amount} for {category}. Let’s plan a few no-spend days right away."
+        "Büyük harcama: {category} kategorisinde {amount}. Bu ay sıkışık geçecek. Bugün {left} kaldı.",
+        "Kaydedildi: {amount}. Para şu an sıkışık, bu hafta ekstraları durduralım."
       ]
     },
     "expense.loggedOneTime": {
       "calm": [
-        "Logged {amount} on {category} as one-time. It won’t skew your daily rate.",
-        "One-off noted: {amount} for {category}. Your usual pace stays the same."
+        "{category} kategorisinde {amount} tek seferlik olarak kaydedildi. Günlük tempon etkilenmez.",
+        "Tek seferlik: {amount}. Tahminler temiz kalıyor."
       ],
       "caution": [
-        "One-time {amount} on {category} logged. It still comes out of your balance.",
-        "Noted as one-off: {amount}. Your rate is fine, but the balance feels it."
+        "Tek seferlik {amount} kaydedildi. Yine de bakiyeden düşüyor.",
+        "{category} kategorisinde tek seferlik {amount}. Dengelemek için bir süre hafif gidelim."
       ],
       "alert": [
-        "One-time {amount} on {category} logged. It still hits a tight balance.",
-        "Noted: {amount}, one-off. Money is tight now, so let’s keep the rest small."
+        "Tek seferlik {amount} kaydedildi. Bakiye zaten sıkışık.",
+        "Kaydedildi: {amount}, tek seferlik. Tampon azaldı, ekstraları durduralım."
       ]
     },
     "expense.firstEver": {
       "calm": [
-        "Your first ripple: {amount}! Logging is how the magic starts.",
-        "First spend logged: {amount}. Three days of logs and I can predict your month."
+        "İlk damlan: {amount}! Sihir kayıtla başlar.",
+        "Yaşasın, ilk kayıt! {amount}. Devam et, ritmini öğreneyim."
       ],
       "caution": [
-        "First spend logged: {amount}. Keep logging so I can warn you early.",
-        "Your first entry: {amount}. A few more days and forecasts kick in."
+        "İlk harcama kaydedildi: {amount}. Kaydetmeye devam et ki seni erken uyarabileyim.",
+        "Güzel başlangıç! {amount}. Birkaç gün daha kayıt, sonra tahminler başlıyor."
       ],
       "alert": [
-        "First spend logged: {amount}. Let’s log everything so I can help fast.",
-        "Your first entry: {amount}. Money looks tight, so daily logs matter."
+        "İlk harcama kaydedildi: {amount}. Her şeyi kaydedelim, böylece hızlıca yardım edebilirim.",
+        "İlk kaydın: {amount}. Para sıkışık görünüyor, günlük kayıt önemli."
       ]
     },
     "income.logged": {
       "calm": [
-        "Yay, {amount} came in! I’ve added it to this cycle.",
-        "Income logged: {amount}. Your forecast just got happier."
+        "Yaşasın, +{amount} geldi! Bu döneme ekledim.",
+        "Gelir kaydedildi: {amount}. Tahminin şimdi daha mutlu."
       ],
       "caution": [
-        "{amount} in! That eases things. Maybe keep some as a buffer?",
-        "Income logged: {amount}. Good timing, this helps the tight spot."
+        "+{amount} geldi! Bu işleri rahatlatır. Bir kısmını yedekte tutmaya ne dersin?",
+        "Gelir kaydedildi: {amount}. Tam zamanında, sıkışık noktaya iyi gelir."
       ],
       "alert": [
-        "{amount} came in. Let’s use it to cover essentials until pay day.",
-        "Income logged: {amount}. This really helps right now."
+        "+{amount} geldi. Maaş gününe kadar önce temel ihtiyaçları karşılayalım.",
+        "Oh be, +{amount}. Maaş gününe kadar yetmesini sağlayalım."
       ]
     },
     "safe.plenty": {
       "calm": [
-        "You can spend {amount} today and still last the {days, plural, one {# day} other {# days}} to pay day.",
-        "Safe to spend today: {amount}. Pay day is {days, plural, one {# day} other {# days}} away."
+        "Bugün {amount} harcayabilirsin. Maaş gününe {days, plural, one {# gün} other {# gün}} var, her şey yolunda.",
+        "Bugün {amount} serbest. Rahatça yolundasın."
       ],
       "caution": [
-        "Today’s safe amount is {amount}, with {days, plural, one {# day} other {# days}} to pay day.",
-        "{amount} is fine today. Stick to it and you’ll make pay day."
+        "Bugünkü güvenli tutar: {amount}. Maaş gününe {days, plural, one {# gün} other {# gün}} var.",
+        "Bugün {amount} harcayabilirsin. Biraz dikkatle böyle kalır."
       ],
       "alert": [
-        "Today you can spend {amount}. It has to stretch {days, plural, one {# day} other {# days}}.",
-        "{amount} is today’s cap. Pay day is {days, plural, one {# day} other {# days}} away."
+        "Bugün {amount} harcayabilirsin. Paranın {days, plural, one {# gün} other {# gün}} daha yetmesi gerekiyor.",
+        "Bugünkü limitin: {amount}. Onu iyi koruyalım."
       ]
     },
     "safe.low": {
       "calm": [
-        "Today’s safe amount is a bit low: {amount}. Still fine with care.",
-        "{amount} today. Not much, but you’re okay for {days, plural, one {# day} other {# days}}."
+        "Bugünkü güvenli tutar biraz düşük: {amount}. Biraz özenle sorun yok.",
+        "Bugün {amount}. Çok değil ama iyisin. Maaş gününe {days, plural, one {# gün} other {# gün}} var."
       ],
       "caution": [
-        "Only {amount} is safe today, with {days, plural, one {# day} other {# days}} to pay day.",
-        "{amount} today. Let’s keep it simple: essentials first."
+        "Bugün güvenli olan sadece {amount}. Maaş gününe {days, plural, one {# gün} other {# gün}} var.",
+        "Bugün {amount}. Basit tutalım: önce temel ihtiyaçlar."
       ],
       "alert": [
-        "Only {amount} today, and {days, plural, one {# day} other {# days}} left. Essentials only.",
-        "{amount} is all today can take. Let’s skip anything optional."
+        "Bugün sadece {amount}, maaş gününe de {days, plural, one {# gün} other {# gün}} var. Yalnızca gerekenler.",
+        "Çok sıkışık: bugün {amount}. Maaş gününe kadar bekleyebilecek bir şey var mı?"
       ]
     },
     "safe.zero": {
       "calm": [
-        "Today’s spending room is used up. Tomorrow refills it.",
-        "Nothing left for today, and that’s okay. Let’s rest until tomorrow."
+        "Bugünkü harcama alanın doldu. Yarın yeniden dolar.",
+        "Bugünlük bu kadar! Yarın yeni bir alan seni bekliyor."
       ],
       "caution": [
-        "No safe spending left today. Let’s pause until tomorrow.",
-        "Today’s room is used up, with {days, plural, one {# day} other {# days}} to pay day."
+        "Bugünkü alan doldu, maaş gününe {days, plural, one {# gün} other {# gün}} var.",
+        "Limit doldu. Gerisini yarına bırakalım."
       ],
       "alert": [
-        "No safe spending left, and {days, plural, one {# day} other {# days}} to go. Essentials only.",
-        "Today’s room is gone. Please hold all extras until pay day."
+        "Güvenli harcama alanı kalmadı ve önünde {days, plural, one {# gün} other {# gün}} var. Yalnızca gerekenler.",
+        "Bugün güvenli tutar kalmadı. Önümüzdeki {days, plural, one {# gün} other {# gün}} için plan yapmana yardım edeceğim."
       ]
     },
     "runout.lasts": {
       "calm": [
-        "You’re on track until pay day 🎉 ({date}).",
-        "Good news: your money lasts until pay day on {date}."
+        "İyi haber: paran maaş gününe kadar yetiyor ({date}).",
+        "Her şey yolunda, tahmin: {date}. Böyle devam!"
       ],
       "caution": [
-        "You’ll reach pay day on {date}, but just barely. Let’s keep it steady.",
-        "Forecast says you make it to {date}. Small slips could change that."
+        "Maaş gününe ({date}) ulaşacaksın ama kıl payı. İstikrarlı gidelim.",
+        "Bu tempo sürerse paran maaş gününe ({date}) kadar yeter. Tempoyu koruyalım."
       ],
       "alert": [
-        "You can still reach {date}, but only if spending stays low.",
-        "Pay day {date} is within reach. Let’s not add any big spends."
+        "Maaş gününe ({date}) hâlâ ulaşabilirsin, ama yalnızca harcamalar düşük kalırsa.",
+        "Para tam sınırda yetiyor ({date}). Atladığın her ekstra işe yarar."
       ]
     },
     "runout.runsOut": {
       "calm": [
-        "Heads-up: at this pace, money runs out on {date} (likely {range}).",
-        "Forecast: your money lasts until about {date} ({range}). Let’s nudge that later."
+        "Dikkat: bu tempoyla paran {date} civarında bitiyor (muhtemelen {range}).",
+        "Paran {date} civarında bitebilir. Birkaç hafif gün bunu düzeltir."
       ],
       "caution": [
-        "Your money runs out on {date} (likely {range}), before pay day.",
-        "Forecast: run-out on {date}, {days, plural, one {# day} other {# days}} from now. Let’s slow down a little."
+        "Tahmin: paran {date} civarında, {days, plural, one {# gün} other {# gün}} sonra bitiyor. Biraz yavaşlayalım.",
+        "Paran yaklaşık {date} civarına kadar yetiyor ({range}). Maaş gününe kadar uzatalım."
       ],
       "alert": [
-        "Money runs out on {date}, just {days, plural, one {# day} other {# days}} away. Let’s act now.",
-        "Run-out date: {date} (likely {range}). Essentials only from here."
+        "Paran {date} civarında, sadece {days, plural, one {# gün} other {# gün}} sonra bitiyor. Hemen harekete geçelim.",
+        "Bitiş tahmini: {date} (muhtemelen {range}). Bundan sonra yalnızca gerekenler."
       ]
     },
     "runout.insufficientData": {
       "calm": [
-        "I need a few more days of logs to predict your month. So far: {days, plural, one {# day} other {# days}}.",
-        "Not enough data yet. Keep logging and forecasts unlock soon."
+        "Ayını tahmin etmek için birkaç gün daha kayıt lazım. Şimdilik: {days, plural, one {# gün} other {# gün}}.",
+        "Hâlâ ritmini öğreniyorum. Biraz daha kaydet, tahmin geliyor."
       ],
       "caution": [
-        "Not enough data yet to forecast. Keep logging daily.",
-        "I can’t predict yet: {days, plural, one {# day} other {# days}} of data so far. Three unlock it."
+        "Henüz tahmin yapamıyorum: şimdilik {days, plural, one {# gün} other {# gün}} veri var, üç gün gerekiyor.",
+        "Tahmin yakında! Birkaç kayıt daha ve seni erken uyarabilirim."
       ],
       "alert": [
-        "I can’t forecast yet, and things may be tight. Please log every spend.",
-        "Not enough data: {days, plural, one {# day} other {# days}} so far. Log daily so I can protect you."
+        "Veri az: {days, plural, one {# gün} other {# gün}}. Her gün kaydet ki seni koruyabileyim.",
+        "Henüz tahmin yok. Önümüzdeki günlerde her şeyi dikkatle kaydedelim."
       ]
     },
     "category.50": {
       "calm": [
-        "Halfway through your {category} budget. {left} left for the cycle.",
-        "{category} is at 50%. Plenty left: {left}."
+        "{category} bütçesinin yarısı kullanıldı. Dönem için {left} kaldı.",
+        "{category}: %50. Tam yolunda, {left} kaldı."
       ],
       "caution": [
-        "{category} is at 50% already. {left} left. Let’s pace it.",
-        "Half your {category} budget is gone. {left} left for the cycle."
+        "{category} şimdiden %50’de. {left} kaldı, dengeli gidelim.",
+        "Dikkat: {category} bütçesinin yarısı gitti. {left} kaldı."
       ],
       "alert": [
-        "{category} is at 50%, and money is tight overall. {left} left.",
-        "Half of {category} used. Let’s keep {left} for essentials."
+        "{category} %50’de ve genel olarak para sıkışık. {left} kaldı.",
+        "{category} bütçesinin yarısı kullanıldı. Kalan {left} tutarını olabildiğince uzatalım."
       ]
     },
     "category.80": {
       "calm": [
-        "{category} is at 80%. {left} left. Time to pace it.",
-        "Heads-up: 80% of {category} used. {left} remaining."
+        "{category}: %80. {left} kaldı, yavaşlama zamanı.",
+        "Dikkat: {category} bütçesinin %80’i kullanıldı. {left} kaldı."
       ],
       "caution": [
-        "{category} is at 80%. Only {left} left this cycle.",
-        "Careful: {category} hit 80%. {left} remains."
+        "{category} %80’de. Bu dönem yalnızca {left} kaldı.",
+        "Dikkat: {category} %80’e ulaştı. Kalan {left} yetsin diye yavaşlayalım."
       ],
       "alert": [
-        "{category} is at 80% with {left} left, and money is tight.",
-        "80% of {category} gone. Please hold back. {left} left."
+        "{category}: yalnızca {left} kaldı. Burada sadece gerekenler.",
+        "{category} bütçesinin %80’i gitti. {left} kaldı, her harcamayı planlayalım."
       ]
     },
     "category.100": {
       "calm": [
-        "{category} has reached its budget, over by {over}. Other areas can balance it.",
-        "Your {category} budget is used up (over by {over}). Let’s rest it for now."
+        "{category} bütçesi doldu, {over} aşıldı. Diğer kategoriler bunu dengeleyebilir.",
+        "{category}: {over} aşım. Stres yok, ayarlayalım."
       ],
       "caution": [
-        "{category} is over budget by {over}. Let’s pause spends there for a bit.",
-        "You’ve gone {over} over on {category}. Let’s balance it elsewhere."
+        "{category} bütçesi {over} aşıldı. Bir süre burada harcamayı durduralım.",
+        "{category} kategorisinde {over} aşım var. Şimdilik daha ucuz seçenekler?"
       ],
       "alert": [
-        "{category} is {over} over budget, and money is tight. Let’s stop spending there.",
-        "Over budget: {category} by {over}. Please pause it until pay day."
+        "{category} bütçesi {over} aşıldı ve para sıkışık. Burada harcamayı durduralım.",
+        "{category}: {over} aşım. Lütfen maaş gününe kadar burayı dondur."
       ]
     },
     "income.80": {
       "calm": [
-        "You’ve used 80% of this cycle’s income. {left} left for {days, plural, one {# day} other {# days}}.",
-        "80% of income spent, {left} remaining. Still okay with care."
+        "Bu dönemin gelirinin %80’i kullanıldı. {days, plural, one {# gün} other {# gün}} için {left} kaldı.",
+        "Dikkat: gelirinin %80’i harcandı. {left} kaldı, özenle sorun yok."
       ],
       "caution": [
-        "80% of your income is gone. {left} has to last {days, plural, one {# day} other {# days}}.",
-        "Careful: 80% spent. {left} left until pay day."
+        "Gelirinin %80’i gitti. Kalan {left}, {days, plural, one {# gün} other {# gün}} yetmeli.",
+        "Dikkat: %80 harcandı. Maaş gününe kadar {left} kaldı."
       ],
       "alert": [
-        "80% of income is spent, and {days, plural, one {# day} other {# days}} remain. {left} left.",
-        "Only {left} left for {days, plural, one {# day} other {# days}}. Essentials only."
+        "{days, plural, one {# gün} other {# gün}} için yalnızca {left} kaldı. Sadece gerekenler.",
+        "Gelirin %80’i gitti. Kalan {left} tutarını maaş gününe kadar uzatalım."
       ]
     },
     "income.over": {
       "calm": [
-        "You’ve spent {over} more than this cycle’s income. Let’s get back on track.",
-        "Spending is {over} above income. A few quiet days will help."
+        "Bu dönem gelirinden {over} fazla harcadın. Rotaya geri dönelim.",
+        "Harcamalar geliri {over} aştı. Bunu birlikte düzeltebiliriz."
       ],
       "caution": [
-        "You’ve spent {over} more than you earned this cycle. Let’s pause extras.",
-        "Over income by {over}. Let’s cut back until pay day."
+        "Bu dönem kazandığından {over} fazla harcadın. Ekstraları durduralım.",
+        "Harcamalar geliri {over} aştı. Nereden kısabileceğimize bakalım."
       ],
       "alert": [
-        "Urgent: you’ve spent {over} more than your income. Let’s stop all extras now.",
-        "You’re {over} over income. Please pause non-essential spending."
+        "Acil: gelirinden {over} fazla harcadın. Tüm ekstraları şimdi durduralım.",
+        "Harcamalar geliri {over} aştı. Önce faturalar ve yemek."
       ]
     },
     "pace.warning": {
       "calm": [
-        "At this pace, money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day.",
-        "Your pace is a bit quick: money lasts until {date}."
+        "Bu tempoyla paran {date} civarında, maaş gününden {days, plural, one {# gün} other {# gün}} önce bitiyor.",
+        "Tempon biraz hızlı: paran {date} civarına kadar yetiyor. Biraz yavaşla, maaş gününe ulaşırsın."
       ],
       "caution": [
-        "Your money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day. Let’s slow down.",
-        "Pace check: you’re set to run out on {date}."
+        "Paran {date} civarında, maaş gününden {days, plural, one {# gün} other {# gün}} önce bitiyor. Yavaşlayalım.",
+        "Gelirinin izin verdiğinden hızlı harcıyorsun. Bitiş tahmini: {date}."
       ],
       "alert": [
-        "Money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day. Let’s act now.",
-        "Fast pace alert: {date} is your run-out day."
+        "Paran {date} civarında, maaş gününden {days, plural, one {# gün} other {# gün}} önce bitiyor. Hemen harekete geçelim.",
+        "Çok hızlı: {date}. Birlikte rotayı değiştirelim."
       ]
     },
     "pace.urgent": {
       "calm": [
-        "Money runs out in {days, plural, one {# day} other {# days}} ({date}). Let’s plan now.",
-        "Only {days, plural, one {# day} other {# days}} of money left. Let’s be gentle with spending."
+        "Paran {days, plural, one {# gün} other {# gün}} sonra bitiyor ({date}). Şimdi plan yapalım.",
+        "Dikkat: {date} çok yakın."
       ],
       "caution": [
-        "Only {days, plural, one {# day} other {# days}} until money runs out on {date}.",
-        "Money ends on {date}. Let’s pause anything optional."
+        "Paran {date} civarında bitiyor. İsteğe bağlı her şeyi durduralım.",
+        "{days, plural, one {# gün} other {# gün}} yetecek kadar para kaldı. Önce temel ihtiyaçlar."
       ],
       "alert": [
-        "Urgent: money runs out in {days, plural, one {# day} other {# days}} ({date}).",
-        "Only {days, plural, one {# day} other {# days}} left. Please stop all extras now."
+        "Acil: paran {days, plural, one {# gün} other {# gün}} sonra bitiyor ({date}).",
+        "Bitiş: {date}. Bugünden itibaren yalnızca gerekenler."
       ]
     },
     "goal.created": {
       "calm": [
-        "New goal: {goal} for {target}! Let’s make it happen.",
-        "{goal} is set: {target}. Every small saving is a ripple toward it."
+        "Yeni hedef: {goal}, {target}! Hadi başaralım.",
+        "Yaşasın, yeni bir hedef: {goal} ({target})!"
       ],
       "caution": [
-        "{goal} is set for {target}. Money’s a bit tight, so let’s start small.",
-        "New goal: {goal}. Saving {target} takes patience. I’ll help."
+        "{goal} hedefi {target} olarak belirlendi. Para biraz sıkışık, küçük başlayalım.",
+        "{goal} hedefi oluşturuldu. {target} için bütçene uyan bir tempo bulalım."
       ],
       "alert": [
-        "{goal} is set for {target}. Let’s get through this cycle first, then save.",
-        "Goal created: {goal} ({target}). Saving can start once things ease up."
+        "{goal} hedefi {target} olarak belirlendi. Önce bu dönemi atlatalım, sonra biriktiririz.",
+        "{goal} hedefi ({target}) not edildi. Önce temel ihtiyaçları koruyalım."
       ]
     },
     "goal.onTrack": {
       "calm": [
-        "{goal} is on track! Save {perDay} a day to reach it by {date}.",
-        "Right on course: {perDay} a day gets {goal} done by {date}."
+        "{goal} hedefi yolunda! Günde {perDay} biriktirirsen bitiş: {date}.",
+        "Harika tempo! {goal} hedefi: günde {perDay}, bitiş {date}."
       ],
       "caution": [
-        "{goal} is on track, but keep {perDay} a day going until {date}.",
-        "Still on course for {goal} by {date}: {perDay} daily."
+        "{goal} hedefi yolunda, ama günde {perDay} devam et. Bitiş: {date}.",
+        "{goal} hedefi: günde {perDay}, bitiş {date}. Hiç atlamayalım."
       ],
       "alert": [
-        "{goal} is on track ({perDay} a day until {date}), but your budget is tight.",
-        "{perDay} a day keeps {goal} on track for {date}, if essentials are covered."
+        "{goal} hedefi yolunda (günde {perDay}, bitiş {date}), ama bütçen sıkışık.",
+        "{goal} hedefi: günde {perDay}, bitiş {date}. Maaş günü sıkışırsa ara ver."
       ]
     },
     "goal.tight": {
       "calm": [
-        "{goal} is doable but tight: {perDay} a day until {date}.",
-        "To reach {goal} by {date}, save {perDay} daily. A stretch, but possible."
+        "{goal} hedefi mümkün ama sıkı: günde {perDay}, bitiş {date}.",
+        "{goal} hedefine {date} itibarıyla ulaşmak için günde {perDay} gerekiyor. Zorlayıcı ama ulaşılabilir."
       ],
       "caution": [
-        "{goal} is tight: {perDay} a day until {date} eats into your daily room.",
-        "To hit {date}, {goal} needs {perDay} daily. Consider a later date?"
+        "{goal} hedefi sıkı: günde {perDay} (bitiş {date}) günlük alanını daraltıyor.",
+        "{goal} hedefi için günde {perDay} biriktirmek zorlayabilir (bitiş {date}). Ayarlayalım mı?"
       ],
       "alert": [
-        "{goal} needs {perDay} a day until {date}, which your budget can’t comfortably carry right now.",
-        "{perDay} daily for {goal} is too tight this cycle. Let’s move {date} later."
+        "{goal} hedefi günde {perDay} istiyor (bitiş {date}), bütçen şu an bunu rahat taşıyamaz.",
+        "{goal} hedefini koruyalım ama yavaşlatalım. Günde {perDay} (bitiş {date}) şu an çok fazla."
       ]
     },
     "goal.notRealistic": {
       "calm": [
-        "{goal} isn’t realistic by the current deadline. How about {date}? That’s {perDay} a day.",
-        "Let’s adjust {goal}: {date} works with {perDay} daily."
+        "{goal} hedefi mevcut süreye yetişmiyor. Yeni bitiş {date} olsa? Bu da günde {perDay} demek.",
+        "{goal} hedefinin daha fazla zamana ihtiyacı var. Önerim: {date}, günde {perDay}."
       ],
       "caution": [
-        "{goal} won’t make its deadline. Moving to {date} means {perDay} a day.",
-        "The current plan for {goal} doesn’t fit. Try {date}: {perDay} daily."
+        "{goal} hedefi son tarihine yetişmeyecek. Bitişi {date} yaparsak günde {perDay} gerekir.",
+        "{goal} hedefini yeniden kuralım: günde {perDay} ile bitiş {date}."
       ],
       "alert": [
-        "{goal} isn’t possible by its deadline right now. Let’s move it to {date} ({perDay} a day).",
-        "Money is tight, so {goal} needs a later date: {date} ({perDay} a day)."
+        "Para şu an sıkışık, {goal} hedefine daha geç bir bitiş lazım: {date} (günde {perDay}).",
+        "Baskıyı azaltalım: {goal} hedefi günde {perDay} ile gerçekçi. Bitiş: {date}."
       ]
     },
     "goal.done": {
       "calm": [
-        "{goal} is complete! You did it! 🎉",
-        "Goal reached: {goal}! Every ripple paid off."
+        "{goal} hedefi tamam! Başardın!",
+        "Hedefe ulaşıldı: {goal}! Her damla işe yaradı."
       ],
       "caution": [
-        "{goal} is complete! Nice work, even in a tight month.",
-        "You reached {goal}! Take a breath, you earned it."
+        "{goal} hedefi tamam! Sıkışık bir ayda bile harika iş.",
+        "Bitti! {goal} hedefi biriktirildi. Bir dert eksik."
       ],
       "alert": [
-        "{goal} is complete! Even with money tight, you made it.",
-        "You finished {goal}! Let’s keep the rest safe for essentials."
+        "{goal} hedefi tamam! Para sıkışıkken bile başardın.",
+        "Hedef tamam: {goal}. Şimdi maaş gününe odaklanalım."
       ]
     },
     "goal.noDeadline": {
       "calm": [
-        "No deadline for {goal}, but at this pace you’ll get there around {date}.",
-        "{goal} is open-ended. Current pace: done by {date}."
+        "{goal} hedefinin son tarihi yok, ama bu tempoyla {date} civarında oraya varırsın.",
+        "{goal}: acele yok. Tahmin: {date}."
       ],
       "caution": [
-        "{goal} has no deadline. At this pace: {date}. Want to set one?",
-        "Forecast for {goal}: {date}. A deadline could help you focus."
+        "{goal} hedefinin son tarihi yok. Bu tempoyla: {date}. Bir tarih koyalım mı?",
+        "{goal} için tahmin: {date}. Bu gayet normal!"
       ],
       "alert": [
-        "{goal} can rest for now. At this pace it reaches about {date}.",
-        "No deadline for {goal}, which is good while money is tight. Estimate: {date}."
+        "{goal} hedefinin son tarihi yok, para sıkışıkken bu iyi. Tahmin: {date}.",
+        "Bu dönem {goal} hedefini bekletelim. Güncel tahmin: {date}."
       ]
     },
     "goal.milestone25": {
       "calm": [
-        "25% of {goal} saved! {left} to go.",
-        "A quarter of the way to {goal}! Keep the ripples coming. {left} left."
+        "{goal} hedefinin %25’i biriktirildi! {left} kaldı.",
+        "{goal} hedefinde yolun dörtte biri tamam! Damlalar gelmeye devam etsin. {left} kaldı."
       ],
       "caution": [
-        "25% of {goal} saved, even in a tight month. {left} to go.",
-        "A quarter of {goal} done! Keep it steady. {left} left."
+        "Sıkışık bir ayda bile {goal} hedefinin %25’i biriktirildi. {left} kaldı.",
+        "{goal} için ilk kilometre taşı! Seninle gurur duyuyorum. {left} kaldı."
       ],
       "alert": [
-        "25% of {goal} saved! Let’s protect essentials while we keep going. {left} left.",
-        "A quarter of {goal} done. Great, even now. {left} to go."
+        "{goal} hedefinin %25’i biriktirildi! Devam ederken temel ihtiyaçları koruyalım. {left} kaldı.",
+        "{goal} hedefi %25’te. Kalan {left} daha sakin günleri bekleyebilir."
       ]
     },
     "goal.milestone50": {
       "calm": [
-        "Halfway to {goal}! {left} to go.",
-        "50% of {goal} saved. You’re on a roll! {left} left."
+        "{goal} hedefinin yarısına geldin! {left} kaldı.",
+        "{goal} hedefinin %50’si biriktirildi. Harika gidiyorsun! {left} kaldı."
       ],
       "caution": [
-        "Halfway to {goal}, even with a tight budget! {left} to go.",
-        "50% of {goal}: {left} left. Steady pace."
+        "Sıkışık bütçeyle bile {goal} hedefinin yarısı tamam! {left} kaldı.",
+        "{goal} hedefi %50’de. Güzel disiplin. {left} kaldı."
       ],
       "alert": [
-        "Halfway to {goal}! Let’s focus on essentials for now, though. {left} left.",
-        "50% of {goal} saved. Amazing in a tight month. {left} to go."
+        "{goal} hedefinin yarısı tamam! Ama şimdilik temel ihtiyaçlara odaklanalım. {left} kaldı.",
+        "{goal} hedefi %50’de. Kalan {left} daha kolay günleri bekleyebilir."
       ]
     },
     "goal.milestone75": {
       "calm": [
-        "75% of {goal}! Only {left} left.",
-        "Three quarters to {goal}. The finish line is close! {left} to go."
+        "{goal} hedefinin %75’i tamam! Sadece {left} kaldı.",
+        "{goal} hedefinde dörtte üç tamam. Bitiş çizgisi yakın! {left} kaldı."
       ],
       "caution": [
-        "75% of {goal}! {left} left, steady does it.",
-        "Three quarters of {goal} saved. Great focus. {left} to go."
+        "{goal} hedefi %75’te. Sadece {left} kaldı.",
+        "{goal} hedefine çok az kaldı. Rahat gidelim: {left} kaldı."
       ],
       "alert": [
-        "75% of {goal} saved! Let’s finish the last {left} once money eases.",
-        "Three quarters of {goal}. Essentials first, then the final {left}."
+        "{goal} hedefinin %75’i tamam! Kalan {left} tutarını para rahatlayınca tamamlarız.",
+        "{goal} hedefi %75’te. Son {left} biraz bekleyebilir."
       ]
     },
     "goal.milestone100": {
       "calm": [
-        "100%! {goal} is fully saved! 🎉",
-        "Milestone unlocked: {goal} complete!"
+        "%100! {goal} hedefi tamamen biriktirildi!",
+        "Her damla saydı: {goal} hedefi tamam!"
       ],
       "caution": [
-        "{goal} reached 100%! Enjoy it wisely.",
-        "Finished: {goal}! Great job staying steady."
+        "{goal} hedefi %100’e ulaştı! Akıllıca tadını çıkar.",
+        "Bitti: {goal}! İstikrarın harikaydı."
       ],
       "alert": [
-        "{goal} is 100% saved! Let’s keep the rest for essentials.",
-        "You finished {goal}! Amazing, even this month."
+        "{goal} hedefi %100 biriktirildi! Kalanı temel ihtiyaçlara saklayalım.",
+        "%100: {goal}! Sessizce kutlayalım, para sıkışık."
       ]
     },
     "goal.atRisk": {
       "calm": [
-        "{goal} is slipping: at this pace it lands on {date}. {perDay} a day fixes it.",
-        "Heads-up: {goal} may miss its deadline ({date} at this pace). Try {perDay} a day."
+        "{goal} hedefi geride kalıyor: bu tempoyla {date} civarında bitiyor. Günde {perDay} bunu düzeltir.",
+        "Dikkat: {goal} hedefi son tarihi kaçırabilir (bu tempoyla {date}). Günde {perDay} dene."
       ],
       "caution": [
-        "{goal} is at risk: current pace finishes on {date}. {perDay} a day fixes it.",
-        "To save {goal} on time, aim for {perDay} a day. Right now it lands on {date}."
+        "{goal} hedefi risk altında: mevcut tempoyla bitiş {date}. Günde {perDay} bunu düzeltir.",
+        "{goal} hedefi geride ({date}). Günde {perDay} mi, yoksa yeni bir son tarih mi?"
       ],
       "alert": [
-        "{goal} is at risk ({date} at this pace), and money is tight. Let’s move the deadline.",
-        "{goal} would finish on {date}. Let’s protect essentials and adjust the plan."
+        "{goal} hedefi risk altında (bu tempoyla {date}) ve para sıkışık. Son tarihi erteleyelim.",
+        "{goal} hedefi bekleyebilir. Bu tempoyla {date} civarında biter, şimdilik bu sorun değil."
       ]
     },
     "goal.contribution": {
       "calm": [
-        "+{amount} to {goal}! Now at {percent}%.",
-        "Saved {amount} for {goal}. {percent}% done!"
+        "{goal} hedefine +{amount}! Artık %{percent}.",
+        "{goal} için {amount} biriktirildi. %{percent} tamam!"
       ],
       "caution": [
-        "+{amount} to {goal} ({percent}%). Mind your daily room too.",
-        "Saved {amount} for {goal}. {percent}% done. Great discipline."
+        "{goal} hedefine +{amount} (%{percent}). Günlük alanını da unutma.",
+        "{goal} hedefi: +{amount} sonrası %{percent}. Her damla önemli."
       ],
       "alert": [
-        "+{amount} to {goal} ({percent}%). Make sure essentials are covered.",
-        "Saved {amount} for {goal}, {percent}% done. Pause if pay day gets tight."
+        "{goal} hedefine +{amount} (%{percent}). Temel ihtiyaçların karşılandığından emin ol.",
+        "{goal} hedefi: {amount} sonrası %{percent}. Güzel, ama önce temel ihtiyaçlar."
       ]
     },
     "recurring.dueTomorrow": {
       "calm": [
-        "Reminder: {name} ({amount}) is due tomorrow.",
-        "Heads-up: {name} for {amount} comes out tomorrow."
+        "Yarın ödeme günü: {name}, {amount}. Tahmininde zaten hesaba katıldı.",
+        "Dostça hatırlatma: yarın {name}, {amount}."
       ],
       "caution": [
-        "{name} ({amount}) is due tomorrow. Keep that money aside.",
-        "Tomorrow: {name} for {amount}. Let’s keep today light."
+        "Yarın ödeme günü: {name}, {amount}. O parayı kenarda tut.",
+        "Yarın: {name}, {amount}. Bugün hafif gidelim."
       ],
       "alert": [
-        "{name} ({amount}) is due tomorrow, and money is tight. Protect it today.",
-        "Tomorrow: {amount} for {name}. Please don’t spend it today."
+        "Yarın ödeme günü: {name}, {amount} ve para sıkışık. Bugün o parayı koru.",
+        "Önemli: yarın {name} için {amount} gerekiyor."
       ]
     },
     "recurring.autoLogged": {
       "calm": [
-        "Logged {name} ({amount}) automatically.",
-        "{name}, {amount}: auto-logged. One less thing to do."
+        "Otomatik kaydedildi: {name}, {amount}.",
+        "Ödeme işlendi: {name}, {amount}. Yapacak bir iş eksildi."
       ],
       "caution": [
-        "{name} ({amount}) auto-logged. Today’s room adjusted.",
-        "{amount} for {name} logged. Let’s keep today light."
+        "Otomatik kayıt: {name}, {amount}. Bugünkü alanın güncellendi.",
+        "Kaydedildi: {name}, {amount}. Bugün hafif gidelim."
       ],
       "alert": [
-        "{name} ({amount}) auto-logged. Money is tight now. Essentials only.",
-        "Logged {name}: {amount}. Let’s protect what’s left."
+        "Otomatik kayıt: {name}, {amount}. Para sıkışık, yalnızca gerekenler.",
+        "Kaydedildi: {name}, {amount}. Kalanı koruyalım."
       ]
     },
     "afford.yes": {
       "calm": [
-        "Yes! You can afford {amount}. You’ll still have {left} for today.",
-        "Go for it: {amount} fits. {left} left after."
+        "Evet! {amount} harcayabilirsin. Bugün için yine {left} kalır.",
+        "Rahatça evet: {amount}, üstelik {left} artıyor."
       ],
       "caution": [
-        "Yes, {amount} fits, leaving {left} today. Maybe skip extras after.",
-        "You can afford {amount}. {left} left. Keep the rest of today light."
+        "Evet, {amount} sığıyor, bugün {left} kalır. Sonrasında ekstraları atla.",
+        "Yapabilirsin, {amount} sonrası {left} kalır. Akıllıca seç!"
       ],
       "alert": [
-        "Technically yes: {amount} leaves {left} today. But money is tight overall.",
-        "{amount} fits today, but leaves only {left}. Is it essential?"
+        "Teknik olarak evet: {amount} sonrası {left} kalır. Ama genel olarak para sıkışık.",
+        "{amount} sığıyor ama yalnızca {left} kalır. Gerçekten gerekli mi?"
       ]
     },
     "afford.tight": {
       "calm": [
-        "{amount} fits, but leaves just {left} today. Your call!",
-        "Possible: {amount}, then {left} left. A bit tight."
+        "{amount} sığıyor ama sadece {left} kalır. Karar senin!",
+        "Sıkı ama olur: {amount}, geriye {left} kalır."
       ],
       "caution": [
-        "{amount} would leave only {left} today. Could it wait?",
-        "Tight: {amount} uses nearly all of today. {left} left."
+        "{amount} sonrası yalnızca {left} kalır. Bekleyebilir mi?",
+        "Hmm, {amount} sonrası {left} kalır. Daha ucuz bir seçenek olabilir mi?"
       ],
       "alert": [
-        "{amount} would leave {left}, and money is tight. I’d wait.",
-        "Very tight: {left} left after {amount}. Can it wait until pay day?"
+        "{amount} sonrası {left} kalır ve para zaten sıkışık. Bence bekle.",
+        "Riskli: {amount} sonrası {left} kalır. Bugün atlayalım."
       ]
     },
     "afford.no": {
       "calm": [
-        "Not today: {amount} is {short} more than your safe amount. Tomorrow maybe?",
-        "Hmm, {amount} goes {short} over today’s room. Want to wait a day?"
+        "Bugün değil: {amount}, güvenli tutarı {short} aşıyor. Belki yarın?",
+        "Az kaldı! {amount} için bugün {short} eksik."
       ],
       "caution": [
-        "{amount} is {short} over today’s safe amount. Let’s wait.",
-        "Not today: {amount} is {short} too much. Could it wait until pay day?"
+        "{amount}, bugünkü güvenli tutarı {short} aşıyor. Bekleyelim.",
+        "Şimdi değil: {short} eksik. Maaş gününe kadar bekleyebilir mi?"
       ],
       "alert": [
-        "No, {amount} is {short} over what’s safe, and money is tight.",
-        "Please skip it: {amount} goes {short} over."
+        "Hayır, {amount} güvenli olanı {short} aşıyor ve para sıkışık.",
+        "Önermiyorum. {amount}, {short} fazla."
       ]
     },
     "split.result": {
       "calm": [
-        "{total} split {people, plural, one {# way} other {# ways}}: {each} each.",
-        "Each person pays {each}. Total {total}, {people, plural, one {# person} other {# people}}."
+        "{total}, {people, plural, one {# kişi} other {# kişi}} arasında: kişi başı {each}.",
+        "Bölüşüm tamam! {total} için kişi başı {each}."
       ],
       "caution": [
-        "{total} split {people, plural, one {# way} other {# ways}}: {each} each. Log only your share!",
-        "Your share: {each} of {total}."
+        "{total}, {people, plural, one {# kişi} other {# kişi}} arasında: kişi başı {each}. Sadece kendi payını kaydet!",
+        "Senin payın: {each} (toplam {total})."
       ],
       "alert": [
-        "Your share is {each} of {total}. Make sure it fits today.",
-        "{each} each for {people, plural, one {# person} other {# people}}. Money’s tight, so let’s log just your part."
+        "Senin payın {each} (toplam {total}). Bugüne sığdığından emin ol.",
+        "Kişi başı {each}. Para sıkışık, sadece kendi payını kaydedelim."
       ]
     },
     "summary.weekly": {
       "calm": [
-        "This week: {spent} spent. Top category: {category} ({amount}).",
-        "Weekly ripple: {spent} total, mostly {category} ({amount})."
+        "Bu hafta: {spent} harcandı. En çok: {category} ({amount}).",
+        "Haftan bir damlada: {spent}. En büyüğü {category}, {amount}."
       ],
       "caution": [
-        "This week: {spent}. {category} took {amount}. Let’s watch it.",
-        "Weekly recap: {spent} spent, {amount} on {category}. A little high."
+        "Bu hafta: {spent}. {category} kategorisi {amount} aldı. Göz kulak olalım.",
+        "Bu hafta {spent}. Kısılacak olan: {category} ({amount})."
       ],
       "alert": [
-        "This week: {spent}, too high for your budget. {category} was {amount}.",
-        "Weekly recap: {spent}. Let’s cut {category} ({amount}) next week."
+        "Bu hafta: {spent}, bütçen için fazla. {category}: {amount}.",
+        "Haftalık özet: {spent}. Gelecek hafta {category} kategorisini kısalım ({amount})."
       ]
     },
     "summary.weeklyBetter": {
       "calm": [
-        "{spent} this week, {percent}% less than last week. Lovely!",
-        "You spent {percent}% less than last week ({spent}). Calm waters!"
+        "Bu hafta {spent}, geçen haftadan %{percent} az. Harika!",
+        "Harcamalar %{percent} düşerek {spent} oldu. Böyle devam."
       ],
       "caution": [
-        "{percent}% less than last week ({spent}). Good direction!",
-        "Down {percent}%: {spent}. Keep it up."
+        "Geçen haftadan %{percent} az ({spent}). Doğru yöndesin!",
+        "%{percent} düşüş: {spent}. Bu tempoyu koruyalım."
       ],
       "alert": [
-        "{percent}% less than last week. That really helps right now.",
-        "Down {percent}%: {spent}. Keep going, we need it."
+        "Geçen haftadan %{percent} az. Bu şu an çok işe yarıyor.",
+        "%{percent} daha az, toplam {spent}. Maaş gününe böyle ulaşacağız."
       ]
     },
     "summary.weeklyWorse": {
       "calm": [
-        "{spent} this week, {percent}% more than last week. No worries, let’s balance.",
-        "Up {percent}% from last week ({spent}). A lighter week ahead?"
+        "Bu hafta {spent}, geçen haftadan %{percent} fazla. Dert değil, dengeleriz.",
+        "Harcamalar %{percent} artarak {spent} oldu. Küçük ayarlar bunu düzeltir."
       ],
       "caution": [
-        "{percent}% more than last week: {spent}. Let’s slow down.",
-        "Up {percent}% ({spent}). Let’s trim a little next week."
+        "Geçen haftadan %{percent} fazla: {spent}. Yavaşlayalım.",
+        "%{percent} artış ({spent}). Gelecek hafta biraz kısalım."
       ],
       "alert": [
-        "{percent}% more than last week, and money is tight. Let’s cut back.",
-        "Up {percent}%: {spent}. Next week needs to be lighter."
+        "Geçen haftadan %{percent} fazla ve para sıkışık. Harcamaları azaltalım.",
+        "Harcamalar %{percent} artarak {spent} oldu. Gelecek hafta yalnızca gerekenler mi?"
       ]
     },
     "summary.monthly": {
       "calm": [
-        "This cycle: {spent} spent, {saved} saved. Top category: {category}.",
-        "Monthly recap: {spent} out, {saved} into goals. {category} led."
+        "Bu dönem: {spent} harcandı, {saved} biriktirildi. En çok: {category}.",
+        "Harika bir dönem: {saved} biriktirildi, {spent} harcandı. Başı çeken: {category}."
       ],
       "caution": [
-        "This cycle: {spent} spent, {saved} saved. {category} was heavy.",
-        "Monthly recap: {spent}, {saved} saved. Let’s plan {category} better next cycle."
+        "Bu dönem: {spent} harcandı, {saved} biriktirildi. En ağır kategori: {category}.",
+        "Bu dönem {spent}, biriken {saved}. {category} bütçesine bir göz atmaya değer."
       ],
       "alert": [
-        "This cycle: {spent} spent, {saved} saved. Let’s plan a calmer next cycle, starting with {category}.",
-        "Tough month: {spent}, {saved} saved. {category} needs a lower budget."
+        "Zor bir ay: {spent}, biriken {saved}. {category} bütçesinin düşmesi gerek.",
+        "Özet: {spent}, biriken {saved}. Yeni dönem, yeni başlangıç. {category} ile başlayalım."
       ]
     },
     "tip.general": {
       "calm": [
-        "Tip: log spends right away. Ten seconds now, a clear picture later.",
-        "Tip: a 24-hour pause before buying extras saves surprisingly much."
+        "İpucu: harcamaları hemen kaydet. Şimdi on saniye, sonra net bir tablo.",
+        "İpucu: harcamasız günleri kutla. Onlar gerçek zaferler."
       ],
       "caution": [
-        "Tip: pick one category to trim this week.",
-        "Tip: plan meals for three days. It cuts food costs fast."
+        "İpucu: bu hafta kısmak için bir kategori seç.",
+        "İpucu: aboneliklerini kontrol et. Unuttuğun biri para yiyor olabilir."
       ],
       "alert": [
-        "Tip: list your essentials until pay day. Everything else can wait.",
-        "Tip: try a no-spend day tomorrow. It buys real breathing room."
+        "İpucu: maaş gününe kadar temel ihtiyaçlarını listele. Gerisi bekleyebilir.",
+        "İpucu: almadan önce sor: bu maaş gününe kadar bekleyebilir mi?"
       ]
     },
     "tip.food": {
       "calm": [
-        "Food tip: brewing coffee at home a few days a week adds up nicely.",
-        "Food tip: batch-cook once, eat well three times."
+        "Yemek ipucu: haftada birkaç gün kahveyi evde yapmak güzel birikir.",
+        "Yemek ipucu: listeyle alışverişe çık ve listeye sadık kal."
       ],
       "caution": [
-        "Food tip: delivery fees add up. Try picking up instead.",
-        "Food tip: set a weekly food amount and check it midweek."
+        "Yemek ipucu: teslimat ücretleri birikir. Gel-al dene.",
+        "Yemek ipucu: bu hafta üç gün yemeğini yanında götür."
       ],
       "alert": [
-        "Food tip: plan meals from your pantry until pay day.",
-        "Food tip: skip delivery entirely this week."
+        "Yemek ipucu: maaş gününe kadar öğünleri evdekilerle planla.",
+        "Yemek ipucu: büyük porsiyon pişir, artanları sakla."
       ]
     },
     "tip.transport": {
       "calm": [
-        "Transport tip: short trips on foot are free and good for you.",
-        "Transport tip: combine errands into one trip."
+        "Ulaşım ipucu: kısa mesafeleri yürümek bedava ve sağlıklı.",
+        "Ulaşım ipucu: işlerini tek bir çıkışta birleştir."
       ],
       "caution": [
-        "Transport tip: try public transport for one commute this week.",
-        "Transport tip: plan routes to avoid surge pricing."
+        "Ulaşım ipucu: bu hafta bir yolculukta toplu taşımayı dene.",
+        "Ulaşım ipucu: pahalı yoğun saatlere denk gelmemek için erken çık."
       ],
       "alert": [
-        "Transport tip: essential trips only until pay day.",
-        "Transport tip: public transport or walking this week."
+        "Ulaşım ipucu: maaş gününe kadar sadece zorunlu yolculuklar.",
+        "Ulaşım ipucu: acil değilse taksiyi atla."
       ]
     },
     "tip.subscriptions": {
       "calm": [
-        "Subscription tip: review them once a month and cancel what you don’t use.",
-        "Subscription tip: share family plans with friends or family."
+        "Abonelik ipucu: ayda bir gözden geçir, kullanmadıklarını iptal et.",
+        "Abonelik ipucu: ücretsiz denemeler bitmeden hatırlatıcı kur."
       ],
       "caution": [
-        "Subscription tip: pause one service this month.",
-        "Subscription tip: look for subscriptions you forgot about."
+        "Abonelik ipucu: bu ay bir servisi dondur.",
+        "Abonelik ipucu: şimdilik daha ucuz bir pakete geç."
       ],
       "alert": [
-        "Subscription tip: pause every non-essential subscription until pay day.",
-        "Subscription tip: cancel anything you haven’t used this month."
+        "Abonelik ipucu: maaş gününe kadar zorunlu olmayan tüm abonelikleri dondur.",
+        "Abonelik ipucu: maaş gününden önce neyin yenileneceğine bak."
       ]
     },
     "tip.impulse": {
       "calm": [
-        "Impulse tip: put it in the cart, wait 24 hours, then decide.",
-        "Impulse tip: ask how many hours of work this purchase costs."
+        "Anlık alışveriş ipucu: sepete ekle, 24 saat bekle, sonra karar ver.",
+        "Anlık alışveriş ipucu: bir istek listesi tut. Bir hafta listede kalanı al."
       ],
       "caution": [
-        "Impulse tip: wait until tomorrow before any extra purchase.",
-        "Impulse tip: ask me “Can I afford this?” before buying."
+        "Anlık alışveriş ipucu: almadan önce bana “Buna bütçem yeter mi?” diye sor.",
+        "Anlık alışveriş ipucu: indirim bildirimlerini şimdilik sessize al."
       ],
       "alert": [
-        "Impulse tip: no extra purchases until pay day. Wishlist it instead.",
-        "Impulse tip: delete shopping apps for a while."
+        "Anlık alışveriş ipucu: maaş gününe kadar ekstra alışveriş yok. İstek listesine ekle.",
+        "Anlık alışveriş ipucu: zorunlu değilse bekleyebilir."
       ]
     },
     "encourage.streak": {
       "calm": [
-        "{days, plural, one {# day} other {# days}} logging streak! Love the consistency.",
-        "You’ve logged {days, plural, one {# day} other {# days}} in a row. Small habit, big clarity."
+        "{days, plural, one {# gün} other {# gün}} üst üste kayıt! Bu istikrara bayılıyorum.",
+        "Seri: {days, plural, one {# gün} other {# gün}}! Böyle devam."
       ],
       "caution": [
-        "{days, plural, one {# day} other {# days}} logging streak. That’s exactly what tight weeks need.",
-        "Streak: {days, plural, one {# day} other {# days}}. Your forecasts are sharp."
+        "{days, plural, one {# gün} other {# gün}} üst üste. Sıkışık haftaların tam ihtiyacı bu.",
+        "Seri: {days, plural, one {# gün} other {# gün}}. Tahminlerin artık çok net."
       ],
       "alert": [
-        "{days, plural, one {# day} other {# days}} streak, even when it’s hard. That matters.",
-        "Logging {days, plural, one {# day} other {# days}} in a row helps me protect you."
+        "Zor zamanda bile {days, plural, one {# gün} other {# gün}} üst üste. Bu çok değerli.",
+        "Seri: {days, plural, one {# gün} other {# gün}}. Birlikte devam edelim."
       ]
     },
     "encourage.general": {
       "calm": [
-        "You’re doing great. Calm money, calm mind.",
-        "Every small choice is a ripple in the right direction."
+        "Harika gidiyorsun. Sakin para, sakin zihin.",
+        "Her küçük seçim doğru yöne bir dalga."
       ],
       "caution": [
-        "Tight weeks happen. You’re handling it.",
-        "One careful day at a time. You’ve got this."
+        "Sıkışık haftalar olur. Sen gayet iyi idare ediyorsun.",
+        "Her seferinde dikkatli bir gün. Bunu başarırsın."
       ],
       "alert": [
-        "This is a tough stretch, but you’re not alone. Let’s go day by day.",
-        "Money’s tight, and you’re still showing up. That counts."
+        "Zor bir dönem ama yalnız değilsin. Günü gününe gidelim.",
+        "Derin bir nefes al. Birlikte bir plan yapacağız."
       ]
     },
     "encourage.underBudget": {
       "calm": [
-        "{category} is under budget. Nicely done!",
-        "You kept {category} low this cycle. Great job!"
+        "{category} bütçenin altında. Çok güzel!",
+        "Bu dönem {category} düşük kaldı. Harika iş!"
       ],
       "caution": [
-        "{category} is under budget. That helps balance the rest.",
-        "Nice: {category} stays low."
+        "{category} bütçenin altında. Bu, gerisini dengelemeye yardım ediyor.",
+        "{category} bu dönemin parlayan noktası."
       ],
       "alert": [
-        "{category} is under budget. Great, every bit helps right now.",
-        "Good news in a tight month: {category} is low."
+        "{category} bütçenin altında. Harika, şu an her şey işe yarıyor.",
+        "Gerisi dalgalıyken bile {category} sakin."
       ]
     },
     "error.offline": {
       "calm": [
-        "You’re offline. I’ll save everything and sync later.",
-        "No internet right now. Your entries are safe on this device."
+        "Çevrimdışısın. Her şeyi kaydedip sonra eşitlerim.",
+        "İnternet yok mu? Sorun değil. Kayıtların bu cihazda güvende."
       ],
       "caution": [
-        "Offline right now. Your logs are saved on this device.",
-        "Can’t reach the internet. I’ll sync your spends later."
+        "Şu an çevrimdışısın. Kayıtların bu cihazda saklandı.",
+        "Çevrimdışısın. Uyarılar gecikebilir, birazdan tekrar bak."
       ],
       "alert": [
-        "You’re offline. Keep logging; the numbers matter now.",
-        "No internet. I’ll sync as soon as you’re back."
+        "Çevrimdışısın. Kaydetmeye devam et, rakamlar şu an önemli.",
+        "Bağlantı yok. Anlık uyarılar tekrar çevrimiçi olunca devam eder."
       ]
     },
     "error.aiUnavailable": {
       "calm": [
-        "My chat brain is napping. Here’s what I know from your numbers.",
-        "I can’t reach my AI helper right now, but your numbers are ready."
+        "Sohbet beynim biraz kestiriyor. Rakamlarından bildiklerim burada.",
+        "Kısa bir süre sadece hızlı yanıtlar var. Aşağıdaki düğmeleri dene."
       ],
       "caution": [
-        "AI is unavailable. Quick answers still work.",
-        "Can’t chat freely right now. Choose a question below."
+        "Yapay zekâ şu an kullanılamıyor. Hızlı yanıtlar çalışıyor.",
+        "Sınırlı mod: aşağıdaki düğmeler yine kesin yanıt veriyor."
       ],
       "alert": [
-        "AI is down, but your warnings still work. Check the quick answers.",
-        "Can’t chat right now. Your safe-to-spend is still accurate."
+        "Yapay zekâ çalışmıyor ama uyarıların çalışıyor. Hızlı yanıtlara göz at.",
+        "Sohbet şu an kapalı. Tahminin çalışmaya devam ediyor."
       ]
     },
     "error.invalidAmount": {
       "calm": [
-        "Hmm, that amount doesn’t look right. Try just the number.",
-        "I couldn’t read that amount. Something like 25000 works."
+        "Hmm, bu tutar doğru görünmüyor. Sadece sayıyı yaz.",
+        "Hop, sadece rakam lütfen."
       ],
       "caution": [
-        "That amount didn’t work. Try digits only, like 15000.",
-        "I couldn’t understand the amount. One more try?"
+        "Bu tutar olmadı. Sadece rakam dene, örneğin 15000.",
+        "Tutar sıfırdan büyük bir sayı olmalı."
       ],
       "alert": [
-        "That amount isn’t valid. Please enter it again so the numbers stay exact.",
-        "I couldn’t read the amount. Digits only, please."
+        "Bu tutar geçersiz. Rakamlar doğru kalsın diye lütfen tekrar gir.",
+        "Tutarı okuyamadım. Sadece rakam, lütfen."
       ]
     },
     "error.notUnderstood": {
       "calm": [
-        "I didn’t catch that. Try “Can I afford 50000?” or tap a question below.",
-        "Hmm, I’m not sure what you mean. Pick a quick question?"
+        "Bunu anlayamadım. “50000 harcayabilir miyim?” diye dene ya da aşağıdan bir soru seç.",
+        "Başka şekilde sorar mısın? En iyi para sorularında anlaşırız."
       ],
       "caution": [
-        "I didn’t understand. Try “How much can I spend today?”",
-        "Sorry, that one went over my head. Tap a quick question?"
+        "Anlayamadım. “Bugün ne kadar harcayabilirim?” diye dene.",
+        "Hmm, emin değilim. Bütçeni, hedeflerini ya da paranın ne zaman biteceğini sor."
       ],
       "alert": [
-        "I didn’t catch that. Tap “Safe today” for your most important number.",
-        "Sorry, I missed that. Try “Can I afford 20000?”"
+        "Anlayamadım. En önemli rakamın için “Bugün güvenli” düğmesine dokun.",
+        "Kusura bakma, anlayamadım. Aşağıdaki hızlı soruların kesin yanıtları var."
       ]
     },
     "onboarding.welcome": {
       "calm": [
-        "Hi, I’m Plip! I’ll help your money last until pay day.",
-        "Welcome to Ripplewise! Small spends, big ripples. Let’s set things up."
+        "Merhaba, ben Plip! Paranın maaş gününe kadar yetmesine yardım edeceğim.",
+        "Ripplewise’a hoş geldin! Küçük harcamalar, büyük dalgalar. Hadi kuralım."
       ],
       "caution": [
-        "Hi, I’m Plip! Let’s set up your budget so I can warn you early.",
-        "Welcome! A quick setup and I’ll start guarding your pay day."
+        "Merhaba, ben Plip! Bütçeni kuralım ki seni erken uyarabileyim.",
+        "Merhaba! İki dakikalık kurulum, koca bir ay netlik."
       ],
       "alert": [
-        "Hi, I’m Plip. Let’s set things up fast so I can help right away.",
-        "Welcome! A short setup, then we’ll get your month under control."
+        "Merhaba, ben Plip. Hızlıca kuralım ki hemen yardım edebileyim.",
+        "Hoş geldin. Adım adım, paranın yetmesini sağlayacağız."
       ]
     },
     "onboarding.language": {
       "calm": [
-        "Pick your language. I’ll speak it everywhere, even in notifications.",
-        "Which language feels like home? Choose below."
+        "Dilini seç. Her yerde, bildirimlerde bile o dili konuşacağım.",
+        "Bir dil seç. İstediğin zaman Ayarlar’dan değiştirebilirsin."
       ],
       "caution": [
-        "Choose your language so warnings are crystal clear.",
-        "Pick a language. I’ll use it for every tip and alert."
+        "Uyarılar çok net olsun diye dilini seç.",
+        "Seni hangi dilde uyarayım? Aşağıdan seç."
       ],
       "alert": [
-        "Choose your language so you never miss an important warning.",
-        "Pick a language. Alerts need to be instantly clear."
+        "Hiçbir önemli uyarıyı kaçırmaman için dilini seç.",
+        "En iyi anladığın dili seç."
       ]
     },
     "onboarding.currency": {
       "calm": [
-        "Which currency do you use? I’ll format everything for it.",
-        "Pick your currency and timezone. I guessed them already."
+        "Hangi para birimini kullanıyorsun? Her şeyi ona göre biçimlendireceğim.",
+        "Para birimini ve saat dilimini seç. Ben şimdiden tahmin ettim."
       ],
       "caution": [
-        "Choose your currency so every number is exact.",
-        "Confirm your currency and timezone. Dates and amounts depend on them."
+        "Her rakam kesin olsun diye para birimini seç.",
+        "Saat dilimin günlük limitler için önemli. Burada kontrol et."
       ],
       "alert": [
-        "Choose your currency and timezone. Exact numbers matter.",
-        "Confirm your currency so warnings use the right amounts."
+        "Para birimini ve saat dilimini seç. Kesin rakamlar önemli.",
+        "Saat dilimini seç. Her günün ne zaman sıfırlanacağını o belirler."
       ]
     },
     "onboarding.income": {
       "calm": [
-        "How much comes in each month, and on which day? That’s your cycle.",
-        "Tell me your monthly income and pay day. I’ll plan from there."
+        "Her ay ne kadar geliyor ve hangi gün? Bu senin dönemin.",
+        "Maaşın ne zaman yatıyor? Paranın o güne kadar yetmesini sağlayacağım."
       ],
       "caution": [
-        "Enter your income and pay day so I can spot tight spots early.",
-        "Your income and pay day drive every forecast. Let’s add them."
+        "Gelirini ve maaş gününü gir ki sıkışık noktaları erkenden göreyim.",
+        "Gelirin ve maaş günün her tahmini belirler. Ekleyelim."
       ],
       "alert": [
-        "Add your income and pay day so I can warn you in time.",
-        "How much comes in, and when? I need it to protect your month."
+        "Gelirini ve maaş gününü ekle ki seni zamanında uyarabileyim.",
+        "Maaş günü ve gelir: en önemli iki rakam."
       ]
     },
     "onboarding.budgets": {
       "calm": [
-        "Set budgets for your main categories. You can change them anytime.",
-        "How much for food, transport and fun? Rough guesses are fine."
+        "Ana kategorilerin için bütçe belirle. İstediğin zaman değiştirebilirsin.",
+        "Yemek, ulaşım ve eğlenceye ne kadar? Kabaca tahminler yeterli."
       ],
       "caution": [
-        "Set category budgets so I can warn you before you overspend.",
-        "Food and transport budgets first. They’re the usual ripples."
+        "Kategori bütçelerini belirle ki aşmadan önce seni uyarabileyim.",
+        "Katı değil, gerçekçi limitler koy."
       ],
       "alert": [
-        "Let’s set budgets now. They’re your early warning system.",
-        "Budget food and transport first. That’s where money leaks."
+        "Bütçeleri şimdi belirleyelim. Onlar senin erken uyarı sistemin.",
+        "Önce yemek ve ulaşım bütçesi. Para en çok oradan sızar."
       ]
     },
     "onboarding.goal": {
       "calm": [
-        "Saving for something? Add a goal and I’ll plan it with you.",
-        "Dreaming of something? Make it a goal!"
+        "Bir şey için mi biriktiriyorsun? Bir hedef ekle, birlikte planlayalım.",
+        "Hayalini kurduğun bir şey mi var? Onu hedef yap!"
       ],
       "caution": [
-        "Want a savings goal? I’ll make sure it fits your budget.",
-        "Add a goal if you like. I’ll keep it realistic."
+        "Bir birikim hedefi ister misin? Bütçene uymasını sağlarım.",
+        "Küçük bir hedef harika bir başlangıç. Ekleyelim mi?"
       ],
       "alert": [
-        "Goals can wait if money is tight. You can add one later.",
-        "Want to add a small goal? Totally optional."
+        "Para sıkışıksa hedefler bekleyebilir. Sonra ekleyebilirsin.",
+        "Acil durum fonu, küçük de olsa harika bir ilk hedef."
       ]
     },
     "onboarding.done": {
       "calm": [
-        "All set! Log your first spend and watch the ripples.",
-        "You’re ready! Your dashboard is waiting."
+        "Her şey hazır! İlk harcamanı kaydet ve dalgaları izle.",
+        "Hazırsın! Ne zaman ihtiyacın olursa buradayım."
       ],
       "caution": [
-        "All set! Log daily and I’ll warn you early.",
-        "Setup done. Check your safe-to-spend each morning."
+        "Her şey hazır! Her gün kaydet, ben de seni erken uyarayım.",
+        "Tamam! Sadece önemli olduğunda haber vereceğim."
       ],
       "alert": [
-        "All set. Let’s look at today’s safe amount right away.",
-        "Setup done. I’ll watch your budget closely from now on."
+        "Her şey hazır. Hemen bugünkü güvenli tutara bakalım.",
+        "Tamam! Günü gününe ilerleyelim."
       ]
     },
     "notifications.ask": {
       "calm": [
-        "Can I send you gentle warnings before you overspend?",
-        "Want a heads-up when a budget gets close? Turn on notifications."
+        "Bütçeni aşmadan önce sana nazikçe haber verebilir miyim?",
+        "Bildirimleri açalım mı? Seyrek ve faydalı tutacağım."
       ],
       "caution": [
-        "Notifications help me warn you before budgets run out. Allow them?",
-        "Let me alert you early. Turn on notifications?"
+        "Bildirimler, bütçeler bitmeden seni uyarmama yardım eder. İzin verir misin?",
+        "Bir bütçe %80’e gelince uyarı ister misin? Bildirimlere izin ver."
       ],
       "alert": [
-        "Please allow notifications. Money is tight and warnings matter.",
-        "Turn on notifications so I can warn you in time."
+        "Lütfen bildirimlere izin ver. Para sıkışık ve uyarılar önemli.",
+        "Bildirimler şu an senin güvenlik ağın. İzin verir misin?"
       ]
     },
     "notifications.enabled": {
       "calm": [
-        "Notifications on! I’ll only ping you when it matters.",
-        "Done! You’ll get gentle heads-ups."
+        "Bildirimler açık! Sadece önemli olduğunda yazacağım.",
+        "Harika, artık sana ulaşabilirim. Spam yok, söz."
       ],
       "caution": [
-        "Notifications on. I’ll warn you at 80% budgets and pace changes.",
-        "Enabled! You’ll hear from me before things get tight."
+        "Bildirimler açık. Bütçe %80’e gelince ve tempo değişince uyaracağım.",
+        "Açıldı! İşler sıkışmadan benden haber alacaksın."
       ],
       "alert": [
-        "Notifications on. I’ll alert you right away if things get worse.",
-        "Enabled. You won’t miss an urgent warning."
+        "Bildirimler açık. İşler kötüleşirse hemen haber vereceğim.",
+        "Tamam. Acil uyarılar uygulama kapalıyken bile sana ulaşır."
       ]
     },
     "notifications.denied": {
       "calm": [
-        "No notifications, no problem. I’ll show warnings here instead.",
-        "Okay! You’ll find all warnings in the app."
+        "Bildirim yok mu? Sorun değil. Uyarıları burada gösteririm.",
+        "Anladım. Bildirimleri sonra Ayarlar’dan açabilirsin."
       ],
       "caution": [
-        "Okay, no notifications. Please check in daily so warnings don’t slip by.",
-        "Got it. Warnings will show in the app only."
+        "Tamam, bildirim yok. Uyarılar gözden kaçmasın diye lütfen her gün bir uğra.",
+        "Sorun değil. Uyarılar sadece uygulamada görünecek."
       ],
       "alert": [
-        "Okay. Money is tight, so please open the app daily for warnings.",
-        "No notifications. Check your dashboard every day, please."
+        "Tamam. Para sıkışık, o yüzden lütfen uygulamayı her gün aç.",
+        "Peki. Uygulamayı açar açmaz acil uyarıları göstereceğim."
       ]
     },
     "quietHours.set": {
       "calm": [
-        "Quiet hours set: no pings from {start} to {end}.",
-        "Shh! I’ll stay quiet between {start} and {end}."
+        "Sessiz saatler ayarlandı: {start} ile {end} arası bildirim yok.",
+        "Şşş! {start} ile {end} arası sessiz kalacağım."
       ],
       "caution": [
-        "Quiet hours set: {start} to {end}. Warnings wait until morning.",
-        "No pings from {start} to {end}. I’ll save warnings for later."
+        "Sessiz saatler: {start} ile {end} arası. Uyarılar sabaha kadar bekler.",
+        "{start} ile {end} arası bildirim yok. Uyarıları sonraya saklarım."
       ],
       "alert": [
-        "Quiet hours set: {start} to {end}. Urgent warnings will wait until {end}.",
-        "No pings from {start} to {end}. Check the app if you’re worried."
+        "Sessiz saatler: {start} ile {end} arası. Acil uyarılar da sessiz saatler bitince gelir.",
+        "{start} ile {end} arası bildirim yok. Merak edersen uygulamaya bak."
       ]
     },
     "reminder.daily": {
       "calm": [
-        "How was today? Logging takes ten seconds.",
-        "Daily ripple check: anything to add today?"
+        "Bugün nasıldı? Kaydetmek on saniye sürer.",
+        "Kısa soru: bugün bir şey harcadın mı?"
       ],
       "caution": [
-        "Quick check-in: log today’s spends so warnings stay early.",
-        "Ten seconds now keeps tomorrow’s numbers right."
+        "Kısa kontrol: bugünkü harcamalarını kaydet ki uyarılar erken gelsin.",
+        "Bugün bir şey harcadın mı? Kaydedelim."
       ],
       "alert": [
-        "Please log today’s spends. Money is tight and every number counts.",
-        "Daily check-in: let’s keep the forecast exact."
+        "Lütfen bugünkü harcamalarını kaydet. Para sıkışık ve her rakam önemli.",
+        "Bugün harcama var mı? Maaş gününe kadar seni korumak için ona ihtiyacım var."
       ]
     }
   }

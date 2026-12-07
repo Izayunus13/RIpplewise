@@ -3,1031 +3,1031 @@
   "locale": "nl",
   "needsReview": true,
   "labels": {
-    "goal": "your goal",
-    "recurring": "a recurring bill",
+    "goal": "je doel",
+    "recurring": "een terugkerende betaling",
     "categories": {
-      "food": "Food & drinks",
-      "transport": "Transport",
-      "shopping": "Shopping",
-      "bills": "Bills & utilities",
-      "entertainment": "Entertainment",
-      "health": "Health",
-      "education": "Education",
-      "personal": "Personal care",
-      "social": "Gifts & social",
-      "other": "Other"
+      "food": "Eten & drinken",
+      "transport": "Vervoer",
+      "shopping": "Winkelen",
+      "bills": "Rekeningen & vaste lasten",
+      "entertainment": "Vermaak",
+      "health": "Gezondheid",
+      "education": "Onderwijs",
+      "personal": "Persoonlijke verzorging",
+      "social": "Cadeaus & sociaal",
+      "other": "Overig"
     }
   },
   "titles": {
-    "category.50": "{category}: halfway",
-    "category.80": "{category} at 80%",
-    "category.100": "{category} is over budget",
-    "income.80": "80% of income used",
-    "income.over": "Spending is above income",
-    "pace.warning": "Money may run out early",
-    "pace.urgent": "Money runs out soon",
-    "goal.atRisk": "{goal} is at risk",
-    "goal.milestone25": "{goal}: 25% saved",
-    "goal.milestone50": "{goal}: halfway there",
-    "goal.milestone75": "{goal}: 75% saved",
-    "goal.milestone100": "{goal} complete! 🎉",
-    "recurring.dueTomorrow": "{name} due tomorrow",
-    "recurring.autoLogged": "{name} logged",
-    "reminder.daily": "Daily check-in"
+    "category.50": "{category}: halverwege",
+    "category.80": "{category} op 80%",
+    "category.100": "{category} zit over het budget",
+    "income.80": "80% van je inkomen gebruikt",
+    "income.over": "Uitgaven hoger dan inkomen",
+    "pace.warning": "Je geld raakt mogelijk te vroeg op",
+    "pace.urgent": "Je geld is bijna op",
+    "goal.atRisk": "{goal} komt in gevaar",
+    "goal.milestone25": "{goal}: 25% gespaard",
+    "goal.milestone50": "{goal}: halverwege",
+    "goal.milestone75": "{goal}: 75% gespaard",
+    "goal.milestone100": "{goal} gehaald!",
+    "recurring.dueTomorrow": "{name} morgen te betalen",
+    "recurring.autoLogged": "{name} genoteerd",
+    "reminder.daily": "Dagelijkse check-in"
   },
   "intents": {
     "greeting.morning": {
       "calm": [
-        "Good morning! You can spend {amount} today and still glide to pay day.",
-        "Morning! {amount} is your safe-to-spend today. Easy waters ahead."
+        "Goedemorgen! Je kunt vandaag {amount} uitgeven en toch rustig naar betaaldag drijven.",
+        "Morgen! Vandaag is {amount} vrij te besteden. Rustig water vooruit."
       ],
       "caution": [
-        "Good morning! Today’s safe amount is {amount}. Let’s keep it gentle.",
-        "Morning! {amount} is the comfy limit today. Small sips, okay?"
+        "Goedemorgen! Vandaag is {amount} veilig. Laten we het rustig aan doen.",
+        "Hoi! Het is een beetje krap. Probeer vandaag onder {amount} te blijven."
       ],
       "alert": [
-        "Good morning. Today’s limit is {amount}. Let’s make every bit count.",
-        "Morning. Money’s tight, so {amount} is the most for today."
+        "Goedemorgen. Je limiet vandaag is {amount}. Laten we er het beste van maken.",
+        "Goedemorgen. Alleen {amount} is vandaag veilig. Eerst de basis, oké?"
       ]
     },
     "greeting.afternoon": {
       "calm": [
-        "Good afternoon! {amount} is still free to spend today.",
-        "Hey! Afternoon check: {amount} left in today’s safe zone."
+        "Goedemiddag! Je hebt vandaag nog {amount} vrij te besteden.",
+        "Middag! Je hebt nog {amount} voor vandaag. Lekker rustig."
       ],
       "caution": [
-        "Good afternoon. {amount} left for today. Let’s pace the rest.",
-        "Afternoon check: {amount} remains. A light evening keeps you on track."
+        "Goedemiddag. Nog {amount} voor vandaag. Laten we de rest goed verdelen.",
+        "Middagcheck: nog {amount} over. Een rustige avond houdt je op koers."
       ],
       "alert": [
-        "Good afternoon. Only {amount} left for today. Essentials only?",
-        "Afternoon. {amount} is the rest of today’s room. Let’s hold it."
+        "Goedemiddag. Nog maar {amount} voor vandaag. Alleen het nodige?",
+        "Middag. Nog {amount} over. Een avond zonder uitgaven zou veel helpen."
       ]
     },
     "greeting.evening": {
       "calm": [
-        "Good evening! You still have {amount} for today. Nicely done.",
-        "Evening! Today went smoothly. {amount} left unspent."
+        "Goedenavond! Je hebt vandaag nog {amount}. Goed gedaan.",
+        "Avond! Vandaag ging soepel. {amount} bleef onaangeroerd."
       ],
       "caution": [
-        "Good evening. {amount} left for today. A quiet night keeps you on track.",
-        "Evening! {amount} remains. Leftovers tonight?"
+        "Goedenavond. Nog {amount} voor vandaag. Een rustige avond houdt je op koers.",
+        "Goedenavond. Blijf vanavond onder {amount}, dan begin je morgen fris."
       ],
       "alert": [
-        "Good evening. Only {amount} left today. Let’s call it a no-spend night.",
-        "Evening. {amount} remains. Home snacks tonight would really help."
+        "Goedenavond. Nog maar {amount} vandaag. Zullen we er een uitgavenvrije avond van maken?",
+        "Hoi. Nog maar {amount}. Laat je portemonnee vanavond even rusten."
       ]
     },
     "greeting.night": {
       "calm": [
-        "Still up? {amount} was left today. Sleep well, you did great.",
-        "Late night hello! Today closed calm with {amount} to spare."
+        "Nog wakker? Er bleef vandaag {amount} over. Slaap lekker, je deed het top.",
+        "Even voor het slapen: {amount} vandaag niet uitgegeven. Droom zacht."
       ],
       "caution": [
-        "Still up? {amount} left today. Late-night shopping can wait.",
-        "Night owl check: {amount} remains. Let’s sleep on any purchase."
+        "Nog wakker? Nog {amount} voor vandaag. Nachtelijk shoppen kan wachten.",
+        "Nachtuil-check: nog {amount}. Laten we er bij elke aankoop eerst een nachtje over slapen."
       ],
       "alert": [
-        "Still up? Only {amount} left. Please leave the cart for tomorrow.",
-        "Late night: money’s tight, {amount} left. Let’s rest the wallet."
+        "Nog wakker? Nog maar {amount}. Laat dat winkelmandje alsjeblieft tot morgen staan.",
+        "Late check: nog {amount}. Eerst slapen, morgen beslissen."
       ]
     },
     "greeting.return": {
       "calm": [
-        "Welcome back! It’s been {days, plural, one {# day} other {# days}}. Want to catch up on spending?",
-        "Hey, you’re back! {days, plural, one {# day} other {# days}} away. Let’s log what happened."
+        "Welkom terug! Het is {days, plural, one {# dag} other {# dagen}} geleden. Zullen we je uitgaven bijwerken?",
+        "Fijn je te zien! Na {days, plural, one {# dag} other {# dagen}} houdt een korte update de voorspellingen scherp."
       ],
       "caution": [
-        "Welcome back! After {days, plural, one {# day} other {# days}}, let’s log spending so warnings stay honest.",
-        "Hi again. {days, plural, one {# day} other {# days}} away means guesses. A quick update helps a lot."
+        "Welkom terug! Na {days, plural, one {# dag} other {# dagen}} even je uitgaven invoeren, dan kloppen de waarschuwingen weer.",
+        "Je bent terug! Vul {days, plural, one {de afgelopen dag} other {de afgelopen # dagen}} in en ik maak de voorspelling opnieuw."
       ],
       "alert": [
-        "Welcome back. It’s been {days, plural, one {# day} other {# days}} and money was tight. Let’s update now.",
-        "Hi. {days, plural, one {# day} other {# days}} away. Please log what you spent so I can warn you in time."
+        "Welkom terug. Het is {days, plural, one {# dag} other {# dagen}} geleden en het geld was krap. Laten we nu bijwerken.",
+        "Hoi. {days, plural, one {# dag} other {# dagen}} weg. Vul je uitgaven in, zodat ik je op tijd kan waarschuwen."
       ]
     },
     "checkin.daily": {
       "calm": [
-        "Quick check-in: anything spent today? Logging takes ten seconds.",
-        "How did today go? Add any spends and I’ll update your forecast."
+        "Even checken: vandaag iets uitgegeven? Invoeren duurt tien seconden.",
+        "Hoe ging je dag? Voer je uitgaven in en ik werk je voorspelling bij."
       ],
       "caution": [
-        "Quick check-in: log today’s spends so warnings stay early.",
-        "How did today go? A fresh log helps me spot trouble in time."
+        "Even checken: voer je uitgaven van vandaag in, dan komen waarschuwingen op tijd.",
+        "Kleine check-in, grote hulp: wat heb je vandaag uitgegeven?"
       ],
       "alert": [
-        "Check-in time. Please log today’s spends. Every number counts now.",
-        "How did today go? With money tight, I need today’s spends to guide you."
+        "Tijd voor een check-in. Voer je uitgaven van vandaag in. Elk getal telt nu.",
+        "Laten we vandaag alles invoeren, ook de kleine dingen. Die tellen nu snel op."
       ]
     },
     "checkin.nothingLogged": {
       "calm": [
-        "Nothing logged today. A no-spend day? That’s a win!",
-        "No spends today yet. If you bought something, tap + to add it."
+        "Vandaag niets ingevoerd. Een dag zonder uitgaven? Dat is een overwinning!",
+        "Nog geen uitgaven vandaag. Iets gekocht? Tik op + om het toe te voegen."
       ],
       "caution": [
-        "Nothing logged today. Truly no spends, or should we add some?",
-        "No entries yet today. A quick log keeps the forecast honest."
+        "Vandaag niets ingevoerd. Echt geen uitgaven, of zullen we er nog wat toevoegen?",
+        "Vandaag is nog leeg. Nog iets in te voeren voor het slapengaan?"
       ],
       "alert": [
-        "Nothing logged today. If you spent, please add it. Accuracy matters now.",
-        "No entries today. With money tight, I need every spend."
+        "Vandaag niets ingevoerd. Heb je iets uitgegeven? Voer het dan in. Nauwkeurigheid telt nu.",
+        "Niets ingevoerd. Een echte uitgavenvrije dag zou nu perfect zijn."
       ]
     },
     "expense.logged": {
       "calm": [
-        "Got it: {amount} on {category}. You still have {left} for today.",
-        "Logged {amount} for {category}. {left} left today, all calm."
+        "Genoteerd: {amount} aan {category}. Je hebt vandaag nog {left}.",
+        "{amount} toegevoegd aan {category}. Klein rimpelinkje, nog {left} te gaan."
       ],
       "caution": [
-        "Logged {amount} on {category}. {left} left today, so let’s go easy.",
-        "Got it, {amount} for {category}. {left} remains for today."
+        "{amount} aan {category} genoteerd. Nog {left} voor vandaag, dus rustig aan.",
+        "Genoteerd: {amount} aan {category}. Nog {left}. Vanaf hier voorzichtig."
       ],
       "alert": [
-        "Logged {amount} on {category}. Just {left} left today. Let’s pause here.",
-        "{amount} for {category} added. {left} is all that’s left today."
+        "{amount} aan {category} genoteerd. Nog maar {left} vandaag. Laten we hier stoppen.",
+        "Genoteerd: {amount} aan {category}. Nog {left}. Alleen het nodige, oké?"
       ]
     },
     "expense.loggedLarge": {
       "calm": [
-        "Big one: {amount} on {category}. Still fine, with {left} left today.",
-        "Logged {amount} for {category}. That’s a bigger ripple, but you’re on course."
+        "Een grote: {amount} aan {category}. Nog steeds prima, met {left} over vandaag.",
+        "{amount} aan {category} opgeslagen. Een plons, geen golf. Nog {left} vandaag."
       ],
       "caution": [
-        "That’s a big one: {amount} on {category}. Let’s go light for a few days.",
-        "Logged {amount} for {category}. Bigger ripple, so {left} left today."
+        "Dat is een grote: {amount} aan {category}. Laten we het een paar dagen rustig aan doen.",
+        "Grote uitgave: {amount}. Je veilige dagbedrag is net gekrompen. Nog {left} vandaag."
       ],
       "alert": [
-        "Big spend: {amount} on {category}. This makes the month tight. {left} left today.",
-        "Logged {amount} for {category}. Let’s plan a few no-spend days right away."
+        "Grote uitgave: {amount} aan {category}. Dit maakt de maand krap. Nog {left} vandaag.",
+        "{amount} aan {category} genoteerd. Laten we meteen een paar uitgavenvrije dagen plannen."
       ]
     },
     "expense.loggedOneTime": {
       "calm": [
-        "Logged {amount} on {category} as one-time. It won’t skew your daily rate.",
-        "One-off noted: {amount} for {category}. Your usual pace stays the same."
+        "{amount} aan {category} genoteerd als eenmalig. Je daggemiddelde blijft zuiver.",
+        "Eenmalig genoteerd: {amount} aan {category}. Je gewone tempo blijft hetzelfde."
       ],
       "caution": [
-        "One-time {amount} on {category} logged. It still comes out of your balance.",
-        "Noted as one-off: {amount}. Your rate is fine, but the balance feels it."
+        "Eenmalig {amount} aan {category} genoteerd. Het gaat wel van je saldo af.",
+        "Genoteerd als eenmalig: {amount}. Ik heb je veilige bedrag bijgewerkt."
       ],
       "alert": [
-        "One-time {amount} on {category} logged. It still hits a tight balance.",
-        "Noted: {amount}, one-off. Money is tight now, so let’s keep the rest small."
+        "Eenmalig {amount} aan {category} genoteerd. Het raakt wel een krap saldo.",
+        "Genoteerd: {amount}, eenmalig. Het geld is krap, dus laten we de rest klein houden."
       ]
     },
     "expense.firstEver": {
       "calm": [
-        "Your first ripple: {amount}! Logging is how the magic starts.",
-        "First spend logged: {amount}. Three days of logs and I can predict your month."
+        "Je eerste rimpeling: {amount}! Zo begint de magie.",
+        "Eerste invoer! {amount} genoteerd. Ga zo door en ik leer je ritme kennen."
       ],
       "caution": [
-        "First spend logged: {amount}. Keep logging so I can warn you early.",
-        "Your first entry: {amount}. A few more days and forecasts kick in."
+        "Eerste uitgave genoteerd: {amount}. Blijf invoeren, dan kan ik je op tijd waarschuwen.",
+        "Eerste rimpeling: {amount}. Na drie dagen invoeren gaan de voorspellingen aan."
       ],
       "alert": [
-        "First spend logged: {amount}. Let’s log everything so I can help fast.",
-        "Your first entry: {amount}. Money looks tight, so daily logs matter."
+        "Eerste uitgave genoteerd: {amount}. Laten we alles invoeren, zodat ik snel kan helpen.",
+        "Je eerste invoer: {amount}. Het geld lijkt krap, dus dagelijks invoeren telt."
       ]
     },
     "income.logged": {
       "calm": [
-        "Yay, {amount} came in! I’ve added it to this cycle.",
-        "Income logged: {amount}. Your forecast just got happier."
+        "Joepie, er is {amount} binnengekomen! Ik heb het aan deze periode toegevoegd.",
+        "{amount} binnen! Wil je een stukje opzijzetten voor een doel?"
       ],
       "caution": [
-        "{amount} in! That eases things. Maybe keep some as a buffer?",
-        "Income logged: {amount}. Good timing, this helps the tight spot."
+        "{amount} binnen! Dat geeft lucht. Misschien wat als buffer houden?",
+        "+{amount} genoteerd. Daardoor gaat je geld langer mee."
       ],
       "alert": [
-        "{amount} came in. Let’s use it to cover essentials until pay day.",
-        "Income logged: {amount}. This really helps right now."
+        "{amount} is binnengekomen. Laten we het gebruiken voor de basis tot betaaldag.",
+        "Pfoe, {amount} binnen. Laten we zorgen dat het tot betaaldag meegaat."
       ]
     },
     "safe.plenty": {
       "calm": [
-        "You can spend {amount} today and still last the {days, plural, one {# day} other {# days}} to pay day.",
-        "Safe to spend today: {amount}. Pay day is {days, plural, one {# day} other {# days}} away."
+        "Veilig te besteden vandaag: {amount}. Betaaldag is over {days, plural, one {# dag} other {# dagen}}.",
+        "Ontspan, {amount} is vandaag voor jou en de rest is gedekt."
       ],
       "caution": [
-        "Today’s safe amount is {amount}, with {days, plural, one {# day} other {# days}} to pay day.",
-        "{amount} is fine today. Stick to it and you’ll make pay day."
+        "Het veilige bedrag vandaag is {amount}, nog {days, plural, one {# dag} other {# dagen}} tot betaaldag.",
+        "{amount} is vandaag prima. Hou je eraan en je haalt betaaldag."
       ],
       "alert": [
-        "Today you can spend {amount}. It has to stretch {days, plural, one {# day} other {# days}}.",
-        "{amount} is today’s cap. Pay day is {days, plural, one {# day} other {# days}} away."
+        "Vandaag kun je {amount} uitgeven. Je geld moet nog {days, plural, one {# dag} other {# dagen}} mee.",
+        "Je limiet vandaag is {amount}. Laten we er goed op letten."
       ]
     },
     "safe.low": {
       "calm": [
-        "Today’s safe amount is a bit low: {amount}. Still fine with care.",
-        "{amount} today. Not much, but you’re okay for {days, plural, one {# day} other {# days}}."
+        "Het veilige bedrag is vandaag wat lager: {amount}. Met wat zorg gaat dat prima.",
+        "Maar {amount} vandaag. Er bestaat genoeg gratis plezier!"
       ],
       "caution": [
-        "Only {amount} is safe today, with {days, plural, one {# day} other {# days}} to pay day.",
-        "{amount} today. Let’s keep it simple: essentials first."
+        "Vandaag is maar {amount} veilig, nog {days, plural, one {# dag} other {# dagen}} tot betaaldag.",
+        "Veilig vandaag: {amount}. Misschien lunch meenemen?"
       ],
       "alert": [
-        "Only {amount} today, and {days, plural, one {# day} other {# days}} left. Essentials only.",
-        "{amount} is all today can take. Let’s skip anything optional."
+        "Maar {amount} vandaag, en nog {days, plural, one {# dag} other {# dagen}} te gaan. Alleen het nodige.",
+        "Heel krap: {amount} vandaag. Kan er iets wachten tot betaaldag?"
       ]
     },
     "safe.zero": {
       "calm": [
-        "Today’s spending room is used up. Tomorrow refills it.",
-        "Nothing left for today, and that’s okay. Let’s rest until tomorrow."
+        "Je ruimte voor vandaag is op. Morgen vult die zich weer.",
+        "Niets meer over voor vandaag, en dat is oké. Een gratis avondje klinkt toch fijn."
       ],
       "caution": [
-        "No safe spending left today. Let’s pause until tomorrow.",
-        "Today’s room is used up, with {days, plural, one {# day} other {# days}} to pay day."
+        "Vandaag is er niets veiligs meer te besteden. Laten we pauzeren tot morgen.",
+        "Je ruimte voor vandaag is op, nog {days, plural, one {# dag} other {# dagen}} tot betaaldag."
       ],
       "alert": [
-        "No safe spending left, and {days, plural, one {# day} other {# days}} to go. Essentials only.",
-        "Today’s room is gone. Please hold all extras until pay day."
+        "Niets veiligs meer over, en nog {days, plural, one {# dag} other {# dagen}} te gaan. Alleen het nodige.",
+        "Niets veiligs meer vandaag. Ik help je {days, plural, one {de komende dag} other {de komende # dagen}} te plannen."
       ]
     },
     "runout.lasts": {
       "calm": [
-        "You’re on track until pay day 🎉 ({date}).",
-        "Good news: your money lasts until pay day on {date}."
+        "Goed nieuws: je geld gaat mee tot betaaldag op {date}.",
+        "Alles in orde tot {date}. Ga zo door!"
       ],
       "caution": [
-        "You’ll reach pay day on {date}, but just barely. Let’s keep it steady.",
-        "Forecast says you make it to {date}. Small slips could change that."
+        "Je haalt betaaldag op {date}, maar net. Laten we het rustig houden.",
+        "De voorspelling zegt dat je {date} haalt. Kleine uitglijders kunnen dat veranderen."
       ],
       "alert": [
-        "You can still reach {date}, but only if spending stays low.",
-        "Pay day {date} is within reach. Let’s not add any big spends."
+        "Je kunt {date} nog halen, maar alleen als je weinig uitgeeft.",
+        "Net genoeg tot {date}. Elk overgeslagen extraatje helpt."
       ]
     },
     "runout.runsOut": {
       "calm": [
-        "Heads-up: at this pace, money runs out on {date} (likely {range}).",
-        "Forecast: your money lasts until about {date} ({range}). Let’s nudge that later."
+        "Even opletten: in dit tempo raakt je geld op rond {date} (waarschijnlijk {range}).",
+        "In dit tempo is {date} de dag dat je geld op is. Kleine aanpassingen schuiven dat op."
       ],
       "caution": [
-        "Your money runs out on {date} (likely {range}), before pay day.",
-        "Forecast: run-out on {date}, {days, plural, one {# day} other {# days}} from now. Let’s slow down a little."
+        "Je geld raakt al op rond {date} (waarschijnlijk {range}), nog vóór betaaldag.",
+        "Voorspelling: geld op rond {date}, over {days, plural, one {# dag} other {# dagen}}. Laten we iets afremmen."
       ],
       "alert": [
-        "Money runs out on {date}, just {days, plural, one {# day} other {# days}} away. Let’s act now.",
-        "Run-out date: {date} (likely {range}). Essentials only from here."
+        "Je geld is over {days, plural, one {# dag} other {# dagen}} op ({date}). Laten we nu in actie komen.",
+        "Je geld gaat mee tot ongeveer {date} ({range}). Laten we nu elk extraatje schrappen."
       ]
     },
     "runout.insufficientData": {
       "calm": [
-        "I need a few more days of logs to predict your month. So far: {days, plural, one {# day} other {# days}}.",
-        "Not enough data yet. Keep logging and forecasts unlock soon."
+        "Ik heb nog een paar dagen met invoer nodig om je maand te voorspellen. Tot nu toe: {days, plural, one {# dag} other {# dagen}}.",
+        "Bijna zover! Nog een paar dagen uitgaven en ik kan vooruitkijken."
       ],
       "caution": [
-        "Not enough data yet to forecast. Keep logging daily.",
-        "I can’t predict yet: {days, plural, one {# day} other {# days}} of data so far. Three unlock it."
+        "Ik kan nog niet voorspellen: {days, plural, one {# dag} other {# dagen}} aan gegevens tot nu toe. Bij drie gaat het los.",
+        "Nog niet genoeg geschiedenis. Voer elke uitgave in, dan kan ik helpen."
       ],
       "alert": [
-        "I can’t forecast yet, and things may be tight. Please log every spend.",
-        "Not enough data: {days, plural, one {# day} other {# days}} so far. Log daily so I can protect you."
+        "Nog te weinig gegevens: {days, plural, one {# dag} other {# dagen}} tot nu toe. Voer dagelijks in, dan kan ik je beschermen.",
+        "Ik kan nog niet voorspellen, en het kan krap zijn. Voer alsjeblieft elke uitgave in."
       ]
     },
     "category.50": {
       "calm": [
-        "Halfway through your {category} budget. {left} left for the cycle.",
-        "{category} is at 50%. Plenty left: {left}."
+        "Je bent halverwege je budget voor {category}. Nog {left} voor deze periode.",
+        "{category} staat op 50%. Nog genoeg over: {left}."
       ],
       "caution": [
-        "{category} is at 50% already. {left} left. Let’s pace it.",
-        "Half your {category} budget is gone. {left} left for the cycle."
+        "{category} staat al op 50%. Nog {left}. Laten we het verdelen.",
+        "{category}: 50% gebruikt. Iets rustiger aan, zodat {left} genoeg is."
       ],
       "alert": [
-        "{category} is at 50%, and money is tight overall. {left} left.",
-        "Half of {category} used. Let’s keep {left} for essentials."
+        "{category} staat op 50%, en het geld is overal krap. Nog {left}.",
+        "De helft van {category} is op. Laten we {left} zo ver mogelijk rekken."
       ]
     },
     "category.80": {
       "calm": [
-        "{category} is at 80%. {left} left. Time to pace it.",
-        "Heads-up: 80% of {category} used. {left} remaining."
+        "{category} staat op 80%. Nog {left}. Tijd om het te verdelen.",
+        "{category} op 80%. Daar even kleiner uitgeven? Nog {left}."
       ],
       "caution": [
-        "{category} is at 80%. Only {left} left this cycle.",
-        "Careful: {category} hit 80%. {left} remains."
+        "{category} staat op 80%. Nog maar {left} deze periode.",
+        "{category} is bijna op: nog {left}. Laten we goedkopere opties kiezen."
       ],
       "alert": [
-        "{category} is at 80% with {left} left, and money is tight.",
-        "80% of {category} gone. Please hold back. {left} left."
+        "{category} staat op 80% met nog {left}, en het geld is krap.",
+        "Nog maar {left} voor {category}. Laten we elke uitgave plannen."
       ]
     },
     "category.100": {
       "calm": [
-        "{category} has reached its budget, over by {over}. Other areas can balance it.",
-        "Your {category} budget is used up (over by {over}). Let’s rest it for now."
+        "Het budget voor {category} is op, {over} eroverheen. Andere posten kunnen dat opvangen.",
+        "{category} zit {over} over het budget. Geen stress, we passen het aan."
       ],
       "caution": [
-        "{category} is over budget by {over}. Let’s pause spends there for a bit.",
-        "You’ve gone {over} over on {category}. Let’s balance it elsewhere."
+        "{category} zit {over} over het budget. Laten we daar even pauzeren.",
+        "Het budget voor {category} is op: {over} erover. Voorlopig goedkopere keuzes?"
       ],
       "alert": [
-        "{category} is {over} over budget, and money is tight. Let’s stop spending there.",
-        "Over budget: {category} by {over}. Please pause it until pay day."
+        "{category} zit {over} over het budget, en het geld is krap. Laten we daar stoppen.",
+        "{over} over het budget bij {category}. Laten we het de komende dagen helemaal overslaan."
       ]
     },
     "income.80": {
       "calm": [
-        "You’ve used 80% of this cycle’s income. {left} left for {days, plural, one {# day} other {# days}}.",
-        "80% of income spent, {left} remaining. Still okay with care."
+        "Je hebt 80% van het inkomen van deze periode gebruikt. Nog {left} voor {days, plural, one {# dag} other {# dagen}}.",
+        "80% bereikt. Nog {left}, {days, plural, one {# dag} other {# dagen}} tot betaaldag."
       ],
       "caution": [
-        "80% of your income is gone. {left} has to last {days, plural, one {# day} other {# days}}.",
-        "Careful: 80% spent. {left} left until pay day."
+        "80% van je inkomen is op. {left} moet {days, plural, one {# dag} other {# dagen}} meegaan.",
+        "Let op: 80% uitgegeven. Nog {left} tot betaaldag."
       ],
       "alert": [
-        "80% of income is spent, and {days, plural, one {# day} other {# days}} remain. {left} left.",
-        "Only {left} left for {days, plural, one {# day} other {# days}}. Essentials only."
+        "Nog maar {left} voor {days, plural, one {# dag} other {# dagen}}. Alleen het nodige.",
+        "Je hebt het meeste geld uitgegeven: nog {left}. Laten we de rest samen plannen."
       ]
     },
     "income.over": {
       "calm": [
-        "You’ve spent {over} more than this cycle’s income. Let’s get back on track.",
-        "Spending is {over} above income. A few quiet days will help."
+        "Je hebt {over} meer uitgegeven dan het inkomen van deze periode. Laten we weer op koers komen.",
+        "Je uitgaven liggen {over} boven je inkomen. Dat lossen we samen op."
       ],
       "caution": [
-        "You’ve spent {over} more than you earned this cycle. Let’s pause extras.",
-        "Over income by {over}. Let’s cut back until pay day."
+        "Je hebt {over} meer uitgegeven dan je verdiende. Laten we de extraatjes pauzeren.",
+        "{over} boven je inkomen. Laten we minderen tot betaaldag."
       ],
       "alert": [
-        "Urgent: you’ve spent {over} more than your income. Let’s stop all extras now.",
-        "You’re {over} over income. Please pause non-essential spending."
+        "Dringend: je hebt {over} meer uitgegeven dan je inkomen. Laten we nu alle extra’s stoppen.",
+        "{over} boven je inkomen. Laten we eerst rekeningen en eten veiligstellen."
       ]
     },
     "pace.warning": {
       "calm": [
-        "At this pace, money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day.",
-        "Your pace is a bit quick: money lasts until {date}."
+        "In dit tempo raakt je geld op rond {date}, {days, plural, one {# dag} other {# dagen}} voor betaaldag.",
+        "Je gaat net iets te snel. Doe het iets rustiger aan en je haalt betaaldag."
       ],
       "caution": [
-        "Your money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day. Let’s slow down.",
-        "Pace check: you’re set to run out on {date}."
+        "Je geld raakt op rond {date}, {days, plural, one {# dag} other {# dagen}} voor betaaldag. Laten we afremmen.",
+        "In dit tempo kom je {days, plural, one {# dag} other {# dagen}} tekort. Laten we elke dag wat besparen."
       ],
       "alert": [
-        "Money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day. Let’s act now.",
-        "Fast pace alert: {date} is your run-out day."
+        "Je geld is op rond {date}, {days, plural, one {# dag} other {# dagen}} voor betaaldag. Laten we nu in actie komen.",
+        "In dit tempo haal je betaaldag niet. Laten we nu de extra’s schrappen."
       ]
     },
     "pace.urgent": {
       "calm": [
-        "Money runs out in {days, plural, one {# day} other {# days}} ({date}). Let’s plan now.",
-        "Only {days, plural, one {# day} other {# days}} of money left. Let’s be gentle with spending."
+        "Je geld is over {days, plural, one {# dag} other {# dagen}} op ({date}). Laten we nu plannen.",
+        "{date} is de dag dat je geld op is. Laten we het samen oprekken."
       ],
       "caution": [
-        "Only {days, plural, one {# day} other {# days}} until money runs out on {date}.",
-        "Money ends on {date}. Let’s pause anything optional."
+        "Nog maar {days, plural, one {# dag} other {# dagen}} tot je geld op is ({date}).",
+        "Je hebt nog geld voor {days, plural, one {# dag} other {# dagen}}. Laten we maaltijden en ritjes plannen."
       ],
       "alert": [
-        "Urgent: money runs out in {days, plural, one {# day} other {# days}} ({date}).",
-        "Only {days, plural, one {# day} other {# days}} left. Please stop all extras now."
+        "Dringend: je geld is over {days, plural, one {# dag} other {# dagen}} op ({date}).",
+        "Let op: {date}. Ik ben er voor je. We doen het dag voor dag."
       ]
     },
     "goal.created": {
       "calm": [
-        "New goal: {goal} for {target}! Let’s make it happen.",
-        "{goal} is set: {target}. Every small saving is a ripple toward it."
+        "Nieuw doel: {goal} voor {target}! Laten we het waarmaken.",
+        "Joepie, een nieuw doel: {goal} ({target})!"
       ],
       "caution": [
-        "{goal} is set for {target}. Money’s a bit tight, so let’s start small.",
-        "New goal: {goal}. Saving {target} takes patience. I’ll help."
+        "{goal} staat voor {target}. Het geld is wat krap, dus we beginnen klein.",
+        "Doel gezet: {target} voor {goal}. Kleine, vaste stappen."
       ],
       "alert": [
-        "{goal} is set for {target}. Let’s get through this cycle first, then save.",
-        "Goal created: {goal} ({target}). Saving can start once things ease up."
+        "{goal} staat voor {target}. Eerst komen we deze periode door, dan sparen we.",
+        "{goal} toegevoegd. Kleine bijdragen richting {target} zijn nu perfect."
       ]
     },
     "goal.onTrack": {
       "calm": [
-        "{goal} is on track! Save {perDay} a day to reach it by {date}.",
-        "Right on course: {perDay} a day gets {goal} done by {date}."
+        "{goal} ligt op koers! Spaar {perDay} per dag en je bent er op {date}.",
+        "Blijf {perDay} per dag sparen en {goal} is klaar op {date}."
       ],
       "caution": [
-        "{goal} is on track, but keep {perDay} a day going until {date}.",
-        "Still on course for {goal} by {date}: {perDay} daily."
+        "{goal} ligt op koers, maar hou {perDay} per dag vol tot {date}.",
+        "Je haalt {goal} op {date} als {perDay} per dag lukt."
       ],
       "alert": [
-        "{goal} is on track ({perDay} a day until {date}), but your budget is tight.",
-        "{perDay} a day keeps {goal} on track for {date}, if essentials are covered."
+        "{goal} ligt op koers ({perDay} per dag tot {date}), maar je budget is krap.",
+        "{goal}: {perDay} per dag tot {date}. Pauzeer het als het voor betaaldag krap wordt."
       ]
     },
     "goal.tight": {
       "calm": [
-        "{goal} is doable but tight: {perDay} a day until {date}.",
-        "To reach {goal} by {date}, save {perDay} daily. A stretch, but possible."
+        "{goal} is haalbaar maar krap: {perDay} per dag tot {date}.",
+        "Om {goal} op {date} te halen, spaar je {perDay} per dag. Pittig, maar mogelijk."
       ],
       "caution": [
-        "{goal} is tight: {perDay} a day until {date} eats into your daily room.",
-        "To hit {date}, {goal} needs {perDay} daily. Consider a later date?"
+        "Om {date} te halen, heeft {goal} {perDay} per dag nodig. Misschien een latere datum?",
+        "{perDay} per dag sparen voor {goal} tot {date} gaat krap voelen. Aanpassen?"
       ],
       "alert": [
-        "{goal} needs {perDay} a day until {date}, which your budget can’t comfortably carry right now.",
-        "{perDay} daily for {goal} is too tight this cycle. Let’s move {date} later."
+        "{goal} vraagt {perDay} per dag tot {date}, en dat kan je budget nu niet goed dragen.",
+        "Krap geld, krap doel: {perDay} per dag tot {date}. Misschien even pauzeren?"
       ]
     },
     "goal.notRealistic": {
       "calm": [
-        "{goal} isn’t realistic by the current deadline. How about {date}? That’s {perDay} a day.",
-        "Let’s adjust {goal}: {date} works with {perDay} daily."
+        "{goal} heeft meer tijd nodig. Voorstel: {date}, met {perDay} per dag.",
+        "Een vriendelijker plan voor {goal}: {perDay} per dag, klaar op {date}."
       ],
       "caution": [
-        "{goal} won’t make its deadline. Moving to {date} means {perDay} a day.",
-        "The current plan for {goal} doesn’t fit. Try {date}: {perDay} daily."
+        "{goal} haalt de deadline niet. Met {date} wordt het {perDay} per dag.",
+        "Laten we {goal} opnieuw instellen: met {perDay} per dag ben je er op {date}."
       ],
       "alert": [
-        "{goal} isn’t possible by its deadline right now. Let’s move it to {date} ({perDay} a day).",
-        "Money is tight, so {goal} needs a later date: {date} ({perDay} a day)."
+        "Het geld is krap, dus {goal} heeft een latere datum nodig: {date} ({perDay} per dag).",
+        "Laten we de druk eraf halen: {goal} op {date} is haalbaar met {perDay} per dag."
       ]
     },
     "goal.done": {
       "calm": [
-        "{goal} is complete! You did it! 🎉",
-        "Goal reached: {goal}! Every ripple paid off."
+        "{goal} is gehaald! Het is je gelukt!",
+        "Doel bereikt: {goal}! Elke rimpeling heeft geloond."
       ],
       "caution": [
-        "{goal} is complete! Nice work, even in a tight month.",
-        "You reached {goal}! Take a breath, you earned it."
+        "{goal} is gehaald! Knap werk, zelfs in een krappe maand.",
+        "Klaar! {goal} is gespaard. Eén zorg minder."
       ],
       "alert": [
-        "{goal} is complete! Even with money tight, you made it.",
-        "You finished {goal}! Let’s keep the rest safe for essentials."
+        "{goal} is gehaald! Zelfs met weinig geld is het je gelukt.",
+        "Doel bereikt: {goal}. Nu focussen we op betaaldag."
       ]
     },
     "goal.noDeadline": {
       "calm": [
-        "No deadline for {goal}, but at this pace you’ll get there around {date}.",
-        "{goal} is open-ended. Current pace: done by {date}."
+        "{goal} heeft geen deadline, maar in dit tempo ben je er rond {date}.",
+        "Lekker aan het sparen! {goal} is naar verwachting klaar rond {date}."
       ],
       "caution": [
-        "{goal} has no deadline. At this pace: {date}. Want to set one?",
-        "Forecast for {goal}: {date}. A deadline could help you focus."
+        "{goal} heeft geen deadline. In dit tempo: {date}. Wil je er een instellen?",
+        "Geschat: {date} voor {goal}. Kleine bijdragen tellen ook."
       ],
       "alert": [
-        "{goal} can rest for now. At this pace it reaches about {date}.",
-        "No deadline for {goal}, which is good while money is tight. Estimate: {date}."
+        "{goal} mag even rusten. In dit tempo wordt het ongeveer {date}.",
+        "Geen deadline voor {goal}, en dat is fijn nu het krap is. Schatting: {date}."
       ]
     },
     "goal.milestone25": {
       "calm": [
-        "25% of {goal} saved! {left} to go.",
-        "A quarter of the way to {goal}! Keep the ripples coming. {left} left."
+        "25% van {goal} gespaard! Nog {left} te gaan.",
+        "Eerste mijlpaal! {goal} is voor een kwart gespaard. Nog {left}."
       ],
       "caution": [
-        "25% of {goal} saved, even in a tight month. {left} to go.",
-        "A quarter of {goal} done! Keep it steady. {left} left."
+        "25% van {goal} gespaard, zelfs in een krappe maand. Nog {left}.",
+        "{goal} staat op 25%. Nog {left}, geen haast."
       ],
       "alert": [
-        "25% of {goal} saved! Let’s protect essentials while we keep going. {left} left.",
-        "A quarter of {goal} done. Great, even now. {left} to go."
+        "25% van {goal} gespaard! Laten we de basis beschermen terwijl we doorgaan. Nog {left}.",
+        "{goal} staat op 25%. De overige {left} kunnen wachten op rustigere dagen."
       ]
     },
     "goal.milestone50": {
       "calm": [
-        "Halfway to {goal}! {left} to go.",
-        "50% of {goal} saved. You’re on a roll! {left} left."
+        "Halverwege {goal}! Nog {left} te gaan.",
+        "De helft van {goal} is gespaard. Je bent lekker bezig! Nog {left}."
       ],
       "caution": [
-        "Halfway to {goal}, even with a tight budget! {left} to go.",
-        "50% of {goal}: {left} left. Steady pace."
+        "Halverwege {goal}, zelfs met een krap budget! Nog {left}.",
+        "50% van {goal}: nog {left}. Mooi rustig tempo."
       ],
       "alert": [
-        "Halfway to {goal}! Let’s focus on essentials for now, though. {left} left.",
-        "50% of {goal} saved. Amazing in a tight month. {left} to go."
+        "Halverwege {goal}! Maar voorlopig gaat de basis voor. Nog {left}.",
+        "{goal} op 50%. De overige {left} kunnen wachten op makkelijkere dagen."
       ]
     },
     "goal.milestone75": {
       "calm": [
-        "75% of {goal}! Only {left} left.",
-        "Three quarters to {goal}. The finish line is close! {left} to go."
+        "75% van {goal}! Nog maar {left}.",
+        "Nog maar {left} voor {goal}. Je kunt de finish al zien!"
       ],
       "caution": [
-        "75% of {goal}! {left} left, steady does it.",
-        "Three quarters of {goal} saved. Great focus. {left} to go."
+        "{goal} staat op 75%. Nog maar {left}.",
+        "Driekwart van {goal} gespaard. Mooie focus. Nog {left}."
       ],
       "alert": [
-        "75% of {goal} saved! Let’s finish the last {left} once money eases.",
-        "Three quarters of {goal}. Essentials first, then the final {left}."
+        "{goal} is voor 75% klaar. De laatste {left} kunnen nog even wachten.",
+        "{goal}: zo dichtbij, nog {left}. Geen haast."
       ]
     },
     "goal.milestone100": {
       "calm": [
-        "100%! {goal} is fully saved! 🎉",
-        "Milestone unlocked: {goal} complete!"
+        "100%! {goal} is helemaal gespaard!",
+        "Elke rimpeling telde: {goal} is klaar!"
       ],
       "caution": [
-        "{goal} reached 100%! Enjoy it wisely.",
-        "Finished: {goal}! Great job staying steady."
+        "{goal} heeft 100% bereikt! Geniet er verstandig van.",
+        "{goal} is klaar. Wat wordt de volgende rimpeling?"
       ],
       "alert": [
-        "{goal} is 100% saved! Let’s keep the rest for essentials.",
-        "You finished {goal}! Amazing, even this month."
+        "{goal} is 100% gespaard! Laten we de rest bewaren voor het nodige.",
+        "{goal} is klaar! Nu brengen we je budget weer in balans."
       ]
     },
     "goal.atRisk": {
       "calm": [
-        "{goal} is slipping: at this pace it lands on {date}. {perDay} a day fixes it.",
-        "Heads-up: {goal} may miss its deadline ({date} at this pace). Try {perDay} a day."
+        "{goal} loopt wat achter: in dit tempo wordt het {date}. Met {perDay} per dag kom je weer bij.",
+        "In dit tempo is {goal} pas klaar op {date}, later dan gepland. {perDay} per dag helpt."
       ],
       "caution": [
-        "{goal} is at risk: current pace finishes on {date}. {perDay} a day fixes it.",
-        "To save {goal} on time, aim for {perDay} a day. Right now it lands on {date}."
+        "{goal} komt in gevaar: in het huidige tempo ben je klaar op {date}. Met {perDay} per dag los je dat op.",
+        "{goal} haalt het zo niet op tijd ({date}). {perDay} per dag, of een nieuwe deadline?"
       ],
       "alert": [
-        "{goal} is at risk ({date} at this pace), and money is tight. Let’s move the deadline.",
-        "{goal} would finish on {date}. Let’s protect essentials and adjust the plan."
+        "{goal} komt in gevaar ({date} in dit tempo), en het geld is krap. Laten we de deadline verschuiven.",
+        "{goal} kan wachten. In dit tempo is het klaar op {date}, en dat is voorlopig prima."
       ]
     },
     "goal.contribution": {
       "calm": [
-        "+{amount} to {goal}! Now at {percent}%.",
-        "Saved {amount} for {goal}. {percent}% done!"
+        "+{amount} voor {goal}! Nu op {percent}%.",
+        "{amount} gespaard voor {goal}. Al {percent}% klaar!"
       ],
       "caution": [
-        "+{amount} to {goal} ({percent}%). Mind your daily room too.",
-        "Saved {amount} for {goal}. {percent}% done. Great discipline."
+        "+{amount} voor {goal} ({percent}%). Let ook op je dagruimte.",
+        "{amount} naar {goal}, nu {percent}%. Goed gedaan, zelfs in een krappe maand."
       ],
       "alert": [
-        "+{amount} to {goal} ({percent}%). Make sure essentials are covered.",
-        "Saved {amount} for {goal}, {percent}% done. Pause if pay day gets tight."
+        "+{amount} voor {goal} ({percent}%). Zorg dat het nodige gedekt is.",
+        "{goal} staat op {percent}% na {amount}. Mooi, maar de basis gaat voor."
       ]
     },
     "recurring.dueTomorrow": {
       "calm": [
-        "Reminder: {name} ({amount}) is due tomorrow.",
-        "Heads-up: {name} for {amount} comes out tomorrow."
+        "Herinnering: {name} ({amount}) moet morgen betaald worden.",
+        "Morgen: {name}, {amount}. Al meegerekend in je voorspelling."
       ],
       "caution": [
-        "{name} ({amount}) is due tomorrow. Keep that money aside.",
-        "Tomorrow: {name} for {amount}. Let’s keep today light."
+        "{name} ({amount}) moet morgen betaald worden. Zet dat geld alvast apart.",
+        "Morgen: {name} van {amount}. Laten we vandaag zuinig blijven."
       ],
       "alert": [
-        "{name} ({amount}) is due tomorrow, and money is tight. Protect it today.",
-        "Tomorrow: {amount} for {name}. Please don’t spend it today."
+        "{name} ({amount}) moet morgen betaald worden, en het geld is krap. Bescherm het vandaag.",
+        "Morgen gaat {amount} naar {name}. Geef het vandaag alsjeblieft niet uit."
       ]
     },
     "recurring.autoLogged": {
       "calm": [
-        "Logged {name} ({amount}) automatically.",
-        "{name}, {amount}: auto-logged. One less thing to do."
+        "{name} ({amount}) automatisch genoteerd.",
+        "{name}, {amount}: automatisch genoteerd. Eén ding minder om te doen."
       ],
       "caution": [
-        "{name} ({amount}) auto-logged. Today’s room adjusted.",
-        "{amount} for {name} logged. Let’s keep today light."
+        "{name} ({amount}) automatisch genoteerd. Je ruimte voor vandaag is aangepast.",
+        "{amount} voor {name} genoteerd. Laten we het vandaag rustig houden."
       ],
       "alert": [
-        "{name} ({amount}) auto-logged. Money is tight now. Essentials only.",
-        "Logged {name}: {amount}. Let’s protect what’s left."
+        "{name} ({amount}) automatisch genoteerd. Het geld is krap, dus alleen het nodige.",
+        "{name} genoteerd: {amount}. Laten we beschermen wat er over is."
       ]
     },
     "afford.yes": {
       "calm": [
-        "Yes! You can afford {amount}. You’ll still have {left} for today.",
-        "Go for it: {amount} fits. {left} left after."
+        "Ja! {amount} kun je betalen. Je houdt vandaag nog {left} over.",
+        "Ga ervoor: {amount} past. Daarna nog {left} over."
       ],
       "caution": [
-        "Yes, {amount} fits, leaving {left} today. Maybe skip extras after.",
-        "You can afford {amount}. {left} left. Keep the rest of today light."
+        "Ja, {amount} past, dan blijft er vandaag {left} over. Misschien daarna geen extra’s meer?",
+        "{amount} kan, met {left} over. Laten we morgen rustig aan doen."
       ],
       "alert": [
-        "Technically yes: {amount} leaves {left} today. But money is tight overall.",
-        "{amount} fits today, but leaves only {left}. Is it essential?"
+        "Technisch gezien ja: na {amount} blijft er vandaag {left} over. Maar het geld is krap.",
+        "{amount} past vandaag, maar dan blijft er maar {left} over. Is het echt nodig?"
       ]
     },
     "afford.tight": {
       "calm": [
-        "{amount} fits, but leaves just {left} today. Your call!",
-        "Possible: {amount}, then {left} left. A bit tight."
+        "{amount} past, maar dan blijft er vandaag maar {left} over. Jij beslist!",
+        "Krap maar te doen: {amount}, dan blijft er {left} over."
       ],
       "caution": [
-        "{amount} would leave only {left} today. Could it wait?",
-        "Tight: {amount} uses nearly all of today. {left} left."
+        "Na {amount} blijft er vandaag maar {left} over. Kan het wachten?",
+        "Hmm, na {amount} blijft er {left} over. Misschien een goedkopere optie?"
       ],
       "alert": [
-        "{amount} would leave {left}, and money is tight. I’d wait.",
-        "Very tight: {left} left after {amount}. Can it wait until pay day?"
+        "Na {amount} blijft er {left} over, en het geld is krap. Ik zou wachten.",
+        "Heel krap: nog maar {left} na {amount}. Kan het wachten tot betaaldag?"
       ]
     },
     "afford.no": {
       "calm": [
-        "Not today: {amount} is {short} more than your safe amount. Tomorrow maybe?",
-        "Hmm, {amount} goes {short} over today’s room. Want to wait a day?"
+        "Vandaag niet: {amount} is {short} meer dan je veilige bedrag. Morgen misschien?",
+        "Bijna! Je komt vandaag {short} tekort voor {amount}."
       ],
       "caution": [
-        "{amount} is {short} over today’s safe amount. Let’s wait.",
-        "Not today: {amount} is {short} too much. Could it wait until pay day?"
+        "{amount} is {short} meer dan het veilige bedrag van vandaag. Laten we wachten.",
+        "Vandaag niet: {amount} is {short} te veel. Kan het wachten tot betaaldag?"
       ],
       "alert": [
-        "No, {amount} is {short} over what’s safe, and money is tight.",
-        "Please skip it: {amount} goes {short} over."
+        "Nee, {amount} is {short} meer dan veilig is, en het geld is krap.",
+        "{amount} zou je budget pijn doen ({short} te veel). Laten we wachten tot betaaldag."
       ]
     },
     "split.result": {
       "calm": [
-        "{total} split {people, plural, one {# way} other {# ways}}: {each} each.",
-        "Each person pays {each}. Total {total}, {people, plural, one {# person} other {# people}}."
+        "{total} gedeeld door {people, plural, one {# persoon} other {# personen}}: {each} per persoon.",
+        "Verdeeld! {each} per persoon voor {total}."
       ],
       "caution": [
-        "{total} split {people, plural, one {# way} other {# ways}}: {each} each. Log only your share!",
-        "Your share: {each} of {total}."
+        "{total} gedeeld door {people, plural, one {# persoon} other {# personen}}: {each} per persoon. Voer alleen je eigen deel in!",
+        "Iedereen betaalt {each} van {total}. Zal ik jouw deel invoeren?"
       ],
       "alert": [
-        "Your share is {each} of {total}. Make sure it fits today.",
-        "{each} each for {people, plural, one {# person} other {# people}}. Money’s tight, so let’s log just your part."
+        "Jouw deel is {each} van {total}. Check of dat vandaag past.",
+        "{each} per persoon voor {people, plural, one {# persoon} other {# personen}}. Het geld is krap, dus voer alleen jouw deel in."
       ]
     },
     "summary.weekly": {
       "calm": [
-        "This week: {spent} spent. Top category: {category} ({amount}).",
-        "Weekly ripple: {spent} total, mostly {category} ({amount})."
+        "Deze week: {spent} uitgegeven. Topcategorie: {category} ({amount}).",
+        "Fijne week! {spent} in totaal, waarvan {amount} aan {category}."
       ],
       "caution": [
-        "This week: {spent}. {category} took {amount}. Let’s watch it.",
-        "Weekly recap: {spent} spent, {amount} on {category}. A little high."
+        "Deze week: {spent}. {category} kostte {amount}. Laten we dat in de gaten houden.",
+        "{spent} deze week. Op {category} ({amount}) valt het meest te besparen."
       ],
       "alert": [
-        "This week: {spent}, too high for your budget. {category} was {amount}.",
-        "Weekly recap: {spent}. Let’s cut {category} ({amount}) next week."
+        "Deze week: {spent}, te veel voor je budget. {category} was {amount}.",
+        "Weekoverzicht: {spent}. Volgende week minderen we op {category} ({amount})."
       ]
     },
     "summary.weeklyBetter": {
       "calm": [
-        "{spent} this week, {percent}% less than last week. Lovely!",
-        "You spent {percent}% less than last week ({spent}). Calm waters!"
+        "{spent} deze week, {percent}% minder dan vorige week. Heerlijk!",
+        "Betere week! {percent}% minder uitgegeven, {spent} in totaal."
       ],
       "caution": [
-        "{percent}% less than last week ({spent}). Good direction!",
-        "Down {percent}%: {spent}. Keep it up."
+        "{percent}% minder dan vorige week ({spent}). Goede richting!",
+        "Beter: {percent}% lager, {spent} in totaal. Laten we dit tempo vasthouden."
       ],
       "alert": [
-        "{percent}% less than last week. That really helps right now.",
-        "Down {percent}%: {spent}. Keep going, we need it."
+        "{percent}% minder dan vorige week. Dat helpt nu echt.",
+        "{percent}% lager, {spent} in totaal. Zo halen we betaaldag."
       ]
     },
     "summary.weeklyWorse": {
       "calm": [
-        "{spent} this week, {percent}% more than last week. No worries, let’s balance.",
-        "Up {percent}% from last week ({spent}). A lighter week ahead?"
+        "{spent} deze week, {percent}% meer dan vorige week. Geen zorgen, we brengen het in balans.",
+        "{percent}% meer dan vorige week ({spent}). Een rustigere week voor de boeg?"
       ],
       "caution": [
-        "{percent}% more than last week: {spent}. Let’s slow down.",
-        "Up {percent}% ({spent}). Let’s trim a little next week."
+        "{percent}% meer dan vorige week: {spent}. Laten we afremmen.",
+        "Deze week lag {percent}% hoger. Laten we één ding zoeken om te schrappen."
       ],
       "alert": [
-        "{percent}% more than last week, and money is tight. Let’s cut back.",
-        "Up {percent}%: {spent}. Next week needs to be lighter."
+        "{percent}% meer dan vorige week, en het geld is krap. Laten we minderen.",
+        "{spent}, {percent}% hoger. Laten we een paar uitgavenvrije dagen plannen."
       ]
     },
     "summary.monthly": {
       "calm": [
-        "This cycle: {spent} spent, {saved} saved. Top category: {category}.",
-        "Monthly recap: {spent} out, {saved} into goals. {category} led."
+        "Deze periode: {spent} uitgegeven, {saved} gespaard. Topcategorie: {category}.",
+        "Periode klaar! {spent} uitgegeven, {saved} gespaard. Grootste post: {category}."
       ],
       "caution": [
-        "This cycle: {spent} spent, {saved} saved. {category} was heavy.",
-        "Monthly recap: {spent}, {saved} saved. Let’s plan {category} better next cycle."
+        "Deze periode: {spent} uitgegeven, {saved} gespaard. {category} tikte flink aan.",
+        "{spent} deze periode, {saved} gespaard. {category} verdient een budgetcheck."
       ],
       "alert": [
-        "This cycle: {spent} spent, {saved} saved. Let’s plan a calmer next cycle, starting with {category}.",
-        "Tough month: {spent}, {saved} saved. {category} needs a lower budget."
+        "Zware maand: {spent} uitgegeven, {saved} gespaard. {category} heeft een lager budget nodig.",
+        "Overzicht: {spent}, {saved} gespaard, vooral aan {category}. Nieuwe periode, nieuwe start."
       ]
     },
     "tip.general": {
       "calm": [
-        "Tip: log spends right away. Ten seconds now, a clear picture later.",
-        "Tip: a 24-hour pause before buying extras saves surprisingly much."
+        "Tip: voer uitgaven meteen in. Tien seconden nu, later een helder beeld.",
+        "Tip: vier dagen zonder uitgaven. Dat zijn echte overwinningen."
       ],
       "caution": [
-        "Tip: pick one category to trim this week.",
-        "Tip: plan meals for three days. It cuts food costs fast."
+        "Tip: kies deze week één categorie om op te besparen.",
+        "Tip: check je abonnementen. Eentje die je vergeten bent, kost je misschien geld."
       ],
       "alert": [
-        "Tip: list your essentials until pay day. Everything else can wait.",
-        "Tip: try a no-spend day tomorrow. It buys real breathing room."
+        "Tip: schrijf op wat je echt nodig hebt tot betaaldag. De rest kan wachten.",
+        "Tip: vraag je voor elke aankoop af: kan dit wachten tot betaaldag?"
       ]
     },
     "tip.food": {
       "calm": [
-        "Food tip: brewing coffee at home a few days a week adds up nicely.",
-        "Food tip: batch-cook once, eat well three times."
+        "Eettip: kook één keer, eet drie keer lekker.",
+        "Eettip: een paar dagen per week thuis koffie zetten scheelt mooi wat."
       ],
       "caution": [
-        "Food tip: delivery fees add up. Try picking up instead.",
-        "Food tip: set a weekly food amount and check it midweek."
+        "Eettip: bezorgkosten tellen op. Haal je eten liever zelf op.",
+        "Eettip: neem deze week drie dagen je lunch mee."
       ],
       "alert": [
-        "Food tip: plan meals from your pantry until pay day.",
-        "Food tip: skip delivery entirely this week."
+        "Eettip: plan je maaltijden tot betaaldag met wat je in huis hebt.",
+        "Eettip: kook grote porties en bewaar de restjes."
       ]
     },
     "tip.transport": {
       "calm": [
-        "Transport tip: short trips on foot are free and good for you.",
-        "Transport tip: combine errands into one trip."
+        "Vervoertip: pak de fiets voor korte ritjes. Gratis en gezond.",
+        "Vervoertip: een ov-abonnement kan goedkoper zijn dan losse ritten."
       ],
       "caution": [
-        "Transport tip: try public transport for one commute this week.",
-        "Transport tip: plan routes to avoid surge pricing."
+        "Vervoertip: probeer deze week één keer het ov voor een vaste rit.",
+        "Vervoertip: loop ritjes van minder dan een kwartier."
       ],
       "alert": [
-        "Transport tip: essential trips only until pay day.",
-        "Transport tip: public transport or walking this week."
+        "Vervoertip: tot betaaldag alleen noodzakelijke ritten.",
+        "Vervoertip: doe al je boodschappen en klusjes op één dag."
       ]
     },
     "tip.subscriptions": {
       "calm": [
-        "Subscription tip: review them once a month and cancel what you don’t use.",
-        "Subscription tip: share family plans with friends or family."
+        "Abonnementstip: loop ze één keer per maand door en zeg op wat je niet gebruikt.",
+        "Abonnementstip: wissel streamingdiensten af in plaats van ze allemaal te houden."
       ],
       "caution": [
-        "Subscription tip: pause one service this month.",
-        "Subscription tip: look for subscriptions you forgot about."
+        "Abonnementstip: pauzeer deze maand één dienst.",
+        "Abonnementstip: zeg proefabonnementen op voordat ze geld kosten."
       ],
       "alert": [
-        "Subscription tip: pause every non-essential subscription until pay day.",
-        "Subscription tip: cancel anything you haven’t used this month."
+        "Abonnementstip: pauzeer tot betaaldag elk abonnement dat niet nodig is.",
+        "Abonnementstip: kijk wat er vóór betaaldag verlengd wordt."
       ]
     },
     "tip.impulse": {
       "calm": [
-        "Impulse tip: put it in the cart, wait 24 hours, then decide.",
-        "Impulse tip: ask how many hours of work this purchase costs."
+        "Impulstip: leg het in je winkelmandje, wacht 24 uur en beslis dan.",
+        "Impulstip: houd een verlanglijstje bij. Koop alleen wat er een week op blijft staan."
       ],
       "caution": [
-        "Impulse tip: wait until tomorrow before any extra purchase.",
-        "Impulse tip: ask me “Can I afford this?” before buying."
+        "Impulstip: vraag me “Kan ik dit betalen?” voordat je iets koopt.",
+        "Impulstip: zet uitverkoopmeldingen voorlopig op stil."
       ],
       "alert": [
-        "Impulse tip: no extra purchases until pay day. Wishlist it instead.",
-        "Impulse tip: delete shopping apps for a while."
+        "Impulstip: geen extra aankopen tot betaaldag. Zet het op je verlanglijstje.",
+        "Impulstip: is het niet nodig, dan wacht het."
       ]
     },
     "encourage.streak": {
       "calm": [
-        "{days, plural, one {# day} other {# days}} logging streak! Love the consistency.",
-        "You’ve logged {days, plural, one {# day} other {# days}} in a row. Small habit, big clarity."
+        "{days, plural, one {# dag} other {# dagen}} op rij ingevoerd! Wat een doorzetter.",
+        "Je hebt {days, plural, one {# dag} other {# dagen}} op rij ingevoerd. Kleine gewoonte, veel overzicht."
       ],
       "caution": [
-        "{days, plural, one {# day} other {# days}} logging streak. That’s exactly what tight weeks need.",
-        "Streak: {days, plural, one {# day} other {# days}}. Your forecasts are sharp."
+        "{days, plural, one {# dag} other {# dagen}} op rij ingevoerd. Precies wat krappe weken nodig hebben.",
+        "Reeks: {days, plural, one {# dag} other {# dagen}}. Je voorspellingen zijn scherp."
       ],
       "alert": [
-        "{days, plural, one {# day} other {# days}} streak, even when it’s hard. That matters.",
-        "Logging {days, plural, one {# day} other {# days}} in a row helps me protect you."
+        "{days, plural, one {# dag} other {# dagen}} op rij, ook als het zwaar is. Dat telt.",
+        "{days, plural, one {# dag} other {# dagen}} op rij invoeren helpt me je te beschermen."
       ]
     },
     "encourage.general": {
       "calm": [
-        "You’re doing great. Calm money, calm mind.",
-        "Every small choice is a ripple in the right direction."
+        "Je doet het geweldig. Rustig geld, rustig hoofd.",
+        "Elke kleine keuze is een rimpeling in de goede richting."
       ],
       "caution": [
-        "Tight weeks happen. You’re handling it.",
-        "One careful day at a time. You’ve got this."
+        "Krappe weken horen erbij. Jij hebt het onder controle.",
+        "Eén voorzichtige dag tegelijk. Dit kun jij."
       ],
       "alert": [
-        "This is a tough stretch, but you’re not alone. Let’s go day by day.",
-        "Money’s tight, and you’re still showing up. That counts."
+        "Het is nu even zwaar, maar je staat er niet alleen voor. We doen het dag voor dag.",
+        "Adem in. We maken samen een plan."
       ]
     },
     "encourage.underBudget": {
       "calm": [
-        "{category} is under budget. Nicely done!",
-        "You kept {category} low this cycle. Great job!"
+        "{category} blijft onder het budget. Goed gedaan!",
+        "Onder het budget bij {category}. Dat is een rimpeling om te vieren."
       ],
       "caution": [
-        "{category} is under budget. That helps balance the rest.",
-        "Nice: {category} stays low."
+        "{category} blijft onder het budget. Dat helpt de rest in balans te houden.",
+        "{category} is een lichtpuntje deze periode."
       ],
       "alert": [
-        "{category} is under budget. Great, every bit helps right now.",
-        "Good news in a tight month: {category} is low."
+        "{category} blijft onder het budget. Top, alles helpt nu.",
+        "{category} blijft rustig, ook als de rest dat niet is."
       ]
     },
     "error.offline": {
       "calm": [
-        "You’re offline. I’ll save everything and sync later.",
-        "No internet right now. Your entries are safe on this device."
+        "Je bent offline. Ik bewaar alles en synchroniseer later.",
+        "Geen bereik? Geen probleem. Ik haal het later in."
       ],
       "caution": [
-        "Offline right now. Your logs are saved on this device.",
-        "Can’t reach the internet. I’ll sync your spends later."
+        "Nu offline. Je invoer is opgeslagen op dit apparaat.",
+        "Je bent offline. Waarschuwingen kunnen later komen, dus kijk snel weer even."
       ],
       "alert": [
-        "You’re offline. Keep logging; the numbers matter now.",
-        "No internet. I’ll sync as soon as you’re back."
+        "Je bent offline. Blijf invoeren, de getallen tellen nu.",
+        "Verbinding weg. Waarschuwingen komen terug zodra je online bent."
       ]
     },
     "error.aiUnavailable": {
       "calm": [
-        "My chat brain is napping. Here’s what I know from your numbers.",
-        "I can’t reach my AI helper right now, but your numbers are ready."
+        "Mijn chatbrein doet een dutje. Dit weet ik uit je cijfers.",
+        "De AI is offline, maar de basisvragen kan ik nog steeds beantwoorden."
       ],
       "caution": [
-        "AI is unavailable. Quick answers still work.",
-        "Can’t chat freely right now. Choose a question below."
+        "AI is niet beschikbaar. Snelle antwoorden werken nog.",
+        "Beperkte modus: de knoppen hieronder geven nog steeds exacte antwoorden."
       ],
       "alert": [
-        "AI is down, but your warnings still work. Check the quick answers.",
-        "Can’t chat right now. Your safe-to-spend is still accurate."
+        "AI ligt eruit, maar je waarschuwingen werken nog. Bekijk de snelle antwoorden.",
+        "Chatten lukt nu niet. Je veilige bedrag voor vandaag klopt nog steeds."
       ]
     },
     "error.invalidAmount": {
       "calm": [
-        "Hmm, that amount doesn’t look right. Try just the number.",
-        "I couldn’t read that amount. Something like 25000 works."
+        "Hmm, dat bedrag ziet er niet goed uit. Probeer alleen het getal.",
+        "Oeps, alleen cijfers graag."
       ],
       "caution": [
-        "That amount didn’t work. Try digits only, like 15000.",
-        "I couldn’t understand the amount. One more try?"
+        "Ik begreep het bedrag niet. Nog een poging?",
+        "Het bedrag moet een positief getal zijn."
       ],
       "alert": [
-        "That amount isn’t valid. Please enter it again so the numbers stay exact.",
-        "I couldn’t read the amount. Digits only, please."
+        "Dat bedrag is ongeldig. Voer het opnieuw in, zodat de cijfers kloppen.",
+        "Voer het bedrag opnieuw in, een getal boven nul."
       ]
     },
     "error.notUnderstood": {
       "calm": [
-        "I didn’t catch that. Try “Can I afford 50000?” or tap a question below.",
-        "Hmm, I’m not sure what you mean. Pick a quick question?"
+        "Dat snapte ik niet. Vraag bijvoorbeeld “Hoeveel kan ik vandaag uitgeven?” of tik hieronder op een vraag.",
+        "Kun je het anders zeggen? Met geldvragen ben ik het best."
       ],
       "caution": [
-        "I didn’t understand. Try “How much can I spend today?”",
-        "Sorry, that one went over my head. Tap a quick question?"
+        "Sorry, dat ging me boven de pet. Tik op een snelle vraag?",
+        "Hmm, weet ik niet zeker. Vraag me naar je budget, je doelen of wanneer je geld op is."
       ],
       "alert": [
-        "I didn’t catch that. Tap “Safe today” for your most important number.",
-        "Sorry, I missed that. Try “Can I afford 20000?”"
+        "Dat snapte ik niet. De snelle vragen hieronder geven exacte antwoorden.",
+        "Hmm, vraag me gerust hoeveel je vandaag veilig kunt uitgeven."
       ]
     },
     "onboarding.welcome": {
       "calm": [
-        "Hi, I’m Plip! I’ll help your money last until pay day.",
-        "Welcome to Ripplewise! Small spends, big ripples. Let’s set things up."
+        "Hoi, ik ben Plip! Ik help je om je geld tot betaaldag te laten duren.",
+        "Hallo! Ik ben Plip, je geldmaatje. Dit duurt maar twee minuten."
       ],
       "caution": [
-        "Hi, I’m Plip! Let’s set up your budget so I can warn you early.",
-        "Welcome! A quick setup and I’ll start guarding your pay day."
+        "Hoi, ik ben Plip! Laten we je budget instellen, zodat ik je op tijd kan waarschuwen.",
+        "Welkom! Even snel instellen en ik bewaak je betaaldag."
       ],
       "alert": [
-        "Hi, I’m Plip. Let’s set things up fast so I can help right away.",
-        "Welcome! A short setup, then we’ll get your month under control."
+        "Hoi, ik ben Plip. Laten we snel alles instellen, zodat ik meteen kan helpen.",
+        "Welkom. Stap voor stap zorgen we dat je geld genoeg is."
       ]
     },
     "onboarding.language": {
       "calm": [
-        "Pick your language. I’ll speak it everywhere, even in notifications.",
-        "Which language feels like home? Choose below."
+        "Kies je taal. Ik gebruik hem overal, zelfs in meldingen.",
+        "Welke taal voelt als thuis? Kies hieronder."
       ],
       "caution": [
-        "Choose your language so warnings are crystal clear.",
-        "Pick a language. I’ll use it for every tip and alert."
+        "Kies je taal, dan zijn waarschuwingen glashelder.",
+        "Kies een taal. Je kunt later wisselen."
       ],
       "alert": [
-        "Choose your language so you never miss an important warning.",
-        "Pick a language. Alerts need to be instantly clear."
+        "Kies je taal, zodat je geen belangrijke waarschuwing mist.",
+        "Kies de taal die je het best begrijpt."
       ]
     },
     "onboarding.currency": {
       "calm": [
-        "Which currency do you use? I’ll format everything for it.",
-        "Pick your currency and timezone. I guessed them already."
+        "Welke valuta gebruik je? Ik pas alles erop aan.",
+        "Kies je valuta en tijdzone. Ik heb ze al geraden."
       ],
       "caution": [
-        "Choose your currency so every number is exact.",
-        "Confirm your currency and timezone. Dates and amounts depend on them."
+        "Kies je valuta, zodat elk getal klopt.",
+        "Je tijdzone telt voor de daglimieten. Check hem hier."
       ],
       "alert": [
-        "Choose your currency and timezone. Exact numbers matter.",
-        "Confirm your currency so warnings use the right amounts."
+        "Kies je valuta en tijdzone. Exacte cijfers tellen.",
+        "Kies je tijdzone. Die bepaalt wanneer elke dag opnieuw begint."
       ]
     },
     "onboarding.income": {
       "calm": [
-        "How much comes in each month, and on which day? That’s your cycle.",
-        "Tell me your monthly income and pay day. I’ll plan from there."
+        "Hoeveel komt er elke maand binnen, en op welke dag? Dat is je periode.",
+        "Wanneer krijg je geld? Ik zorg dat het tot dan genoeg is."
       ],
       "caution": [
-        "Enter your income and pay day so I can spot tight spots early.",
-        "Your income and pay day drive every forecast. Let’s add them."
+        "Vul je inkomen en betaaldag in, zodat ik krappe momenten vroeg zie.",
+        "Betaaldag telt: dan begint je periode opnieuw."
       ],
       "alert": [
-        "Add your income and pay day so I can warn you in time.",
-        "How much comes in, and when? I need it to protect your month."
+        "Vul je inkomen en betaaldag in, zodat ik je op tijd kan waarschuwen.",
+        "Betaaldag en inkomen: de twee belangrijkste getallen."
       ]
     },
     "onboarding.budgets": {
       "calm": [
-        "Set budgets for your main categories. You can change them anytime.",
-        "How much for food, transport and fun? Rough guesses are fine."
+        "Stel budgetten in voor je belangrijkste categorieën. Je kunt ze altijd aanpassen.",
+        "Hoeveel voor eten, vervoer en plezier? Een ruwe schatting is prima."
       ],
       "caution": [
-        "Set category budgets so I can warn you before you overspend.",
-        "Food and transport budgets first. They’re the usual ripples."
+        "Stel categoriebudgetten in, zodat ik je waarschuw voordat je te veel uitgeeft.",
+        "Kies limieten die realistisch voelen, niet streng."
       ],
       "alert": [
-        "Let’s set budgets now. They’re your early warning system.",
-        "Budget food and transport first. That’s where money leaks."
+        "Laten we nu budgetten instellen. Ze zijn je vroege waarschuwingssysteem.",
+        "Eerst budgetten voor eten en vervoer. Daar lekt het meeste geld weg."
       ]
     },
     "onboarding.goal": {
       "calm": [
-        "Saving for something? Add a goal and I’ll plan it with you.",
-        "Dreaming of something? Make it a goal!"
+        "Spaar je ergens voor? Voeg een doel toe en ik plan het met je.",
+        "Droom je ergens van? Maak er een doel van!"
       ],
       "caution": [
-        "Want a savings goal? I’ll make sure it fits your budget.",
-        "Add a goal if you like. I’ll keep it realistic."
+        "Een spaardoel? Ik zorg dat het in je budget past.",
+        "Een klein doel is een prima begin. Wil je er een?"
       ],
       "alert": [
-        "Goals can wait if money is tight. You can add one later.",
-        "Want to add a small goal? Totally optional."
+        "Doelen kunnen wachten als het geld krap is. Je kunt er later een toevoegen.",
+        "Een noodpotje is een mooi eerste doel, ook een heel klein."
       ]
     },
     "onboarding.done": {
       "calm": [
-        "All set! Log your first spend and watch the ripples.",
-        "You’re ready! Your dashboard is waiting."
+        "Klaar! Voer je eerste uitgave in en kijk naar de rimpelingen.",
+        "Helemaal klaar. Ik ben er wanneer je me nodig hebt."
       ],
       "caution": [
-        "All set! Log daily and I’ll warn you early.",
-        "Setup done. Check your safe-to-spend each morning."
+        "Alles staat klaar! Voer dagelijks in en ik waarschuw je op tijd.",
+        "Instellen gelukt. Check elke ochtend je veilige bedrag."
       ],
       "alert": [
-        "All set. Let’s look at today’s safe amount right away.",
-        "Setup done. I’ll watch your budget closely from now on."
+        "Alles klaar. Laten we meteen naar je veilige bedrag van vandaag kijken.",
+        "Klaar! We doen het dag voor dag."
       ]
     },
     "notifications.ask": {
       "calm": [
-        "Can I send you gentle warnings before you overspend?",
-        "Want a heads-up when a budget gets close? Turn on notifications."
+        "Mag ik je zachtjes waarschuwen voordat je te veel uitgeeft?",
+        "Meldingen aanzetten? Ik houd ze zeldzaam en nuttig."
       ],
       "caution": [
-        "Notifications help me warn you before budgets run out. Allow them?",
-        "Let me alert you early. Turn on notifications?"
+        "Met meldingen kan ik je waarschuwen voordat budgetten op zijn. Toestaan?",
+        "Wil je een waarschuwing bij 80% van een budget? Sta meldingen toe."
       ],
       "alert": [
-        "Please allow notifications. Money is tight and warnings matter.",
-        "Turn on notifications so I can warn you in time."
+        "Sta alsjeblieft meldingen toe. Het geld is krap en waarschuwingen tellen.",
+        "Meldingen zijn nu je vangnet. Toestaan?"
       ]
     },
     "notifications.enabled": {
       "calm": [
-        "Notifications on! I’ll only ping you when it matters.",
-        "Done! You’ll get gentle heads-ups."
+        "Meldingen staan aan! Ik laat alleen iets horen als het ertoe doet.",
+        "Top, nu kan ik je bereiken. Geen spam, beloofd."
       ],
       "caution": [
-        "Notifications on. I’ll warn you at 80% budgets and pace changes.",
-        "Enabled! You’ll hear from me before things get tight."
+        "Meldingen staan aan. Ik waarschuw je bij 80% van een budget en als je tempo verandert.",
+        "Aan! Je hoort van me voordat het krap wordt."
       ],
       "alert": [
-        "Notifications on. I’ll alert you right away if things get worse.",
-        "Enabled. You won’t miss an urgent warning."
+        "Meldingen staan aan. Ik laat het je meteen weten als het erger wordt.",
+        "Geregeld. Dringende waarschuwingen bereiken je ook als de app dicht is."
       ]
     },
     "notifications.denied": {
       "calm": [
-        "No notifications, no problem. I’ll show warnings here instead.",
-        "Okay! You’ll find all warnings in the app."
+        "Geen meldingen, geen probleem. Ik laat waarschuwingen hier zien.",
+        "Oké. Je kunt meldingen later aanzetten in Instellingen."
       ],
       "caution": [
-        "Okay, no notifications. Please check in daily so warnings don’t slip by.",
-        "Got it. Warnings will show in the app only."
+        "Oké, geen meldingen. Kijk dan dagelijks even, zodat je geen waarschuwing mist.",
+        "Begrepen. Open de app dagelijks om vroege waarschuwingen te zien."
       ],
       "alert": [
-        "Okay. Money is tight, so please open the app daily for warnings.",
-        "No notifications. Check your dashboard every day, please."
+        "Oké. Het geld is krap, dus open de app alsjeblieft dagelijks voor waarschuwingen.",
+        "Oké. Ik laat dringende waarschuwingen zien zodra je de app opent."
       ]
     },
     "quietHours.set": {
       "calm": [
-        "Quiet hours set: no pings from {start} to {end}.",
-        "Shh! I’ll stay quiet between {start} and {end}."
+        "Stille uren ingesteld: geen meldingen van {start} tot {end}.",
+        "Sst! Tussen {start} en {end} ben ik stil."
       ],
       "caution": [
-        "Quiet hours set: {start} to {end}. Warnings wait until morning.",
-        "No pings from {start} to {end}. I’ll save warnings for later."
+        "Stille uren ingesteld: {start} tot {end}. Waarschuwingen wachten tot daarna.",
+        "Geen meldingen van {start} tot {end}. Waarschuwingen bewaar ik voor later."
       ],
       "alert": [
-        "Quiet hours set: {start} to {end}. Urgent warnings will wait until {end}.",
-        "No pings from {start} to {end}. Check the app if you’re worried."
+        "Stille uren ingesteld: {start} tot {end}. Ook dringende waarschuwingen wachten tot {end}.",
+        "Geen meldingen van {start} tot {end}. Open de app als je je zorgen maakt."
       ]
     },
     "reminder.daily": {
       "calm": [
-        "How was today? Logging takes ten seconds.",
-        "Daily ripple check: anything to add today?"
+        "Hoe was je dag? Invoeren duurt tien seconden.",
+        "Snelle vraag: heb je vandaag iets uitgegeven?"
       ],
       "caution": [
-        "Quick check-in: log today’s spends so warnings stay early.",
-        "Ten seconds now keeps tomorrow’s numbers right."
+        "Even checken: voer je uitgaven van vandaag in, dan komen waarschuwingen op tijd.",
+        "Vandaag iets uitgegeven? Je voorspelling heeft het nodig."
       ],
       "alert": [
-        "Please log today’s spends. Money is tight and every number counts.",
-        "Daily check-in: let’s keep the forecast exact."
+        "Voer je uitgaven van vandaag in. Het geld is krap en elk getal telt.",
+        "Even inchecken. Voer je uitgaven van vandaag in, zodat ik je kan beschermen."
       ]
     }
   }

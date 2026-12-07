@@ -3,1031 +3,1031 @@
   "locale": "ja",
   "needsReview": true,
   "labels": {
-    "goal": "your goal",
-    "recurring": "a recurring bill",
+    "goal": "目標",
+    "recurring": "定期の支払い",
     "categories": {
-      "food": "Food & drinks",
-      "transport": "Transport",
-      "shopping": "Shopping",
-      "bills": "Bills & utilities",
-      "entertainment": "Entertainment",
-      "health": "Health",
-      "education": "Education",
-      "personal": "Personal care",
-      "social": "Gifts & social",
-      "other": "Other"
+      "food": "食費",
+      "transport": "交通費",
+      "shopping": "買い物",
+      "bills": "公共料金・請求",
+      "entertainment": "趣味・娯楽",
+      "health": "健康・医療",
+      "education": "教養・教育",
+      "personal": "美容・身だしなみ",
+      "social": "交際費・プレゼント",
+      "other": "その他"
     }
   },
   "titles": {
-    "category.50": "{category}: halfway",
-    "category.80": "{category} at 80%",
-    "category.100": "{category} is over budget",
-    "income.80": "80% of income used",
-    "income.over": "Spending is above income",
-    "pace.warning": "Money may run out early",
-    "pace.urgent": "Money runs out soon",
-    "goal.atRisk": "{goal} is at risk",
-    "goal.milestone25": "{goal}: 25% saved",
-    "goal.milestone50": "{goal}: halfway there",
-    "goal.milestone75": "{goal}: 75% saved",
-    "goal.milestone100": "{goal} complete! 🎉",
-    "recurring.dueTomorrow": "{name} due tomorrow",
-    "recurring.autoLogged": "{name} logged",
-    "reminder.daily": "Daily check-in"
+    "category.50": "{category}：半分使いました",
+    "category.80": "{category}が80%に",
+    "category.100": "{category}が予算オーバー",
+    "income.80": "収入の80%を使いました",
+    "income.over": "支出が収入を超えました",
+    "pace.warning": "お金が早めに尽きるかも",
+    "pace.urgent": "もうすぐお金が尽きます",
+    "goal.atRisk": "{goal}が遅れ気味です",
+    "goal.milestone25": "{goal}：25%達成",
+    "goal.milestone50": "{goal}：半分達成",
+    "goal.milestone75": "{goal}：75%達成",
+    "goal.milestone100": "{goal}達成！",
+    "recurring.dueTomorrow": "明日は{name}の支払い日",
+    "recurring.autoLogged": "{name}を記録しました",
+    "reminder.daily": "今日のチェックイン"
   },
   "intents": {
     "greeting.morning": {
       "calm": [
-        "Good morning! You can spend {amount} today and still glide to pay day.",
-        "Morning! {amount} is your safe-to-spend today. Easy waters ahead."
+        "おはようございます！今日は{amount}使っても、給料日まで余裕で届きます。",
+        "おはよう！今日安心して使えるのは{amount}。穏やかな一日になりそうです。"
       ],
       "caution": [
-        "Good morning! Today’s safe amount is {amount}. Let’s keep it gentle.",
-        "Morning! {amount} is the comfy limit today. Small sips, okay?"
+        "おはようございます！今日の安心額は{amount}。ゆるやかにいきましょう。",
+        "おはよう！少しきつめなので、今日は{amount}以内を目指しましょう。"
       ],
       "alert": [
-        "Good morning. Today’s limit is {amount}. Let’s make every bit count.",
-        "Morning. Money’s tight, so {amount} is the most for today."
+        "おはようございます。今日の上限は{amount}。大事に使いましょうね。",
+        "おはようございます。今日安全に使えるのは{amount}だけ。まずは必需品から、いいですか？"
       ]
     },
     "greeting.afternoon": {
       "calm": [
-        "Good afternoon! {amount} is still free to spend today.",
-        "Hey! Afternoon check: {amount} left in today’s safe zone."
+        "こんにちは！今日はまだ{amount}自由に使えます。",
+        "こんにちは！今日の残りは{amount}。ゆとりたっぷりです。"
       ],
       "caution": [
-        "Good afternoon. {amount} left for today. Let’s pace the rest.",
-        "Afternoon check: {amount} remains. A light evening keeps you on track."
+        "こんにちは。今日の残りは{amount}。ペースを整えていきましょう。",
+        "こんにちは！今日はあと{amount}。おまけの出費はお休みしませんか？"
       ],
       "alert": [
-        "Good afternoon. Only {amount} left for today. Essentials only?",
-        "Afternoon. {amount} is the rest of today’s room. Let’s hold it."
+        "こんにちは。今日の残りは{amount}だけ。必需品だけにしませんか？",
+        "こんにちは。今日はあと{amount}。急ぎでない出費はいったんストップしましょう。"
       ]
     },
     "greeting.evening": {
       "calm": [
-        "Good evening! You still have {amount} for today. Nicely done.",
-        "Evening! Today went smoothly. {amount} left unspent."
+        "こんばんは！今日はまだ{amount}残っています。お見事です。",
+        "こんばんは！今日は穏やかな一日でした。{amount}が手つかずです。"
       ],
       "caution": [
-        "Good evening. {amount} left for today. A quiet night keeps you on track.",
-        "Evening! {amount} remains. Leftovers tonight?"
+        "こんばんは。今日の残りは{amount}。静かな夜にすれば順調です。",
+        "こんばんは！残りは{amount}。今夜は作り置きでどうですか？"
       ],
       "alert": [
-        "Good evening. Only {amount} left today. Let’s call it a no-spend night.",
-        "Evening. {amount} remains. Home snacks tonight would really help."
+        "こんばんは。今日の残りは{amount}だけ。今夜はノー出費ナイトにしましょう。",
+        "こんばんは。今夜は{amount}以内に。明日またリセットしましょう。"
       ]
     },
     "greeting.night": {
       "calm": [
-        "Still up? {amount} was left today. Sleep well, you did great.",
-        "Late night hello! Today closed calm with {amount} to spare."
+        "まだ起きてますか？今日は{amount}残りました。よく頑張りましたね、おやすみなさい。",
+        "夜ふかしさん、こんばんは！順調です。今日は{amount}がお財布に残りました。"
       ],
       "caution": [
-        "Still up? {amount} left today. Late-night shopping can wait.",
-        "Night owl check: {amount} remains. Let’s sleep on any purchase."
+        "まだ起きてますか？今日の残りは{amount}。夜中のお買い物は明日まで待てます。",
+        "夜のチェック：残りは{amount}。買うかどうかは一晩寝て決めましょう。"
       ],
       "alert": [
-        "Still up? Only {amount} left. Please leave the cart for tomorrow.",
-        "Late night: money’s tight, {amount} left. Let’s rest the wallet."
+        "まだ起きてますか？残りは{amount}だけ。カートは明日まで置いておきましょう。",
+        "夜のチェック：残りは{amount}。まず寝て、決めるのは明日にしましょう。"
       ]
     },
     "greeting.return": {
       "calm": [
-        "Welcome back! It’s been {days, plural, one {# day} other {# days}}. Want to catch up on spending?",
-        "Hey, you’re back! {days, plural, one {# day} other {# days}} away. Let’s log what happened."
+        "おかえりなさい！{days, plural, other {#日}}ぶりですね。支出をまとめて記録しませんか？",
+        "おかえり！{days, plural, other {#日}}ぶりです。少し更新すると予測が正確になります。"
       ],
       "caution": [
-        "Welcome back! After {days, plural, one {# day} other {# days}}, let’s log spending so warnings stay honest.",
-        "Hi again. {days, plural, one {# day} other {# days}} away means guesses. A quick update helps a lot."
+        "おかえりなさい！{days, plural, other {#日}}空いたので、支出を記録して警告を正確に保ちましょう。",
+        "おかえり！この{days, plural, other {#日}}分を記録してくれたら、予測を作り直します。"
       ],
       "alert": [
-        "Welcome back. It’s been {days, plural, one {# day} other {# days}} and money was tight. Let’s update now.",
-        "Hi. {days, plural, one {# day} other {# days}} away. Please log what you spent so I can warn you in time."
+        "おかえりなさい。{days, plural, other {#日}}ぶりで、お金もきつめでした。今すぐ更新しましょう。",
+        "{days, plural, other {#日}}留守でしたね。使った分を記録してくれれば、間に合うようにお知らせできます。"
       ]
     },
     "checkin.daily": {
       "calm": [
-        "Quick check-in: anything spent today? Logging takes ten seconds.",
-        "How did today go? Add any spends and I’ll update your forecast."
+        "ちょっとチェック：今日は何か使いましたか？記録は10秒で終わります。",
+        "今日はどうでしたか？支出を入れてくれたら予測を更新します。"
       ],
       "caution": [
-        "Quick check-in: log today’s spends so warnings stay early.",
-        "How did today go? A fresh log helps me spot trouble in time."
+        "ちょっとチェック：今日の支出を記録すれば、早めに警告できます。",
+        "小さなチェックが大きな助けに。今日はいくら使いましたか？"
       ],
       "alert": [
-        "Check-in time. Please log today’s spends. Every number counts now.",
-        "How did today go? With money tight, I need today’s spends to guide you."
+        "チェックの時間です。今日の支出を記録してください。今は1件1件が大事です。",
+        "一緒に今日の分を記録しましょう。今は小さな出費もすぐ積み重なります。"
       ]
     },
     "checkin.nothingLogged": {
       "calm": [
-        "Nothing logged today. A no-spend day? That’s a win!",
-        "No spends today yet. If you bought something, tap + to add it."
+        "今日はまだ記録がありません。ノー出費デー？それは大勝利です！",
+        "今日の支出はまだゼロ。何か買ったら + で追加してくださいね。"
       ],
       "caution": [
-        "Nothing logged today. Truly no spends, or should we add some?",
-        "No entries yet today. A quick log keeps the forecast honest."
+        "今日はまだ記録なし。本当にゼロですか？それとも追加しますか？",
+        "今日はまだ空っぽです。寝る前に記録するものはありますか？"
       ],
       "alert": [
-        "Nothing logged today. If you spent, please add it. Accuracy matters now.",
-        "No entries today. With money tight, I need every spend."
+        "今日はまだ記録がありません。使ったなら追加してください。今は正確さが大事です。",
+        "今日の支出がまだ見当たりません。寝る前に入れておいてくださいね。"
       ]
     },
     "expense.logged": {
       "calm": [
-        "Got it: {amount} on {category}. You still have {left} for today.",
-        "Logged {amount} for {category}. {left} left today, all calm."
+        "記録しました：{category}に{amount}。今日はまだ{left}使えます。",
+        "{category}に{amount}、記録完了！今日の残りは{left}。穏やかです。"
       ],
       "caution": [
-        "Logged {amount} on {category}. {left} left today, so let’s go easy.",
-        "Got it, {amount} for {category}. {left} remains for today."
+        "{category}に{amount}を記録しました。今日の残りは{left}なので、ゆっくりいきましょう。",
+        "了解、{category}に{amount}。今日はこのあと{left}以内に抑えましょう。"
       ],
       "alert": [
-        "Logged {amount} on {category}. Just {left} left today. Let’s pause here.",
-        "{amount} for {category} added. {left} is all that’s left today."
+        "{category}に{amount}を記録しました。今日の残りは{left}だけ。ここでひと休みしましょう。",
+        "記録しました。{category}に{amount}、残りは{left}。必需品だけにしましょうね。"
       ]
     },
     "expense.loggedLarge": {
       "calm": [
-        "Big one: {amount} on {category}. Still fine, with {left} left today.",
-        "Logged {amount} for {category}. That’s a bigger ripple, but you’re on course."
+        "大きめの出費：{category}に{amount}。それでも大丈夫、今日の残りは{left}です。",
+        "{category}に{amount}、記録しました。大波じゃなくて水しぶきくらい。今日の残りは{left}。"
       ],
       "caution": [
-        "That’s a big one: {amount} on {category}. Let’s go light for a few days.",
-        "Logged {amount} for {category}. Bigger ripple, so {left} left today."
+        "大きいですね：{category}に{amount}。数日は控えめにいきましょう。",
+        "大きな出費：{amount}。1日の安心額が少し減りました。今日の残りは{left}。"
       ],
       "alert": [
-        "Big spend: {amount} on {category}. This makes the month tight. {left} left today.",
-        "Logged {amount} for {category}. Let’s plan a few no-spend days right away."
+        "大きな出費：{category}に{amount}。今月はきつくなります。今日の残りは{left}。",
+        "{category}に{amount}を記録しました。すぐにノー出費デーを何日か計画しましょう。"
       ]
     },
     "expense.loggedOneTime": {
       "calm": [
-        "Logged {amount} on {category} as one-time. It won’t skew your daily rate.",
-        "One-off noted: {amount} for {category}. Your usual pace stays the same."
+        "{category}の{amount}を臨時の出費として記録しました。毎日のペースには影響しません。",
+        "臨時の出費として記録：{category}に{amount}。予測はきれいなままです。"
       ],
       "caution": [
-        "One-time {amount} on {category} logged. It still comes out of your balance.",
-        "Noted as one-off: {amount}. Your rate is fine, but the balance feels it."
+        "臨時の出費{amount}（{category}）を記録しました。ただ、残高からは引かれます。",
+        "了解、臨時の{amount}ですね。ペースは大丈夫ですが、余裕は少し減りました。"
       ],
       "alert": [
-        "One-time {amount} on {category} logged. It still hits a tight balance.",
-        "Noted: {amount}, one-off. Money is tight now, so let’s keep the rest small."
+        "臨時の出費{amount}（{category}）を記録しました。きつい残高にはやっぱり響きます。",
+        "臨時の{amount}を記録しました。余裕が少ないので、おまけの出費はお休みしましょう。"
       ]
     },
     "expense.firstEver": {
       "calm": [
-        "Your first ripple: {amount}! Logging is how the magic starts.",
-        "First spend logged: {amount}. Three days of logs and I can predict your month."
+        "最初のひとしずく：{amount}！記録することから魔法が始まります。",
+        "初めての記録：{amount}。数秒で終わったでしょう？"
       ],
       "caution": [
-        "First spend logged: {amount}. Keep logging so I can warn you early.",
-        "Your first entry: {amount}. A few more days and forecasts kick in."
+        "初めての支出を記録：{amount}。続けてくれれば早めに警告できます。",
+        "いいスタート！{amount}を記録しました。毎日つければピンチを見つけられます。"
       ],
       "alert": [
-        "First spend logged: {amount}. Let’s log everything so I can help fast.",
-        "Your first entry: {amount}. Money looks tight, so daily logs matter."
+        "初めての支出を記録：{amount}。全部記録して、すぐに助けられるようにしましょう。",
+        "了解：{amount}。あと少し記録が増えれば、間に合うようにお知らせできます。"
       ]
     },
     "income.logged": {
       "calm": [
-        "Yay, {amount} came in! I’ve added it to this cycle.",
-        "Income logged: {amount}. Your forecast just got happier."
+        "やった、{amount}の入金！今のサイクルに追加しました。",
+        "収入を記録：{amount}。予測がうれしそうです。"
       ],
       "caution": [
-        "{amount} in! That eases things. Maybe keep some as a buffer?",
-        "Income logged: {amount}. Good timing, this helps the tight spot."
+        "{amount}の入金！少し楽になりますね。一部をクッションに残しておきませんか？",
+        "収入を記録：{amount}。いいタイミング、ピンチが和らぎます。"
       ],
       "alert": [
-        "{amount} came in. Let’s use it to cover essentials until pay day.",
-        "Income logged: {amount}. This really helps right now."
+        "{amount}が入りました。給料日まで、まずは必需品に回しましょう。",
+        "ふう、{amount}の入金。給料日までもたせましょう。"
       ]
     },
     "safe.plenty": {
       "calm": [
-        "You can spend {amount} today and still last the {days, plural, one {# day} other {# days}} to pay day.",
-        "Safe to spend today: {amount}. Pay day is {days, plural, one {# day} other {# days}} away."
+        "今日は{amount}使っても、給料日までの{days, plural, other {#日}}を乗り切れます。",
+        "ゆとりたっぷり：今日は{amount}、給料日まであと{days, plural, other {#日}}。"
       ],
       "caution": [
-        "Today’s safe amount is {amount}, with {days, plural, one {# day} other {# days}} to pay day.",
-        "{amount} is fine today. Stick to it and you’ll make pay day."
+        "今日の安心額は{amount}、給料日まであと{days, plural, other {#日}}です。",
+        "今日は{amount}なら大丈夫。守れば給料日まで届きます。"
       ],
       "alert": [
-        "Today you can spend {amount}. It has to stretch {days, plural, one {# day} other {# days}}.",
-        "{amount} is today’s cap. Pay day is {days, plural, one {# day} other {# days}} away."
+        "今日使えるのは{amount}。これで{days, plural, other {#日}}もたせる必要があります。",
+        "今日の上限は{amount}。給料日まであと{days, plural, other {#日}}です。"
       ]
     },
     "safe.low": {
       "calm": [
-        "Today’s safe amount is a bit low: {amount}. Still fine with care.",
-        "{amount} today. Not much, but you’re okay for {days, plural, one {# day} other {# days}}."
+        "今日の安心額は少なめの{amount}。気をつければ大丈夫です。",
+        "今日は{amount}。おうちごはんにぴったりの日です。"
       ],
       "caution": [
-        "Only {amount} is safe today, with {days, plural, one {# day} other {# days}} to pay day.",
-        "{amount} today. Let’s keep it simple: essentials first."
+        "今日安心して使えるのは{amount}だけ、給料日まであと{days, plural, other {#日}}です。",
+        "今日は{amount}。シンプルに、必需品を優先しましょう。"
       ],
       "alert": [
-        "Only {amount} today, and {days, plural, one {# day} other {# days}} left. Essentials only.",
-        "{amount} is all today can take. Let’s skip anything optional."
+        "今日は{amount}だけ、残り{days, plural, other {#日}}。必需品だけにしましょう。",
+        "今日の安心額は{amount}だけ。家にあるもので献立を考えましょう。"
       ]
     },
     "safe.zero": {
       "calm": [
-        "Today’s spending room is used up. Tomorrow refills it.",
-        "Nothing left for today, and that’s okay. Let’s rest until tomorrow."
+        "今日使える分は使い切りました。明日になればまた補充されます。",
+        "今日はおしまい！明日はまた新しい枠があります。"
       ],
       "caution": [
-        "No safe spending left today. Let’s pause until tomorrow.",
-        "Today’s room is used up, with {days, plural, one {# day} other {# days}} to pay day."
+        "今日の枠は使い切りました。給料日まであと{days, plural, other {#日}}です。",
+        "今日の上限に届きました。ほかのものはたぶん待てますよ。"
       ],
       "alert": [
-        "No safe spending left, and {days, plural, one {# day} other {# days}} to go. Essentials only.",
-        "Today’s room is gone. Please hold all extras until pay day."
+        "安心して使える分はもうなく、あと{days, plural, other {#日}}あります。必需品だけにしましょう。",
+        "今日の安心額はゼロ。これからの{days, plural, other {#日}}の計画を一緒に立てましょう。"
       ]
     },
     "runout.lasts": {
       "calm": [
-        "You’re on track until pay day 🎉 ({date}).",
-        "Good news: your money lasts until pay day on {date}."
+        "うれしいお知らせ：お金は{date}の給料日までもちます。",
+        "このペースなら、{date}まで余裕で届きます。"
       ],
       "caution": [
-        "You’ll reach pay day on {date}, but just barely. Let’s keep it steady.",
-        "Forecast says you make it to {date}. Small slips could change that."
+        "{date}の給料日には届きますが、ぎりぎりです。このペースを保ちましょう。",
+        "予測では{date}まで届きます。小さなつまずきで変わるかもしれません。"
       ],
       "alert": [
-        "You can still reach {date}, but only if spending stays low.",
-        "Pay day {date} is within reach. Let’s not add any big spends."
+        "{date}にはまだ届きます。ただし支出を低く抑えれば、です。",
+        "{date}までちょうどぎりぎり。おまけを1つ減らすたびに楽になります。"
       ]
     },
     "runout.runsOut": {
       "calm": [
-        "Heads-up: at this pace, money runs out on {date} (likely {range}).",
-        "Forecast: your money lasts until about {date} ({range}). Let’s nudge that later."
+        "お知らせ：このペースだと、お金は{date}に尽きます（おそらく{range}）。",
+        "今日のペースだと{date}が底をつく日。小さな工夫で先に延ばせます。"
       ],
       "caution": [
-        "Your money runs out on {date} (likely {range}), before pay day.",
-        "Forecast: run-out on {date}, {days, plural, one {# day} other {# days}} from now. Let’s slow down a little."
+        "お金は{date}に尽きる見込みです（おそらく{range}）。給料日より前です。",
+        "予測：{date}に尽きます。あと{days, plural, other {#日}}。少しペースを落としましょう。"
       ],
       "alert": [
-        "Money runs out on {date}, just {days, plural, one {# day} other {# days}} away. Let’s act now.",
-        "Run-out date: {date} (likely {range}). Essentials only from here."
+        "お金は{date}に尽きます。あと{days, plural, other {#日}}だけ。今すぐ動きましょう。",
+        "尽きる日：{date}（おそらく{range}）。ここからは必需品だけにしましょう。"
       ]
     },
     "runout.insufficientData": {
       "calm": [
-        "I need a few more days of logs to predict your month. So far: {days, plural, one {# day} other {# days}}.",
-        "Not enough data yet. Keep logging and forecasts unlock soon."
+        "1か月を予測するには、あと数日分の記録が必要です。今は{days, plural, other {#日}}分です。",
+        "まだリズムを勉強中です。もう少し記録してくれたら予測しますね。"
       ],
       "caution": [
-        "Not enough data yet to forecast. Keep logging daily.",
-        "I can’t predict yet: {days, plural, one {# day} other {# days}} of data so far. Three unlock it."
+        "予測するにはまだデータが足りません。毎日記録を続けましょう。",
+        "まだ予測できません。今は{days, plural, other {#日}}分、3日分たまれば予測が始まります。"
       ],
       "alert": [
-        "I can’t forecast yet, and things may be tight. Please log every spend.",
-        "Not enough data: {days, plural, one {# day} other {# days}} so far. Log daily so I can protect you."
+        "まだ予測できず、お金もきついかもしれません。支出はすべて記録してください。",
+        "データ不足：今は{days, plural, other {#日}}分。毎日記録してくれれば守れます。"
       ]
     },
     "category.50": {
       "calm": [
-        "Halfway through your {category} budget. {left} left for the cycle.",
-        "{category} is at 50%. Plenty left: {left}."
+        "{category}の予算を半分使いました。今のサイクルの残りは{left}です。",
+        "{category}は50%。順調なペースで、残りは{left}。"
       ],
       "caution": [
-        "{category} is at 50% already. {left} left. Let’s pace it.",
-        "Half your {category} budget is gone. {left} left for the cycle."
+        "{category}がもう50%。残りは{left}、ペースを整えましょう。",
+        "お知らせ：{category}を半分使いました。残りは{left}です。"
       ],
       "alert": [
-        "{category} is at 50%, and money is tight overall. {left} left.",
-        "Half of {category} used. Let’s keep {left} for essentials."
+        "{category}が50%で、全体的にもきつめです。残りは{left}。",
+        "{category}を半分使いました。残りの{left}は必需品のために取っておきましょう。"
       ]
     },
     "category.80": {
       "calm": [
-        "{category} is at 80%. {left} left. Time to pace it.",
-        "Heads-up: 80% of {category} used. {left} remaining."
+        "{category}が80%に。残りは{left}、そろそろペースダウンを。",
+        "{category}チェック：80%。まだ{left}あります。"
       ],
       "caution": [
-        "{category} is at 80%. Only {left} left this cycle.",
-        "Careful: {category} hit 80%. {left} remains."
+        "{category}が80%に。今のサイクルの残りは{left}だけです。",
+        "{category}はほぼ使い切り：残りは{left}。安い選択肢を選びましょう。"
       ],
       "alert": [
-        "{category} is at 80% with {left} left, and money is tight.",
-        "80% of {category} gone. Please hold back. {left} left."
+        "{category}が80%、残りは{left}で、お金もきつい状況です。",
+        "{category}の残りは{left}だけ。ここは必需品だけにしましょう。"
       ]
     },
     "category.100": {
       "calm": [
-        "{category} has reached its budget, over by {over}. Other areas can balance it.",
-        "Your {category} budget is used up (over by {over}). Let’s rest it for now."
+        "{category}が予算に達し、{over}オーバーしました。ほかのカテゴリーでバランスを取れます。",
+        "{category}が{over}オーバー。大丈夫、調整しましょう。"
       ],
       "caution": [
-        "{category} is over budget by {over}. Let’s pause spends there for a bit.",
-        "You’ve gone {over} over on {category}. Let’s balance it elsewhere."
+        "{category}が予算を{over}オーバーしています。しばらくここの出費はお休みしましょう。",
+        "{category}で{over}オーバー。ほかでバランスを取りましょう。"
       ],
       "alert": [
-        "{category} is {over} over budget, and money is tight. Let’s stop spending there.",
-        "Over budget: {category} by {over}. Please pause it until pay day."
+        "{category}が予算を{over}オーバー、お金もきついです。ここでの出費はストップしましょう。",
+        "予算オーバー：{category}が{over}超過。給料日までお休みしてください。"
       ]
     },
     "income.80": {
       "calm": [
-        "You’ve used 80% of this cycle’s income. {left} left for {days, plural, one {# day} other {# days}}.",
-        "80% of income spent, {left} remaining. Still okay with care."
+        "今のサイクルの収入を80%使いました。残り{left}で{days, plural, other {#日}}です。",
+        "収入の80%を使用、残りは{left}。気をつければまだ大丈夫です。"
       ],
       "caution": [
-        "80% of your income is gone. {left} has to last {days, plural, one {# day} other {# days}}.",
-        "Careful: 80% spent. {left} left until pay day."
+        "収入の80%がなくなりました。{left}で{days, plural, other {#日}}もたせましょう。",
+        "残り{left}で{days, plural, other {#日}}。ペース配分していきましょう。"
       ],
       "alert": [
-        "80% of income is spent, and {days, plural, one {# day} other {# days}} remain. {left} left.",
-        "Only {left} left for {days, plural, one {# day} other {# days}}. Essentials only."
+        "収入の80%を使い、残り{days, plural, other {#日}}。残高は{left}です。",
+        "{days, plural, other {#日}}を{left}だけで。必需品だけにしましょう。"
       ]
     },
     "income.over": {
       "calm": [
-        "You’ve spent {over} more than this cycle’s income. Let’s get back on track.",
-        "Spending is {over} above income. A few quiet days will help."
+        "今のサイクルの収入より{over}多く使っています。立て直していきましょう。",
+        "支出が収入を{over}上回っています。静かな日を数日つくれば大丈夫。"
       ],
       "caution": [
-        "You’ve spent {over} more than you earned this cycle. Let’s pause extras.",
-        "Over income by {over}. Let’s cut back until pay day."
+        "今のサイクルは稼いだ額より{over}多く使っています。おまけの出費はお休みしましょう。",
+        "収入を{over}オーバー。どこを削れるか探しましょう。"
       ],
       "alert": [
-        "Urgent: you’ve spent {over} more than your income. Let’s stop all extras now.",
-        "You’re {over} over income. Please pause non-essential spending."
+        "緊急：収入より{over}多く使っています。おまけの出費は今すぐ全部ストップしましょう。",
+        "支出が収入を{over}上回っています。まずは請求と食費を守りましょう。"
       ]
     },
     "pace.warning": {
       "calm": [
-        "At this pace, money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day.",
-        "Your pace is a bit quick: money lasts until {date}."
+        "このペースだと、お金は{date}に尽きます。給料日の{days, plural, other {#日}}前です。",
+        "ペースが少し速めです：お金がもつのは{date}まで。"
       ],
       "caution": [
-        "Your money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day. Let’s slow down.",
-        "Pace check: you’re set to run out on {date}."
+        "お金は{date}に尽きる見込みで、給料日の{days, plural, other {#日}}前です。少しゆっくりいきましょう。",
+        "このペースだと{days, plural, other {#日}}足りません。毎日少しずつ削りましょう。"
       ],
       "alert": [
-        "Money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day. Let’s act now.",
-        "Fast pace alert: {date} is your run-out day."
+        "お金は{date}に尽きます。給料日の{days, plural, other {#日}}前です。今すぐ動きましょう。",
+        "給料日まで{days, plural, other {#日}}足りません。必需品だけにしましょう。"
       ]
     },
     "pace.urgent": {
       "calm": [
-        "Money runs out in {days, plural, one {# day} other {# days}} ({date}). Let’s plan now.",
-        "Only {days, plural, one {# day} other {# days}} of money left. Let’s be gentle with spending."
+        "お金がもつのはあと{days, plural, other {#日}}（{date}まで）。今のうちに計画しましょう。",
+        "{date}がお金の尽きる日です。一緒に延ばしましょう。"
       ],
       "caution": [
-        "Only {days, plural, one {# day} other {# days}} until money runs out on {date}.",
-        "Money ends on {date}. Let’s pause anything optional."
+        "{date}にお金が尽きるまで、あと{days, plural, other {#日}}だけです。",
+        "お金は{date}で尽きます。なくても困らないものはお休みしましょう。"
       ],
       "alert": [
-        "Urgent: money runs out in {days, plural, one {# day} other {# days}} ({date}).",
-        "Only {days, plural, one {# day} other {# days}} left. Please stop all extras now."
+        "緊急：お金はあと{days, plural, other {#日}}で尽きます（{date}）。",
+        "{date}に尽きます。わたしがついています。一日ずつ進みましょう。"
       ]
     },
     "goal.created": {
       "calm": [
-        "New goal: {goal} for {target}! Let’s make it happen.",
-        "{goal} is set: {target}. Every small saving is a ripple toward it."
+        "新しい目標：{goal}、{target}！一緒にかなえましょう。",
+        "{goal}を設定しました：{target}。小さな貯金のひとつひとつが波紋になって届きます。"
       ],
       "caution": [
-        "{goal} is set for {target}. Money’s a bit tight, so let’s start small.",
-        "New goal: {goal}. Saving {target} takes patience. I’ll help."
+        "{goal}を{target}で設定しました。少しきつめなので、小さく始めましょう。",
+        "目標を設定：{goal}、{target}。小さく、着実に。"
       ],
       "alert": [
-        "{goal} is set for {target}. Let’s get through this cycle first, then save.",
-        "Goal created: {goal} ({target}). Saving can start once things ease up."
+        "{goal}を{target}で設定しました。まずは今のサイクルを乗り切って、それから貯めましょう。",
+        "{goal}（{target}）を記録しました。お金に余裕が出たら、やさしいプランを提案しますね。"
       ]
     },
     "goal.onTrack": {
       "calm": [
-        "{goal} is on track! Save {perDay} a day to reach it by {date}.",
-        "Right on course: {perDay} a day gets {goal} done by {date}."
+        "{goal}は順調です！1日{perDay}ずつ貯めれば{date}に達成できます。",
+        "1日{perDay}を続ければ、{goal}は{date}に届きます。"
       ],
       "caution": [
-        "{goal} is on track, but keep {perDay} a day going until {date}.",
-        "Still on course for {goal} by {date}: {perDay} daily."
+        "{goal}は順調ですが、{date}まで1日{perDay}を続けましょう。",
+        "1日{perDay}が続けば、{date}までに{goal}を達成できます。"
       ],
       "alert": [
-        "{goal} is on track ({perDay} a day until {date}), but your budget is tight.",
-        "{perDay} a day keeps {goal} on track for {date}, if essentials are covered."
+        "{goal}は順調です（{date}まで1日{perDay}）。でも予算はきつめです。",
+        "{goal}：{date}まで1日{perDay}。給料日前に苦しくなったら一時停止しましょう。"
       ]
     },
     "goal.tight": {
       "calm": [
-        "{goal} is doable but tight: {perDay} a day until {date}.",
-        "To reach {goal} by {date}, save {perDay} daily. A stretch, but possible."
+        "{goal}はできるけどきつめ：{date}まで1日{perDay}です。",
+        "{date}までに{goal}を達成するには1日{perDay}。ちょっと背伸びだけど、いけます。"
       ],
       "caution": [
-        "{goal} is tight: {perDay} a day until {date} eats into your daily room.",
-        "To hit {date}, {goal} needs {perDay} daily. Consider a later date?"
+        "{goal}はきつめです：{date}まで1日{perDay}だと、毎日の枠が削られます。",
+        "{date}まで1日{perDay}を{goal}に回すのは大変そう。調整しますか？"
       ],
       "alert": [
-        "{goal} needs {perDay} a day until {date}, which your budget can’t comfortably carry right now.",
-        "{perDay} daily for {goal} is too tight this cycle. Let’s move {date} later."
+        "{goal}には{date}まで1日{perDay}が必要ですが、今の予算ではちょっと厳しいです。",
+        "{goal}は続けつつ、ペースを落としましょう。{date}まで1日{perDay}は今は多すぎます。"
       ]
     },
     "goal.notRealistic": {
       "calm": [
-        "{goal} isn’t realistic by the current deadline. How about {date}? That’s {perDay} a day.",
-        "Let’s adjust {goal}: {date} works with {perDay} daily."
+        "今の期限だと{goal}は難しそう。{date}はどうですか？1日{perDay}で届きます。",
+        "{goal}にやさしいプランを：1日{perDay}で、{date}に達成。"
       ],
       "caution": [
-        "{goal} won’t make its deadline. Moving to {date} means {perDay} a day.",
-        "The current plan for {goal} doesn’t fit. Try {date}: {perDay} daily."
+        "{goal}は期限に間に合いません。{date}に延ばせば1日{perDay}です。",
+        "{goal}を立て直しましょう：1日{perDay}で{date}に届きます。"
       ],
       "alert": [
-        "{goal} isn’t possible by its deadline right now. Let’s move it to {date} ({perDay} a day).",
-        "Money is tight, so {goal} needs a later date: {date} ({perDay} a day)."
+        "お金がきついので、{goal}は先に延ばしましょう：{date}（1日{perDay}）。",
+        "まずは今日を守りましょう。{goal}は{date}に、1日{perDay}で。"
       ]
     },
     "goal.done": {
       "calm": [
-        "{goal} is complete! You did it! 🎉",
-        "Goal reached: {goal}! Every ripple paid off."
+        "{goal}達成！やりましたね！",
+        "目標達成：{goal}！ひとつひとつの波紋が実りました。"
       ],
       "caution": [
-        "{goal} is complete! Nice work, even in a tight month.",
-        "You reached {goal}! Take a breath, you earned it."
+        "{goal}達成！きつい月なのに、お見事です。",
+        "達成！{goal}が貯まりました。心配ごとがひとつ減りましたね。"
       ],
       "alert": [
-        "{goal} is complete! Even with money tight, you made it.",
-        "You finished {goal}! Let’s keep the rest safe for essentials."
+        "{goal}達成！お金がきつい中でも、やり遂げました。",
+        "目標達成：{goal}。次は給料日まで乗り切ることに集中しましょう。"
       ]
     },
     "goal.noDeadline": {
       "calm": [
-        "No deadline for {goal}, but at this pace you’ll get there around {date}.",
-        "{goal} is open-ended. Current pace: done by {date}."
+        "{goal}に期限はありませんが、このペースなら{date}ごろに届きます。",
+        "{goal}は急がなくて大丈夫。予測は{date}です。"
       ],
       "caution": [
-        "{goal} has no deadline. At this pace: {date}. Want to set one?",
-        "Forecast for {goal}: {date}. A deadline could help you focus."
+        "{goal}には期限がありません。このペースだと{date}。期限を決めてみますか？",
+        "{goal}は{date}ごろまでかかりそう。それでも大丈夫！"
       ],
       "alert": [
-        "{goal} can rest for now. At this pace it reaches about {date}.",
-        "No deadline for {goal}, which is good while money is tight. Estimate: {date}."
+        "{goal}は今はひと休みでOK。このペースなら{date}ごろに届きます。",
+        "今のサイクルは{goal}をお休みしましょう。今の予測は{date}です。"
       ]
     },
     "goal.milestone25": {
       "calm": [
-        "25% of {goal} saved! {left} to go.",
-        "A quarter of the way to {goal}! Keep the ripples coming. {left} left."
+        "{goal}を25%貯めました！あと{left}です。",
+        "最初のマイルストーン！{goal}が4分の1たまりました。あと{left}。"
       ],
       "caution": [
-        "25% of {goal} saved, even in a tight month. {left} to go.",
-        "A quarter of {goal} done! Keep it steady. {left} left."
+        "きつい月でも{goal}を25%貯めました。あと{left}です。",
+        "{goal}が25%に。あと{left}、急がなくて大丈夫。"
       ],
       "alert": [
-        "25% of {goal} saved! Let’s protect essentials while we keep going. {left} left.",
-        "A quarter of {goal} done. Great, even now. {left} to go."
+        "{goal}を25%貯めました！続けながらも必需品を守りましょう。あと{left}。",
+        "{goal}は25%。残りの{left}は落ち着いた日まで待てます。"
       ]
     },
     "goal.milestone50": {
       "calm": [
-        "Halfway to {goal}! {left} to go.",
-        "50% of {goal} saved. You’re on a roll! {left} left."
+        "{goal}の半分まで来ました！あと{left}です。",
+        "{goal}を半分貯めました。思わずくるっと回っちゃいます！あと{left}。"
       ],
       "caution": [
-        "Halfway to {goal}, even with a tight budget! {left} to go.",
-        "50% of {goal}: {left} left. Steady pace."
+        "予算がきつくても{goal}の半分まで来ました！あと{left}。",
+        "{goal}が半分たまりました。すばらしい自制心です。あと{left}。"
       ],
       "alert": [
-        "Halfway to {goal}! Let’s focus on essentials for now, though. {left} left.",
-        "50% of {goal} saved. Amazing in a tight month. {left} to go."
+        "{goal}の半分まで来ました！でも今は必需品を優先しましょう。あと{left}。",
+        "{goal}は50%。残りの{left}は楽な日まで待てます。"
       ]
     },
     "goal.milestone75": {
       "calm": [
-        "75% of {goal}! Only {left} left.",
-        "Three quarters to {goal}. The finish line is close! {left} to go."
+        "{goal}を75%貯めました！あと{left}だけです。",
+        "{goal}まであと{left}。もうゴールが見えてきました！"
       ],
       "caution": [
-        "75% of {goal}! {left} left, steady does it.",
-        "Three quarters of {goal} saved. Great focus. {left} to go."
+        "{goal}を75%！あと{left}、着実にいきましょう。",
+        "{goal}は75%。あと{left}だけです。"
       ],
       "alert": [
-        "75% of {goal} saved! Let’s finish the last {left} once money eases.",
-        "Three quarters of {goal}. Essentials first, then the final {left}."
+        "{goal}を75%貯めました！最後の{left}はお金が落ち着いてからにしましょう。",
+        "{goal}：あと{left}。焦らずいきましょう。"
       ]
     },
     "goal.milestone100": {
       "calm": [
-        "100%! {goal} is fully saved! 🎉",
-        "Milestone unlocked: {goal} complete!"
+        "100%！{goal}が全額たまりました！",
+        "ひとつひとつの波紋が実りました：{goal}達成！"
       ],
       "caution": [
-        "{goal} reached 100%! Enjoy it wisely.",
-        "Finished: {goal}! Great job staying steady."
+        "{goal}が100%に！上手に使ってくださいね。",
+        "{goal}達成。次は予算を穏やかに保ちましょう。"
       ],
       "alert": [
-        "{goal} is 100% saved! Let’s keep the rest for essentials.",
-        "You finished {goal}! Amazing, even this month."
+        "{goal}が100%たまりました！残りは必需品のために取っておきましょう。",
+        "100%：{goal}！お金がきついので、お祝いは控えめに。"
       ]
     },
     "goal.atRisk": {
       "calm": [
-        "{goal} is slipping: at this pace it lands on {date}. {perDay} a day fixes it.",
-        "Heads-up: {goal} may miss its deadline ({date} at this pace). Try {perDay} a day."
+        "{goal}が少し遅れ気味：このペースだと{date}。1日{perDay}で取り戻せます。",
+        "{goal}にひと押しを：1日{perDay}なら、{date}まで延びずに期限どおり届きます。"
       ],
       "caution": [
-        "{goal} is at risk: current pace finishes on {date}. {perDay} a day fixes it.",
-        "To save {goal} on time, aim for {perDay} a day. Right now it lands on {date}."
+        "{goal}がピンチです：今のペースだと{date}。1日{perDay}で立て直せます。",
+        "このペースだと{goal}は間に合いません（{date}）。1日{perDay}にするか、期限を変えますか？"
       ],
       "alert": [
-        "{goal} is at risk ({date} at this pace), and money is tight. Let’s move the deadline.",
-        "{goal} would finish on {date}. Let’s protect essentials and adjust the plan."
+        "{goal}がピンチ（このペースだと{date}）で、お金もきついです。期限を延ばしましょう。",
+        "{goal}は待てます。このペースだと{date}ですが、今はそれで大丈夫。"
       ]
     },
     "goal.contribution": {
       "calm": [
-        "+{amount} to {goal}! Now at {percent}%.",
-        "Saved {amount} for {goal}. {percent}% done!"
+        "{goal}に{amount}追加！今{percent}%です。",
+        "{goal}が{amount}増えて、{percent}%になりました。その調子！"
       ],
       "caution": [
-        "+{amount} to {goal} ({percent}%). Mind your daily room too.",
-        "Saved {amount} for {goal}. {percent}% done. Great discipline."
+        "{goal}に{amount}（{percent}%）。毎日の枠にも気をつけてくださいね。",
+        "{amount}を入れて、{goal}は{percent}%に。ちりも積もればです。"
       ],
       "alert": [
-        "+{amount} to {goal} ({percent}%). Make sure essentials are covered.",
-        "Saved {amount} for {goal}, {percent}% done. Pause if pay day gets tight."
+        "{goal}に{amount}（{percent}%）。必需品の分が足りているか確認しましょう。",
+        "{goal}に{amount}貯めて{percent}%。給料日前に苦しくなったら一時停止しましょう。"
       ]
     },
     "recurring.dueTomorrow": {
       "calm": [
-        "Reminder: {name} ({amount}) is due tomorrow.",
-        "Heads-up: {name} for {amount} comes out tomorrow."
+        "お知らせ：{name}（{amount}）は明日が支払い日です。",
+        "明日：{name}、{amount}。予測にはもう入っています。"
       ],
       "caution": [
-        "{name} ({amount}) is due tomorrow. Keep that money aside.",
-        "Tomorrow: {name} for {amount}. Let’s keep today light."
+        "{name}（{amount}）は明日です。そのお金は取っておきましょう。",
+        "明日は{name}の{amount}。今日は控えめにいきましょう。"
       ],
       "alert": [
-        "{name} ({amount}) is due tomorrow, and money is tight. Protect it today.",
-        "Tomorrow: {amount} for {name}. Please don’t spend it today."
+        "{name}（{amount}）は明日で、お金もきついです。今日はその分を守りましょう。",
+        "明日は{name}に{amount}。今日は使わないでくださいね。"
       ]
     },
     "recurring.autoLogged": {
       "calm": [
-        "Logged {name} ({amount}) automatically.",
-        "{name}, {amount}: auto-logged. One less thing to do."
+        "{name}（{amount}）を自動で記録しました。",
+        "{name}、{amount}：自動記録しました。やることがひとつ減りましたね。"
       ],
       "caution": [
-        "{name} ({amount}) auto-logged. Today’s room adjusted.",
-        "{amount} for {name} logged. Let’s keep today light."
+        "{name}（{amount}）を自動記録しました。今日の枠も調整済みです。",
+        "{name}を自動記録：{amount}。安心額を更新しました。"
       ],
       "alert": [
-        "{name} ({amount}) auto-logged. Money is tight now. Essentials only.",
-        "Logged {name}: {amount}. Let’s protect what’s left."
+        "{name}（{amount}）を自動記録しました。今はきついので、必需品だけにしましょう。",
+        "{name}を記録：{amount}。残りを守りましょう。"
       ]
     },
     "afford.yes": {
       "calm": [
-        "Yes! You can afford {amount}. You’ll still have {left} for today.",
-        "Go for it: {amount} fits. {left} left after."
+        "はい！{amount}なら大丈夫。今日はまだ{left}残ります。",
+        "どうぞ：{amount}はOK。そのあと{left}残ります。"
       ],
       "caution": [
-        "Yes, {amount} fits, leaving {left} today. Maybe skip extras after.",
-        "You can afford {amount}. {left} left. Keep the rest of today light."
+        "はい、{amount}は大丈夫で、今日は{left}残ります。そのあとはおまけを控えましょう。",
+        "{amount}なら買えます。残りは{left}。今日はこのあと控えめに。"
       ],
       "alert": [
-        "Technically yes: {amount} leaves {left} today. But money is tight overall.",
-        "{amount} fits today, but leaves only {left}. Is it essential?"
+        "一応OKです：{amount}使っても今日は{left}残ります。でも全体的にはきついです。",
+        "{amount}は今日の枠に収まりますが、残りは{left}だけ。本当に必要ですか？"
       ]
     },
     "afford.tight": {
       "calm": [
-        "{amount} fits, but leaves just {left} today. Your call!",
-        "Possible: {amount}, then {left} left. A bit tight."
+        "{amount}はいけますが、今日の残りは{left}だけ。決めるのはあなたです！",
+        "できます：{amount}のあと{left}。ちょっときつめです。"
       ],
       "caution": [
-        "{amount} would leave only {left} today. Could it wait?",
-        "Tight: {amount} uses nearly all of today. {left} left."
+        "{amount}を使うと今日の残りは{left}だけ。待てそうですか？",
+        "うーん、{amount}だと残りは{left}。もっと安い選択肢はありませんか？"
       ],
       "alert": [
-        "{amount} would leave {left}, and money is tight. I’d wait.",
-        "Very tight: {left} left after {amount}. Can it wait until pay day?"
+        "{amount}を使うと残りは{left}で、お金もきついです。わたしなら待ちます。",
+        "とてもきつい：{amount}のあと残り{left}。給料日まで待てますか？"
       ]
     },
     "afford.no": {
       "calm": [
-        "Not today: {amount} is {short} more than your safe amount. Tomorrow maybe?",
-        "Hmm, {amount} goes {short} over today’s room. Want to wait a day?"
+        "今日はやめておきましょう：{amount}は安心額を{short}超えています。明日はどうですか？",
+        "{amount}は今日の枠を{short}オーバー。安い選択肢ならいけるかも！"
       ],
       "caution": [
-        "{amount} is {short} over today’s safe amount. Let’s wait.",
-        "Not today: {amount} is {short} too much. Could it wait until pay day?"
+        "{amount}は今日の安心額を{short}超えています。待ちましょう。",
+        "わたしの答えはノー：{amount}は{short}オーバーです。"
       ],
       "alert": [
-        "No, {amount} is {short} over what’s safe, and money is tight.",
-        "Please skip it: {amount} goes {short} over."
+        "いいえ、{amount}は安全な額を{short}超えていて、お金もきついです。",
+        "{amount}は予算に響きます（{short}オーバー）。給料日まで待ちましょう。"
       ]
     },
     "split.result": {
       "calm": [
-        "{total} split {people, plural, one {# way} other {# ways}}: {each} each.",
-        "Each person pays {each}. Total {total}, {people, plural, one {# person} other {# people}}."
+        "{total}を{people, plural, other {#人}}で割ると、1人{each}です。",
+        "割り勘完了！{total}で1人{each}。"
       ],
       "caution": [
-        "{total} split {people, plural, one {# way} other {# ways}}: {each} each. Log only your share!",
-        "Your share: {each} of {total}."
+        "{total}を{people, plural, other {#人}}で割って1人{each}。記録は自分の分だけにしてくださいね！",
+        "あなたの分：{total}のうち{each}。"
       ],
       "alert": [
-        "Your share is {each} of {total}. Make sure it fits today.",
-        "{each} each for {people, plural, one {# person} other {# people}}. Money’s tight, so let’s log just your part."
+        "あなたの分は{each}（合計{total}）。今日の枠に収まるか確認しましょう。",
+        "{people, plural, other {#人}}で1人{each}。お金がきついので、自分の分だけ記録しましょう。"
       ]
     },
     "summary.weekly": {
       "calm": [
-        "This week: {spent} spent. Top category: {category} ({amount}).",
-        "Weekly ripple: {spent} total, mostly {category} ({amount})."
+        "今週は{spent}使いました。一番多かったのは{category}（{amount}）。",
+        "今週のふりかえり：{spent}。{category}が{amount}でトップ。穏やかです。"
       ],
       "caution": [
-        "This week: {spent}. {category} took {amount}. Let’s watch it.",
-        "Weekly recap: {spent} spent, {amount} on {category}. A little high."
+        "今週：{spent}。{category}に{amount}。ここは注意しましょう。",
+        "今週は{spent}。削るなら{category}（{amount}）です。"
       ],
       "alert": [
-        "This week: {spent}, too high for your budget. {category} was {amount}.",
-        "Weekly recap: {spent}. Let’s cut {category} ({amount}) next week."
+        "今週は{spent}で、予算には多すぎました。{category}が{amount}です。",
+        "今週のふりかえり：{spent}。来週は{category}（{amount}）を減らしましょう。"
       ]
     },
     "summary.weeklyBetter": {
       "calm": [
-        "{spent} this week, {percent}% less than last week. Lovely!",
-        "You spent {percent}% less than last week ({spent}). Calm waters!"
+        "今週は{spent}、先週より{percent}%少なめ。すてき！",
+        "先週より{percent}%ダウン：{spent}。小さな波紋の勝ちです。"
       ],
       "caution": [
-        "{percent}% less than last week ({spent}). Good direction!",
-        "Down {percent}%: {spent}. Keep it up."
+        "先週より{percent}%少ない（{spent}）。いい方向です！",
+        "{percent}%ダウン：{spent}。この調子で。"
       ],
       "alert": [
-        "{percent}% less than last week. That really helps right now.",
-        "Down {percent}%: {spent}. Keep going, we need it."
+        "先週より{percent}%少なめ。今は本当に助かります。",
+        "{percent}%ダウン、合計{spent}。こうやって給料日までたどり着きましょう。"
       ]
     },
     "summary.weeklyWorse": {
       "calm": [
-        "{spent} this week, {percent}% more than last week. No worries, let’s balance.",
-        "Up {percent}% from last week ({spent}). A lighter week ahead?"
+        "今週は{spent}、先週より{percent}%多め。大丈夫、バランスを取りましょう。",
+        "先週より{percent}%アップ（{spent}）。来週は軽めにしませんか？"
       ],
       "caution": [
-        "{percent}% more than last week: {spent}. Let’s slow down.",
-        "Up {percent}% ({spent}). Let’s trim a little next week."
+        "先週より{percent}%多い：{spent}。少しペースを落としましょう。",
+        "{percent}%アップ（{spent}）。来週は少し削りましょう。"
       ],
       "alert": [
-        "{percent}% more than last week, and money is tight. Let’s cut back.",
-        "Up {percent}%: {spent}. Next week needs to be lighter."
+        "先週より{percent}%多く、お金もきついです。引き締めましょう。",
+        "支出が{percent}%増えて{spent}に。来週は必需品だけにしませんか？"
       ]
     },
     "summary.monthly": {
       "calm": [
-        "This cycle: {spent} spent, {saved} saved. Top category: {category}.",
-        "Monthly recap: {spent} out, {saved} into goals. {category} led."
+        "今回のサイクル：{spent}使って、{saved}貯めました。一番多かったのは{category}。",
+        "サイクル終了！支出{spent}、貯金{saved}。一番大きな波紋は{category}でした。"
       ],
       "caution": [
-        "This cycle: {spent} spent, {saved} saved. {category} was heavy.",
-        "Monthly recap: {spent}, {saved} saved. Let’s plan {category} better next cycle."
+        "今回のサイクル：支出{spent}、貯金{saved}。{category}が多めでした。",
+        "今回のサイクルは{spent}使って{saved}貯めました。{category}の予算を見直す価値ありです。"
       ],
       "alert": [
-        "This cycle: {spent} spent, {saved} saved. Let’s plan a calmer next cycle, starting with {category}.",
-        "Tough month: {spent}, {saved} saved. {category} needs a lower budget."
+        "今回のサイクル：支出{spent}、貯金{saved}。次のサイクルは{category}から穏やかにしましょう。",
+        "支出{spent}、貯金{saved}。まずは{category}から始めましょう。"
       ]
     },
     "tip.general": {
       "calm": [
-        "Tip: log spends right away. Ten seconds now, a clear picture later.",
-        "Tip: a 24-hour pause before buying extras saves surprisingly much."
+        "ヒント：使ったらすぐ記録。今の10秒が、あとで大きな見通しになります。",
+        "ヒント：おまけの買い物は24時間待つだけで、意外と節約できます。"
       ],
       "caution": [
-        "Tip: pick one category to trim this week.",
-        "Tip: plan meals for three days. It cuts food costs fast."
+        "ヒント：今週はカテゴリーをひとつ選んで削ってみましょう。",
+        "ヒント：サブスクを見直してみて。忘れていたものがお金を食べているかも。"
       ],
       "alert": [
-        "Tip: list your essentials until pay day. Everything else can wait.",
-        "Tip: try a no-spend day tomorrow. It buys real breathing room."
+        "ヒント：給料日までの必需品をリストに。ほかは全部待てます。",
+        "ヒント：明日はノー出費デーに挑戦。しっかり息がつけます。"
       ]
     },
     "tip.food": {
       "calm": [
-        "Food tip: brewing coffee at home a few days a week adds up nicely.",
-        "Food tip: batch-cook once, eat well three times."
+        "食費のヒント：週に何日か家でコーヒーをいれると、けっこう貯まります。",
+        "食費のヒント：まとめて作れば、3回おいしく食べられます。"
       ],
       "caution": [
-        "Food tip: delivery fees add up. Try picking up instead.",
-        "Food tip: set a weekly food amount and check it midweek."
+        "食費のヒント：デリバリーの手数料は積み重なります。テイクアウトにしてみては？",
+        "食費のヒント：今週は3日お弁当を持っていきましょう。"
       ],
       "alert": [
-        "Food tip: plan meals from your pantry until pay day.",
-        "Food tip: skip delivery entirely this week."
+        "食費のヒント：給料日まで、家にある食材で献立を考えましょう。",
+        "食費のヒント：今週はデリバリーをお休みしましょう。"
       ]
     },
     "tip.transport": {
       "calm": [
-        "Transport tip: short trips on foot are free and good for you.",
-        "Transport tip: combine errands into one trip."
+        "交通費のヒント：近い距離は歩けば無料で健康的です。",
+        "交通費のヒント：用事はまとめて1回で済ませましょう。"
       ],
       "caution": [
-        "Transport tip: try public transport for one commute this week.",
-        "Transport tip: plan routes to avoid surge pricing."
+        "交通費のヒント：今週一度は公共交通機関で通ってみましょう。",
+        "交通費のヒント：15分以内の距離なら歩きましょう。"
       ],
       "alert": [
-        "Transport tip: essential trips only until pay day.",
-        "Transport tip: public transport or walking this week."
+        "交通費のヒント：給料日までは必要な移動だけに。",
+        "交通費のヒント：急ぎでなければタクシーや配車アプリは控えましょう。"
       ]
     },
     "tip.subscriptions": {
       "calm": [
-        "Subscription tip: review them once a month and cancel what you don’t use.",
-        "Subscription tip: share family plans with friends or family."
+        "サブスクのヒント：月に一度見直して、使っていないものは解約しましょう。",
+        "サブスクのヒント：無料体験が終わる前にリマインダーをセット。"
       ],
       "caution": [
-        "Subscription tip: pause one service this month.",
-        "Subscription tip: look for subscriptions you forgot about."
+        "サブスクのヒント：今月はサービスをひとつお休みしてみましょう。",
+        "サブスクのヒント：しばらく安いプランに切り替えましょう。"
       ],
       "alert": [
-        "Subscription tip: pause every non-essential subscription until pay day.",
-        "Subscription tip: cancel anything you haven’t used this month."
+        "サブスクのヒント：給料日まで、必須でないサブスクはすべて一時停止を。",
+        "サブスクのヒント：給料日前に更新されるものをチェックしましょう。"
       ]
     },
     "tip.impulse": {
       "calm": [
-        "Impulse tip: put it in the cart, wait 24 hours, then decide.",
-        "Impulse tip: ask how many hours of work this purchase costs."
+        "衝動買いのヒント：カートに入れて24時間待ってから決めましょう。",
+        "衝動買いのヒント：ほしいものリストを作って、1週間残っていたら買いましょう。"
       ],
       "caution": [
-        "Impulse tip: wait until tomorrow before any extra purchase.",
-        "Impulse tip: ask me “Can I afford this?” before buying."
+        "衝動買いのヒント：おまけの買い物は明日まで待ちましょう。",
+        "衝動買いのヒント：ひまなときにショップを眺めるのはやめておきましょう。"
       ],
       "alert": [
-        "Impulse tip: no extra purchases until pay day. Wishlist it instead.",
-        "Impulse tip: delete shopping apps for a while."
+        "衝動買いのヒント：給料日までおまけの買い物はなし。ほしいものリストに入れておきましょう。",
+        "衝動買いのヒント：必需品でなければ、待ってもらいましょう。"
       ]
     },
     "encourage.streak": {
       "calm": [
-        "{days, plural, one {# day} other {# days}} logging streak! Love the consistency.",
-        "You’ve logged {days, plural, one {# day} other {# days}} in a row. Small habit, big clarity."
+        "{days, plural, other {#日}}連続で記録中！その続ける力、大好きです。",
+        "{days, plural, other {#日}}続けて記録しました。小さな習慣が、大きな見通しに。"
       ],
       "caution": [
-        "{days, plural, one {# day} other {# days}} logging streak. That’s exactly what tight weeks need.",
-        "Streak: {days, plural, one {# day} other {# days}}. Your forecasts are sharp."
+        "{days, plural, other {#日}}連続記録。きつい週にこそ必要なことです。",
+        "{days, plural, other {#日}}連続！続けた分だけ報われます。"
       ],
       "alert": [
-        "{days, plural, one {# day} other {# days}} streak, even when it’s hard. That matters.",
-        "Logging {days, plural, one {# day} other {# days}} in a row helps me protect you."
+        "大変なときでも{days, plural, other {#日}}連続。それが大事なんです。",
+        "{days, plural, other {#日}}連続の記録が、あなたを守る力になります。"
       ]
     },
     "encourage.general": {
       "calm": [
-        "You’re doing great. Calm money, calm mind.",
-        "Every small choice is a ripple in the right direction."
+        "いい感じです。お金が穏やかなら、心も穏やか。",
+        "小さな選択のひとつひとつが、正しい方向への波紋です。"
       ],
       "caution": [
-        "Tight weeks happen. You’re handling it.",
-        "One careful day at a time. You’ve got this."
+        "きつい週もあります。ちゃんと乗り切れていますよ。",
+        "一日ずつ、気をつけて。あなたならできます。"
       ],
       "alert": [
-        "This is a tough stretch, but you’re not alone. Let’s go day by day.",
-        "Money’s tight, and you’re still showing up. That counts."
+        "今は大変な時期だけど、ひとりじゃありません。一日ずつ進みましょう。",
+        "深呼吸。一緒にプランを立てましょう。"
       ]
     },
     "encourage.underBudget": {
       "calm": [
-        "{category} is under budget. Nicely done!",
-        "You kept {category} low this cycle. Great job!"
+        "{category}は予算内です。お見事！",
+        "今回のサイクル、{category}を低く抑えましたね。すばらしい！"
       ],
       "caution": [
-        "{category} is under budget. That helps balance the rest.",
-        "Nice: {category} stays low."
+        "{category}は予算内。ほかとのバランスに役立っています。",
+        "{category}は今回のサイクルの明るい材料です。"
       ],
       "alert": [
-        "{category} is under budget. Great, every bit helps right now.",
-        "Good news in a tight month: {category} is low."
+        "{category}は予算内。今はほんの少しでも助かります。",
+        "きつい月のいいニュース：{category}が低く抑えられています。"
       ]
     },
     "error.offline": {
       "calm": [
-        "You’re offline. I’ll save everything and sync later.",
-        "No internet right now. Your entries are safe on this device."
+        "オフラインです。全部保存して、あとで同期しますね。",
+        "電波がない？大丈夫、あとで追いつきます。"
       ],
       "caution": [
-        "Offline right now. Your logs are saved on this device.",
-        "Can’t reach the internet. I’ll sync your spends later."
+        "今はオフラインです。記録はこの端末に保存されています。",
+        "オフラインです。警告が遅れることがあるので、またすぐのぞいてください。"
       ],
       "alert": [
-        "You’re offline. Keep logging; the numbers matter now.",
-        "No internet. I’ll sync as soon as you’re back."
+        "オフラインです。記録は続けてください。今は数字が大事です。",
+        "インターネットにつながっていません。戻ったらすぐ同期します。"
       ]
     },
     "error.aiUnavailable": {
       "calm": [
-        "My chat brain is napping. Here’s what I know from your numbers.",
-        "I can’t reach my AI helper right now, but your numbers are ready."
+        "チャット用の頭脳がお昼寝中です。数字からわかることをお伝えしますね。",
+        "しばらくはクイック回答だけです。下のボタンを試してください。"
       ],
       "caution": [
-        "AI is unavailable. Quick answers still work.",
-        "Can’t chat freely right now. Choose a question below."
+        "AIが使えません。クイック回答は使えます。",
+        "AIヘルパーがダウン中。でも数字は正確なままです。"
       ],
       "alert": [
-        "AI is down, but your warnings still work. Check the quick answers.",
-        "Can’t chat right now. Your safe-to-spend is still accurate."
+        "AIはダウン中ですが、警告はちゃんと動いています。クイック回答を見てください。",
+        "AIヘルパーはお休み中。でも予算はわたしが見守っています。"
       ]
     },
     "error.invalidAmount": {
       "calm": [
-        "Hmm, that amount doesn’t look right. Try just the number.",
-        "I couldn’t read that amount. Something like 25000 works."
+        "うーん、その金額はちょっと変かも。数字だけで入れてみてください。",
+        "おっと、数字だけでお願いします。"
       ],
       "caution": [
-        "That amount didn’t work. Try digits only, like 15000.",
-        "I couldn’t understand the amount. One more try?"
+        "その金額は使えません。1500のように数字だけで入れてみてください。",
+        "金額はプラスの数字にしてください。"
       ],
       "alert": [
-        "That amount isn’t valid. Please enter it again so the numbers stay exact.",
-        "I couldn’t read the amount. Digits only, please."
+        "その金額は無効です。数字を正確に保つため、もう一度入力してください。",
+        "金額をもう一度入力してください。0より大きい数字でお願いします。"
       ]
     },
     "error.notUnderstood": {
       "calm": [
-        "I didn’t catch that. Try “Can I afford 50000?” or tap a question below.",
-        "Hmm, I’m not sure what you mean. Pick a quick question?"
+        "うまく聞き取れませんでした。下の質問をタップしてみてください。",
+        "ごめんなさい、わかりませんでした。支出や目標、割り勘のことを聞いてください。"
       ],
       "caution": [
-        "I didn’t understand. Try “How much can I spend today?”",
-        "Sorry, that one went over my head. Tap a quick question?"
+        "わかりませんでした。「今日いくら使える？」と聞いてみてください。",
+        "別の言い方で聞いてもらえますか？がんばります。"
       ],
       "alert": [
-        "I didn’t catch that. Tap “Safe today” for your most important number.",
-        "Sorry, I missed that. Try “Can I afford 20000?”"
+        "よくわかりませんでした。下のボタンで予算をチェックしましょう。",
+        "うーん、今日の安心額について聞いてみてください。"
       ]
     },
     "onboarding.welcome": {
       "calm": [
-        "Hi, I’m Plip! I’ll help your money last until pay day.",
-        "Welcome to Ripplewise! Small spends, big ripples. Let’s set things up."
+        "こんにちは、Plipです！給料日までお金がもつようにお手伝いします。",
+        "Ripplewiseへようこそ！小さな出費、大きな波紋。さっそく設定しましょう。"
       ],
       "caution": [
-        "Hi, I’m Plip! Let’s set up your budget so I can warn you early.",
-        "Welcome! A quick setup and I’ll start guarding your pay day."
+        "こんにちは、Plipです！早めに警告できるよう、予算を設定しましょう。",
+        "こんにちは！2分の設定で、1か月まるごと見通しよく。"
       ],
       "alert": [
-        "Hi, I’m Plip. Let’s set things up fast so I can help right away.",
-        "Welcome! A short setup, then we’ll get your month under control."
+        "こんにちは、Plipです。すぐにお手伝いできるよう、手早く設定しましょう。",
+        "ようこそ。一歩ずつ、お金がもつようにしていきましょう。"
       ]
     },
     "onboarding.language": {
       "calm": [
-        "Pick your language. I’ll speak it everywhere, even in notifications.",
-        "Which language feels like home? Choose below."
+        "言語を選んでください。通知も含めて、どこでもその言語で話します。",
+        "言語を選びましょう。設定からいつでも変えられます。"
       ],
       "caution": [
-        "Choose your language so warnings are crystal clear.",
-        "Pick a language. I’ll use it for every tip and alert."
+        "警告がはっきり伝わるよう、言語を選んでください。",
+        "言語を選んでください。ヒントもアラートもすべてその言語で届けます。"
       ],
       "alert": [
-        "Choose your language so you never miss an important warning.",
-        "Pick a language. Alerts need to be instantly clear."
+        "大事な警告を見逃さないよう、言語を選んでください。",
+        "一番わかりやすい言語を選んでください。"
       ]
     },
     "onboarding.currency": {
       "calm": [
-        "Which currency do you use? I’ll format everything for it.",
-        "Pick your currency and timezone. I guessed them already."
+        "どの通貨を使っていますか？すべてその通貨で表示します。",
+        "通貨とタイムゾーンを選んでください。もう予想しておきました。"
       ],
       "caution": [
-        "Choose your currency so every number is exact.",
-        "Confirm your currency and timezone. Dates and amounts depend on them."
+        "すべての数字が正確になるよう、通貨を選んでください。",
+        "タイムゾーンは1日の上限に関わります。ここで確認してください。"
       ],
       "alert": [
-        "Choose your currency and timezone. Exact numbers matter.",
-        "Confirm your currency so warnings use the right amounts."
+        "通貨とタイムゾーンを選んでください。正確な数字が大事です。",
+        "タイムゾーンを選んでください。1日がいつリセットされるかが決まります。"
       ]
     },
     "onboarding.income": {
       "calm": [
-        "How much comes in each month, and on which day? That’s your cycle.",
-        "Tell me your monthly income and pay day. I’ll plan from there."
+        "毎月いくら入って、何日に入りますか？それがあなたのサイクルです。",
+        "給料日はいつですか？その日までお金がもつようにします。"
       ],
       "caution": [
-        "Enter your income and pay day so I can spot tight spots early.",
-        "Your income and pay day drive every forecast. Let’s add them."
+        "収入と給料日を入れてくれれば、ピンチを早めに見つけられます。",
+        "給料日は大事です：その日にサイクルがリセットされます。"
       ],
       "alert": [
-        "Add your income and pay day so I can warn you in time.",
-        "How much comes in, and when? I need it to protect your month."
+        "間に合うように警告できるよう、収入と給料日を入れてください。",
+        "給料日と収入：いちばん大事な2つの数字です。"
       ]
     },
     "onboarding.budgets": {
       "calm": [
-        "Set budgets for your main categories. You can change them anytime.",
-        "How much for food, transport and fun? Rough guesses are fine."
+        "主なカテゴリーに予算を設定しましょう。いつでも変更できます。",
+        "食費、交通費、娯楽にいくら？ざっくりで大丈夫です。"
       ],
       "caution": [
-        "Set category budgets so I can warn you before you overspend.",
-        "Food and transport budgets first. They’re the usual ripples."
+        "使いすぎる前に警告できるよう、カテゴリーごとに予算を設定しましょう。",
+        "厳しすぎず、現実的な上限にしましょう。"
       ],
       "alert": [
-        "Let’s set budgets now. They’re your early warning system.",
-        "Budget food and transport first. That’s where money leaks."
+        "今すぐ予算を設定しましょう。早めの警告システムになります。",
+        "まずは食費と交通費の予算から。お金がもれやすいところです。"
       ]
     },
     "onboarding.goal": {
       "calm": [
-        "Saving for something? Add a goal and I’ll plan it with you.",
-        "Dreaming of something? Make it a goal!"
+        "何か貯めたいものはありますか？目標を追加すれば一緒に計画します。",
+        "ほしいものがありますか？目標にしちゃいましょう！"
       ],
       "caution": [
-        "Want a savings goal? I’ll make sure it fits your budget.",
-        "Add a goal if you like. I’ll keep it realistic."
+        "貯金の目標を作りますか？予算に合うようにしますね。",
+        "任意です：目標は今でもあとからでも追加できます。"
       ],
       "alert": [
-        "Goals can wait if money is tight. You can add one later.",
-        "Want to add a small goal? Totally optional."
+        "お金がきついなら、目標はあとで大丈夫。いつでも追加できます。",
+        "緊急用の貯金は、小さくても最初の目標にぴったりです。"
       ]
     },
     "onboarding.done": {
       "calm": [
-        "All set! Log your first spend and watch the ripples.",
-        "You’re ready! Your dashboard is waiting."
+        "準備完了！最初の支出を記録して、波紋を見てみましょう。",
+        "完了！必要なときはいつでもここにいます。"
       ],
       "caution": [
-        "All set! Log daily and I’ll warn you early.",
-        "Setup done. Check your safe-to-spend each morning."
+        "準備完了！毎日記録してくれれば、早めに警告します。",
+        "設定完了。毎朝、安心額をチェックしましょう。"
       ],
       "alert": [
-        "All set. Let’s look at today’s safe amount right away.",
-        "Setup done. I’ll watch your budget closely from now on."
+        "準備完了。さっそく今日の安心額を見てみましょう。",
+        "準備はばっちり。一緒にお金をもたせましょう。"
       ]
     },
     "notifications.ask": {
       "calm": [
-        "Can I send you gentle warnings before you overspend?",
-        "Want a heads-up when a budget gets close? Turn on notifications."
+        "使いすぎる前に、やさしくお知らせしてもいいですか？",
+        "通知をオンにしますか？少なめで役立つものだけにします。"
       ],
       "caution": [
-        "Notifications help me warn you before budgets run out. Allow them?",
-        "Let me alert you early. Turn on notifications?"
+        "通知があれば、予算がなくなる前に警告できます。許可しますか？",
+        "予算が80%になったら知りたいですか？通知を許可してください。"
       ],
       "alert": [
-        "Please allow notifications. Money is tight and warnings matter.",
-        "Turn on notifications so I can warn you in time."
+        "通知を許可してください。お金がきつい今、警告が大事です。",
+        "間に合うように警告できるよう、通知をオンにしてください。"
       ]
     },
     "notifications.enabled": {
       "calm": [
-        "Notifications on! I’ll only ping you when it matters.",
-        "Done! You’ll get gentle heads-ups."
+        "通知オン！大事なときだけお知らせします。",
+        "よかった、これで連絡できます。スパムはしません、約束です。"
       ],
       "caution": [
-        "Notifications on. I’ll warn you at 80% budgets and pace changes.",
-        "Enabled! You’ll hear from me before things get tight."
+        "通知オン。予算80%やペースの変化をお知らせします。",
+        "オンになりました！きつくなる前にお知らせします。"
       ],
       "alert": [
-        "Notifications on. I’ll alert you right away if things get worse.",
-        "Enabled. You won’t miss an urgent warning."
+        "通知オン。状況が悪くなったらすぐにお知らせします。",
+        "準備OK。お金が尽きる前に警告します。"
       ]
     },
     "notifications.denied": {
       "calm": [
-        "No notifications, no problem. I’ll show warnings here instead.",
-        "Okay! You’ll find all warnings in the app."
+        "通知なしでも大丈夫。警告はアプリ内に表示します。",
+        "了解です。あとで設定から通知をオンにできます。"
       ],
       "caution": [
-        "Okay, no notifications. Please check in daily so warnings don’t slip by.",
-        "Got it. Warnings will show in the app only."
+        "わかりました、通知なしですね。警告を見逃さないよう、毎日のぞいてください。",
+        "問題ありません。設定からいつでも通知をオンにできます。"
       ],
       "alert": [
-        "Okay. Money is tight, so please open the app daily for warnings.",
-        "No notifications. Check your dashboard every day, please."
+        "わかりました。お金がきついので、警告を見るために毎日アプリを開いてください。",
+        "了解です。気が変わったら設定でオンにしてください。"
       ]
     },
     "quietHours.set": {
       "calm": [
-        "Quiet hours set: no pings from {start} to {end}.",
-        "Shh! I’ll stay quiet between {start} and {end}."
+        "おやすみ時間を設定：{start}から{end}までは通知しません。",
+        "しーっ！{start}から{end}までは静かにしています。"
       ],
       "caution": [
-        "Quiet hours set: {start} to {end}. Warnings wait until morning.",
-        "No pings from {start} to {end}. I’ll save warnings for later."
+        "おやすみ時間：{start}から{end}。警告はそのあとにお届けします。",
+        "{start}から{end}までは通知を控えます。"
       ],
       "alert": [
-        "Quiet hours set: {start} to {end}. Urgent warnings will wait until {end}.",
-        "No pings from {start} to {end}. Check the app if you’re worried."
+        "おやすみ時間を設定：{start}から{end}。緊急の警告も{end}までお待ちします。",
+        "{start}から{end}までは通知しません。心配なときはアプリを開いてください。"
       ]
     },
     "reminder.daily": {
       "calm": [
-        "How was today? Logging takes ten seconds.",
-        "Daily ripple check: anything to add today?"
+        "今日はどうでしたか？記録は10秒で終わります。",
+        "ちょっと質問：今日は何か使いましたか？"
       ],
       "caution": [
-        "Quick check-in: log today’s spends so warnings stay early.",
-        "Ten seconds now keeps tomorrow’s numbers right."
+        "ちょっとチェック：今日の支出を記録すれば、早めに警告できます。",
+        "今日は何かお金を使いましたか？記録しましょう。"
       ],
       "alert": [
-        "Please log today’s spends. Money is tight and every number counts.",
-        "Daily check-in: let’s keep the forecast exact."
+        "今日の支出を記録してください。お金がきつい今、数字ひとつひとつが大事です。",
+        "チェックインしましょう。今日の支出を記録すれば、あなたを守れます。"
       ]
     }
   }

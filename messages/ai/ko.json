@@ -3,1031 +3,1031 @@
   "locale": "ko",
   "needsReview": true,
   "labels": {
-    "goal": "your goal",
-    "recurring": "a recurring bill",
+    "goal": "목표",
+    "recurring": "정기 결제",
     "categories": {
-      "food": "Food & drinks",
-      "transport": "Transport",
-      "shopping": "Shopping",
-      "bills": "Bills & utilities",
-      "entertainment": "Entertainment",
-      "health": "Health",
-      "education": "Education",
-      "personal": "Personal care",
-      "social": "Gifts & social",
-      "other": "Other"
+      "food": "식비",
+      "transport": "교통",
+      "shopping": "쇼핑",
+      "bills": "공과금·요금",
+      "entertainment": "여가·문화",
+      "health": "의료·건강",
+      "education": "교육",
+      "personal": "미용·관리",
+      "social": "선물·모임",
+      "other": "기타"
     }
   },
   "titles": {
-    "category.50": "{category}: halfway",
-    "category.80": "{category} at 80%",
-    "category.100": "{category} is over budget",
-    "income.80": "80% of income used",
-    "income.over": "Spending is above income",
-    "pace.warning": "Money may run out early",
-    "pace.urgent": "Money runs out soon",
-    "goal.atRisk": "{goal} is at risk",
-    "goal.milestone25": "{goal}: 25% saved",
-    "goal.milestone50": "{goal}: halfway there",
-    "goal.milestone75": "{goal}: 75% saved",
-    "goal.milestone100": "{goal} complete! 🎉",
-    "recurring.dueTomorrow": "{name} due tomorrow",
-    "recurring.autoLogged": "{name} logged",
-    "reminder.daily": "Daily check-in"
+    "category.50": "{category}: 절반 사용",
+    "category.80": "{category} 80% 사용",
+    "category.100": "{category} 예산 초과",
+    "income.80": "수입의 80% 사용",
+    "income.over": "지출이 수입을 넘었어요",
+    "pace.warning": "돈이 일찍 바닥날 수 있어요",
+    "pace.urgent": "곧 돈이 바닥나요",
+    "goal.atRisk": "{goal}: 달성 위험",
+    "goal.milestone25": "{goal}: 25% 모았어요",
+    "goal.milestone50": "{goal}: 절반 왔어요",
+    "goal.milestone75": "{goal}: 75% 모았어요",
+    "goal.milestone100": "{goal} 달성!",
+    "recurring.dueTomorrow": "{name}: 내일 결제 예정",
+    "recurring.autoLogged": "{name} 기록 완료",
+    "reminder.daily": "오늘의 체크인"
   },
   "intents": {
     "greeting.morning": {
       "calm": [
-        "Good morning! You can spend {amount} today and still glide to pay day.",
-        "Morning! {amount} is your safe-to-spend today. Easy waters ahead."
+        "좋은 아침이에요! 오늘 {amount}까지 써도 월급날까지 여유롭게 갈 수 있어요.",
+        "굿모닝! 오늘 마음 편히 쓸 수 있는 돈은 {amount}. 잔잔한 하루가 될 거예요."
       ],
       "caution": [
-        "Good morning! Today’s safe amount is {amount}. Let’s keep it gentle.",
-        "Morning! {amount} is the comfy limit today. Small sips, okay?"
+        "좋은 아침이에요! 오늘 안심 금액은 {amount}. 살살 써 봐요.",
+        "안녕하세요! 조금 빠듯해요. 오늘은 {amount} 이하로 써 봐요."
       ],
       "alert": [
-        "Good morning. Today’s limit is {amount}. Let’s make every bit count.",
-        "Morning. Money’s tight, so {amount} is the most for today."
+        "좋은 아침이에요. 오늘 한도는 {amount}. 한 푼 한 푼 아껴 써요.",
+        "좋은 아침이에요. 오늘 안전하게 쓸 수 있는 건 {amount}뿐이에요. 필수품 먼저, 알겠죠?"
       ]
     },
     "greeting.afternoon": {
       "calm": [
-        "Good afternoon! {amount} is still free to spend today.",
-        "Hey! Afternoon check: {amount} left in today’s safe zone."
+        "좋은 오후예요! 오늘 아직 {amount}까지 자유롭게 쓸 수 있어요.",
+        "오후 체크! 오늘 안심 구역에 {amount} 남았어요. 여유로워요."
       ],
       "caution": [
-        "Good afternoon. {amount} left for today. Let’s pace the rest.",
-        "Afternoon check: {amount} remains. A light evening keeps you on track."
+        "좋은 오후예요. 오늘 {amount} 남았어요. 남은 시간은 천천히 가요.",
+        "안녕하세요! 오늘 {amount} 남았어요. 추가 지출은 잠깐 쉬어 볼까요?"
       ],
       "alert": [
-        "Good afternoon. Only {amount} left for today. Essentials only?",
-        "Afternoon. {amount} is the rest of today’s room. Let’s hold it."
+        "좋은 오후예요. 오늘 {amount}밖에 안 남았어요. 꼭 필요한 것만 살까요?",
+        "안녕하세요. 오늘 {amount} 남았어요. 필수가 아닌 건 잠시 멈춰요."
       ]
     },
     "greeting.evening": {
       "calm": [
-        "Good evening! You still have {amount} for today. Nicely done.",
-        "Evening! Today went smoothly. {amount} left unspent."
+        "좋은 저녁이에요! 오늘 아직 {amount} 남아 있어요. 잘했어요.",
+        "저녁이에요! 오늘은 순조로웠어요. {amount} 그대로 남았어요."
       ],
       "caution": [
-        "Good evening. {amount} left for today. A quiet night keeps you on track.",
-        "Evening! {amount} remains. Leftovers tonight?"
+        "좋은 저녁이에요. 오늘 {amount} 남았어요. 조용한 저녁이면 계획대로 가요.",
+        "저녁이에요! {amount} 남았어요. 오늘 밤은 남은 음식으로 어때요?"
       ],
       "alert": [
-        "Good evening. Only {amount} left today. Let’s call it a no-spend night.",
-        "Evening. {amount} remains. Home snacks tonight would really help."
+        "좋은 저녁이에요. 오늘 {amount}밖에 없어요. 오늘 밤은 무지출로 해요.",
+        "좋은 저녁이에요. 오늘 밤은 {amount} 이하로. 내일 다시 시작해요."
       ]
     },
     "greeting.night": {
       "calm": [
-        "Still up? {amount} was left today. Sleep well, you did great.",
-        "Late night hello! Today closed calm with {amount} to spare."
+        "아직 안 자요? 오늘 {amount} 남았어요. 정말 잘했어요, 푹 자요.",
+        "올빼미님 안녕! 순조로워요. 오늘 {amount} 주머니에 남았어요."
       ],
       "caution": [
-        "Still up? {amount} left today. Late-night shopping can wait.",
-        "Night owl check: {amount} remains. Let’s sleep on any purchase."
+        "아직 안 자요? 오늘 {amount} 남았어요. 야밤 쇼핑은 내일로 미뤄도 돼요.",
+        "밤 체크: {amount} 남았어요. 살까 말까는 자고 일어나서 정해요."
       ],
       "alert": [
-        "Still up? Only {amount} left. Please leave the cart for tomorrow.",
-        "Late night: money’s tight, {amount} left. Let’s rest the wallet."
+        "아직 안 자요? {amount}밖에 안 남았어요. 장바구니는 내일 봐요.",
+        "늦은 밤 체크: {amount} 남았어요. 먼저 자고, 결정은 내일 해요."
       ]
     },
     "greeting.return": {
       "calm": [
-        "Welcome back! It’s been {days, plural, one {# day} other {# days}}. Want to catch up on spending?",
-        "Hey, you’re back! {days, plural, one {# day} other {# days}} away. Let’s log what happened."
+        "다시 왔군요! {days, plural, other {#일}} 만이에요. 지출 정리해 볼까요?",
+        "반가워요! {days, plural, other {#일}} 만이네요. 잠깐 업데이트하면 예측이 정확해져요."
       ],
       "caution": [
-        "Welcome back! After {days, plural, one {# day} other {# days}}, let’s log spending so warnings stay honest.",
-        "Hi again. {days, plural, one {# day} other {# days}} away means guesses. A quick update helps a lot."
+        "다시 왔군요! {days, plural, other {#일}} 지났으니 지출을 기록해서 경고를 정확하게 유지해요.",
+        "돌아왔네요! 지난 {days, plural, other {#일}} 기록해 주면 예측을 다시 할게요."
       ],
       "alert": [
-        "Welcome back. It’s been {days, plural, one {# day} other {# days}} and money was tight. Let’s update now.",
-        "Hi. {days, plural, one {# day} other {# days}} away. Please log what you spent so I can warn you in time."
+        "다시 왔군요. {days, plural, other {#일}} 만이고 돈이 빠듯했어요. 지금 바로 업데이트해요.",
+        "{days, plural, other {#일}} 동안 자리를 비웠네요. 쓴 돈을 기록해 주면 제때 알려 줄 수 있어요."
       ]
     },
     "checkin.daily": {
       "calm": [
-        "Quick check-in: anything spent today? Logging takes ten seconds.",
-        "How did today go? Add any spends and I’ll update your forecast."
+        "잠깐 체크! 오늘 쓴 돈 있어요? 기록은 10초면 돼요.",
+        "오늘 하루 어땠어요? 지출을 추가하면 예측을 업데이트할게요."
       ],
       "caution": [
-        "Quick check-in: log today’s spends so warnings stay early.",
-        "How did today go? A fresh log helps me spot trouble in time."
+        "잠깐 체크: 오늘 지출을 기록하면 경고가 일찍 와요.",
+        "작은 체크, 큰 도움: 오늘 얼마 썼어요?"
       ],
       "alert": [
-        "Check-in time. Please log today’s spends. Every number counts now.",
-        "How did today go? With money tight, I need today’s spends to guide you."
+        "체크 시간이에요. 오늘 지출을 기록해 주세요. 지금은 숫자 하나하나가 중요해요.",
+        "오늘 것을 같이 기록해요. 요즘은 작은 지출도 금방 쌓여요."
       ]
     },
     "checkin.nothingLogged": {
       "calm": [
-        "Nothing logged today. A no-spend day? That’s a win!",
-        "No spends today yet. If you bought something, tap + to add it."
+        "오늘은 아직 기록이 없어요. 무지출 데이? 그럼 대성공이에요!",
+        "오늘 지출이 아직 없어요. 뭔가 샀다면 + 버튼으로 추가해요."
       ],
       "caution": [
-        "Nothing logged today. Truly no spends, or should we add some?",
-        "No entries yet today. A quick log keeps the forecast honest."
+        "오늘은 아직 기록이 없어요. 정말 안 썼어요, 아니면 추가할까요?",
+        "오늘은 아직 비어 있어요. 자기 전에 기록할 거 있어요?"
       ],
       "alert": [
-        "Nothing logged today. If you spent, please add it. Accuracy matters now.",
-        "No entries today. With money tight, I need every spend."
+        "오늘은 아직 기록이 없어요. 썼다면 꼭 추가해 주세요. 지금은 정확함이 중요해요.",
+        "오늘 지출이 아직 안 보여요. 자기 전에 추가해 주세요."
       ]
     },
     "expense.logged": {
       "calm": [
-        "Got it: {amount} on {category}. You still have {left} for today.",
-        "Logged {amount} for {category}. {left} left today, all calm."
+        "기록했어요: {category} {amount}. 오늘 아직 {left} 남았어요.",
+        "완료! {category}에 {amount}. 오늘 {left} 더 쓸 수 있어요."
       ],
       "caution": [
-        "Logged {amount} on {category}. {left} left today, so let’s go easy.",
-        "Got it, {amount} for {category}. {left} remains for today."
+        "{category}에 {amount} 기록했어요. 오늘 {left} 남았으니 살살 가요.",
+        "알겠어요, {category} {amount}. 남은 오늘은 {left} 이하로 해요."
       ],
       "alert": [
-        "Logged {amount} on {category}. Just {left} left today. Let’s pause here.",
-        "{amount} for {category} added. {left} is all that’s left today."
+        "{category}에 {amount} 기록했어요. 오늘 {left}밖에 안 남았어요. 여기서 잠깐 멈춰요.",
+        "기록 완료. {category} {amount}, {left} 남았어요. 꼭 필요한 것만, 알겠죠?"
       ]
     },
     "expense.loggedLarge": {
       "calm": [
-        "Big one: {amount} on {category}. Still fine, with {left} left today.",
-        "Logged {amount} for {category}. That’s a bigger ripple, but you’re on course."
+        "큰 지출: {category}에 {amount}. 그래도 괜찮아요, 오늘 {left} 남았어요.",
+        "{category}에 {amount} 기록 완료. 파도가 아니라 물보라 정도예요. 오늘 {left} 남았어요."
       ],
       "caution": [
-        "That’s a big one: {amount} on {category}. Let’s go light for a few days.",
-        "Logged {amount} for {category}. Bigger ripple, so {left} left today."
+        "꽤 크네요: {category}에 {amount}. 며칠은 가볍게 가요.",
+        "큰 지출: {amount}. 하루 안심 금액이 줄었어요. 오늘 {left} 남았어요."
       ],
       "alert": [
-        "Big spend: {amount} on {category}. This makes the month tight. {left} left today.",
-        "Logged {amount} for {category}. Let’s plan a few no-spend days right away."
+        "큰 지출: {category}에 {amount}. 이번 달이 빠듯해져요. 오늘 {left} 남았어요.",
+        "{category}에 {amount} 기록했어요. 바로 무지출 데이를 며칠 계획해요."
       ]
     },
     "expense.loggedOneTime": {
       "calm": [
-        "Logged {amount} on {category} as one-time. It won’t skew your daily rate.",
-        "One-off noted: {amount} for {category}. Your usual pace stays the same."
+        "{category}의 {amount}, 일회성으로 기록했어요. 평소 페이스에는 영향 없어요.",
+        "일회성 지출: {category}에 {amount}. 예측은 깔끔하게 유지돼요."
       ],
       "caution": [
-        "One-time {amount} on {category} logged. It still comes out of your balance.",
-        "Noted as one-off: {amount}. Your rate is fine, but the balance feels it."
+        "일회성 {amount}({category}) 기록했어요. 그래도 잔액에서는 빠져요.",
+        "알겠어요, 일회성 {amount}. 페이스는 괜찮지만 여유분이 얇아졌어요."
       ],
       "alert": [
-        "One-time {amount} on {category} logged. It still hits a tight balance.",
-        "Noted: {amount}, one-off. Money is tight now, so let’s keep the rest small."
+        "일회성 {amount}({category}) 기록했어요. 빠듯한 잔액에는 그래도 타격이에요.",
+        "일회성 {amount} 기록 완료. 여유가 적으니 추가 지출은 잠시 멈춰요."
       ]
     },
     "expense.firstEver": {
       "calm": [
-        "Your first ripple: {amount}! Logging is how the magic starts.",
-        "First spend logged: {amount}. Three days of logs and I can predict your month."
+        "첫 번째 물결: {amount}! 기록이 마법의 시작이에요.",
+        "첫 기록 완료: {amount}. 몇 초면 끝나죠?"
       ],
       "caution": [
-        "First spend logged: {amount}. Keep logging so I can warn you early.",
-        "Your first entry: {amount}. A few more days and forecasts kick in."
+        "첫 지출 기록: {amount}. 계속 기록하면 일찍 경고해 줄 수 있어요.",
+        "좋은 출발! {amount} 기록했어요. 매일 기록하면 빠듯한 때를 찾아낼게요."
       ],
       "alert": [
-        "First spend logged: {amount}. Let’s log everything so I can help fast.",
-        "Your first entry: {amount}. Money looks tight, so daily logs matter."
+        "첫 지출 기록: {amount}. 전부 기록해서 빨리 도울 수 있게 해요.",
+        "받았어요: {amount}. 몇 번만 더 기록하면 제때 경고할 수 있어요."
       ]
     },
     "income.logged": {
       "calm": [
-        "Yay, {amount} came in! I’ve added it to this cycle.",
-        "Income logged: {amount}. Your forecast just got happier."
+        "야호, {amount} 들어왔어요! 이번 주기에 추가했어요.",
+        "수입 기록: {amount}. 예측이 한결 밝아졌어요."
       ],
       "caution": [
-        "{amount} in! That eases things. Maybe keep some as a buffer?",
-        "Income logged: {amount}. Good timing, this helps the tight spot."
+        "{amount} 들어왔어요! 숨통이 트이네요. 일부는 비상금으로 남겨 둘까요?",
+        "수입 기록: {amount}. 딱 좋은 타이밍이에요."
       ],
       "alert": [
-        "{amount} came in. Let’s use it to cover essentials until pay day.",
-        "Income logged: {amount}. This really helps right now."
+        "{amount} 들어왔어요. 월급날까지 필수 지출에 먼저 써요.",
+        "휴, {amount} 들어왔어요. 월급날까지 아껴 써요."
       ]
     },
     "safe.plenty": {
       "calm": [
-        "You can spend {amount} today and still last the {days, plural, one {# day} other {# days}} to pay day.",
-        "Safe to spend today: {amount}. Pay day is {days, plural, one {# day} other {# days}} away."
+        "오늘 {amount}까지 써도 월급날까지 남은 {days, plural, other {#일}} 충분히 버틸 수 있어요.",
+        "여유 충분: 오늘 {amount}, 월급날까지 {days, plural, other {#일}} 남았어요."
       ],
       "caution": [
-        "Today’s safe amount is {amount}, with {days, plural, one {# day} other {# days}} to pay day.",
-        "{amount} is fine today. Stick to it and you’ll make pay day."
+        "오늘 안심 금액은 {amount}, 월급날까지 {days, plural, other {#일}} 남았어요.",
+        "오늘은 {amount}까지 괜찮아요. 지키면 월급날까지 가요."
       ],
       "alert": [
-        "Today you can spend {amount}. It has to stretch {days, plural, one {# day} other {# days}}.",
-        "{amount} is today’s cap. Pay day is {days, plural, one {# day} other {# days}} away."
+        "오늘 쓸 수 있는 건 {amount}. 이걸로 {days, plural, other {#일}} 버텨야 해요.",
+        "오늘 한도는 {amount}. 월급날까지 {days, plural, other {#일}} 남았어요."
       ]
     },
     "safe.low": {
       "calm": [
-        "Today’s safe amount is a bit low: {amount}. Still fine with care.",
-        "{amount} today. Not much, but you’re okay for {days, plural, one {# day} other {# days}}."
+        "오늘 안심 금액이 조금 적어요: {amount}. 조심하면 괜찮아요.",
+        "오늘은 {amount}. 집밥 먹기 딱 좋은 날이에요."
       ],
       "caution": [
-        "Only {amount} is safe today, with {days, plural, one {# day} other {# days}} to pay day.",
-        "{amount} today. Let’s keep it simple: essentials first."
+        "오늘 안전한 금액은 {amount}뿐이에요. 월급날까지 {days, plural, other {#일}} 남았어요.",
+        "오늘은 {amount}. 단순하게, 필수품 먼저 해요."
       ],
       "alert": [
-        "Only {amount} today, and {days, plural, one {# day} other {# days}} left. Essentials only.",
-        "{amount} is all today can take. Let’s skip anything optional."
+        "오늘은 {amount}뿐이고 {days, plural, other {#일}} 남았어요. 필수품만 사요.",
+        "오늘 안심 금액은 {amount}뿐. 집에 있는 걸로 식단을 짜 봐요."
       ]
     },
     "safe.zero": {
       "calm": [
-        "Today’s spending room is used up. Tomorrow refills it.",
-        "Nothing left for today, and that’s okay. Let’s rest until tomorrow."
+        "오늘 쓸 수 있는 돈은 다 썼어요. 내일 다시 채워져요.",
+        "오늘은 끝! 내일 새로운 여유가 생겨요."
       ],
       "caution": [
-        "No safe spending left today. Let’s pause until tomorrow.",
-        "Today’s room is used up, with {days, plural, one {# day} other {# days}} to pay day."
+        "오늘 여유분을 다 썼어요. 월급날까지 {days, plural, other {#일}} 남았어요.",
+        "오늘 한도에 도달했어요. 나머지는 아마 기다릴 수 있을 거예요."
       ],
       "alert": [
-        "No safe spending left, and {days, plural, one {# day} other {# days}} to go. Essentials only.",
-        "Today’s room is gone. Please hold all extras until pay day."
+        "안심하고 쓸 돈이 없고, {days, plural, other {#일}} 더 버텨야 해요. 필수품만 사요.",
+        "오늘 여유분이 없어요. 앞으로 {days, plural, other {#일}} 계획을 같이 세워요."
       ]
     },
     "runout.lasts": {
       "calm": [
-        "You’re on track until pay day 🎉 ({date}).",
-        "Good news: your money lasts until pay day on {date}."
+        "좋은 소식: 돈이 {date} 월급날까지 버텨요.",
+        "이 페이스라면 {date}까지 여유롭게 가요."
       ],
       "caution": [
-        "You’ll reach pay day on {date}, but just barely. Let’s keep it steady.",
-        "Forecast says you make it to {date}. Small slips could change that."
+        "{date} 월급날까지 가긴 하는데 아슬아슬해요. 지금처럼 꾸준히 가요.",
+        "예측상 {date}까지 버텨요. 작은 실수에도 바뀔 수 있어요."
       ],
       "alert": [
-        "You can still reach {date}, but only if spending stays low.",
-        "Pay day {date} is within reach. Let’s not add any big spends."
+        "{date}까지 아직 갈 수 있어요. 단, 지출을 낮게 유지한다면요.",
+        "{date}까지 딱 맞아요. 추가 지출을 하나 줄일 때마다 도움이 돼요."
       ]
     },
     "runout.runsOut": {
       "calm": [
-        "Heads-up: at this pace, money runs out on {date} (likely {range}).",
-        "Forecast: your money lasts until about {date} ({range}). Let’s nudge that later."
+        "알려 줄게요: 이 페이스면 {date}에 돈이 바닥나요 (아마 {range}).",
+        "오늘 페이스로는 {date}에 바닥나요. 작은 변화로 미룰 수 있어요."
       ],
       "caution": [
-        "Your money runs out on {date} (likely {range}), before pay day.",
-        "Forecast: run-out on {date}, {days, plural, one {# day} other {# days}} from now. Let’s slow down a little."
+        "돈이 {date}에 바닥나요 (아마 {range}). 월급날보다 빨라요.",
+        "예측: {date}에 바닥, 지금부터 {days, plural, other {#일}} 후예요. 조금 속도를 줄여요."
       ],
       "alert": [
-        "Money runs out on {date}, just {days, plural, one {# day} other {# days}} away. Let’s act now.",
-        "Run-out date: {date} (likely {range}). Essentials only from here."
+        "{date}에 돈이 바닥나요. {days, plural, other {#일}}밖에 안 남았어요. 지금 움직여요.",
+        "바닥나는 날: {date} (아마 {range}). 지금부터 필수품만 사요."
       ]
     },
     "runout.insufficientData": {
       "calm": [
-        "I need a few more days of logs to predict your month. So far: {days, plural, one {# day} other {# days}}.",
-        "Not enough data yet. Keep logging and forecasts unlock soon."
+        "한 달을 예측하려면 며칠 더 기록이 필요해요. 지금까지 {days, plural, other {#일}}이에요.",
+        "아직 리듬을 익히는 중이에요. 조금만 더 기록하면 예측할게요."
       ],
       "caution": [
-        "Not enough data yet to forecast. Keep logging daily.",
-        "I can’t predict yet: {days, plural, one {# day} other {# days}} of data so far. Three unlock it."
+        "아직 예측할 데이터가 부족해요. 매일 기록을 이어가요.",
+        "아직 예측할 수 없어요: 지금까지 {days, plural, other {#일}} 치 데이터예요. 3일이 되면 열려요."
       ],
       "alert": [
-        "I can’t forecast yet, and things may be tight. Please log every spend.",
-        "Not enough data: {days, plural, one {# day} other {# days}} so far. Log daily so I can protect you."
+        "아직 예측할 수 없고, 상황이 빠듯할 수 있어요. 지출을 전부 기록해 주세요.",
+        "데이터 부족: 지금까지 {days, plural, other {#일}}. 매일 기록하면 지켜 줄 수 있어요."
       ]
     },
     "category.50": {
       "calm": [
-        "Halfway through your {category} budget. {left} left for the cycle.",
-        "{category} is at 50%. Plenty left: {left}."
+        "{category} 예산의 절반을 썼어요. 이번 주기에 {left} 남았어요.",
+        "{category} 50% 사용. 넉넉해요, {left} 남았어요."
       ],
       "caution": [
-        "{category} is at 50% already. {left} left. Let’s pace it.",
-        "Half your {category} budget is gone. {left} left for the cycle."
+        "{category} 예산이 벌써 50%예요. {left} 남았으니 속도를 조절해요.",
+        "알려 줄게요: {category} 예산을 절반 썼어요. {left} 남았어요."
       ],
       "alert": [
-        "{category} is at 50%, and money is tight overall. {left} left.",
-        "Half of {category} used. Let’s keep {left} for essentials."
+        "{category} 예산이 50%이고, 전체적으로도 빠듯해요. {left} 남았어요.",
+        "{category} 예산 절반 사용. 남은 {left}, 필수품용으로 아껴 둬요."
       ]
     },
     "category.80": {
       "calm": [
-        "{category} is at 80%. {left} left. Time to pace it.",
-        "Heads-up: 80% of {category} used. {left} remaining."
+        "{category} 예산 80% 사용. {left} 남았어요. 이제 속도를 조절할 때예요.",
+        "{category} 체크: 80%. 아직 {left} 있어요."
       ],
       "caution": [
-        "{category} is at 80%. Only {left} left this cycle.",
-        "Careful: {category} hit 80%. {left} remains."
+        "{category} 예산이 80%예요. 이번 주기에 {left}밖에 안 남았어요.",
+        "{category} 예산이 거의 다 됐어요: {left} 남았어요. 더 저렴한 걸로 골라요."
       ],
       "alert": [
-        "{category} is at 80% with {left} left, and money is tight.",
-        "80% of {category} gone. Please hold back. {left} left."
+        "{category} 예산 80%, {left} 남았고 돈도 빠듯해요.",
+        "{category} 예산이 {left}밖에 안 남았어요. 여기선 필수품만 사요."
       ]
     },
     "category.100": {
       "calm": [
-        "{category} has reached its budget, over by {over}. Other areas can balance it.",
-        "Your {category} budget is used up (over by {over}). Let’s rest it for now."
+        "{category} 예산을 {over} 초과했어요. 다른 데서 균형을 맞출 수 있어요.",
+        "{category} 예산 {over} 초과. 걱정 마요, 조정하면 돼요."
       ],
       "caution": [
-        "{category} is over budget by {over}. Let’s pause spends there for a bit.",
-        "You’ve gone {over} over on {category}. Let’s balance it elsewhere."
+        "{category} 예산을 {over} 넘었어요. 여기 지출은 잠시 쉬어요.",
+        "{category}에서 {over} 초과했어요. 다른 데서 균형을 맞춰요."
       ],
       "alert": [
-        "{category} is {over} over budget, and money is tight. Let’s stop spending there.",
-        "Over budget: {category} by {over}. Please pause it until pay day."
+        "{category} 예산을 {over} 넘었고, 돈도 빠듯해요. 여기 지출은 멈춰요.",
+        "예산 초과: {category} {over}. 월급날까지 쉬어 주세요."
       ]
     },
     "income.80": {
       "calm": [
-        "You’ve used 80% of this cycle’s income. {left} left for {days, plural, one {# day} other {# days}}.",
-        "80% of income spent, {left} remaining. Still okay with care."
+        "이번 주기 수입의 80%를 썼어요. {days, plural, other {#일}} 동안 {left} 남았어요.",
+        "수입 80% 사용, {left} 남았어요. 조심하면 아직 괜찮아요."
       ],
       "caution": [
-        "80% of your income is gone. {left} has to last {days, plural, one {# day} other {# days}}.",
-        "Careful: 80% spent. {left} left until pay day."
+        "수입의 80%가 나갔어요. {left} 남았고, {days, plural, other {#일}} 버텨야 해요.",
+        "{days, plural, other {#일}} 동안 {left}밖에 없어요. 나눠서 써요."
       ],
       "alert": [
-        "80% of income is spent, and {days, plural, one {# day} other {# days}} remain. {left} left.",
-        "Only {left} left for {days, plural, one {# day} other {# days}}. Essentials only."
+        "수입의 80%를 썼고 {days, plural, other {#일}} 남았어요. 잔액은 {left}.",
+        "{left} 남았고, {days, plural, other {#일}} 더 가야 해요. 추가 지출은 멈춰요."
       ]
     },
     "income.over": {
       "calm": [
-        "You’ve spent {over} more than this cycle’s income. Let’s get back on track.",
-        "Spending is {over} above income. A few quiet days will help."
+        "이번 주기 수입보다 {over} 더 썼어요. 다시 제자리로 돌아가요.",
+        "지출이 수입보다 {over} 많아요. 조용한 며칠이면 회복돼요."
       ],
       "caution": [
-        "You’ve spent {over} more than you earned this cycle. Let’s pause extras.",
-        "Over income by {over}. Let’s cut back until pay day."
+        "이번 주기에 번 것보다 {over} 더 썼어요. 추가 지출은 멈춰요.",
+        "수입보다 {over} 초과. 어디서 줄일지 찾아봐요."
       ],
       "alert": [
-        "Urgent: you’ve spent {over} more than your income. Let’s stop all extras now.",
-        "You’re {over} over income. Please pause non-essential spending."
+        "긴급: 수입보다 {over} 더 썼어요. 지금 모든 추가 지출을 멈춰요.",
+        "지출이 수입보다 {over} 많아요. 공과금과 식비부터 지켜요."
       ]
     },
     "pace.warning": {
       "calm": [
-        "At this pace, money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day.",
-        "Your pace is a bit quick: money lasts until {date}."
+        "이 페이스면 {date}에 돈이 바닥나요. 월급날보다 {days, plural, other {#일}} 빨라요.",
+        "페이스가 조금 빨라요: 돈이 {date}까지 버텨요."
       ],
       "caution": [
-        "Your money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day. Let’s slow down.",
-        "Pace check: you’re set to run out on {date}."
+        "{date}에 돈이 바닥나요. 월급날보다 {days, plural, other {#일}} 빨라요. 조금 천천히 가요.",
+        "이 속도면 {days, plural, other {#일}} 모자라요. 매일 조금씩 줄여요."
       ],
       "alert": [
-        "Money runs out on {date}, {days, plural, one {# day} other {# days}} before pay day. Let’s act now.",
-        "Fast pace alert: {date} is your run-out day."
+        "{date}에 돈이 바닥나요. 월급날보다 {days, plural, other {#일}} 일러요. 지금 움직여요.",
+        "월급날까지 {days, plural, other {#일}} 모자라요. 필수품만 사요."
       ]
     },
     "pace.urgent": {
       "calm": [
-        "Money runs out in {days, plural, one {# day} other {# days}} ({date}). Let’s plan now.",
-        "Only {days, plural, one {# day} other {# days}} of money left. Let’s be gentle with spending."
+        "{days, plural, other {#일}} 후({date})에 돈이 바닥나요. 지금 계획해요.",
+        "{date}에 바닥나요. 같이 늦춰 봐요."
       ],
       "caution": [
-        "Only {days, plural, one {# day} other {# days}} until money runs out on {date}.",
-        "Money ends on {date}. Let’s pause anything optional."
+        "{date}에 돈이 바닥날 때까지 {days, plural, other {#일}}밖에 안 남았어요.",
+        "{date}에 돈이 바닥나요. 꼭 필요하지 않은 건 멈춰요."
       ],
       "alert": [
-        "Urgent: money runs out in {days, plural, one {# day} other {# days}} ({date}).",
-        "Only {days, plural, one {# day} other {# days}} left. Please stop all extras now."
+        "긴급: {days, plural, other {#일}} 후({date})에 돈이 바닥나요.",
+        "{date}에 바닥나요. 제가 곁에 있어요. 하루씩 가요."
       ]
     },
     "goal.created": {
       "calm": [
-        "New goal: {goal} for {target}! Let’s make it happen.",
-        "{goal} is set: {target}. Every small saving is a ripple toward it."
+        "새 목표: {goal}, {target}! 함께 이뤄 봐요.",
+        "{goal} 설정 완료: {target}. 작은 저축 하나하나가 물결이 돼요."
       ],
       "caution": [
-        "{goal} is set for {target}. Money’s a bit tight, so let’s start small.",
-        "New goal: {goal}. Saving {target} takes patience. I’ll help."
+        "{goal}: {target}. 조금 빠듯하니 작게 시작해요.",
+        "목표 설정: {goal}, {target}. 작고 꾸준하게 가요."
       ],
       "alert": [
-        "{goal} is set for {target}. Let’s get through this cycle first, then save.",
-        "Goal created: {goal} ({target}). Saving can start once things ease up."
+        "{goal}: {target}. 이번 주기를 먼저 넘기고, 그다음에 모아요.",
+        "{goal}({target}) 기록했어요. 형편이 나아지면 부드러운 계획을 제안할게요."
       ]
     },
     "goal.onTrack": {
       "calm": [
-        "{goal} is on track! Save {perDay} a day to reach it by {date}.",
-        "Right on course: {perDay} a day gets {goal} done by {date}."
+        "{goal} 순조로워요! 하루 {perDay}씩 모으면 {date}에 달성해요.",
+        "하루 {perDay}씩 꾸준히 모으면 {goal}, {date}에 도착해요."
       ],
       "caution": [
-        "{goal} is on track, but keep {perDay} a day going until {date}.",
-        "Still on course for {goal} by {date}: {perDay} daily."
+        "{goal} 순조롭지만, {date}까지 하루 {perDay}씩 이어가요.",
+        "하루 {perDay}만 지키면 {date}까지 {goal} 달성해요."
       ],
       "alert": [
-        "{goal} is on track ({perDay} a day until {date}), but your budget is tight.",
-        "{perDay} a day keeps {goal} on track for {date}, if essentials are covered."
+        "{goal} 순조로워요(하루 {perDay}, {date}까지). 하지만 예산이 빠듯해요.",
+        "{goal}: {date}까지 하루 {perDay}. 월급날 전에 빠듯해지면 잠시 멈춰요."
       ]
     },
     "goal.tight": {
       "calm": [
-        "{goal} is doable but tight: {perDay} a day until {date}.",
-        "To reach {goal} by {date}, save {perDay} daily. A stretch, but possible."
+        "{goal}, 가능하지만 빠듯해요: {date}까지 하루 {perDay}.",
+        "{date}까지 {goal} 달성하려면 하루 {perDay}씩. 도전적이지만 가능해요."
       ],
       "caution": [
-        "{goal} is tight: {perDay} a day until {date} eats into your daily room.",
-        "To hit {date}, {goal} needs {perDay} daily. Consider a later date?"
+        "{goal} 빠듯해요: {date}까지 하루 {perDay}면 매일 쓸 돈이 줄어요.",
+        "{date}까지 {goal}에 하루 {perDay}씩은 빠듯할 거예요. 조정할까요?"
       ],
       "alert": [
-        "{goal} needs {perDay} a day until {date}, which your budget can’t comfortably carry right now.",
-        "{perDay} daily for {goal} is too tight this cycle. Let’s move {date} later."
+        "{goal}에는 {date}까지 하루 {perDay}씩 필요한데, 지금 예산으로는 버거워요.",
+        "{goal}, 유지하되 속도를 늦춰요. {date}까지 하루 {perDay}씩은 지금 너무 많아요."
       ]
     },
     "goal.notRealistic": {
       "calm": [
-        "{goal} isn’t realistic by the current deadline. How about {date}? That’s {perDay} a day.",
-        "Let’s adjust {goal}: {date} works with {perDay} daily."
+        "지금 기한으로는 {goal} 달성이 어려워요. {date}까지로 바꿔 볼까요? 하루 {perDay}면 돼요.",
+        "{goal}에 더 다정한 계획: 하루 {perDay}, {date}에 완료."
       ],
       "caution": [
-        "{goal} won’t make its deadline. Moving to {date} means {perDay} a day.",
-        "The current plan for {goal} doesn’t fit. Try {date}: {perDay} daily."
+        "{goal}, 기한을 못 맞춰요. {date}까지로 옮기면 하루 {perDay}씩이면 돼요.",
+        "{goal} 다시 세워요: 하루 {perDay}씩이면 {date}에 도착해요."
       ],
       "alert": [
-        "{goal} isn’t possible by its deadline right now. Let’s move it to {date} ({perDay} a day).",
-        "Money is tight, so {goal} needs a later date: {date} ({perDay} a day)."
+        "돈이 빠듯하니 {goal}, 기한을 늦춰요: {date} (하루 {perDay}).",
+        "오늘을 먼저 지켜요. {goal}, {date}까지 하루 {perDay}씩."
       ]
     },
     "goal.done": {
       "calm": [
-        "{goal} is complete! You did it! 🎉",
-        "Goal reached: {goal}! Every ripple paid off."
+        "{goal} 달성! 해냈어요!",
+        "목표 달성: {goal}! 물결 하나하나가 결실을 맺었어요."
       ],
       "caution": [
-        "{goal} is complete! Nice work, even in a tight month.",
-        "You reached {goal}! Take a breath, you earned it."
+        "{goal} 달성! 빠듯한 달에도 해냈네요, 멋져요.",
+        "완료! {goal} 다 모았어요. 걱정 하나 줄었어요."
       ],
       "alert": [
-        "{goal} is complete! Even with money tight, you made it.",
-        "You finished {goal}! Let’s keep the rest safe for essentials."
+        "{goal} 달성! 돈이 빠듯한데도 해냈어요.",
+        "목표 달성: {goal}. 이제 월급날까지 집중해요."
       ]
     },
     "goal.noDeadline": {
       "calm": [
-        "No deadline for {goal}, but at this pace you’ll get there around {date}.",
-        "{goal} is open-ended. Current pace: done by {date}."
+        "{goal}에 기한은 없지만, 이 페이스면 {date}쯤 도착해요.",
+        "{goal}, 서두를 필요 없어요. 예측은 {date}."
       ],
       "caution": [
-        "{goal} has no deadline. At this pace: {date}. Want to set one?",
-        "Forecast for {goal}: {date}. A deadline could help you focus."
+        "{goal}에 기한이 없어요. 이 페이스면 {date}. 기한을 정해 볼까요?",
+        "{goal}, {date}쯤까지 걸릴 것 같아요. 괜찮아요!"
       ],
       "alert": [
-        "{goal} can rest for now. At this pace it reaches about {date}.",
-        "No deadline for {goal}, which is good while money is tight. Estimate: {date}."
+        "{goal}, 지금은 쉬어도 돼요. 이 페이스면 {date}쯤 도착해요.",
+        "이번 주기엔 {goal} 잠시 멈춰요. 현재 예상: {date}."
       ]
     },
     "goal.milestone25": {
       "calm": [
-        "25% of {goal} saved! {left} to go.",
-        "A quarter of the way to {goal}! Keep the ripples coming. {left} left."
+        "{goal} 25% 모았어요! {left} 남았어요.",
+        "첫 번째 이정표! {goal} 4분의 1 달성. {left} 남았어요."
       ],
       "caution": [
-        "25% of {goal} saved, even in a tight month. {left} to go.",
-        "A quarter of {goal} done! Keep it steady. {left} left."
+        "빠듯한 달에도 {goal} 25% 모았어요. {left} 남았어요.",
+        "{goal} 25% 달성. {left} 남았어요, 서두르지 않아도 돼요."
       ],
       "alert": [
-        "25% of {goal} saved! Let’s protect essentials while we keep going. {left} left.",
-        "A quarter of {goal} done. Great, even now. {left} to go."
+        "{goal} 25% 모았어요! 계속하면서도 필수품은 지켜요. {left} 남았어요.",
+        "{goal} 25%. 남은 {left}, 여유로운 날까지 기다려도 돼요."
       ]
     },
     "goal.milestone50": {
       "calm": [
-        "Halfway to {goal}! {left} to go.",
-        "50% of {goal} saved. You’re on a roll! {left} left."
+        "{goal} 절반 왔어요! {left} 남았어요.",
+        "{goal} 절반 모았어요. 기뻐서 빙글 돌았어요! {left} 남았어요."
       ],
       "caution": [
-        "Halfway to {goal}, even with a tight budget! {left} to go.",
-        "50% of {goal}: {left} left. Steady pace."
+        "빠듯한 예산에도 {goal} 절반까지 왔어요! {left} 남았어요.",
+        "{goal} 절반 달성. 대단한 절제력이에요. {left} 남았어요."
       ],
       "alert": [
-        "Halfway to {goal}! Let’s focus on essentials for now, though. {left} left.",
-        "50% of {goal} saved. Amazing in a tight month. {left} to go."
+        "{goal} 절반 왔어요! 그래도 지금은 필수품 먼저예요. {left} 남았어요.",
+        "{goal} 50%. 남은 {left}, 편한 날까지 기다려도 돼요."
       ]
     },
     "goal.milestone75": {
       "calm": [
-        "75% of {goal}! Only {left} left.",
-        "Three quarters to {goal}. The finish line is close! {left} to go."
+        "{goal} 75% 모았어요! {left}만 남았어요.",
+        "{goal}까지 {left}만 남았어요. 이제 결승선이 보여요!"
       ],
       "caution": [
-        "75% of {goal}! {left} left, steady does it.",
-        "Three quarters of {goal} saved. Great focus. {left} to go."
+        "{goal} 75%! {left} 남았어요, 꾸준히 가요.",
+        "{goal} 75% 달성. {left}만 더 모으면 돼요."
       ],
       "alert": [
-        "75% of {goal} saved! Let’s finish the last {left} once money eases.",
-        "Three quarters of {goal}. Essentials first, then the final {left}."
+        "{goal} 75% 모았어요! 마지막 {left}, 형편이 나아지면 채워요.",
+        "{goal}: {left} 남았어요. 서두르지 말아요."
       ]
     },
     "goal.milestone100": {
       "calm": [
-        "100%! {goal} is fully saved! 🎉",
-        "Milestone unlocked: {goal} complete!"
+        "100%! {goal} 다 모았어요!",
+        "물결 하나하나가 모여서: {goal} 완료!"
       ],
       "caution": [
-        "{goal} reached 100%! Enjoy it wisely.",
-        "Finished: {goal}! Great job staying steady."
+        "{goal} 100% 달성! 현명하게 즐겨요.",
+        "{goal} 완료. 이제 예산을 차분하게 유지해요."
       ],
       "alert": [
-        "{goal} is 100% saved! Let’s keep the rest for essentials.",
-        "You finished {goal}! Amazing, even this month."
+        "{goal} 100% 모았어요! 나머지는 필수품을 위해 남겨 둬요.",
+        "100%: {goal}! 돈이 빠듯하니 축하는 조촐하게 해요."
       ]
     },
     "goal.atRisk": {
       "calm": [
-        "{goal} is slipping: at this pace it lands on {date}. {perDay} a day fixes it.",
-        "Heads-up: {goal} may miss its deadline ({date} at this pace). Try {perDay} a day."
+        "{goal}, 조금 밀리고 있어요: 이 페이스면 {date}. 하루 {perDay}씩이면 따라잡아요.",
+        "{goal}, 조금 늦어지고 있어요. 하루 {perDay}씩이면 회복돼요. 지금 페이스로는 {date}."
       ],
       "caution": [
-        "{goal} is at risk: current pace finishes on {date}. {perDay} a day fixes it.",
-        "To save {goal} on time, aim for {perDay} a day. Right now it lands on {date}."
+        "{goal} 위험: 지금 페이스면 {date}에 끝나요. 하루 {perDay}씩이면 바로잡을 수 있어요.",
+        "이 페이스로는 {goal} 기한을 못 맞춰요({date}). 하루 {perDay}씩 할까요, 기한을 바꿀까요?"
       ],
       "alert": [
-        "{goal} is at risk ({date} at this pace), and money is tight. Let’s move the deadline.",
-        "{goal} would finish on {date}. Let’s protect essentials and adjust the plan."
+        "{goal} 위험(이 페이스면 {date}), 돈도 빠듯해요. 기한을 옮겨요.",
+        "{goal}, 기다려도 돼요. 이 페이스면 {date}에 도착하는데, 지금은 그래도 괜찮아요."
       ]
     },
     "goal.contribution": {
       "calm": [
-        "+{amount} to {goal}! Now at {percent}%.",
-        "Saved {amount} for {goal}. {percent}% done!"
+        "{goal}에 {amount} 추가! 이제 {percent}%예요.",
+        "{goal}, {amount} 늘었어요. 이제 {percent}% 달성, 계속 가요!"
       ],
       "caution": [
-        "+{amount} to {goal} ({percent}%). Mind your daily room too.",
-        "Saved {amount} for {goal}. {percent}% done. Great discipline."
+        "{goal}에 {amount} ({percent}%). 하루 쓸 돈도 신경 써요.",
+        "{amount} 넣어서 {goal} {percent}% 됐어요. 조금씩이 다 모여요."
       ],
       "alert": [
-        "+{amount} to {goal} ({percent}%). Make sure essentials are covered.",
-        "Saved {amount} for {goal}, {percent}% done. Pause if pay day gets tight."
+        "{goal}에 {amount} ({percent}%). 필수 지출은 충분한지 확인해요.",
+        "{goal}에 {amount} 저축, {percent}% 달성. 월급날 전에 빠듯하면 잠시 멈춰요."
       ]
     },
     "recurring.dueTomorrow": {
       "calm": [
-        "Reminder: {name} ({amount}) is due tomorrow.",
-        "Heads-up: {name} for {amount} comes out tomorrow."
+        "알림: {name}({amount}) 내일 결제 예정이에요.",
+        "내일: {name}, {amount}. 이미 예측에 반영돼 있어요."
       ],
       "caution": [
-        "{name} ({amount}) is due tomorrow. Keep that money aside.",
-        "Tomorrow: {name} for {amount}. Let’s keep today light."
+        "{name}({amount}) 내일 결제돼요. 그 돈은 따로 챙겨 둬요.",
+        "내일 {name} {amount} 나가요. 오늘은 가볍게 써요."
       ],
       "alert": [
-        "{name} ({amount}) is due tomorrow, and money is tight. Protect it today.",
-        "Tomorrow: {amount} for {name}. Please don’t spend it today."
+        "{name}({amount}) 내일 결제인데 돈이 빠듯해요. 오늘 그 돈은 지켜요.",
+        "내일 {name}에 {amount} 나가요. 오늘은 그 돈 쓰지 마세요."
       ]
     },
     "recurring.autoLogged": {
       "calm": [
-        "Logged {name} ({amount}) automatically.",
-        "{name}, {amount}: auto-logged. One less thing to do."
+        "{name}({amount}) 자동으로 기록했어요.",
+        "{name}, {amount}: 자동 기록 완료. 할 일이 하나 줄었어요."
       ],
       "caution": [
-        "{name} ({amount}) auto-logged. Today’s room adjusted.",
-        "{amount} for {name} logged. Let’s keep today light."
+        "{name}({amount}) 자동 기록. 오늘 여유분도 조정했어요.",
+        "{name} 자동 기록: {amount}. 안심 금액을 업데이트했어요."
       ],
       "alert": [
-        "{name} ({amount}) auto-logged. Money is tight now. Essentials only.",
-        "Logged {name}: {amount}. Let’s protect what’s left."
+        "{name}({amount}) 자동 기록. 지금은 빠듯하니 필수품만 사요.",
+        "{name} 기록: {amount}. 남은 돈을 지켜요."
       ]
     },
     "afford.yes": {
       "calm": [
-        "Yes! You can afford {amount}. You’ll still have {left} for today.",
-        "Go for it: {amount} fits. {left} left after."
+        "네! {amount} 괜찮아요. 오늘 아직 {left} 남아요.",
+        "사도 돼요: {amount} 오케이. 그 후에도 {left} 남아요."
       ],
       "caution": [
-        "Yes, {amount} fits, leaving {left} today. Maybe skip extras after.",
-        "You can afford {amount}. {left} left. Keep the rest of today light."
+        "네, {amount} 괜찮아요. 오늘 {left} 남아요. 그다음엔 추가 지출은 쉬어요.",
+        "{amount} 살 수 있어요. {left} 남아요. 남은 오늘은 가볍게."
       ],
       "alert": [
-        "Technically yes: {amount} leaves {left} today. But money is tight overall.",
-        "{amount} fits today, but leaves only {left}. Is it essential?"
+        "엄밀히는 가능해요: {amount} 쓰면 오늘 {left} 남아요. 하지만 전체적으로 빠듯해요.",
+        "{amount}, 오늘은 되지만 {left}밖에 안 남아요. 꼭 필요한 거예요?"
       ]
     },
     "afford.tight": {
       "calm": [
-        "{amount} fits, but leaves just {left} today. Your call!",
-        "Possible: {amount}, then {left} left. A bit tight."
+        "{amount}, 되긴 하지만 오늘 {left}만 남아요. 선택은 자유예요!",
+        "가능해요: {amount} 쓰면 {left} 남아요. 조금 빠듯해요."
       ],
       "caution": [
-        "{amount} would leave only {left} today. Could it wait?",
-        "Tight: {amount} uses nearly all of today. {left} left."
+        "{amount} 쓰면 오늘 {left}만 남아요. 기다릴 수 있을까요?",
+        "음, {amount} 쓰면 {left} 남아요. 더 저렴한 건 어때요?"
       ],
       "alert": [
-        "{amount} would leave {left}, and money is tight. I’d wait.",
-        "Very tight: {left} left after {amount}. Can it wait until pay day?"
+        "{amount} 쓰면 {left} 남고 돈도 빠듯해요. 저라면 기다릴래요.",
+        "아주 빠듯해요: {amount} 쓰면 {left} 남아요. 월급날까지 기다릴 수 있어요?"
       ]
     },
     "afford.no": {
       "calm": [
-        "Not today: {amount} is {short} more than your safe amount. Tomorrow maybe?",
-        "Hmm, {amount} goes {short} over today’s room. Want to wait a day?"
+        "오늘은 안 돼요: {amount}, 안심 금액보다 {short} 많아요. 내일은 어때요?",
+        "{amount}, 오늘 여유보다 {short} 넘어요. 더 저렴한 걸로 하면 될지도!"
       ],
       "caution": [
-        "{amount} is {short} over today’s safe amount. Let’s wait.",
-        "Not today: {amount} is {short} too much. Could it wait until pay day?"
+        "{amount}, 오늘 안심 금액보다 {short} 넘어요. 기다려요.",
+        "제 대답은 아니요: {amount}, {short} 초과예요."
       ],
       "alert": [
-        "No, {amount} is {short} over what’s safe, and money is tight.",
-        "Please skip it: {amount} goes {short} over."
+        "아니요, {amount}, 안전한 금액보다 {short} 많고 돈도 빠듯해요.",
+        "{amount}, 예산에 무리예요({short} 초과). 월급날까지 기다려요."
       ]
     },
     "split.result": {
       "calm": [
-        "{total} split {people, plural, one {# way} other {# ways}}: {each} each.",
-        "Each person pays {each}. Total {total}, {people, plural, one {# person} other {# people}}."
+        "{total}, {people, plural, other {#명}}이서 나누면 한 명당 {each}.",
+        "나누기 완료! {total}, 한 명당 {each}."
       ],
       "caution": [
-        "{total} split {people, plural, one {# way} other {# ways}}: {each} each. Log only your share!",
-        "Your share: {each} of {total}."
+        "{total}, {people, plural, other {#명}}이서 나누면 한 명당 {each}. 내 몫만 기록해요!",
+        "내 몫: {total} 중 {each}."
       ],
       "alert": [
-        "Your share is {each} of {total}. Make sure it fits today.",
-        "{each} each for {people, plural, one {# person} other {# people}}. Money’s tight, so let’s log just your part."
+        "내 몫은 {each}(총 {total}). 오늘 여유에 맞는지 확인해요.",
+        "{people, plural, other {#명}}이서 한 명당 {each}. 돈이 빠듯하니 내 몫만 기록해요."
       ]
     },
     "summary.weekly": {
       "calm": [
-        "This week: {spent} spent. Top category: {category} ({amount}).",
-        "Weekly ripple: {spent} total, mostly {category} ({amount})."
+        "이번 주: {spent} 썼어요. 가장 많이 쓴 곳은 {category}({amount}).",
+        "이번 주 돌아보기: {spent}. 1위는 {category}, {amount}. 잔잔해요."
       ],
       "caution": [
-        "This week: {spent}. {category} took {amount}. Let’s watch it.",
-        "Weekly recap: {spent} spent, {amount} on {category}. A little high."
+        "이번 주: {spent}. {category}에 {amount}. 여기 조심해요.",
+        "이번 주 {spent} 썼어요. 줄일 곳은 {category}({amount})."
       ],
       "alert": [
-        "This week: {spent}, too high for your budget. {category} was {amount}.",
-        "Weekly recap: {spent}. Let’s cut {category} ({amount}) next week."
+        "이번 주 {spent}, 예산에 비해 많았어요. {category}에 {amount}.",
+        "이번 주 돌아보기: {spent}. 다음 주엔 {category}({amount}) 줄여 봐요."
       ]
     },
     "summary.weeklyBetter": {
       "calm": [
-        "{spent} this week, {percent}% less than last week. Lovely!",
-        "You spent {percent}% less than last week ({spent}). Calm waters!"
+        "이번 주 {spent}, 지난주보다 {percent}% 적게 썼어요. 멋져요!",
+        "지난주보다 {percent}% 감소: {spent}. 작은 물결이 이겨요."
       ],
       "caution": [
-        "{percent}% less than last week ({spent}). Good direction!",
-        "Down {percent}%: {spent}. Keep it up."
+        "지난주보다 {percent}% 적어요({spent}). 좋은 방향이에요!",
+        "{percent}% 감소: {spent}. 계속 이렇게 가요."
       ],
       "alert": [
-        "{percent}% less than last week. That really helps right now.",
-        "Down {percent}%: {spent}. Keep going, we need it."
+        "지난주보다 {percent}% 적게 썼어요. 지금 정말 큰 도움이 돼요.",
+        "{percent}% 감소, 총 {spent}. 이렇게 월급날까지 가요."
       ]
     },
     "summary.weeklyWorse": {
       "calm": [
-        "{spent} this week, {percent}% more than last week. No worries, let’s balance.",
-        "Up {percent}% from last week ({spent}). A lighter week ahead?"
+        "이번 주 {spent}, 지난주보다 {percent}% 더 썼어요. 괜찮아요, 균형 맞춰요.",
+        "지난주보다 {percent}% 증가({spent}). 다음 주는 가볍게 갈까요?"
       ],
       "caution": [
-        "{percent}% more than last week: {spent}. Let’s slow down.",
-        "Up {percent}% ({spent}). Let’s trim a little next week."
+        "지난주보다 {percent}% 더 썼어요: {spent}. 속도를 조금 줄여요.",
+        "{percent}% 증가({spent}). 다음 주엔 조금 줄여요."
       ],
       "alert": [
-        "{percent}% more than last week, and money is tight. Let’s cut back.",
-        "Up {percent}%: {spent}. Next week needs to be lighter."
+        "지난주보다 {percent}% 더 썼고, 돈도 빠듯해요. 줄여 봐요.",
+        "지출이 {percent}% 늘어 {spent}. 다음 주엔 필수품만 살까요?"
       ]
     },
     "summary.monthly": {
       "calm": [
-        "This cycle: {spent} spent, {saved} saved. Top category: {category}.",
-        "Monthly recap: {spent} out, {saved} into goals. {category} led."
+        "이번 주기: {spent} 쓰고 {saved} 모았어요. 가장 많이 쓴 곳은 {category}.",
+        "주기 끝! 지출 {spent}, 저축 {saved}. 가장 큰 물결은 {category}."
       ],
       "caution": [
-        "This cycle: {spent} spent, {saved} saved. {category} was heavy.",
-        "Monthly recap: {spent}, {saved} saved. Let’s plan {category} better next cycle."
+        "이번 주기: 지출 {spent}, 저축 {saved}. {category} 지출이 많았어요.",
+        "이번 주기 {spent} 쓰고 {saved} 모았어요. {category} 예산을 다시 볼 만해요."
       ],
       "alert": [
-        "This cycle: {spent} spent, {saved} saved. Let’s plan a calmer next cycle, starting with {category}.",
-        "Tough month: {spent}, {saved} saved. {category} needs a lower budget."
+        "이번 주기: 지출 {spent}, 저축 {saved}. 다음 주기는 {category}부터 차분하게 가요.",
+        "지출 {spent}, 저축 {saved}. {category}부터 시작해요."
       ]
     },
     "tip.general": {
       "calm": [
-        "Tip: log spends right away. Ten seconds now, a clear picture later.",
-        "Tip: a 24-hour pause before buying extras saves surprisingly much."
+        "팁: 쓰자마자 바로 기록해요. 지금 10초면 나중에 한눈에 보여요.",
+        "팁: 추가 구매 전에 24시간만 기다려 보면 생각보다 많이 아껴요."
       ],
       "caution": [
-        "Tip: pick one category to trim this week.",
-        "Tip: plan meals for three days. It cuts food costs fast."
+        "팁: 이번 주엔 카테고리 하나를 골라 줄여 봐요.",
+        "팁: 구독을 확인해 봐요. 잊고 있던 게 돈을 쓰고 있을지도 몰라요."
       ],
       "alert": [
-        "Tip: list your essentials until pay day. Everything else can wait.",
-        "Tip: try a no-spend day tomorrow. It buys real breathing room."
+        "팁: 월급날까지 필수품 목록을 만들어요. 나머지는 다 기다릴 수 있어요.",
+        "팁: 내일은 무지출 데이에 도전해요. 숨통이 확 트여요."
       ]
     },
     "tip.food": {
       "calm": [
-        "Food tip: brewing coffee at home a few days a week adds up nicely.",
-        "Food tip: batch-cook once, eat well three times."
+        "식비 팁: 일주일에 며칠만 집에서 커피를 내려도 꽤 모여요.",
+        "식비 팁: 한 번에 넉넉히 만들어 세 끼를 든든하게."
       ],
       "caution": [
-        "Food tip: delivery fees add up. Try picking up instead.",
-        "Food tip: set a weekly food amount and check it midweek."
+        "식비 팁: 배달비가 쌓여요. 포장 주문을 해 봐요.",
+        "식비 팁: 이번 주엔 사흘 도시락을 싸 가요."
       ],
       "alert": [
-        "Food tip: plan meals from your pantry until pay day.",
-        "Food tip: skip delivery entirely this week."
+        "식비 팁: 월급날까지 집에 있는 재료로 식단을 짜요.",
+        "식비 팁: 이번 주는 배달을 완전히 쉬어요."
       ]
     },
     "tip.transport": {
       "calm": [
-        "Transport tip: short trips on foot are free and good for you.",
-        "Transport tip: combine errands into one trip."
+        "교통 팁: 가까운 거리는 걸어가면 공짜에 건강까지 챙겨요.",
+        "교통 팁: 볼일은 한 번에 몰아서 처리해요."
       ],
       "caution": [
-        "Transport tip: try public transport for one commute this week.",
-        "Transport tip: plan routes to avoid surge pricing."
+        "교통 팁: 이번 주엔 한 번쯤 대중교통으로 출근해 봐요.",
+        "교통 팁: 15분 이내 거리는 걸어가요."
       ],
       "alert": [
-        "Transport tip: essential trips only until pay day.",
-        "Transport tip: public transport or walking this week."
+        "교통 팁: 월급날까지 꼭 필요한 이동만 해요.",
+        "교통 팁: 급한 일이 아니면 택시는 쉬어요."
       ]
     },
     "tip.subscriptions": {
       "calm": [
-        "Subscription tip: review them once a month and cancel what you don’t use.",
-        "Subscription tip: share family plans with friends or family."
+        "구독 팁: 한 달에 한 번 점검하고, 안 쓰는 건 해지해요.",
+        "구독 팁: 무료 체험이 끝나기 전에 알림을 맞춰 둬요."
       ],
       "caution": [
-        "Subscription tip: pause one service this month.",
-        "Subscription tip: look for subscriptions you forgot about."
+        "구독 팁: 이번 달엔 서비스 하나를 쉬어 봐요.",
+        "구독 팁: 당분간 더 저렴한 요금제로 바꿔요."
       ],
       "alert": [
-        "Subscription tip: pause every non-essential subscription until pay day.",
-        "Subscription tip: cancel anything you haven’t used this month."
+        "구독 팁: 월급날까지 필수가 아닌 구독은 모두 일시 정지해요.",
+        "구독 팁: 월급날 전에 갱신되는 게 뭔지 확인해요."
       ]
     },
     "tip.impulse": {
       "calm": [
-        "Impulse tip: put it in the cart, wait 24 hours, then decide.",
-        "Impulse tip: ask how many hours of work this purchase costs."
+        "충동구매 팁: 장바구니에 담고 24시간 뒤에 결정해요.",
+        "충동구매 팁: 위시리스트를 만들고, 일주일 뒤에도 남아 있으면 사요."
       ],
       "caution": [
-        "Impulse tip: wait until tomorrow before any extra purchase.",
-        "Impulse tip: ask me “Can I afford this?” before buying."
+        "충동구매 팁: 추가 구매는 내일까지 미뤄요.",
+        "충동구매 팁: 심심할 때 쇼핑 앱 구경은 피해요."
       ],
       "alert": [
-        "Impulse tip: no extra purchases until pay day. Wishlist it instead.",
-        "Impulse tip: delete shopping apps for a while."
+        "충동구매 팁: 월급날까지 추가 구매는 없어요. 위시리스트에 담아 둬요.",
+        "충동구매 팁: 필수가 아니면 기다려요."
       ]
     },
     "encourage.streak": {
       "calm": [
-        "{days, plural, one {# day} other {# days}} logging streak! Love the consistency.",
-        "You’ve logged {days, plural, one {# day} other {# days}} in a row. Small habit, big clarity."
+        "{days, plural, other {#일}} 연속 기록! 이 꾸준함, 정말 좋아요.",
+        "{days, plural, other {#일}} 연속으로 기록했어요. 작은 습관, 큰 선명함."
       ],
       "caution": [
-        "{days, plural, one {# day} other {# days}} logging streak. That’s exactly what tight weeks need.",
-        "Streak: {days, plural, one {# day} other {# days}}. Your forecasts are sharp."
+        "{days, plural, other {#일}} 연속 기록. 빠듯한 주에 딱 필요한 거예요.",
+        "{days, plural, other {#일}} 연속! 꾸준함은 보답받아요."
       ],
       "alert": [
-        "{days, plural, one {# day} other {# days}} streak, even when it’s hard. That matters.",
-        "Logging {days, plural, one {# day} other {# days}} in a row helps me protect you."
+        "힘든 때에도 {days, plural, other {#일}} 연속. 그게 중요해요.",
+        "{days, plural, other {#일}} 연속 기록 덕분에 더 잘 지켜 줄 수 있어요."
       ]
     },
     "encourage.general": {
       "calm": [
-        "You’re doing great. Calm money, calm mind.",
-        "Every small choice is a ripple in the right direction."
+        "잘하고 있어요. 돈이 잔잔하면 마음도 잔잔해요.",
+        "작은 선택 하나하나가 좋은 방향으로 퍼지는 물결이에요."
       ],
       "caution": [
-        "Tight weeks happen. You’re handling it.",
-        "One careful day at a time. You’ve got this."
+        "빠듯한 주도 있는 법이에요. 잘 버티고 있어요.",
+        "하루씩, 조심조심. 할 수 있어요."
       ],
       "alert": [
-        "This is a tough stretch, but you’re not alone. Let’s go day by day.",
-        "Money’s tight, and you’re still showing up. That counts."
+        "힘든 시기지만 혼자가 아니에요. 하루씩 같이 가요.",
+        "심호흡해요. 같이 계획을 세워요."
       ]
     },
     "encourage.underBudget": {
       "calm": [
-        "{category} is under budget. Nicely done!",
-        "You kept {category} low this cycle. Great job!"
+        "{category} 예산 안에 있어요. 잘했어요!",
+        "이번 주기 {category} 지출을 낮게 유지했네요. 멋져요!"
       ],
       "caution": [
-        "{category} is under budget. That helps balance the rest.",
-        "Nice: {category} stays low."
+        "{category} 예산 안이에요. 다른 데 균형 맞추는 데 도움이 돼요.",
+        "{category}, 이번 주기의 빛나는 부분이에요."
       ],
       "alert": [
-        "{category} is under budget. Great, every bit helps right now.",
-        "Good news in a tight month: {category} is low."
+        "{category} 예산 안이에요. 지금은 조금이라도 큰 도움이 돼요.",
+        "빠듯한 달의 좋은 소식: {category} 지출이 적어요."
       ]
     },
     "error.offline": {
       "calm": [
-        "You’re offline. I’ll save everything and sync later.",
-        "No internet right now. Your entries are safe on this device."
+        "오프라인이에요. 전부 저장해 두고 나중에 동기화할게요.",
+        "신호가 없어요? 괜찮아요. 나중에 따라잡을게요."
       ],
       "caution": [
-        "Offline right now. Your logs are saved on this device.",
-        "Can’t reach the internet. I’ll sync your spends later."
+        "지금 오프라인이에요. 기록은 이 기기에 저장돼 있어요.",
+        "오프라인이에요. 경고가 늦게 올 수 있으니 곧 다시 확인해 주세요."
       ],
       "alert": [
-        "You’re offline. Keep logging; the numbers matter now.",
-        "No internet. I’ll sync as soon as you’re back."
+        "오프라인이에요. 계속 기록해 주세요. 지금은 숫자가 중요해요.",
+        "인터넷이 없어요. 연결되면 바로 동기화할게요."
       ]
     },
     "error.aiUnavailable": {
       "calm": [
-        "My chat brain is napping. Here’s what I know from your numbers.",
-        "I can’t reach my AI helper right now, but your numbers are ready."
+        "제 채팅 두뇌가 낮잠 중이에요. 숫자로 아는 것부터 알려 줄게요.",
+        "잠깐은 빠른 답변만 가능해요. 아래 버튼을 눌러 봐요."
       ],
       "caution": [
-        "AI is unavailable. Quick answers still work.",
-        "Can’t chat freely right now. Choose a question below."
+        "AI를 쓸 수 없어요. 빠른 답변은 여전히 돼요.",
+        "AI 도우미가 멈췄어요. 그래도 숫자는 정확해요."
       ],
       "alert": [
-        "AI is down, but your warnings still work. Check the quick answers.",
-        "Can’t chat right now. Your safe-to-spend is still accurate."
+        "AI는 멈췄지만 경고는 그대로 작동해요. 빠른 답변을 확인해요.",
+        "AI 도우미가 자리를 비웠어요. 그래도 예산은 제가 계속 지켜보고 있어요."
       ]
     },
     "error.invalidAmount": {
       "calm": [
-        "Hmm, that amount doesn’t look right. Try just the number.",
-        "I couldn’t read that amount. Something like 25000 works."
+        "음, 금액이 이상해요. 숫자만 입력해 봐요.",
+        "앗, 숫자만 부탁해요."
       ],
       "caution": [
-        "That amount didn’t work. Try digits only, like 15000.",
-        "I couldn’t understand the amount. One more try?"
+        "그 금액은 안 돼요. 15000처럼 숫자만 입력해 봐요.",
+        "금액은 0보다 큰 숫자여야 해요."
       ],
       "alert": [
-        "That amount isn’t valid. Please enter it again so the numbers stay exact.",
-        "I couldn’t read the amount. Digits only, please."
+        "유효하지 않은 금액이에요. 숫자가 정확하도록 다시 입력해 주세요.",
+        "금액을 다시 입력해 주세요. 0보다 큰 숫자로요."
       ]
     },
     "error.notUnderstood": {
       "calm": [
-        "I didn’t catch that. Try “Can I afford 50000?” or tap a question below.",
-        "Hmm, I’m not sure what you mean. Pick a quick question?"
+        "잘 못 알아들었어요. 아래 질문을 눌러 봐요.",
+        "미안해요, 이해하지 못했어요. 지출, 목표, 더치페이에 대해 물어봐요."
       ],
       "caution": [
-        "I didn’t understand. Try “How much can I spend today?”",
-        "Sorry, that one went over my head. Tap a quick question?"
+        "이해하지 못했어요. “오늘 얼마 쓸 수 있어?”라고 물어봐요.",
+        "다르게 물어봐 줄래요? 최선을 다할게요."
       ],
       "alert": [
-        "I didn’t catch that. Tap “Safe today” for your most important number.",
-        "Sorry, I missed that. Try “Can I afford 20000?”"
+        "무슨 뜻인지 잘 모르겠어요. 아래 버튼으로 예산을 확인해요.",
+        "음, 오늘 안심 금액에 대해 물어봐요."
       ]
     },
     "onboarding.welcome": {
       "calm": [
-        "Hi, I’m Plip! I’ll help your money last until pay day.",
-        "Welcome to Ripplewise! Small spends, big ripples. Let’s set things up."
+        "안녕하세요, 저는 Plip이에요! 월급날까지 돈이 버티도록 도와줄게요.",
+        "Ripplewise에 오신 걸 환영해요! 작은 지출, 큰 물결. 설정부터 해요."
       ],
       "caution": [
-        "Hi, I’m Plip! Let’s set up your budget so I can warn you early.",
-        "Welcome! A quick setup and I’ll start guarding your pay day."
+        "안녕하세요, 저는 Plip이에요! 일찍 경고할 수 있게 예산을 설정해요.",
+        "안녕하세요! 2분 설정으로 한 달 내내 선명하게."
       ],
       "alert": [
-        "Hi, I’m Plip. Let’s set things up fast so I can help right away.",
-        "Welcome! A short setup, then we’ll get your month under control."
+        "안녕하세요, 저는 Plip이에요. 바로 도울 수 있게 빠르게 설정해요.",
+        "환영해요. 한 걸음씩, 돈이 버티게 만들어요."
       ]
     },
     "onboarding.language": {
       "calm": [
-        "Pick your language. I’ll speak it everywhere, even in notifications.",
-        "Which language feels like home? Choose below."
+        "언어를 골라요. 알림까지 어디서나 그 언어로 말할게요.",
+        "언어를 선택해요. 설정에서 언제든 바꿀 수 있어요."
       ],
       "caution": [
-        "Choose your language so warnings are crystal clear.",
-        "Pick a language. I’ll use it for every tip and alert."
+        "경고가 또렷하게 전해지도록 언어를 골라요.",
+        "언어를 골라요. 모든 팁과 알림에 그 언어를 쓸게요."
       ],
       "alert": [
-        "Choose your language so you never miss an important warning.",
-        "Pick a language. Alerts need to be instantly clear."
+        "중요한 경고를 놓치지 않도록 언어를 골라요.",
+        "가장 잘 이해되는 언어를 골라요."
       ]
     },
     "onboarding.currency": {
       "calm": [
-        "Which currency do you use? I’ll format everything for it.",
-        "Pick your currency and timezone. I guessed them already."
+        "어떤 통화를 써요? 모든 금액을 그 통화로 보여 줄게요.",
+        "통화와 시간대를 골라요. 미리 짐작해 뒀어요."
       ],
       "caution": [
-        "Choose your currency so every number is exact.",
-        "Confirm your currency and timezone. Dates and amounts depend on them."
+        "모든 숫자가 정확하도록 통화를 골라요.",
+        "시간대는 하루 한도에 영향을 줘요. 여기서 확인해요."
       ],
       "alert": [
-        "Choose your currency and timezone. Exact numbers matter.",
-        "Confirm your currency so warnings use the right amounts."
+        "통화와 시간대를 골라요. 정확한 숫자가 중요해요.",
+        "시간대를 골라요. 하루가 언제 초기화될지 정해져요."
       ]
     },
     "onboarding.income": {
       "calm": [
-        "How much comes in each month, and on which day? That’s your cycle.",
-        "Tell me your monthly income and pay day. I’ll plan from there."
+        "매달 얼마가, 며칠에 들어와요? 그게 주기가 돼요.",
+        "월급날이 언제예요? 그날까지 돈이 버티게 할게요."
       ],
       "caution": [
-        "Enter your income and pay day so I can spot tight spots early.",
-        "Your income and pay day drive every forecast. Let’s add them."
+        "수입과 월급날을 입력하면 빠듯한 때를 일찍 찾아낼게요.",
+        "월급날은 중요해요: 주기가 다시 시작되는 날이에요."
       ],
       "alert": [
-        "Add your income and pay day so I can warn you in time.",
-        "How much comes in, and when? I need it to protect your month."
+        "제때 경고할 수 있도록 수입과 월급날을 입력해 주세요.",
+        "월급날과 수입: 가장 중요한 두 숫자예요."
       ]
     },
     "onboarding.budgets": {
       "calm": [
-        "Set budgets for your main categories. You can change them anytime.",
-        "How much for food, transport and fun? Rough guesses are fine."
+        "주요 카테고리에 예산을 정해요. 언제든 바꿀 수 있어요.",
+        "식비, 교통, 여가에 얼마씩? 대략이면 충분해요."
       ],
       "caution": [
-        "Set category budgets so I can warn you before you overspend.",
-        "Food and transport budgets first. They’re the usual ripples."
+        "과소비 전에 경고할 수 있도록 카테고리 예산을 정해요.",
+        "엄격하기보다 현실적인 한도를 정해요."
       ],
       "alert": [
-        "Let’s set budgets now. They’re your early warning system.",
-        "Budget food and transport first. That’s where money leaks."
+        "지금 예산을 정해요. 조기 경보 시스템이 돼요.",
+        "식비와 교통 예산부터 정해요. 돈이 새는 곳이에요."
       ]
     },
     "onboarding.goal": {
       "calm": [
-        "Saving for something? Add a goal and I’ll plan it with you.",
-        "Dreaming of something? Make it a goal!"
+        "모으고 싶은 게 있어요? 목표를 추가하면 같이 계획할게요.",
+        "꿈꾸는 게 있어요? 목표로 만들어 봐요!"
       ],
       "caution": [
-        "Want a savings goal? I’ll make sure it fits your budget.",
-        "Add a goal if you like. I’ll keep it realistic."
+        "저축 목표를 만들까요? 예산에 맞게 조정할게요.",
+        "선택 사항: 목표는 지금도, 나중에도 추가할 수 있어요."
       ],
       "alert": [
-        "Goals can wait if money is tight. You can add one later.",
-        "Want to add a small goal? Totally optional."
+        "돈이 빠듯하면 목표는 나중에 해도 돼요. 언제든 추가할 수 있어요.",
+        "비상금은 아무리 작아도 훌륭한 첫 목표예요."
       ]
     },
     "onboarding.done": {
       "calm": [
-        "All set! Log your first spend and watch the ripples.",
-        "You’re ready! Your dashboard is waiting."
+        "준비 완료! 첫 지출을 기록하고 물결을 지켜봐요.",
+        "끝! 필요할 때 언제든 여기 있을게요."
       ],
       "caution": [
-        "All set! Log daily and I’ll warn you early.",
-        "Setup done. Check your safe-to-spend each morning."
+        "준비 완료! 매일 기록하면 일찍 경고할게요.",
+        "설정 완료. 매일 아침 안심 금액을 확인해요."
       ],
       "alert": [
-        "All set. Let’s look at today’s safe amount right away.",
-        "Setup done. I’ll watch your budget closely from now on."
+        "준비 완료. 바로 오늘의 안심 금액을 봐요.",
+        "다 됐어요. 같이 돈이 버티게 해 봐요."
       ]
     },
     "notifications.ask": {
       "calm": [
-        "Can I send you gentle warnings before you overspend?",
-        "Want a heads-up when a budget gets close? Turn on notifications."
+        "과소비하기 전에 부드럽게 알려 줘도 될까요?",
+        "알림을 켤까요? 드물고 쓸모 있게만 보낼게요."
       ],
       "caution": [
-        "Notifications help me warn you before budgets run out. Allow them?",
-        "Let me alert you early. Turn on notifications?"
+        "알림이 있으면 예산이 바닥나기 전에 경고할 수 있어요. 허용할까요?",
+        "예산 80%에서 경고 받고 싶어요? 알림을 허용해 주세요."
       ],
       "alert": [
-        "Please allow notifications. Money is tight and warnings matter.",
-        "Turn on notifications so I can warn you in time."
+        "알림을 허용해 주세요. 돈이 빠듯해서 경고가 중요해요.",
+        "제때 경고할 수 있도록 알림을 켜 주세요."
       ]
     },
     "notifications.enabled": {
       "calm": [
-        "Notifications on! I’ll only ping you when it matters.",
-        "Done! You’ll get gentle heads-ups."
+        "알림 켜짐! 중요할 때만 알려 줄게요.",
+        "좋아요, 이제 연락할 수 있어요. 스팸은 없어요, 약속해요."
       ],
       "caution": [
-        "Notifications on. I’ll warn you at 80% budgets and pace changes.",
-        "Enabled! You’ll hear from me before things get tight."
+        "알림 켜짐. 예산 80%나 페이스 변화 때 알려 줄게요.",
+        "켜졌어요! 빠듯해지기 전에 소식을 전할게요."
       ],
       "alert": [
-        "Notifications on. I’ll alert you right away if things get worse.",
-        "Enabled. You won’t miss an urgent warning."
+        "알림 켜짐. 상황이 나빠지면 바로 알려 줄게요.",
+        "준비 완료. 돈이 바닥나기 전에 경고할게요."
       ]
     },
     "notifications.denied": {
       "calm": [
-        "No notifications, no problem. I’ll show warnings here instead.",
-        "Okay! You’ll find all warnings in the app."
+        "알림이 없어도 괜찮아요. 경고는 앱 안에 보여 줄게요.",
+        "알겠어요. 나중에 설정에서 알림을 켤 수 있어요."
       ],
       "caution": [
-        "Okay, no notifications. Please check in daily so warnings don’t slip by.",
-        "Got it. Warnings will show in the app only."
+        "알겠어요, 알림 없이 갈게요. 경고를 놓치지 않게 매일 들러 주세요.",
+        "문제없어요. 설정에서 언제든 알림을 켤 수 있어요."
       ],
       "alert": [
-        "Okay. Money is tight, so please open the app daily for warnings.",
-        "No notifications. Check your dashboard every day, please."
+        "알겠어요. 돈이 빠듯하니 매일 앱을 열어 경고를 확인해 주세요.",
+        "알겠어요. 마음이 바뀌면 설정에서 켜 주세요."
       ]
     },
     "quietHours.set": {
       "calm": [
-        "Quiet hours set: no pings from {start} to {end}.",
-        "Shh! I’ll stay quiet between {start} and {end}."
+        "방해 금지 시간 설정: {start}부터 {end}까지 알림 없어요.",
+        "쉿! {start}부터 {end}까지 조용히 있을게요."
       ],
       "caution": [
-        "Quiet hours set: {start} to {end}. Warnings wait until morning.",
-        "No pings from {start} to {end}. I’ll save warnings for later."
+        "방해 금지 시간: {start}~{end}. 경고는 그 뒤에 보낼게요.",
+        "{start}부터 {end}까지 알림을 멈출게요."
       ],
       "alert": [
-        "Quiet hours set: {start} to {end}. Urgent warnings will wait until {end}.",
-        "No pings from {start} to {end}. Check the app if you’re worried."
+        "방해 금지 시간 설정: {start}~{end}. 긴급 경고도 {end}까지 기다릴게요.",
+        "{start}부터 {end}까지 알림 없어요. 걱정되면 앱을 열어 봐요."
       ]
     },
     "reminder.daily": {
       "calm": [
-        "How was today? Logging takes ten seconds.",
-        "Daily ripple check: anything to add today?"
+        "오늘 하루 어땠어요? 기록은 10초면 돼요.",
+        "잠깐 질문: 오늘 쓴 돈 있어요?"
       ],
       "caution": [
-        "Quick check-in: log today’s spends so warnings stay early.",
-        "Ten seconds now keeps tomorrow’s numbers right."
+        "잠깐 체크: 오늘 지출을 기록하면 경고가 일찍 와요.",
+        "오늘 쓴 돈 있어요? 같이 기록해요."
       ],
       "alert": [
-        "Please log today’s spends. Money is tight and every number counts.",
-        "Daily check-in: let’s keep the forecast exact."
+        "오늘 지출을 기록해 주세요. 돈이 빠듯해서 숫자 하나하나가 중요해요.",
+        "체크인해요. 오늘 지출을 기록하면 더 잘 지켜 줄 수 있어요."
       ]
     }
   }
