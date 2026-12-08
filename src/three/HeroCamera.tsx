@@ -16,7 +16,7 @@ const SETTLE_FROM = 1.14;
  */
 export function HeroCamera() {
   const get = useThree((s) => s.get);
-  const state = useRef({ el: null as Element | null, start: 0, y: 0, z: 1, active: false });
+  const state = useRef({ el: null as Element | null, booted: false, start: 0, y: 0, z: 1, active: false });
 
   useEffect(
     () => () => {
@@ -32,7 +32,9 @@ export function HeroCamera() {
     const camera = cam as PerspectiveCamera;
     const st = state.current;
     const now = clock.elapsedTime;
-    if (!st.el?.isConnected) {
+    // the settle starts when the boot cover lifts (app/[locale]/_lib/BootLoader), so it plays in view
+    if (!st.booted) st.booted = !document.querySelector('.rw-loader:not([data-out])');
+    if (!st.el?.isConnected || !st.booted) {
       st.el = document.querySelector('[data-hero-camera]');
       st.start = now;
     }

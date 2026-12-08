@@ -23,7 +23,7 @@ export function PlipView({ className, size = 'md' }: { className?: string; size?
   const live = quality !== 'static';
 
   return (
-    <div className={[styles.root, styles[size], className].filter(Boolean).join(' ')} data-mood={mood}>
+    <div className={[styles.root, styles[size], className].filter(Boolean).join(' ')} data-mood={mood} data-plip="">
       {live && <PlipPortal className={styles.view} />}
       {/* eslint-disable-next-line @next/next/no-img-element -- static fallback, sized by CSS, no optimizer needed */}
       <img

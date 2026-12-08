@@ -7,6 +7,7 @@ import { localeMeta } from '@/i18n/locales';
 import { routing } from '@/i18n/routing';
 import { GradientBackground, ThemeProvider } from '@/features/theme';
 import { SceneRoot } from '@/three';
+import { BootLoader } from './_lib/BootLoader';
 import '../globals.css';
 
 export function generateStaticParams() {
@@ -46,6 +47,8 @@ export default async function LocaleLayout({ children, params }: LayoutProps<'/[
             <SceneRoot />
             {/* No z-index: a stacking context here stops the cards' backdrop blur from reaching the canvas (Chromium). DOM order keeps content above it. */}
             <div className="relative">{children}</div>
+            {/* Fresh-load cover; fades out once the page and the 3D Plip are ready. */}
+            <BootLoader />
           </ThemeProvider>
         </NextIntlClientProvider>
       </body>
