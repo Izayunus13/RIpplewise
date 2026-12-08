@@ -34,7 +34,7 @@ export function Bento({ onGo }: { onGo: (id: string) => void }) {
   const shift: CSSProperties = { transform: withRw ? 'none' : 'translateY(-100%)' };
 
   return (
-    <section className="rw-bento" ref={ref} aria-label={t('label')} data-spy="how" data-formation="bento" data-flow="bento">
+    <section className="rw-bento" ref={ref} aria-label={t('label')} data-spy="how" data-flow="bento">
       <div className="rw-tile rw-darkc" data-rv="">
         <div className="rw-darkc-top">
           <svg viewBox="0 0 30 30" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" aria-hidden="true">

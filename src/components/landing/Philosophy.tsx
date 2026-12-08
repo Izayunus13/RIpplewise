@@ -38,7 +38,7 @@ export function Philosophy({ reduced }: { reduced: boolean }) {
   }, [reduced, words]);
 
   return (
-    <section className="rw-about" id="how" data-spy="how" data-formation="story" data-flow="philosophy">
+    <section className="rw-about" id="how" data-spy="how" data-flow="philosophy">
       <span className="rw-pill" data-rv="">
         {t('pill')}
       </span>

@@ -8,7 +8,6 @@ import { localeMeta, type Locale } from '@/i18n/locales';
 import { useRouter } from '@/i18n/navigation';
 import { LANDING_FEATURES } from '@/config/landing-features';
 import { useAuthUser } from '@/lib/data';
-import { useScene, type FormationName } from '@/three';
 import { Bento } from './Bento';
 import { FactsStrip } from './FactsStrip';
 import { FeatureCoverflow, type CoverflowHandle } from './FeatureCoverflow';
@@ -74,7 +73,7 @@ export function Landing() {
     return () => io.disconnect();
   }, []);
 
-  // Nav state, current section (scroll-spy) and the 3D ornament formation per section.
+  // Nav state and current section (scroll-spy).
   useEffect(() => {
     const el = root.current;
     const end = heroEnd.current;
@@ -87,18 +86,16 @@ export function Landing() {
       (es) => {
         for (const e of es) {
           if (!e.isIntersecting) continue;
-          const d = (e.target as HTMLElement).dataset;
-          if (d.spy) setActive(d.spy);
-          useScene.getState().setFormation((d.formation as FormationName | undefined) ?? null);
+          const spyId = (e.target as HTMLElement).dataset.spy;
+          if (spyId) setActive(spyId);
         }
       },
       { rootMargin: '-45% 0px -50% 0px' },
     );
-    el.querySelectorAll('[data-formation]').forEach((s) => spy.observe(s));
+    el.querySelectorAll('[data-spy]').forEach((s) => spy.observe(s));
     return () => {
       io.disconnect();
       spy.disconnect();
-      useScene.getState().setFormation(null);
     };
   }, []);
 

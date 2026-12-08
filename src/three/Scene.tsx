@@ -3,11 +3,9 @@
 import { View } from '@react-three/drei';
 import { Canvas, useFrame } from '@react-three/fiber';
 import { Bloom, EffectComposer } from '@react-three/postprocessing';
-import { usePathname } from 'next/navigation';
 import type { BloomEffect } from 'postprocessing';
-import { Suspense, useMemo, useRef, type RefObject } from 'react';
+import { Suspense, useRef, type RefObject } from 'react';
 import { Ornaments } from './background/Ornaments';
-import { useRouteFormation } from './background/useRouteFormation';
 import { HeroCamera } from './HeroCamera';
 import { stepLook } from './shared';
 import { useScene } from './store';
@@ -15,20 +13,17 @@ import { useScene } from './store';
 /**
  * The one shared canvas (fixed, behind the page). Render order per frame:
  *   0.5 viewport reset: drei View leaves gl's viewport at its own rect after scissoring
- *   1. background ornaments (with bloom on the high tier)   priority 1
+ *   1. background particles (with bloom on the high tier)   priority 1
  *   2. depth clear, so Plip views never depth-test against the background   priority 2
  *   3. each PlipView via drei View (scissored)   priority 3
- * Tiers (ARCHITECTURE §7 + cut C6): high = bloom, DPR ≤ 2 · medium = no post, DPR ≤ 1.5 · low = DPR 1, fewer
- * ornaments · static = no canvas (SceneRoot unmounts this; PlipView shows its WebP).
+ * Tiers (ARCHITECTURE §7 + cut C6): high = bloom, DPR ≤ 2 · medium = no post, DPR ≤ 1.5 · low = DPR 1, no
+ * particles · static = no canvas (SceneRoot unmounts this; PlipView shows its WebP).
  * The tier is picked once at load (detectQuality) and never switched mid-session, so nothing on screen changes
  * while the page stays open.
  */
 export default function Scene() {
   const quality = useScene((s) => s.quality);
-  const formation = useRouteFormation();
   const bloom = useRef<BloomEffect>(null);
-  const pathname = usePathname();
-  const rtl = useMemo(() => pathname !== null && document.documentElement.dir === 'rtl', [pathname]);
 
   return (
     <Canvas
@@ -46,7 +41,7 @@ export default function Scene() {
       <ResetViewport />
       <HeroCamera />
       <Suspense fallback={null}>
-        <Ornaments formation={formation} quality={quality} rtl={rtl} />
+        <Ornaments quality={quality} />
       </Suspense>
       {quality === 'high' ? (
         <EffectComposer renderPriority={1} multisampling={0}>

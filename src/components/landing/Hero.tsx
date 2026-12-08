@@ -108,7 +108,7 @@ export function Hero({ heroEnd, reduced }: { heroEnd: RefObject<HTMLDivElement |
 
   return (
     // data-hero-camera: src/three/HeroCamera reads this box for the 3D settle + parallax (the scene is the backdrop)
-    <section className="rw-hero" id="home" data-spy="home" data-formation="landing" data-flow="hero" data-hero-camera="">
+    <section className="rw-hero" id="home" data-spy="home" data-flow="hero" data-hero-camera="">
       <div className="rw-hero-tint" aria-hidden="true" />
       <h1 className="rw-h1">
         <span className="rw-sr">{`${t('lead')} ${phrases[0]} ${t('line2')}`}</span>

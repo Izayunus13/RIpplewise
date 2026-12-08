@@ -16,7 +16,7 @@ export function Footer({ onGo }: { onGo: (id: string) => void }) {
     onGo(id);
   };
   return (
-    <footer className="rw-foot" data-formation="closing" data-flow="footer">
+    <footer className="rw-foot" data-flow="footer">
       <div className="rw-foot-cta">
         <h2>{t.rich('title', { em: (c) => <span className="rw-serif">{c}</span> })}</h2>
         <Link className="rw-foot-btn" href="/sign-up">

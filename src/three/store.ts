@@ -1,5 +1,4 @@
 import { create } from 'zustand';
-import type { FormationName } from './background/formations';
 
 export type Mood = 'calm' | 'worried' | 'alarmed' | 'celebrating';
 /** high: bloom + DPR ≤ 2 · medium: no post · low: DPR 1, fewer instances · static: no WebGL, images only */
@@ -17,9 +16,6 @@ type SceneState = {
   celebrate: () => void;
   quality: Quality;
   setQuality: (quality: Quality) => void;
-  /** Overrides the route's ornament formation, e.g. "pricing" while the landing pricing section is in view. */
-  formation: FormationName | null;
-  setFormation: (formation: FormationName | null) => void;
   /** Resolved site theme (§18.10): dark = night water, light = dawn water. SceneRoot mirrors next-themes into it. */
   theme: SceneTheme;
   setTheme: (theme: SceneTheme) => void;
@@ -37,8 +33,6 @@ export const useScene = create<SceneState>()((set) => ({
   celebrate: () => set({ celebratedAt: Date.now() }),
   quality: 'static', // SceneRoot detects the real tier on mount; nothing WebGL before that
   setQuality: (quality) => set({ quality }),
-  formation: null,
-  setFormation: (formation) => set({ formation }),
   theme: 'dark',
   setTheme: (theme) => set({ theme }),
   ready: false,

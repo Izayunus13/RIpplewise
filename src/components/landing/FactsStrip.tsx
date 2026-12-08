@@ -55,7 +55,7 @@ export function FactsStrip() {
   const on = useInView(ref);
   const nf = new Intl.NumberFormat(locale);
   return (
-    <section className="rw-stats" ref={ref} aria-label={t('label')} data-spy="pricing" data-formation="closing" data-flow="facts">
+    <section className="rw-stats" ref={ref} aria-label={t('label')} data-spy="pricing" data-flow="facts">
       {FACTS.map((f, k) => (
         <div className="rw-stat" key={f.key} data-rv="" style={{ '--rd': `${k * 90}ms` } as CSSProperties}>
           <strong>

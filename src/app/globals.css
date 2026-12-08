@@ -259,7 +259,7 @@ html:has(.rw-loader:not([data-out])) .rw-root *::after {
 .stagger > *:nth-child(6) { animation-delay: 225ms; }
 .stagger > *:nth-child(n + 7) { animation-delay: 270ms; }
 
-/* Route content transition (React <ViewTransition> around each page; the 3D formations move at the same time). */
+/* Route content transition (React <ViewTransition> around each page). */
 ::view-transition-old(.page) {
   animation: 200ms var(--rw-motion-easing-exit) both vt-fade-out;
 }
