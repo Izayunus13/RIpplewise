@@ -224,24 +224,6 @@
             "s2": "Veja o valor por dia, semana e mês.",
             "s3": "Receba um aviso se o plano sair do rumo."
           }
-        },
-        "languages": {
-          "title": "{count} <em>idiomas</em>",
-          "desc": "Cada tela, alerta e resposta do Plip no seu idioma — inclusive da direita para a esquerda.",
-          "chip1": "Pronto para direita-esquerda",
-          "chip2": "Todos os planos",
-          "body": "O Ripplewise fala {count} idiomas, com formatos locais de número, data e moeda. O Plip responde no idioma que você escolher, e trocar leva um toque.",
-          "meta": {
-            "available": "Todos os planos",
-            "works": "Web e celular",
-            "updates": "Troque quando quiser",
-            "privacy": "Salvo no seu perfil"
-          },
-          "steps": {
-            "s1": "Escolha seu idioma ao se cadastrar.",
-            "s2": "Números, datas e moeda seguem sua região.",
-            "s3": "Troque quando quiser nas Configurações."
-          }
         }
       }
     },

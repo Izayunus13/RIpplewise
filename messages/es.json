@@ -224,24 +224,6 @@
             "s2": "Ve el monto por día, semana y mes.",
             "s3": "Recibe un aviso si el plan se desvía."
           }
-        },
-        "languages": {
-          "title": "{count} <em>idiomas</em>",
-          "desc": "Cada pantalla, aviso y respuesta de Plip en tu idioma, incluidos los de derecha a izquierda.",
-          "chip1": "Listo para derecha a izquierda",
-          "chip2": "Todos los planes",
-          "body": "Ripplewise habla {count} idiomas, con formatos locales de números, fechas y moneda. Plip responde en el idioma que elijas, y cambiarlo es un solo toque.",
-          "meta": {
-            "available": "Todos los planes",
-            "works": "Web y móvil",
-            "updates": "Cámbialo cuando quieras",
-            "privacy": "Guardado en tu perfil"
-          },
-          "steps": {
-            "s1": "Elige tu idioma al registrarte.",
-            "s2": "Números, fechas y moneda siguen tu región.",
-            "s3": "Cámbialo cuando quieras en Ajustes."
-          }
         }
       }
     },

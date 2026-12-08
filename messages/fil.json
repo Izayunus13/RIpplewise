@@ -224,24 +224,6 @@
             "s2": "Tingnan ang halaga bawat araw, linggo at buwan.",
             "s3": "Makatanggap ng paalala kapag lumihis ang plano."
           }
-        },
-        "languages": {
-          "title": "{count} <em>wika</em>",
-          "desc": "Bawat screen, alerto at sagot ni Plip sa wika mo — kasama ang mga wikang isinusulat mula kanan pakaliwa.",
-          "chip1": "Suporta sa kanan-pakaliwa",
-          "chip2": "Lahat ng plan",
-          "body": "Sinusuportahan ng Ripplewise ang {count} wika, na may lokal na format ng numero, petsa at currency. Sumasagot si Plip sa wikang pinili mo, at isang tap lang para magpalit.",
-          "meta": {
-            "available": "Lahat ng plan",
-            "works": "Web at mobile",
-            "updates": "Palitan kahit kailan",
-            "privacy": "Naka-save sa profile"
-          },
-          "steps": {
-            "s1": "Pumili ng wika sa pag-sign up.",
-            "s2": "Numero, petsa at currency ayon sa rehiyon mo.",
-            "s3": "Palitan kahit kailan sa Mga setting."
-          }
         }
       }
     },

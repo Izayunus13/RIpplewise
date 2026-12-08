@@ -224,24 +224,6 @@
             "s2": "Zie het bedrag per dag, week en maand.",
             "s3": "Krijg een seintje als het plan afdrijft."
           }
-        },
-        "languages": {
-          "title": "{count} <em>talen</em>",
-          "desc": "Elk scherm, elke waarschuwing en elk antwoord van Plip in jouw taal — ook van rechts naar links.",
-          "chip1": "Klaar voor rechts-naar-links",
-          "chip2": "Alle abonnementen",
-          "body": "Ripplewise spreekt {count} talen, met lokale notatie voor getallen, datums en valuta. Plip antwoordt in de taal die jij kiest, en wisselen is één tik.",
-          "meta": {
-            "available": "Alle abonnementen",
-            "works": "Web & mobiel",
-            "updates": "Altijd te wijzigen",
-            "privacy": "Opgeslagen in je profiel"
-          },
-          "steps": {
-            "s1": "Kies je taal bij het aanmelden.",
-            "s2": "Getallen, datums en valuta volgen je regio.",
-            "s3": "Wijzig het altijd in Instellingen."
-          }
         }
       }
     },

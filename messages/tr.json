@@ -224,24 +224,6 @@
             "s2": "Günlük, haftalık ve aylık tutarı gör.",
             "s3": "Plan saparsa bir hatırlatma al."
           }
-        },
-        "languages": {
-          "title": "{count} <em>dil</em>",
-          "desc": "Her ekran, uyarı ve Plip cevabı senin dilinde — sağdan sola yazılan diller dahil.",
-          "chip1": "Sağdan sola desteği",
-          "chip2": "Tüm planlar",
-          "body": "Ripplewise {count} dil konuşur; sayı, tarih ve para birimi yerel biçimde gösterilir. Plip seçtiğin dilde cevap verir, dili değiştirmek tek dokunuş.",
-          "meta": {
-            "available": "Tüm planlar",
-            "works": "Web ve mobil",
-            "updates": "İstediğin zaman değiştir",
-            "privacy": "Profilinde kayıtlı"
-          },
-          "steps": {
-            "s1": "Kaydolurken dilini seç.",
-            "s2": "Sayılar, tarihler ve para birimi bölgene göre ayarlanır.",
-            "s3": "Ayarlar'dan istediğin zaman değiştir."
-          }
         }
       }
     },

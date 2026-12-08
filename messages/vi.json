@@ -224,24 +224,6 @@
             "s2": "Xem số tiền mỗi ngày, tuần và tháng.",
             "s3": "Nhận lời nhắc nếu kế hoạch lệch hướng."
           }
-        },
-        "languages": {
-          "title": "{count} <em>ngôn ngữ</em>",
-          "desc": "Mọi màn hình, cảnh báo và câu trả lời của Plip bằng ngôn ngữ của bạn — kể cả ngôn ngữ viết từ phải sang trái.",
-          "chip1": "Hỗ trợ viết từ phải sang trái",
-          "chip2": "Mọi gói",
-          "body": "Ripplewise hỗ trợ {count} ngôn ngữ, với định dạng số, ngày và tiền tệ theo địa phương. Plip trả lời bằng ngôn ngữ bạn chọn, và đổi chỉ mất một chạm.",
-          "meta": {
-            "available": "Mọi gói",
-            "works": "Web & di động",
-            "updates": "Đổi bất cứ lúc nào",
-            "privacy": "Lưu trong hồ sơ"
-          },
-          "steps": {
-            "s1": "Chọn ngôn ngữ khi đăng ký.",
-            "s2": "Số, ngày và tiền tệ theo khu vực của bạn.",
-            "s3": "Đổi bất cứ lúc nào trong Cài đặt."
-          }
         }
       }
     },

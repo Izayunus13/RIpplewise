@@ -224,24 +224,6 @@
             "s2": "Lihat jumlah per hari, minggu, dan bulan.",
             "s3": "Dapat pengingat kalau rencananya melenceng."
           }
-        },
-        "languages": {
-          "title": "{count} <em>bahasa</em>",
-          "desc": "Setiap layar, peringatan, dan jawaban Plip dalam bahasamu — termasuk kanan-ke-kiri.",
-          "chip1": "Siap kanan-ke-kiri",
-          "chip2": "Semua paket",
-          "body": "Ripplewise bisa {count} bahasa, lengkap dengan format angka, tanggal, dan mata uang lokal. Plip menjawab dalam bahasa pilihanmu, dan gantinya cukup sekali ketuk.",
-          "meta": {
-            "available": "Semua paket",
-            "works": "Web & ponsel",
-            "updates": "Ganti kapan saja",
-            "privacy": "Tersimpan di profilmu"
-          },
-          "steps": {
-            "s1": "Pilih bahasamu saat daftar.",
-            "s2": "Angka, tanggal, dan mata uang mengikuti wilayahmu.",
-            "s3": "Ganti kapan saja di Pengaturan."
-          }
         }
       }
     },

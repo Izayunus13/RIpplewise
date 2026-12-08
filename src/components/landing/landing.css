@@ -787,23 +787,6 @@
 .rw-sheet .rw-art-needle {
   transform: rotate(38deg);
 }
-[data-art='languages'] {
-  font-size: 30px;
-  font-weight: 600;
-}
-[data-art='languages'] span {
-  position: absolute;
-  color: var(--rw-l-tile-ink);
-  opacity: 0.85;
-  animation: rw-float 5s ease-in-out calc(var(--k) * -0.6s) infinite alternate;
-}
-[data-art='languages'] span:nth-child(odd) {
-  color: var(--rw-l-tile-accent);
-}
-[data-art='languages'] span:nth-child(3n) {
-  color: var(--rw-l-tile-accent-2);
-}
-
 .rw-ctrl {
   display: flex;
   align-items: center;
@@ -1889,11 +1872,6 @@
 @keyframes rw-pulse {
   50% {
     scale: 1.35;
-  }
-}
-@keyframes rw-float {
-  to {
-    translate: 0 -10px;
   }
 }
 

@@ -14,7 +14,6 @@ import {
 } from 'react';
 import { LANDING_FEATURES, type LandingFeature } from '@/config/landing-features';
 import { PLANS } from '@/config/plans';
-import { locales } from '@/i18n/locales';
 import { Arrow } from './Hero';
 import { cardPose, loopOffset, springStep } from './motion';
 
@@ -25,10 +24,8 @@ export function featureArgs(id: LandingFeature['id']): Record<string, number> {
   const free = PLANS[0].limits;
   if (id === 'ai') return { count: free.aiPerDay ?? 0 };
   if (id === 'goals') return { count: free.savingsGoals ?? 0 };
-  return { count: locales.length };
+  return {};
 }
-
-const GLYPHS = ['Aa', 'ع', 'अ', 'あ', '가', 'ก', '中', 'Я', 'ñ', 'ব'];
 
 /** Card / sheet artwork: our Plip renders or a token-coloured illustration (no photos, no hotlinks). */
 export function FeatureArt({ feature }: { feature: LandingFeature }) {
@@ -39,16 +36,6 @@ export function FeatureArt({ feature }: { feature: LandingFeature }) {
         <span className="rw-art-rings" />
         {/* eslint-disable-next-line @next/next/no-img-element -- pre-rendered 3D Plip, fixed size, no optimizer needed */}
         <img src={`/brand/plip/${art.plip}.webp`} alt="" width={512} height={512} draggable={false} decoding="async" loading="lazy" />
-      </div>
-    );
-  if (art.scene === 'languages')
-    return (
-      <div className="rw-art" data-art="languages" aria-hidden="true">
-        {GLYPHS.map((g, k) => (
-          <span key={g} style={{ '--k': k, left: `${8 + (k % 4) * 23 + (Math.floor(k / 4) % 2) * 9}%`, top: `${10 + Math.floor(k / 4) * 28}%` } as CSSProperties}>
-            {g}
-          </span>
-        ))}
       </div>
     );
   if (art.scene === 'safe')

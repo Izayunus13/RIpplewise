@@ -224,24 +224,6 @@
             "s2": "Lihat jumlah sehari, seminggu dan sebulan.",
             "s3": "Dapatkan peringatan jika pelan tersasar."
           }
-        },
-        "languages": {
-          "title": "{count} <em>bahasa</em>",
-          "desc": "Setiap skrin, amaran dan jawapan Plip dalam bahasa anda — termasuk kanan ke kiri.",
-          "chip1": "Sedia untuk kanan ke kiri",
-          "chip2": "Semua pelan",
-          "body": "Ripplewise menuturkan {count} bahasa, dengan format nombor, tarikh dan mata wang tempatan. Plip menjawab dalam bahasa pilihan anda, dan menukarnya hanya satu ketikan.",
-          "meta": {
-            "available": "Semua pelan",
-            "works": "Web & mudah alih",
-            "updates": "Tukar bila-bila masa",
-            "privacy": "Disimpan dalam profil"
-          },
-          "steps": {
-            "s1": "Pilih bahasa semasa mendaftar.",
-            "s2": "Nombor, tarikh dan mata wang mengikut wilayah anda.",
-            "s3": "Tukar bila-bila masa dalam Tetapan."
-          }
         }
       }
     },

@@ -224,24 +224,6 @@
             "s2": "See the amount per day, week and month.",
             "s3": "Get a nudge if the plan drifts."
           }
-        },
-        "languages": {
-          "title": "{count} <em>languages</em>",
-          "desc": "Every screen, warning and Plip answer in your language — right-to-left included.",
-          "chip1": "Right-to-left ready",
-          "chip2": "All plans",
-          "body": "Ripplewise speaks {count} languages, with local number, date and currency formats. Plip answers in the language you pick, and switching takes one tap.",
-          "meta": {
-            "available": "All plans",
-            "works": "Web & mobile",
-            "updates": "Switch anytime",
-            "privacy": "Saved to your profile"
-          },
-          "steps": {
-            "s1": "Pick your language when you sign up.",
-            "s2": "Numbers, dates and currency follow your region.",
-            "s3": "Change it any time in Settings."
-          }
         }
       }
     },
