@@ -26,9 +26,7 @@
     "loadError": "Hiện chưa tải được nội dung này.",
     "close": "Đóng",
     "cancel": "Hủy",
-    "language": "Ngôn ngữ",
-    "searchLanguages": "Tìm ngôn ngữ",
-    "noMatches": "Không có ngôn ngữ nào khớp với tìm kiếm."
+    "language": "Ngôn ngữ"
   },
   "Setup": {
     "title": "Sắp xong rồi",

@@ -21,6 +21,7 @@ import { PlipView } from '@/three';
 import { Button, Card, ErrorState, LoadingBlock, SelectField, SpeechBubble, TextField, useToast } from '@/ui';
 import {
   AmountField,
+  amountChange,
   browserTimeZone,
   CategoryIcon,
   CurrencySelect,
@@ -214,7 +215,8 @@ function CategoriesStep({ go, back }: { go: Go; back?: () => void }) {
   const [budgets, setBudgets] = useState<Record<string, string>>({});
   const [busy, setBusy] = useState(false);
   const seeded = useRef(false);
-  const { parseAmount, currency } = useAmount().fmt;
+  const { fmt } = useAmount();
+  const { parseAmount, currency } = fmt;
 
   useEffect(() => {
     if (!cats.loading && !cats.error && !cats.data?.length && !seeded.current) {
@@ -250,7 +252,7 @@ function CategoriesStep({ go, back }: { go: Go; back?: () => void }) {
                 <input
                   inputMode="decimal"
                   value={budgets[c.id] ?? ''}
-                  onChange={(e) => setBudgets({ ...budgets, [c.id]: e.target.value })}
+                  onChange={amountChange(fmt, (text) => setBudgets((b) => ({ ...b, [c.id]: text })))}
                   placeholder={t('categories.placeholder', { currency })}
                   className="tabular mt-1 min-h-11 w-full rounded-sm border border-line bg-abyss/60 px-3 text-base placeholder:text-muted focus-visible:border-aqua"
                 />

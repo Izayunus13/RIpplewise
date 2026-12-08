@@ -26,9 +26,7 @@
     "loadError": "Al momento non riusciamo a caricarlo.",
     "close": "Chiudi",
     "cancel": "Annulla",
-    "language": "Lingua",
-    "searchLanguages": "Cerca lingue",
-    "noMatches": "Nessuna lingua corrisponde alla ricerca."
+    "language": "Lingua"
   },
   "Setup": {
     "title": "Quasi pronto",

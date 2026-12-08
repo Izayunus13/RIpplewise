@@ -26,9 +26,7 @@
     "loadError": "Impossible de charger ceci pour le moment.",
     "close": "Fermer",
     "cancel": "Annuler",
-    "language": "Langue",
-    "searchLanguages": "Rechercher une langue",
-    "noMatches": "Aucune langue ne correspond à votre recherche."
+    "language": "Langue"
   },
   "Setup": {
     "title": "Presque prêt",

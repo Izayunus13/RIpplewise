@@ -46,7 +46,7 @@ export function TransactionForm({ initial, onDone }: { initial?: Transaction; on
   const category = categoryId ?? cats.data[0]?.id;
 
   const digits = currencyDigits(fmt.currency);
-  const decimal = digits ? (new Intl.NumberFormat(fmt.locale).formatToParts(1.1).find((p) => p.type === 'decimal')?.value ?? '.') : null;
+  const decimal = digits ? fmt.amountDecimal : null;
   const onKey = (k: string) =>
     amount.setText((s) => (k === 'back' ? s.slice(0, -1) : k === decimal && s.includes(k) ? s : (s + k).replace(/^0+(?=\d)/, '')));
 
@@ -124,7 +124,7 @@ export function TransactionForm({ initial, onDone }: { initial?: Transaction; on
             inputMode="decimal"
             autoComplete="off"
             value={amount.text}
-            onChange={(e) => amount.setText(e.target.value)}
+            onChange={amount.onChange}
             placeholder="0"
             aria-invalid={error === t('errors.amount') || undefined}
             aria-describedby="tx-amount-preview"

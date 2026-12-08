@@ -26,9 +26,7 @@
     "loadError": "We couldn’t load this right now.",
     "close": "Close",
     "cancel": "Cancel",
-    "language": "Language",
-    "searchLanguages": "Search languages",
-    "noMatches": "No languages match your search."
+    "language": "Language"
   },
   "Setup": {
     "title": "Almost ready",

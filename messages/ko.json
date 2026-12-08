@@ -26,9 +26,7 @@
     "loadError": "지금은 불러올 수 없어요.",
     "close": "닫기",
     "cancel": "취소",
-    "language": "언어",
-    "searchLanguages": "언어 검색",
-    "noMatches": "검색과 일치하는 언어가 없어요."
+    "language": "언어"
   },
   "Setup": {
     "title": "거의 다 됐어요",

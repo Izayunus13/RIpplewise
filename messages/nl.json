@@ -26,9 +26,7 @@
     "loadError": "We konden dit nu niet laden.",
     "close": "Sluiten",
     "cancel": "Annuleren",
-    "language": "Taal",
-    "searchLanguages": "Talen zoeken",
-    "noMatches": "Geen taal komt overeen met je zoekopdracht."
+    "language": "Taal"
   },
   "Setup": {
     "title": "Bijna klaar",

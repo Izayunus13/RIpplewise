@@ -28,6 +28,9 @@ export function useFmt() {
       relativeDays: (days: number) => f.formatRelativeDays(days, locale),
       percent: (ratio: number) => f.formatPercent(ratio, locale),
       parseAmount: (input: string) => f.parseAmountInput(input, currency, locale),
+      groupAmount: (input: string) => f.groupAmountInput(input, currency, locale),
+      amountText: (minor: number) => f.amountInputText(minor, currency, locale),
+      amountDecimal: f.amountDecimal(locale),
     }),
     [locale, currency, timeZone],
   );

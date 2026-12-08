@@ -26,9 +26,7 @@
     "loadError": "Nie udało się teraz tego wczytać.",
     "close": "Zamknij",
     "cancel": "Anuluj",
-    "language": "Język",
-    "searchLanguages": "Szukaj języka",
-    "noMatches": "Żaden język nie pasuje do wyszukiwania."
+    "language": "Język"
   },
   "Setup": {
     "title": "Prawie gotowe",

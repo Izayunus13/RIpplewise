@@ -26,9 +26,7 @@
     "loadError": "Não conseguimos carregar isso agora.",
     "close": "Fechar",
     "cancel": "Cancelar",
-    "language": "Idioma",
-    "searchLanguages": "Buscar idiomas",
-    "noMatches": "Nenhum idioma corresponde à sua busca."
+    "language": "Idioma"
   },
   "Setup": {
     "title": "Quase pronto",

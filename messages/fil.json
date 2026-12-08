@@ -26,9 +26,7 @@
     "loadError": "Hindi pa ma-load ang bahaging ito.",
     "close": "Isara",
     "cancel": "Kanselahin",
-    "language": "Wika",
-    "searchLanguages": "Maghanap ng wika",
-    "noMatches": "Walang wikang tumutugma sa hinanap mo."
+    "language": "Wika"
   },
   "Setup": {
     "title": "Malapit na",

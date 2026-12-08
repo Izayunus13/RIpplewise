@@ -26,9 +26,7 @@
     "loadError": "Şu anda yüklenemedi.",
     "close": "Kapat",
     "cancel": "İptal",
-    "language": "Dil",
-    "searchLanguages": "Dil ara",
-    "noMatches": "Aramanla eşleşen dil yok."
+    "language": "Dil"
   },
   "Setup": {
     "title": "Neredeyse hazır",

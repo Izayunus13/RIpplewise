@@ -26,9 +26,7 @@
     "loadError": "تعذّر تحميل هذا الآن.",
     "close": "إغلاق",
     "cancel": "إلغاء",
-    "language": "اللغة",
-    "searchLanguages": "ابحث عن لغة",
-    "noMatches": "لا توجد لغات مطابقة لبحثك."
+    "language": "اللغة"
   },
   "Setup": {
     "title": "أوشكنا على الانتهاء",

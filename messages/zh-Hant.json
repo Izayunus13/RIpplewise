@@ -26,9 +26,7 @@
     "loadError": "目前無法載入。",
     "close": "關閉",
     "cancel": "取消",
-    "language": "語言",
-    "searchLanguages": "搜尋語言",
-    "noMatches": "沒有符合的語言。"
+    "language": "語言"
   },
   "Setup": {
     "title": "快好了",

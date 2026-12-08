@@ -74,6 +74,35 @@ const currencySymbols = (currency: string, locale: string) =>
     .map((x) => x.toLowerCase())
     .sort((a, b) => b.length - a.length); // "us$" before "$"
 
+// Amount inputs always use ASCII digits; these are the locale's separators for them ("." / "," in en, "," / "." in id).
+const latn = (locale: string) => nf(locale, { numberingSystem: 'latn' });
+/** Decimal separator a person types in an amount field for this locale. */
+export const amountDecimal = (locale: string) => latn(locale).formatToParts(1.5).find((p) => p.type === 'decimal')?.value ?? '.';
+const GROUP_CHARS = /[\s.,'’  ٬]/g;
+
+/**
+ * Live thousands grouping for an amount being typed: "3000000" → "3.000.000" (id), "1234.5" → "1,234.5" (en),
+ * "100000" → "1,00,000" (hi). The decimal part is kept as typed, capped at the currency's minor digits. Anything
+ * else (shorthand like "450rb", a symbol, native digits) is left exactly as typed; parseAmountInput reads both.
+ */
+export function groupAmountInput(text: string, currency: string, locale: string): string {
+  const dec = amountDecimal(locale);
+  const digits = currencyDigits(currency);
+  if (!/^[\d\s.,'’  ٬]*$/.test(text)) return text;
+  const at = digits ? text.indexOf(dec) : -1;
+  if (at >= 0 && text.indexOf(dec, at + 1) >= 0) return text; // two decimal separators: leave it to the parser
+  const int = (at >= 0 ? text.slice(0, at) : text).replace(GROUP_CHARS, '');
+  if (!int) return text;
+  const head = latn(locale).format(BigInt(int));
+  return at >= 0 ? head + dec + text.slice(at + 1).replace(/\D/g, '').slice(0, digits) : head;
+}
+
+/** Minor units → the text an amount field starts with, grouped like groupAmountInput ("12.5" → "12,5" in de). */
+export function amountInputText(minor: Money, currency: string, locale: string): string {
+  const d = currencyDigits(currency);
+  return nf(locale, { numberingSystem: 'latn', minimumFractionDigits: 0, maximumFractionDigits: d }).format(fromMinor(minor, currency));
+}
+
 /**
  * What a person typed → minor units, or null when it isn't a non-negative amount.
  * Understands the locale's separators, native digits, the currency symbol/code and k/rb/jt/m shorthands.

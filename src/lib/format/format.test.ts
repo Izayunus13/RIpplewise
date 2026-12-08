@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { formatDateRange, formatMoney, formatPercent, formatRelativeDays, parseAmountInput } from './index';
+import { amountInputText, formatDateRange, formatMoney, formatPercent, formatRelativeDays, groupAmountInput, parseAmountInput } from './index';
 
 const sp = (s: string) => s.replace(/[\s  ]/g, ' ');
 
@@ -48,6 +48,30 @@ describe('parseAmountInput', () => {
   it('round-trips formatMoney in every script', () => {
     for (const [cur, loc] of [['USD', 'en'], ['IDR', 'id'], ['EUR', 'de'], ['EUR', 'fr'], ['BRL', 'pt-BR'], ['SAR', 'ar'], ['PKR', 'ur'], ['INR', 'hi'], ['BDT', 'bn'], ['THB', 'th'], ['JPY', 'ja'], ['KRW', 'ko'], ['RUB', 'ru'], ['PLN', 'pl'], ['VND', 'vi'], ['CNY', 'zh-Hans']]) {
       expect(parseAmountInput(formatMoney(12_345_600, cur, loc), cur, loc), `${cur} ${loc}`).toBe(12_345_600);
+    }
+  });
+});
+
+describe('groupAmountInput', () => {
+  it.each([
+    ['3000000', 'IDR', 'id', '3.000.000'],
+    ['3.000.0000', 'IDR', 'id', '30.000.000'], // a digit typed after the last group regroups
+    ['3000000', 'IDR', 'en', '3,000,000'],
+    ['1234.5', 'USD', 'en', '1,234.5'],
+    ['1234.', 'USD', 'en', '1,234.'], // the decimal point being typed stays
+    ['12.345', 'USD', 'en', '12.34'], // capped at the currency's minor digits
+    ['1234567,89', 'EUR', 'de', '1.234.567,89'],
+    ['1000000', 'INR', 'hi', '10,00,000'],
+    ['1000', 'PLN', 'pl', '1000'], // Polish groups from five digits
+    ['007', 'USD', 'en', '7'],
+    ['450rb', 'IDR', 'id', '450rb'], // shorthand is left as typed
+    ['', 'USD', 'en', ''],
+  ])('%s %s %s → %s', (text, cur, loc, out) => expect(groupAmountInput(text, cur, loc)).toBe(out));
+
+  it('stays readable by the parser in every locale', () => {
+    for (const [cur, loc] of [['USD', 'en'], ['IDR', 'id'], ['EUR', 'de'], ['EUR', 'fr'], ['BRL', 'pt-BR'], ['SAR', 'ar'], ['PKR', 'ur'], ['INR', 'hi'], ['BDT', 'bn'], ['THB', 'th'], ['JPY', 'ja'], ['RUB', 'ru'], ['PLN', 'pl'], ['VND', 'vi']]) {
+      expect(parseAmountInput(groupAmountInput('12345678', cur, loc), cur, loc), `${cur} ${loc}`).toBe(parseAmountInput('12345678', cur, loc));
+      expect(parseAmountInput(amountInputText(12_345_600, cur, loc), cur, loc), `${cur} ${loc} initial`).toBe(12_345_600);
     }
   });
 });

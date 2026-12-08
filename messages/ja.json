@@ -26,9 +26,7 @@
     "loadError": "今は読み込めませんでした。",
     "close": "閉じる",
     "cancel": "キャンセル",
-    "language": "言語",
-    "searchLanguages": "言語を検索",
-    "noMatches": "検索に一致する言語はありません。"
+    "language": "言語"
   },
   "Setup": {
     "title": "もうすぐ完了",

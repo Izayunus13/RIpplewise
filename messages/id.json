@@ -26,9 +26,7 @@
     "loadError": "Belum bisa memuat ini sekarang.",
     "close": "Tutup",
     "cancel": "Batal",
-    "language": "Bahasa",
-    "searchLanguages": "Cari bahasa",
-    "noMatches": "Tidak ada bahasa yang cocok."
+    "language": "Bahasa"
   },
   "Setup": {
     "title": "Hampir siap",

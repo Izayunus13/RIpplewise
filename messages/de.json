@@ -26,9 +26,7 @@
     "loadError": "Das konnten wir gerade nicht laden.",
     "close": "Schließen",
     "cancel": "Abbrechen",
-    "language": "Sprache",
-    "searchLanguages": "Sprachen durchsuchen",
-    "noMatches": "Keine Sprache passt zu deiner Suche."
+    "language": "Sprache"
   },
   "Setup": {
     "title": "Fast fertig",

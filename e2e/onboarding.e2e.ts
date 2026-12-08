@@ -8,8 +8,7 @@ const submit = (page: import('@playwright/test').Page) => page.locator('main for
 
 test('switching language mid-onboarding moves the app to that locale and resumes after reload', async ({ page }) => {
   await signUp(page);
-  await page.getByRole('searchbox').fill('indo');
-  await page.getByRole('radio', { name: /Bahasa Indonesia/ }).check({ force: true });
+  await page.getByLabel('Language', { exact: true }).selectOption('id');
   await submit(page);
 
   await expect(page).toHaveURL(/\/id\/onboarding/);
