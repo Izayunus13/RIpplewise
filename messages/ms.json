@@ -20,6 +20,9 @@
   },
   "Common": {
     "loading": "Memuatkan…",
+    "bootReady": "Menyediakan semuanya…",
+    "bootPlip": "Mengejutkan Plip…",
+    "bootRipples": "Mencipta riak…",
     "loadError": "Kami tidak dapat memuatkannya sekarang.",
     "close": "Tutup",
     "cancel": "Batal",

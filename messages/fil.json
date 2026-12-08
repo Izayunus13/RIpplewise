@@ -20,6 +20,9 @@
   },
   "Common": {
     "loading": "Naglo-load…",
+    "bootReady": "Inihahanda ang lahat…",
+    "bootPlip": "Ginigising si Plip…",
+    "bootRipples": "Gumagawa ng alon…",
     "loadError": "Hindi pa ma-load ang bahaging ito.",
     "close": "Isara",
     "cancel": "Kanselahin",

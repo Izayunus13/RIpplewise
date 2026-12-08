@@ -20,6 +20,9 @@
   },
   "Common": {
     "loading": "Yükleniyor…",
+    "bootReady": "Her şey hazırlanıyor…",
+    "bootPlip": "Plip uyanıyor…",
+    "bootRipples": "Dalgalar oluşuyor…",
     "loadError": "Şu anda yüklenemedi.",
     "close": "Kapat",
     "cancel": "İptal",

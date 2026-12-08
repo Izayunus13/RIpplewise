@@ -20,6 +20,9 @@
   },
   "Common": {
     "loading": "Загрузка…",
+    "bootReady": "Всё готовим…",
+    "bootPlip": "Будим Plip…",
+    "bootRipples": "Пускаем волны…",
     "loadError": "Сейчас не удалось это загрузить.",
     "close": "Закрыть",
     "cancel": "Отмена",

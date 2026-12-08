@@ -20,6 +20,9 @@
   },
   "Common": {
     "loading": "Wird geladen…",
+    "bootReady": "Alles wird vorbereitet…",
+    "bootPlip": "Plip wird geweckt…",
+    "bootRipples": "Wellen entstehen…",
     "loadError": "Das konnten wir gerade nicht laden.",
     "close": "Schließen",
     "cancel": "Abbrechen",

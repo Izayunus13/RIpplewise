@@ -20,6 +20,9 @@
   },
   "Common": {
     "loading": "Chargement…",
+    "bootReady": "Préparation en cours…",
+    "bootPlip": "Plip se réveille…",
+    "bootRipples": "Des ondes se forment…",
     "loadError": "Impossible de charger ceci pour le moment.",
     "close": "Fermer",
     "cancel": "Annuler",

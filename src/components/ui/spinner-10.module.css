@@ -1,0 +1,112 @@
+/* Brand blues per theme: the 3D mark's ramp (light), lifted for dark so it reads on black. */
+.root {
+  --wave-a: #5b9bff;
+  --wave-b: #2563eb;
+  --wave-c: #312e81;
+  --wave-track: color-mix(in oklab, var(--rw-color-primary-base) 12%, transparent);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+:global(.dark) .root {
+  --wave-a: #93c5fd;
+  --wave-b: #5b9bff;
+  --wave-c: #818cf8;
+  --wave-track: color-mix(in oklab, var(--rw-color-primary-base) 16%, transparent);
+}
+
+.mark {
+  display: block;
+  height: auto;
+  overflow: visible;
+  /* soft lift, like the 3D mark's shadow */
+  filter: drop-shadow(1px 4px 6px color-mix(in oklab, var(--wave-b) 28%, transparent));
+}
+.stopA {
+  stop-color: var(--wave-a);
+}
+.stopB {
+  stop-color: var(--wave-b);
+}
+.stopC {
+  stop-color: var(--wave-c);
+}
+.track {
+  fill: var(--wave-track);
+}
+
+/* Liquid rises once (empty → nearly full, the crest just under the top), then the waves keep sliding. */
+.level {
+  transform: translateY(191px);
+  animation: rw-wave-rise 3.4s cubic-bezier(0.45, 0, 0.2, 1) 0.1s forwards;
+}
+.back {
+  --wave-top: 47px;
+}
+.level:not(.back) {
+  --wave-top: 54px;
+}
+.drift {
+  animation: rw-wave-drift 2.6s linear infinite;
+}
+.driftBack {
+  animation: rw-wave-drift-back 3.8s linear infinite;
+}
+@keyframes rw-wave-rise {
+  to {
+    transform: translateY(var(--wave-top));
+  }
+}
+/* one wave period (300) so the loop is seamless; starts at x 9 = left edge of the viewBox */
+@keyframes rw-wave-drift {
+  from {
+    transform: translateX(9px);
+  }
+  to {
+    transform: translateX(-291px);
+  }
+}
+@keyframes rw-wave-drift-back {
+  from {
+    transform: translateX(-291px);
+  }
+  to {
+    transform: translateX(9px);
+  }
+}
+
+.text {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--rw-color-text-muted);
+  user-select: none;
+}
+.morph {
+  display: inline-flex;
+  white-space: nowrap;
+}
+.piece {
+  display: inline-block;
+  white-space: pre;
+  animation: rw-piece-in 0.3s ease calc(var(--i) * 30ms) both;
+}
+@keyframes rw-piece-in {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+    filter: blur(5px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .level {
+    animation: none;
+    transform: translateY(var(--wave-top));
+  }
+  .drift,
+  .driftBack,
+  .piece {
+    animation: none;
+  }
+}

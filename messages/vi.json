@@ -20,6 +20,9 @@
   },
   "Common": {
     "loading": "Đang tải…",
+    "bootReady": "Đang chuẩn bị…",
+    "bootPlip": "Đang đánh thức Plip…",
+    "bootRipples": "Đang tạo gợn sóng…",
     "loadError": "Hiện chưa tải được nội dung này.",
     "close": "Đóng",
     "cancel": "Hủy",

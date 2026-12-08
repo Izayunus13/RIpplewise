@@ -20,6 +20,9 @@
   },
   "Common": {
     "loading": "Laden…",
+    "bootReady": "Alles wordt klaargezet…",
+    "bootPlip": "Plip wordt wakker…",
+    "bootRipples": "Rimpelingen maken…",
     "loadError": "We konden dit nu niet laden.",
     "close": "Sluiten",
     "cancel": "Annuleren",

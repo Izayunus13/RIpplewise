@@ -20,6 +20,9 @@
   },
   "Common": {
     "loading": "載入中…",
+    "bootReady": "正在準備…",
+    "bootPlip": "正在喚醒 Plip…",
+    "bootRipples": "正在泛起漣漪…",
     "loadError": "目前無法載入。",
     "close": "關閉",
     "cancel": "取消",
