@@ -1,5 +1,5 @@
 import { afterEach, expect, test, vi } from 'vitest';
-import { geminiProvider, LlmUnavailable, type ReplyArgs } from './provider';
+import { geminiProvider, LlmUnavailable, webSearch, type ReplyArgs } from './provider';
 
 const ok = (body: unknown) => new Response(JSON.stringify(body), { status: 200 });
 const args = (runTool: ReplyArgs['runTool']): ReplyArgs => ({
@@ -35,4 +35,24 @@ test('gemini: runs the tool, sends the result back, returns the text with summed
 test('gemini: HTTP errors become LlmUnavailable (template fallback)', async () => {
   vi.stubGlobal('fetch', vi.fn().mockResolvedValue(new Response('{}', { status: 503 })));
   await expect(geminiProvider('k', 'm').reply(args(vi.fn()))).rejects.toThrow(new LlmUnavailable('api-503'));
+});
+
+test('webSearch: grounded answer with its sources; null without a Gemini key', async () => {
+  vi.stubEnv('GEMINI_API_KEY', '');
+  expect(await webSearch('q')).toBeNull();
+  vi.stubEnv('GEMINI_API_KEY', 'k');
+  const fetchMock = vi.fn().mockResolvedValue(
+    ok({
+      candidates: [
+        {
+          content: { role: 'model', parts: [{ text: 'thinking', thought: true }, { text: 'Emas Rp2.000.000/gram.' }] },
+          groundingMetadata: { groundingChunks: [{ web: { title: 'antam.com', uri: 'https://x' } }, {}] },
+        },
+      ],
+    }),
+  );
+  vi.stubGlobal('fetch', fetchMock);
+  expect(await webSearch('harga emas')).toEqual({ answer: 'Emas Rp2.000.000/gram.', sources: [{ title: 'antam.com', url: 'https://x' }] });
+  expect(JSON.parse(fetchMock.mock.calls[0][1].body).tools).toEqual([{ google_search: {} }]);
+  vi.unstubAllEnvs();
 });

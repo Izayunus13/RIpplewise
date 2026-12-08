@@ -129,6 +129,51 @@ export function geminiProvider(key: string, model: string): LlmProvider {
   };
 }
 
+export interface WebResult {
+  answer: string;
+  sources: { title: string; url: string }[];
+}
+
+/**
+ * Google Search grounding for general questions (prices, news, how-tos). A separate request with only the built-in
+ * search tool, so it works next to the engine tools whichever provider answers. Null when no Gemini key is set.
+ */
+export async function webSearch(query: string, signal?: AbortSignal): Promise<WebResult | null> {
+  const key = process.env.GEMINI_API_KEY;
+  if (!key) return null;
+  const model = process.env.AI_SEARCH_MODEL || 'gemini-3.5-flash-lite';
+  let res: Response;
+  try {
+    res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', 'x-goog-api-key': key },
+      body: JSON.stringify({
+        systemInstruction: { parts: [{ text: 'Search Google and answer the question with up-to-date facts: short, specific, with dates where they matter. Plain text.' }] },
+        contents: [{ role: 'user', parts: [{ text: query }] }],
+        tools: [{ google_search: {} }],
+      }),
+      signal: AbortSignal.any([AbortSignal.timeout(15_000), ...(signal ? [signal] : [])]),
+    });
+  } catch {
+    throw new Error('search unavailable');
+  }
+  if (!res.ok) throw new Error(`search failed (${res.status})`);
+  const j = (await res.json()) as GeminiResponse & {
+    candidates?: { groundingMetadata?: { groundingChunks?: { web?: { title?: string; uri?: string } }[] } }[];
+  };
+  const cand = j.candidates?.[0];
+  const answer = (cand?.content?.parts ?? [])
+    .filter((p) => p.text && !p.thought)
+    .map((p) => p.text)
+    .join('\n')
+    .trim();
+  if (!answer) throw new Error('no search result');
+  const sources = (cand?.groundingMetadata?.groundingChunks ?? [])
+    .flatMap((c) => (c.web?.uri ? [{ title: c.web.title ?? '', url: c.web.uri }] : []))
+    .slice(0, 3);
+  return { answer, sources };
+}
+
 function anthropicProvider(client: Anthropic, model: string): LlmProvider {
   return {
     async reply({ system, context, history, message, tools, runTool, signal }) {

@@ -17,6 +17,11 @@ type Tool = 'afford' | 'split' | null;
 let seq = 0;
 const nextId = () => `local-${++seq}`;
 
+// Replies are typed out piece by piece, pausing a little after punctuation like a person would. Fixed rhythm (no random).
+type Typing = { text: string; parts: string[]; n: number };
+const typingDelay = (prev: string) => (/[.!?…。！？]$/.test(prev) ? 280 : /[,;:،、，]$/.test(prev) ? 120 : 28);
+const pieces = (text: string) => Array.from(new Intl.Segmenter(undefined, { granularity: 'grapheme' }).segment(text), (x) => x.segment);
+
 function safeTodayEvent(s: Snapshot): AiEvent {
   const days = Math.ceil(s.cycle.remainingDays);
   const intent = s.safeRemainingToday === 0 ? 'safe.zero' : s.safeRemainingToday < s.safeToday / 3 ? 'safe.low' : 'safe.plenty';
@@ -48,6 +53,7 @@ export function Assistant() {
   const [waiting, setWaiting] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
   const [tool, setTool] = useState<Tool>(null);
+  const [typing, setTyping] = useState<Typing | null>(null);
   const amount = useAmount();
   const [people, setPeople] = useState('2');
   const endRef = useRef<HTMLDivElement>(null);
@@ -66,14 +72,22 @@ export function Assistant() {
     return [...stored, ...local.filter((m) => !seen.has(`${m.role}:${m.text}`))];
   }, [history.data, local]);
 
+  useEffect(() => {
+    if (!typing || typing.n >= typing.parts.length) return;
+    const id = window.setTimeout(() => setTyping((x) => x && { ...x, n: x.n + 1 }), typingDelay(typing.parts[typing.n - 1] ?? ''));
+    return () => window.clearTimeout(id);
+  }, [typing]);
+  const typingNow = !!typing && typing.n < typing.parts.length;
+
   // braces matter: newer browsers return a Promise from scrollIntoView, and React would take it for a cleanup
   useEffect(() => {
-    endRef.current?.scrollIntoView({ block: 'end', behavior: 'smooth' });
-  }, [messages.length, waiting]);
+    endRef.current?.scrollIntoView({ block: 'end', behavior: typingNow ? 'auto' : 'smooth' });
+  }, [messages.length, waiting, typing?.n, typingNow]);
 
   const say = (reply: string) => {
     const resolved = resolve(reply);
     setLocal((m) => [...m, { id: nextId(), role: 'assistant', text: resolved }]);
+    setTyping(window.matchMedia('(prefers-reduced-motion: reduce)').matches ? null : { text: resolved, parts: pieces(resolved), n: 0 });
     setBubble(resolved);
   };
   const replyLocal = (event: AiEvent) => {
@@ -157,7 +171,7 @@ export function Assistant() {
           <p className="py-6 text-center text-ink-2">{t('empty')}</p>
         ) : (
           <ul className="grid gap-3">
-            {messages.map((m) => (
+            {messages.map((m, i) => (
               <li key={m.id} className={cn('flex', m.role === 'user' ? 'justify-end' : 'justify-start')}>
                 <p
                   className={cn(
@@ -166,7 +180,7 @@ export function Assistant() {
                   )}
                 >
                   <span className="sr-only">{m.role === 'user' ? t('you') : t('plip')}: </span>
-                  {m.role === 'assistant' ? resolve(m.text) : m.text}
+                  {m.role === 'assistant' ? <Reply text={resolve(m.text)} typing={i === messages.length - 1 && typingNow ? typing : null} /> : m.text}
                 </p>
               </li>
             ))}
@@ -243,5 +257,19 @@ export function Assistant() {
         </IconButton>
       </form>
     </div>
+  );
+}
+
+/** Screen readers get the whole reply at once; the eye sees it being typed, with a blinking caret. */
+function Reply({ text, typing }: { text: string; typing: Typing | null }) {
+  const live = typing?.text === text;
+  return (
+    <>
+      <span className="sr-only">{text}</span>
+      <span aria-hidden>
+        {live ? typing.parts.slice(0, typing.n).join('') : text}
+        {live && <span className="ms-0.5 inline-block h-[1.05em] w-[2px] translate-y-[3px] animate-pulse rounded-full bg-violet" />}
+      </span>
+    </>
   );
 }

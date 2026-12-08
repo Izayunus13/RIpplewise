@@ -26,7 +26,7 @@ export async function sendChat(body: { message: string; locale: string }): Promi
       method: 'POST',
       headers: { 'Content-Type': 'application/json', ...(await authHeaders()) },
       body: JSON.stringify(body),
-      signal: AbortSignal.timeout(25_000),
+      signal: AbortSignal.timeout(45_000), // a web search adds a round trip
     });
   } catch {
     throw new ChatError(typeof navigator !== 'undefined' && !navigator.onLine ? 'offline' : 'unavailable');

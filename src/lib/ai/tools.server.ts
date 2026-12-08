@@ -4,7 +4,7 @@ import { canAfford, planSavingsGoal, splitBill, toMinor } from '@/engine';
 import type { Instant, Money, RunOut, Snapshot } from '@/engine/types';
 import type { AdminUserData } from '@/lib/firebase/admin';
 import { formatDate, formatMoney } from '@/lib/format';
-import type { ToolSpec } from './provider';
+import { webSearch, type ToolSpec } from './provider';
 
 export interface ToolCtx {
   data: AdminUserData;
@@ -58,6 +58,12 @@ export const TOOLS: ToolSpec[] = [
     name: 'getSpendingSummary',
     description: 'Spending over the last 7 or 30 days compared with the period before, with top categories.',
     input_schema: obj({ period: { type: 'string', enum: ['week', 'month'] } }),
+  },
+  {
+    name: 'searchWeb',
+    description:
+      'Google Search for anything outside this budget: prices, news, products, places, how-tos, general knowledge. Write a short search query in the most useful language; never include the user’s own amounts or personal details.',
+    input_schema: obj({ query: { type: 'string' } }),
   },
 ];
 
@@ -165,6 +171,7 @@ export function makeRunTool(ctx: ToolCtx) {
         topCategories: top.map(([id, v]) => ({ category: label(id), spent: money(v) })),
       };
     },
+    searchWeb: async ({ query }) => (await webSearch(String(query ?? '').slice(0, 300))) ?? { error: 'Web search is not set up on this server.' },
   };
 
   return async (name: string, input: unknown) => {
