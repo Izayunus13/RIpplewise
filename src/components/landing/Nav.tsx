@@ -134,7 +134,6 @@ export function Nav({ active, compact, reduced, onGo }: { active: string; compac
           }}
         >
           <HeaderLogo />
-          Ripplewise
         </a>
         <div className="rw-links" ref={row} onMouseLeave={() => setHover('')}>
           {items(false)}

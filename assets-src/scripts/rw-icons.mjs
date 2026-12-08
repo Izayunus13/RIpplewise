@@ -1,7 +1,7 @@
 // RW monogram → every web asset. Run: node assets-src/scripts/rw-icons.mjs
 // In:  assets-src/out/logo/rw-3d.png when a fresh Blender render exists (assets-src/blender/logo.py), else the committed
 //      master brand/logo/ripplewise-mark-3d.png; brand/logo/ripplewise-mark-mono.svg for the notification badge.
-// Out: brand/logo/ripplewise-mark-3d.png (trimmed master), public/brand/rw-logo.webp (header), src/app/icon.png (tab icon),
+// Out: brand/logo/ripplewise-mark-3d.png (trimmed master), src/app/icon.png (tab icon),
 //      src/app/apple-icon.png, public/brand/icon-{192,512,maskable-512}.png, public/icons/icon-192.png + badge-72.png
 //      (push notifications; Android uses only the badge's alpha).
 import { existsSync, readFileSync, statSync } from 'node:fs';
@@ -42,8 +42,6 @@ async function square(size, fill, bg, file) {
 }
 
 const WALL = ['#FFFFFF', '#E8F0FF']; // light "wall" behind the raised mark, so its shadow shows on home screens
-// Header: 3.6x the largest CSS height (40 px), so it stays sharp on dense screens.
-await sharp(master).resize({ height: 144 }).webp({ quality: 90, alphaQuality: 100, effort: 6 }).toFile(at('public/brand/rw-logo.webp'));
 await square(96, 1, null, 'src/app/icon.png');
 await square(180, 0.9, WALL, 'src/app/apple-icon.png');
 await square(192, 0.9, WALL, 'public/brand/icon-192.png');
@@ -59,7 +57,5 @@ await sharp({ create: { width: 72, height: 72, channels: 4, background: { r: 0, 
 
 const { channels } = await sharp(at('public/icons/badge-72.png')).metadata();
 if (channels !== 4) throw new Error('badge must keep its alpha channel');
-const { height } = await sharp(at('public/brand/rw-logo.webp')).metadata();
-if (height !== 144) throw new Error('header logo must be 144 px tall');
-for (const f of ['brand/logo/ripplewise-mark-3d.png', 'public/brand/rw-logo.webp', 'src/app/icon.png', 'src/app/apple-icon.png', 'public/brand/icon-192.png', 'public/brand/icon-512.png', 'public/brand/icon-maskable-512.png', 'public/icons/icon-192.png', 'public/icons/badge-72.png'])
+for (const f of ['brand/logo/ripplewise-mark-3d.png', 'src/app/icon.png', 'src/app/apple-icon.png', 'public/brand/icon-192.png', 'public/brand/icon-512.png', 'public/brand/icon-maskable-512.png', 'public/icons/icon-192.png', 'public/icons/badge-72.png'])
   console.log(f, (statSync(at(f)).size / 1024).toFixed(1), 'KiB');

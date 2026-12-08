@@ -1,44 +1,62 @@
+/* Two background layers clipped to the letters: a light sweep on top of the brand gradient. */
 .logo {
-  position: relative;
+  --wm-a: #5b9bff;
+  --wm-b: #2563eb;
+  --wm-c: #312e81;
+  --wm-edge: rgba(30, 58, 138, 0.55);
+  --wm-shadow: rgba(37, 99, 235, 0.28);
   display: inline-block;
   flex-shrink: 0;
-  height: clamp(28px, 1.2vw + 22px, 40px);
-  aspect-ratio: 258 / 144;
-  line-height: 0;
-  /* the sweep only lights the letters (and their shadow, too faint to notice) */
-  -webkit-mask: url('/brand/rw-logo.webp') center / contain no-repeat;
-  mask: url('/brand/rw-logo.webp') center / contain no-repeat;
+  padding-inline-end: 0.08em; /* italic overhang of the last letter */
+  font-size: clamp(20px, 0.5vw + 16px, 24px);
+  font-weight: 800;
+  font-style: italic;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  color: transparent;
+  background-image:
+    linear-gradient(115deg, transparent 40%, rgba(255, 255, 255, 0.55) 50%, transparent 60%),
+    linear-gradient(135deg, var(--wm-a) 0%, var(--wm-b) 50%, var(--wm-c) 100%);
+  background-size:
+    250% 100%,
+    100% 100%;
+  background-position:
+    100% 0,
+    0 0;
+  background-repeat: no-repeat;
+  -webkit-background-clip: text;
+  background-clip: text;
+  /* a 1 px darker edge below + one soft shadow down-right: the letters read as raised */
+  filter: drop-shadow(0 1px 0 var(--wm-edge)) drop-shadow(1px 3px 3px var(--wm-shadow));
+  animation: rw-wordmark-sweep 7s cubic-bezier(0.4, 0, 0.2, 1) infinite;
 }
 
-.logo img {
-  display: block;
-  width: 100%;
-  height: 100%;
+:global(.dark) .logo {
+  --wm-a: #93c5fd;
+  --wm-b: #5b9bff;
+  --wm-c: #818cf8;
+  --wm-edge: rgba(15, 23, 42, 0.9);
+  --wm-shadow: rgba(0, 0, 0, 0.55);
 }
 
-/* light sweep: crosses in the first 1.4 s of every 7 s, identical each loop */
-.logo::after {
-  content: '';
-  position: absolute;
-  inset: -20%;
-  background: linear-gradient(115deg, transparent 40%, rgba(255, 255, 255, 0.5) 50%, transparent 60%);
-  transform: translateX(-90%);
-  animation: rw-logo-sweep 7s cubic-bezier(0.4, 0, 0.2, 1) infinite;
-  pointer-events: none;
-}
-
-@keyframes rw-logo-sweep {
+/* the sweep crosses in the first 1.4 s of every 7 s, identical each loop */
+@keyframes rw-wordmark-sweep {
   0% {
-    transform: translateX(-90%);
+    background-position:
+      100% 0,
+      0 0;
   }
   20%,
   100% {
-    transform: translateX(90%);
+    background-position:
+      0% 0,
+      0 0;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .logo::after {
-    content: none;
+  .logo {
+    animation: none;
   }
 }

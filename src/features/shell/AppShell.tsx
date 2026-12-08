@@ -15,7 +15,6 @@ function Brand() {
   return (
     <Link href="/dashboard" className="flex min-h-11 items-center gap-2.5 rounded-md text-lg font-extrabold tracking-[-0.015em]">
       <HeaderLogo />
-      Ripplewise
     </Link>
   );
 }

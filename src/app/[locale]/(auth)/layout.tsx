@@ -11,7 +11,6 @@ export default function AuthLayout({ children }: LayoutProps<'/[locale]'>) {
       <header className="mx-auto flex w-full max-w-5xl items-center py-3">
         <Link href="/" className="flex min-h-11 items-center gap-2.5 text-lg font-extrabold tracking-[-0.015em]">
           <HeaderLogo />
-          Ripplewise
         </Link>
         <div className="ms-auto">
           <LocaleSelect />
