@@ -1,7 +1,7 @@
 import 'server-only';
-// Admin SDK for Next.js route handlers. Credentials come from ADC (App Hosting service account) — no key files.
+// Admin SDK for Next.js route handlers. Credentials: FIREBASE_SERVICE_ACCOUNT on Vercel, else ADC (App Hosting).
 // Locally: `gcloud auth application-default login`, or run against emulators (FIRESTORE_EMULATOR_HOST / FIREBASE_AUTH_EMULATOR_HOST).
-import { getApps, initializeApp, type App } from 'firebase-admin/app';
+import { cert, getApps, initializeApp, type App } from 'firebase-admin/app';
 import { getAppCheck } from 'firebase-admin/app-check';
 import { getAuth } from 'firebase-admin/auth';
 import { getFirestore } from 'firebase-admin/firestore';
@@ -14,8 +14,13 @@ if (emulators) {
 }
 const projectId = emulators ? 'demo-ripplewise' : process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID;
 
+// Vercel has no ADC: there the service-account JSON comes from FIREBASE_SERVICE_ACCOUNT (one line).
+const serviceAccount = emulators ? undefined : process.env.FIREBASE_SERVICE_ACCOUNT;
+
 function adminApp(): App {
-  return getApps()[0] ?? initializeApp(projectId ? { projectId } : undefined);
+  if (getApps()[0]) return getApps()[0];
+  if (serviceAccount) return initializeApp({ credential: cert(JSON.parse(serviceAccount)), projectId });
+  return initializeApp(projectId ? { projectId } : undefined);
 }
 
 export const getAdminDb = () => getFirestore(adminApp());
